@@ -262,3 +262,13 @@ moderator = "fowlie"
 repo = "H3LLP/Ergo-Split"
 verdict = "design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "HansJ69/DE2-DSKY"
+verdict = "not_design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Pyae2014K/Pyae-s-Split"
+verdict = "design"
+moderator = "fowlie"
