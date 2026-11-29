@@ -133,4 +133,7 @@ done
 step "3. drawings"
 python3 scripts/build_silhouettes.py --qmk "$qmk" --zmk "$zmk"
 
+step "4. the day each design was added (front page)"
+python3 scripts/added_dates.py
+
 step "done: designs.json stable after $round round(s)"
