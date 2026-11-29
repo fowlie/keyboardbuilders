@@ -264,6 +264,13 @@
    "keys": 43
   }
  },
+ "baredev-rev1": {
+  "kicad/rev1/keyboard.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 77
+  }
+ },
  "barracuda": {
   "pcb/barracuda/barracuda.kicad_pcb": {
    "diodes": 33,
@@ -468,6 +475,13 @@
    "keys": 20
   }
  },
+ "cloak-xt": {
+  "cloak-xt.kicad_pcb": {
+   "diodes": 67,
+   "exposed": 0,
+   "keys": 68
+  }
+ },
  "clog": {
   "pcb/clog.kicad_pcb": {
    "diodes": 0,
@@ -653,6 +667,13 @@
    "diodes": 93,
    "exposed": 0,
    "keys": 91
+  }
+ },
+ "decen-tkl": {
+  "DecenTKL/Keyboard/DecentUSB.kicad_pcb": {
+   "diodes": 82,
+   "exposed": 0,
+   "keys": 82
   }
  },
  "decentkl-numpad": {
@@ -1119,6 +1140,13 @@
    "diodes": 24,
    "exposed": 0,
    "keys": 27
+  }
+ },
+ "ghoul-tkl": {
+  "ghoulTKL.kicad_pcb": {
+   "diodes": 89,
+   "exposed": 0,
+   "keys": 92
   }
  },
  "glyphkbd": {
@@ -1601,6 +1629,13 @@
    "diodes": 82,
    "exposed": 8,
    "keys": 81
+  }
+ },
+ "lefty": {
+  "lefty.kicad_pcb": {
+   "diodes": 84,
+   "exposed": 0,
+   "keys": 84
   }
  },
  "lily58": {
@@ -2138,6 +2173,18 @@
    "keys": 0
   }
  },
+ "phoenix-no1": {
+  "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb": {
+   "diodes": 66,
+   "exposed": 0,
+   "keys": 66
+  },
+  "kicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb": {
+   "diodes": 70,
+   "exposed": 0,
+   "keys": 73
+  }
+ },
  "piantor": {
   "pcb/left/keyboard_pcb.kicad_pcb": {
    "diodes": 0,
@@ -2541,6 +2588,23 @@
    "keys": 50
   }
  },
+ "slimdash": {
+  "hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad-rounded.kicad_pcb": {
+   "diodes": 35,
+   "exposed": 0,
+   "keys": 35
+  },
+  "hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad.kicad_pcb": {
+   "diodes": 35,
+   "exposed": 0,
+   "keys": 35
+  },
+  "hardware-rev1/ergogen/build/pcbs/slimdash.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 35
+  }
+ },
  "slime88": {
   "slime88.kicad_pcb": {
    "diodes": 91,
@@ -2581,6 +2645,13 @@
    "diodes": 72,
    "exposed": 0,
    "keys": 76
+  }
+ },
+ "somei70": {
+  "PCB/somei70.kicad_pcb": {
+   "diodes": 70,
+   "exposed": 0,
+   "keys": 70
   }
  },
  "southpawpcb": {

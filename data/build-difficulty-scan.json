@@ -361,6 +361,20 @@
   ]
  },
  {
+  "slug": "baredev-rev1",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode",
+   "mcu",
+   "other"
+  ],
+  "footprints": [
+   "d_sod-123",
+   "tqfp-44_10x10mm_p0.8mm",
+   "crystal_smd_3225-4pin_3.2x2.5mm"
+  ]
+ },
+ {
   "slug": "barracuda",
   "hardest": "smd_hand",
   "driven_by": [
@@ -670,6 +684,17 @@
   "hardest": null
  },
  {
+  "slug": "cloak-xt",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "passive"
+  ],
+  "footprints": [
+   "c_0402_1005metric",
+   "r_0402_1005metric"
+  ]
+ },
+ {
   "slug": "clog-v1",
   "hardest": "through_hole",
   "driven_by": [
@@ -943,6 +968,16 @@
    "sot-23-6",
    "ws2812-2020",
    "hro-type-c-31-m-12"
+  ]
+ },
+ {
+  "slug": "decen-tkl",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
   ]
  },
  {
@@ -1614,6 +1649,18 @@
   "footprints": [
    "hro-type-c-31-m-12",
    "usblc6-2sc6"
+  ]
+ },
+ {
+  "slug": "ghoul-tkl",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic",
+   "passive"
+  ],
+  "footprints": [
+   "sot-23-6-routable",
+   "c_0402_1005metric"
   ]
  },
  {
@@ -2296,10 +2343,12 @@
   "slug": "largelad",
   "hardest": "through_hole",
   "driven_by": [
-   "diode"
+   "diode",
+   "encoder"
   ],
   "footprints": [
-   "d_do-35_sod27_p7.62mm_horizontal"
+   "d_do-35_sod27_p7.62mm_horizontal",
+   "rotaryencoder_alps_ec11e-switch_vertical_h20mm_circularmountingholes"
   ]
  },
  {
@@ -2324,6 +2373,16 @@
   ],
   "footprints": [
    "usb_c_gct_usb4085"
+  ]
+ },
+ {
+  "slug": "lefty",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "diode_do-35"
   ]
  },
  {
@@ -2964,6 +3023,18 @@
   ]
  },
  {
+  "slug": "phoenix-no1",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic",
+   "mcu"
+  ],
+  "footprints": [
+   "sot-23-6",
+   "qfn-56-rp2040"
+  ]
+ },
+ {
   "slug": "piantor",
   "hardest": "smd_passive",
   "driven_by": [
@@ -3513,6 +3584,21 @@
   "hardest": null
  },
  {
+  "slug": "slimdash",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "mcu",
+   "passive",
+   "usb"
+  ],
+  "footprints": [
+   "rp2040-qfn-56",
+   "c_0402_1005metric",
+   "r_0402_1005metric",
+   "usb-c_smd-type-c-31-m-12"
+  ]
+ },
+ {
   "slug": "slime88",
   "hardest": "smd_fine",
   "driven_by": [
@@ -3579,6 +3665,18 @@
   ],
   "footprints": [
    "resonator_smd_murata_cstnexxv-3pin-p1.2"
+  ]
+ },
+ {
+  "slug": "somei70",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode",
+   "led"
+  ],
+  "footprints": [
+   "d_sod-123f_upd",
+   "sk6812-mini-e"
   ]
  },
  {

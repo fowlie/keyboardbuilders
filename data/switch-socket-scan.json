@@ -52,6 +52,7 @@
  "banime40": [
   "hotswap"
  ],
+ "baredev-rev1": [],
  "barracuda": [
   "hotswap"
  ],
@@ -93,6 +94,9 @@
  ],
  "chocolatebar": [],
  "chouchou": [],
+ "cloak-xt": [
+  "hotswap"
+ ],
  "clog-v1": [
   "hotswap"
  ],
@@ -132,6 +136,9 @@
  "crowboard-rev2-with-pimoroni": [],
  "cyclops": [],
  "cypher": [],
+ "decen-tkl": [
+  "hotswap"
+ ],
  "decentkl-numpad": [
   "hotswap"
  ],
@@ -222,6 +229,7 @@
  "game-hand": [],
  "gh80-1800": [],
  "gh80-3700": [],
+ "ghoul-tkl": [],
  "glyphkbd": [
   "hotswap"
  ],
@@ -341,6 +349,7 @@
  ],
  "layout-jopr": [],
  "lck75": [],
+ "lefty": [],
  "lily58": [],
  "lily58-lite-rev3": [],
  "lily58-pro": [
@@ -444,6 +453,9 @@
  "phoebe-v2": [
   "hotswap"
  ],
+ "phoenix-no1": [
+  "hotswap"
+ ],
  "piantor": [
   "hotswap"
  ],
@@ -540,6 +552,9 @@
   "hotswap"
  ],
  "sl40": [],
+ "slimdash": [
+  "hotswap"
+ ],
  "slime88": [],
  "slimorta": [
   "hotswap"
@@ -554,6 +569,9 @@
   "hotswap"
  ],
  "solheim68": [],
+ "somei70": [
+  "hotswap"
+ ],
  "southpawpcb": [],
  "soyuz": [],
  "spacetime": [],

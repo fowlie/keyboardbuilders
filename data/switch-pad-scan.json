@@ -1568,6 +1568,43 @@
   },
   "unnamed": {}
  },
+ "bleroy/3d-junkyard\tDecenTKL/Keyboard/DecentUSB.kicad_pcb": {
+  "accepts": {
+   "Library:Kailh_socket_Choc_1-50U-XE\tchoc": 11,
+   "Library:Kailh_socket_MX_1-00U\tmx": 56,
+   "Library:Kailh_socket_MX_1-25U\tmx": 7,
+   "Library:Kailh_socket_MX_1-50U\tmx": 2,
+   "Library:Kailh_socket_MX_1-75U\tmx": 1,
+   "Library:Kailh_socket_MX_2-00U\tmx": 1,
+   "Library:Kailh_socket_MX_2-25U\tmx": 2,
+   "Library:Kailh_socket_MX_2-75U\tmx": 1,
+   "Library:Kailh_socket_MX_6-25U\tmx": 1
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 82
+  },
+  "names": {
+   "Library:Kailh_socket_Choc_1-50U-XE\tsocket\tsmd\tchoc": 11,
+   "Library:Kailh_socket_MX_1-00U\tsocket\tsmd\tmx": 56,
+   "Library:Kailh_socket_MX_1-25U\tsocket\tsmd\tmx": 7,
+   "Library:Kailh_socket_MX_1-50U\tsocket\tsmd\tmx": 2,
+   "Library:Kailh_socket_MX_1-75U\tsocket\tsmd\tmx": 1,
+   "Library:Kailh_socket_MX_2-00U\tsocket\tsmd\tmx": 1,
+   "Library:Kailh_socket_MX_2-25U\tsocket\tsmd\tmx": 2,
+   "Library:Kailh_socket_MX_2-75U\tsocket\tsmd\tmx": 1,
+   "Library:Kailh_socket_MX_6-25U\tsocket\tsmd\tmx": 1
+  },
+  "positions": {
+   "choc": 11,
+   "mx": 71
+  },
+  "sockets": {
+   "choc": 11,
+   "mx": 71
+  },
+  "unnamed": {}
+ },
  "bleroy/3d-junkyard\tDecenTKL/NumPad/DecentNumPad.kicad_pcb": {
   "accepts": {
    "DecenTKL:Kailh_socket_Choc_1-50U-XE\tchoc": 2,
@@ -1654,6 +1691,57 @@
   },
   "sockets": {
    "-": 8
+  },
+  "unnamed": {}
+ },
+ "chillkb/ghoultkl\tghoulTKL.kicad_pcb": {
+  "accepts": {
+   "PCM_marbastlib-mx:LED_MX_3mm\tsolder": 91,
+   "PCM_marbastlib-mx:LED_MX_3mm-ROT\tsolder": 8,
+   "PCM_marbastlib-mx:STAB_MX_2.25u\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_2.75u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_2u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_6.25u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_7u\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_1.75u_STP_1.25\tmillmax+solder": 1,
+   "PCM_marbastlib-xp-alps:SW_Alps_1.75u_STP_1.5\t-": 1,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.25u\tmillmax+solder": 7,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.5u\tmillmax+solder": 6,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.75u\tmillmax+solder": 2,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1u\tmillmax+solder": 83
+  },
+  "drills": {
+   "Alps 1.52": 1,
+   "Alps+MX 1.52": 392,
+   "MX 1.04": 198,
+   "MX 1.52": 2
+  },
+  "kinds": {
+   "either": 1,
+   "neither": 6,
+   "solder": 198
+  },
+  "names": {
+   "PCM_marbastlib-mx:LED_MX_3mm\tsolder\tthru_hole\t-": 91,
+   "PCM_marbastlib-mx:LED_MX_3mm-ROT\tsolder\tthru_hole\t-": 8,
+   "PCM_marbastlib-mx:STAB_MX_2.25u\tneither\t\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_2.75u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_2u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_6.25u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_7u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_1.75u_STP_1.25\tsolder\tthru_hole\t-": 1,
+   "PCM_marbastlib-xp-alps:SW_Alps_1.75u_STP_1.5\teither\tsmd+thru_hole\t-": 1,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.25u\tsolder\tthru_hole\t-": 7,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.5u\tsolder\tthru_hole\t-": 6,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1.75u\tsolder\tthru_hole\t-": 2,
+   "PCM_marbastlib-xp-alps:SW_Alps_MX_1u\tsolder\tthru_hole\t-": 83
+  },
+  "positions": {
+   "-": 7,
+   "millmax+solder": 99
+  },
+  "sockets": {
+   "-": 205
   },
   "unnamed": {}
  },
@@ -2621,6 +2709,51 @@
    "choc": 20
   },
   "unnamed": {}
+ },
+ "dnlnm/cloak-xt-stm32\tcloak-xt.kicad_pcb": {
+  "accepts": {
+   "PCM_marbastlib-mx:LED_MX_6028R\t-": 10,
+   "PCM_marbastlib-mx:STAB_MX_P_2.25u\t-": 3,
+   "PCM_marbastlib-mx:STAB_MX_P_2.75u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_P_6.25u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_P_7u\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u\tmx": 5,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u\tmx": 3,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u\tmx": 3,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u_STP_1.25\tmx": 1,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u\tmx": 60
+  },
+  "drills": {
+   "MX 3.0": 144
+  },
+  "kinds": {
+   "either": 72,
+   "neither": 6,
+   "socket": 10
+  },
+  "names": {
+   "PCM_marbastlib-mx:LED_MX_6028R\tsocket\tsmd\t-": 10,
+   "PCM_marbastlib-mx:STAB_MX_P_2.25u\tneither\t\t-": 3,
+   "PCM_marbastlib-mx:STAB_MX_P_2.75u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_P_6.25u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_P_7u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u\teither\tsmd+thru_hole\tmx": 5,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u\teither\tsmd+thru_hole\tmx": 3,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u\teither\tsmd+thru_hole\tmx": 3,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u_STP_1.25\teither\tsmd+thru_hole\tmx": 1,
+   "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u\teither\tsmd+thru_hole\tmx": 60
+  },
+  "positions": {
+   "-": 6,
+   "mx": 72
+  },
+  "sockets": {
+   "-": 16,
+   "mx": 72
+  },
+  "unnamed": {
+   "PCM_marbastlib-various:ROT_SKYLOONG_HS-Switch\t-": 2
+  }
  },
  "doesntfazer/Budgy\tBudgy-rev1/Chergo.kicad_pcb": {
   "accepts": {
@@ -4285,6 +4418,32 @@
   },
   "sockets": {
    "mx": 29
+  },
+  "unnamed": {}
+ },
+ "gzowski/somei70\tPCB/somei70.kicad_pcb": {
+  "accepts": {
+   "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_HOTSWAP_Details\tmx": 70,
+   "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB_no_mid\t-": 2,
+   "Button_Switch_Keyboard:SW_Cherry_MX_2.25u_PCB_nomid\t-": 2
+  },
+  "drills": {},
+  "kinds": {
+   "neither": 4,
+   "socket": 70
+  },
+  "names": {
+   "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_HOTSWAP_Details\tsocket\tsmd\tmx": 70,
+   "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB_no_mid\tneither\t\t-": 2,
+   "Button_Switch_Keyboard:SW_Cherry_MX_2.25u_PCB_nomid\tneither\t\t-": 2
+  },
+  "positions": {
+   "-": 4,
+   "mx": 70
+  },
+  "sockets": {
+   "-": 4,
+   "mx": 70
   },
   "unnamed": {}
  },
@@ -6803,6 +6962,39 @@
    "MYLIB:SW_3.5x6.0_TH\t-": 1
   }
  },
+ "manoshu/baredev\tkicad/rev1/keyboard.kicad_pcb": {
+  "accepts": {
+   "MX_Alps_Hybrid:MX-1.25U-NoLED\tmillmax+solder": 5,
+   "MX_Alps_Hybrid:MX-1.5U-NoLED\tmillmax+solder": 1,
+   "MX_Alps_Hybrid:MX-1.75U-NoLED\tmillmax+solder": 1,
+   "MX_Alps_Hybrid:MX-1U-NoLED\tmillmax+solder": 67,
+   "MX_Alps_Hybrid:MX-2U-NoLED\tmillmax+solder": 1,
+   "MX_Alps_Hybrid:MX-6.25U-NoLED\tmillmax+solder": 1,
+   "MX_Alps_Hybrid:MX-ISOEnter-NoLED\tmillmax+solder": 1
+  },
+  "drills": {
+   "MX 1.47": 308
+  },
+  "kinds": {
+   "solder": 77
+  },
+  "names": {
+   "MX_Alps_Hybrid:MX-1.25U-NoLED\tsolder\tthru_hole\t-": 5,
+   "MX_Alps_Hybrid:MX-1.5U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Alps_Hybrid:MX-1.75U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Alps_Hybrid:MX-1U-NoLED\tsolder\tthru_hole\t-": 67,
+   "MX_Alps_Hybrid:MX-2U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Alps_Hybrid:MX-6.25U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Alps_Hybrid:MX-ISOEnter-NoLED\tsolder\tthru_hole\t-": 1
+  },
+  "positions": {
+   "millmax+solder": 77
+  },
+  "sockets": {
+   "-": 77
+  },
+  "unnamed": {}
+ },
  "marcocampione/Hem-keyboard\tpcb/kicad/hem.kicad_pcb": {
   "accepts": {
    "SW_Cherry_MX_1.00u_PCB\tmillmax+solder": 56,
@@ -7128,6 +7320,63 @@
   },
   "unnamed": {}
  },
+ "mizma/slimdash\thardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad-rounded.kicad_pcb": {
+  "accepts": {
+   "daprice_keyswitches:Kailh_socket_PG1350_reversible\tchoc": 35
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 35
+  },
+  "names": {
+   "daprice_keyswitches:Kailh_socket_PG1350_reversible\tsocket\tsmd\tchoc": 35
+  },
+  "positions": {
+   "choc": 35
+  },
+  "sockets": {
+   "choc": 35
+  },
+  "unnamed": {}
+ },
+ "mizma/slimdash\thardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad.kicad_pcb": {
+  "accepts": {
+   "daprice_keyswitches:Kailh_socket_PG1350_reversible\tchoc": 35
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 35
+  },
+  "names": {
+   "daprice_keyswitches:Kailh_socket_PG1350_reversible\tsocket\tsmd\tchoc": 35
+  },
+  "positions": {
+   "choc": 35
+  },
+  "sockets": {
+   "choc": 35
+  },
+  "unnamed": {}
+ },
+ "mizma/slimdash\thardware-rev1/ergogen/build/pcbs/slimdash.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 35
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 35
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 35
+  },
+  "positions": {
+   "choc": 35
+  },
+  "sockets": {
+   "choc": 35
+  },
+  "unnamed": {}
+ },
  "mkdl/unix60\tPCB/unix60pcb.kicad_pcb": {
   "accepts": {
    "MX_Only:MXOnly-1.25U-NoLED\tmillmax+solder": 2,
@@ -7309,6 +7558,80 @@
    "-": 52
   },
   "unnamed": {}
+ },
+ "mymakercorner/phoenix_project_no1\tkicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb": {
+  "accepts": {
+   "mymakercorner:MX_Kailh_Socket_1u\tmx": 54,
+   "mymakercorner:Mx_Kailh_Socket_15u\tmx": 6,
+   "mymakercorner:Mx_Kailh_Socket_175u\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_225u\tmx": 2,
+   "mymakercorner:Mx_Kailh_Socket_2u\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_7u_North_Stab\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_Stepped_175u\tmx": 1
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 66
+  },
+  "names": {
+   "mymakercorner:MX_Kailh_Socket_1u\tsocket\tsmd\tmx": 54,
+   "mymakercorner:Mx_Kailh_Socket_15u\tsocket\tsmd\tmx": 6,
+   "mymakercorner:Mx_Kailh_Socket_175u\tsocket\tsmd\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_225u\tsocket\tsmd\tmx": 2,
+   "mymakercorner:Mx_Kailh_Socket_2u\tsocket\tsmd\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_7u_North_Stab\tsocket\tsmd\tmx": 1,
+   "mymakercorner:Mx_Kailh_Socket_Stepped_175u\tsocket\tsmd\tmx": 1
+  },
+  "positions": {
+   "mx": 66
+  },
+  "sockets": {
+   "mx": 66
+  },
+  "unnamed": {
+   "mymakercorner:K2-1187SQ-B4SW-06\t-": 2
+  }
+ },
+ "mymakercorner/phoenix_project_no1\tkicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb": {
+  "accepts": {
+   "mymakercorner:Mx_Sw_125u\tmillmax+solder": 4,
+   "mymakercorner:Mx_Sw_15u\tmillmax+solder": 6,
+   "mymakercorner:Mx_Sw_175u\tmillmax+solder": 2,
+   "mymakercorner:Mx_Sw_1u\tmillmax+solder": 58,
+   "mymakercorner:Mx_Sw_225u\tmillmax+solder": 2,
+   "mymakercorner:Mx_Sw_2u\tmillmax+solder": 1,
+   "mymakercorner:Mx_Sw_625u_North_Stab\tmillmax+solder": 1,
+   "mymakercorner:Mx_Sw_7u_North_Stab\tmillmax+solder": 1,
+   "mymakercorner:Mx_Sw_Iso2\tmillmax+solder": 1,
+   "mymakercorner:Mx_Sw_Stepped_175u\tmillmax+solder": 1
+  },
+  "drills": {
+   "MX 1.52": 154
+  },
+  "kinds": {
+   "solder": 77
+  },
+  "names": {
+   "mymakercorner:Mx_Sw_125u\tsolder\tthru_hole\t-": 4,
+   "mymakercorner:Mx_Sw_15u\tsolder\tthru_hole\t-": 6,
+   "mymakercorner:Mx_Sw_175u\tsolder\tthru_hole\t-": 2,
+   "mymakercorner:Mx_Sw_1u\tsolder\tthru_hole\t-": 58,
+   "mymakercorner:Mx_Sw_225u\tsolder\tthru_hole\t-": 2,
+   "mymakercorner:Mx_Sw_2u\tsolder\tthru_hole\t-": 1,
+   "mymakercorner:Mx_Sw_625u_North_Stab\tsolder\tthru_hole\t-": 1,
+   "mymakercorner:Mx_Sw_7u_North_Stab\tsolder\tthru_hole\t-": 1,
+   "mymakercorner:Mx_Sw_Iso2\tsolder\tthru_hole\t-": 1,
+   "mymakercorner:Mx_Sw_Stepped_175u\tsolder\tthru_hole\t-": 1
+  },
+  "positions": {
+   "millmax+solder": 77
+  },
+  "sockets": {
+   "-": 77
+  },
+  "unnamed": {
+   "mymakercorner:K2-1187SQ-B4SW-06\t-": 2
+  }
  },
  "mythosmann/tg4x\tKiCad/TG4x.kicad_pcb": {
   "accepts": {
@@ -8531,6 +8854,49 @@
   },
   "sockets": {
    "mx": 22
+  },
+  "unnamed": {}
+ },
+ "ryanchomistek/lefty\tlefty.kicad_pcb": {
+  "accepts": {
+   "PCM_marbastlib-mx:STAB_MX_2u\t-": 4,
+   "PCM_marbastlib-mx:STAB_MX_P_2.25u\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_P_6.25u\t-": 1,
+   "ScottoKeebs_MX:MX_PCB_1.00u\tmillmax+solder": 70,
+   "ScottoKeebs_MX:MX_PCB_1.25u\tmillmax+solder": 3,
+   "ScottoKeebs_MX:MX_PCB_1.50u\tmillmax+solder": 2,
+   "ScottoKeebs_MX:MX_PCB_1.75u\tmillmax+solder": 2,
+   "ScottoKeebs_MX:MX_PCB_2.00u\tmillmax+solder": 2,
+   "ScottoKeebs_MX:MX_PCB_2.00u_90deg\tmillmax+solder": 2,
+   "ScottoKeebs_MX:MX_PCB_2.25u\tmillmax+solder": 2,
+   "ScottoKeebs_MX:MX_PCB_6.25u\tmillmax+solder": 1
+  },
+  "drills": {
+   "MX 1.5": 168
+  },
+  "kinds": {
+   "neither": 7,
+   "solder": 84
+  },
+  "names": {
+   "PCM_marbastlib-mx:STAB_MX_2u\tneither\t\t-": 4,
+   "PCM_marbastlib-mx:STAB_MX_P_2.25u\tneither\t\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_P_6.25u\tneither\t\t-": 1,
+   "ScottoKeebs_MX:MX_PCB_1.00u\tsolder\tthru_hole\t-": 70,
+   "ScottoKeebs_MX:MX_PCB_1.25u\tsolder\tthru_hole\t-": 3,
+   "ScottoKeebs_MX:MX_PCB_1.50u\tsolder\tthru_hole\t-": 2,
+   "ScottoKeebs_MX:MX_PCB_1.75u\tsolder\tthru_hole\t-": 2,
+   "ScottoKeebs_MX:MX_PCB_2.00u\tsolder\tthru_hole\t-": 2,
+   "ScottoKeebs_MX:MX_PCB_2.00u_90deg\tsolder\tthru_hole\t-": 2,
+   "ScottoKeebs_MX:MX_PCB_2.25u\tsolder\tthru_hole\t-": 2,
+   "ScottoKeebs_MX:MX_PCB_6.25u\tsolder\tthru_hole\t-": 1
+  },
+  "positions": {
+   "-": 7,
+   "millmax+solder": 84
+  },
+  "sockets": {
+   "-": 91
   },
   "unnamed": {}
  },

@@ -114,6 +114,9 @@
  "banime40": [
   "qmk"
  ],
+ "baredev-rev1": [
+  "qmk"
+ ],
  "barracuda": [
   "qmk"
  ],
@@ -195,6 +198,9 @@
  "chouchou": [
   "qmk"
  ],
+ "cloak-xt": [
+  "qmk"
+ ],
  "clog-v1": [
   "qmk",
   "zmk"
@@ -273,6 +279,9 @@
   "qmk"
  ],
  "cypher": [],
+ "decen-tkl": [
+  "qmk"
+ ],
  "decentkl-numpad": [
   "qmk"
  ],
@@ -449,6 +458,9 @@
   "qmk"
  ],
  "gh80-3700": [
+  "qmk"
+ ],
+ "ghoul-tkl": [
   "qmk"
  ],
  "glyphkbd": [
@@ -629,6 +641,9 @@
  "lck75": [
   "qmk"
  ],
+ "lefty": [
+  "qmk"
+ ],
  "lily58": [
   "zmk"
  ],
@@ -796,6 +811,9 @@
  "phoebe-v2": [
   "qmk"
  ],
+ "phoenix-no1": [
+  "qmk"
+ ],
  "piantor": [
   "qmk"
  ],
@@ -945,6 +963,9 @@
  "sl40": [
   "qmk"
  ],
+ "slimdash": [
+  "qmk"
+ ],
  "slime88": [
   "qmk"
  ],
@@ -961,6 +982,9 @@
   "qmk"
  ],
  "solheim68": [
+  "qmk"
+ ],
+ "somei70": [
   "qmk"
  ],
  "southpawpcb": [

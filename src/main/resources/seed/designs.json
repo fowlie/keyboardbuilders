@@ -2895,6 +2895,78 @@
   }
  },
  {
+  "name": "baredev rev1",
+  "slug": "baredev-rev1",
+  "sources": [
+   "https://github.com/manoshu/baredev"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "handwired/baredev/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 77
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "mcu",
+    "other"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega32u4"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 14,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "powerSwitch": false
+ },
+ {
   "name": "barracuda",
   "slug": "barracuda",
   "sources": [
@@ -5162,6 +5234,74 @@
   }
  },
  {
+  "name": "cloak xt",
+  "slug": "cloak-xt",
+  "sources": [
+   "https://github.com/dnlnm/cloak-xt-stm32"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "dnlnm/cloak",
+    "shield": null,
+    "targetMcu": "stm32f072"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 62
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "passive"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "stm32f072"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-S-2.0"
+   ]
+  },
+  "hostPort": "daughterboard",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 14,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false
+ },
+ {
   "name": "clog v1",
   "slug": "clog-v1",
   "sources": [
@@ -7118,6 +7258,81 @@
    "heightMm": 106.02,
    "copperLayers": 2
   }
+ },
+ {
+  "name": "Decen TKL",
+  "slug": "decen-tkl",
+  "sources": [
+   "https://github.com/bleroy/3d-junkyard"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "decent/tkl",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 82
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   },
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rpi_pico"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-S-2.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 10,
+   "cols": 9,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "display"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "exposedComponents": false,
+  "powerSwitch": false
  },
  {
   "name": "DecenTKL NumPad",
@@ -11731,6 +11946,88 @@
    "heightMm": 149.1,
    "copperLayers": 2
   }
+ },
+ {
+  "name": "ghoul TKL",
+  "slug": "ghoul-tkl",
+  "sources": [
+   "https://github.com/chillkb/ghoultkl"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "chill/ghoul",
+    "shield": null,
+    "targetMcu": "stm32f072"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 89
+   },
+   {
+    "keys": 88
+   },
+   {
+    "keys": 87
+   },
+   {
+    "keys": 86
+   }
+  ],
+  "switches": [
+   {
+    "kind": "alps"
+   },
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "passive"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "stm32f072"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-S-2.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 17,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false
  },
  {
   "name": "glyphkbd",
@@ -16529,7 +16826,8 @@
   },
   "hardestComponent": {
    "parts": [
-    "diode"
+    "diode",
+    "encoder"
    ],
    "tier": "through_hole"
   },
@@ -16561,6 +16859,9 @@
    "cols": 13,
    "diodes": "col_to_row"
   },
+  "extensions": [
+   "encoder"
+  ],
   "switchMounts": [
    "mx_socket"
   ],
@@ -16754,6 +17055,73 @@
     "copperLayers": 2
    }
   ]
+ },
+ {
+  "name": "lefty",
+  "slug": "lefty",
+  "sources": [
+   "https://github.com/ryanchomistek/lefty"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "leftpaw",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 84
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rpi_pico"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 19,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "exposedComponents": false,
+  "powerSwitch": false
  },
  {
   "name": "Lily58",
@@ -21419,6 +21787,91 @@
   "powerSwitch": false
  },
  {
+  "name": "phoenix no1",
+  "slug": "phoenix-no1",
+  "sources": [
+   "https://github.com/mymakercorner/phoenix_project_no1"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "rico/phoenix_project_no1",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   },
+   {
+    "keys": 69
+   },
+   {
+    "keys": 68
+   },
+   {
+    "keys": 67
+   },
+   {
+    "keys": 66
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "mcu"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "rp2040"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CC-BY-SA-4.0"
+   ],
+   "firmware": [
+    "CC-BY-SA-4.0"
+   ],
+   "documentation": [
+    "CC-BY-SA-4.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 16,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "mx_socket",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "exposedComponents": false,
+  "powerSwitch": false
+ },
+ {
   "name": "piantor",
   "slug": "piantor",
   "sources": [
@@ -25466,6 +25919,83 @@
   }
  },
  {
+  "name": "slimdash",
+  "slug": "slimdash",
+  "sources": [
+   "https://github.com/mizma/slimdash"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "mzmkb/slimdash/rev1",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "mcu",
+    "passive",
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "rp2040"
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [
+    "CC-BY-SA-4.0"
+   ],
+   "firmware": [
+    "CC-BY-SA-4.0"
+   ],
+   "documentation": [
+    "CC-BY-SA-4.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 7,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false
+ },
+ {
   "name": "slime88",
   "slug": "slime88",
   "sources": [
@@ -26021,6 +26551,82 @@
    "heightMm": 94.06,
    "copperLayers": 2
   }
+ },
+ {
+  "name": "somei70",
+  "slug": "somei70",
+  "sources": [
+   "https://github.com/gzowski/somei70"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "somei70",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 15,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "display"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "exposedComponents": false,
+  "powerSwitch": false
  },
  {
   "name": "southpawpcb",

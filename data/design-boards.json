@@ -213,6 +213,12 @@
   ],
   "repo": "chrischrislolo/banime40"
  },
+ "baredev-rev1": {
+  "paths": [
+   "kicad/rev1/keyboard.kicad_pcb"
+  ],
+  "repo": "manoshu/baredev"
+ },
  "barracuda": {
   "paths": [
    "pcb/barracuda/barracuda.kicad_pcb"
@@ -378,6 +384,12 @@
   ],
   "repo": "dlip/chouchou"
  },
+ "cloak-xt": {
+  "paths": [
+   "cloak-xt.kicad_pcb"
+  ],
+  "repo": "dnlnm/cloak-xt-stm32"
+ },
  "clog-v1": {
   "paths": [
    "v1/pcb/clog.kicad_pcb"
@@ -528,6 +540,12 @@
    "cypher.kicad_pcb"
   ],
   "repo": "westfoxtrot/cypher_pcb"
+ },
+ "decen-tkl": {
+  "paths": [
+   "DecenTKL/Keyboard/DecentUSB.kicad_pcb"
+  ],
+  "repo": "bleroy/3d-junkyard"
  },
  "decentkl-numpad": {
   "paths": [
@@ -888,6 +906,12 @@
    "GH80-3700/PCB/gh80-3700.kicad_pcb"
   ],
   "repo": "evyd13/gh80-series"
+ },
+ "ghoul-tkl": {
+  "paths": [
+   "ghoulTKL.kicad_pcb"
+  ],
+  "repo": "chillkb/ghoultkl"
  },
  "glyphkbd": {
   "paths": [
@@ -1266,6 +1290,12 @@
   ],
   "repo": "lyso1/lck75"
  },
+ "lefty": {
+  "paths": [
+   "lefty.kicad_pcb"
+  ],
+  "repo": "ryanchomistek/lefty"
+ },
  "lily58": {
   "paths": [
    "pcb/Lily58.kicad_pcb"
@@ -1631,6 +1661,13 @@
   ],
   "repo": "maxr1998/phoebe_keyboard"
  },
+ "phoenix-no1": {
+  "paths": [
+   "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb",
+   "kicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb"
+  ],
+  "repo": "mymakercorner/phoenix_project_no1"
+ },
  "piantor": {
   "paths": [
    "pcb/left/keyboard_pcb.kicad_pcb",
@@ -1931,6 +1968,14 @@
   ],
   "repo": "worldspawn00/SL40"
  },
+ "slimdash": {
+  "paths": [
+   "hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad-rounded.kicad_pcb",
+   "hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad.kicad_pcb",
+   "hardware-rev1/ergogen/build/pcbs/slimdash.kicad_pcb"
+  ],
+  "repo": "mizma/slimdash"
+ },
  "slime88": {
   "paths": [
    "slime88.kicad_pcb"
@@ -1966,6 +2011,12 @@
    "solheim68.kicad_pcb"
   ],
   "repo": "evyd13/solheim68"
+ },
+ "somei70": {
+  "paths": [
+   "PCB/somei70.kicad_pcb"
+  ],
+  "repo": "gzowski/somei70"
  },
  "southpawpcb": {
   "paths": [
