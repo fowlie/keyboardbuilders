@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28T02:54:51Z",
+ "fetchedAt": "2026-11-29T02:52:17Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -485,7 +485,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7768,
+   "stars": 7770,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -940,7 +940,7 @@
    "archived": false
   },
   "mmccoyd/hillside": {
-   "stars": 452,
+   "stars": 453,
    "lastPush": "2025-07-13T01:58:04Z",
    "archived": false
   },
@@ -1000,7 +1000,7 @@
    "archived": false
   },
   "notquiterightx/AONAMI": {
-   "stars": 13,
+   "stars": 14,
    "lastPush": "2026-11-24T11:03:11Z",
    "archived": false
   },
@@ -1035,7 +1035,7 @@
    "archived": false
   },
   "pashutk/chocofi": {
-   "stars": 788,
+   "stars": 789,
    "lastPush": "2023-12-10T21:23:39Z",
    "archived": false
   },
@@ -1046,7 +1046,7 @@
   },
   "peej/lumberjack-keyboard": {
    "stars": 402,
-   "lastPush": "2026-10-07T08:53:51Z",
+   "lastPush": "2026-11-28T20:46:54Z",
    "archived": false
   },
   "peej/rosaline-keyboard": {
@@ -1085,7 +1085,7 @@
    "archived": true
   },
   "raeedcho/temper": {
-   "stars": 491,
+   "stars": 492,
    "lastPush": "2026-06-25T17:48:45Z",
    "archived": false
   },
