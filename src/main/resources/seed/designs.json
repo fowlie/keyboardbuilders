@@ -2895,8 +2895,8 @@
   }
  },
  {
-  "name": "baredev rev1",
-  "slug": "baredev-rev1",
+  "name": "BareDev",
+  "slug": "baredev",
   "sources": [
    "https://github.com/manoshu/baredev"
   ],
@@ -5234,7 +5234,7 @@
   }
  },
  {
-  "name": "cloak xt",
+  "name": "Cloak XT",
   "slug": "cloak-xt",
   "sources": [
    "https://github.com/dnlnm/cloak-xt-stm32"
@@ -7260,8 +7260,8 @@
   }
  },
  {
-  "name": "Decen TKL",
-  "slug": "decen-tkl",
+  "name": "DecenTKL",
+  "slug": "decentkl",
   "sources": [
    "https://github.com/bleroy/3d-junkyard"
   ],
@@ -9560,87 +9560,8 @@
   },
   "switchMounts": [
    "millmax",
+   "mx_socket",
    "solder"
-  ],
-  "powerSwitch": false
- },
- {
-  "name": "Env KB65 HS",
-  "slug": "env-kb65-hs",
-  "sources": [
-   "https://github.com/Envious-Data/Env-KB65M"
-  ],
-  "firmware": [
-   {
-    "family": "qmk",
-    "path": "enviousdesign/65m",
-    "shield": null
-   }
-  ],
-  "layouts": [
-   {
-    "keys": 71
-   },
-   {
-    "keys": 70
-   },
-   {
-    "keys": 69
-   },
-   {
-    "keys": 68
-   },
-   {
-    "keys": 67
-   }
-  ],
-  "switches": [
-   {
-    "kind": "mx"
-   }
-  ],
-  "pitch": {
-   "kind": "mx_19.05",
-   "mm": 19.05
-  },
-  "buildMethod": {
-   "kind": "pcb"
-  },
-  "hardestComponent": {
-   "parts": [
-    "diode"
-   ],
-   "tier": "smd_hand"
-  },
-  "controller": {
-   "kind": "socket",
-   "footprints": [
-    "rpi_pico"
-   ]
-  },
-  "body": {
-   "kind": "unibody"
-  },
-  "licensing": {
-   "hardware": [
-    "GPL-3.0"
-   ],
-   "firmware": [
-    "GPL-3.0"
-   ],
-   "documentation": [
-    "GPL-3.0"
-   ]
-  },
-  "hostPort": null,
-  "wiring": {
-   "kind": "matrix",
-   "rows": 5,
-   "cols": 17,
-   "diodes": "col_to_row"
-  },
-  "switchMounts": [
-   "mx_socket"
   ],
   "powerSwitch": false
  },
@@ -11948,7 +11869,7 @@
   }
  },
  {
-  "name": "ghoul TKL",
+  "name": "Ghoul TKL",
   "slug": "ghoul-tkl",
   "sources": [
    "https://github.com/chillkb/ghoultkl"
@@ -17057,8 +16978,8 @@
   ]
  },
  {
-  "name": "lefty",
-  "slug": "lefty",
+  "name": "LeftPaw",
+  "slug": "leftpaw",
   "sources": [
    "https://github.com/ryanchomistek/lefty"
   ],
@@ -21787,8 +21708,8 @@
   "powerSwitch": false
  },
  {
-  "name": "phoenix no1",
-  "slug": "phoenix-no1",
+  "name": "Phoenix Project No 1",
+  "slug": "phoenix-project-no-1",
   "sources": [
    "https://github.com/mymakercorner/phoenix_project_no1"
   ],
@@ -25919,7 +25840,7 @@
   }
  },
  {
-  "name": "slimdash",
+  "name": "SlimDash",
   "slug": "slimdash",
   "sources": [
    "https://github.com/mizma/slimdash"
@@ -26553,7 +26474,7 @@
   }
  },
  {
-  "name": "somei70",
+  "name": "Somei70",
   "slug": "somei70",
   "sources": [
    "https://github.com/gzowski/somei70"

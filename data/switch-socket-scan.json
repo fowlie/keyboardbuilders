@@ -52,7 +52,7 @@
  "banime40": [
   "hotswap"
  ],
- "baredev-rev1": [],
+ "baredev": [],
  "barracuda": [
   "hotswap"
  ],
@@ -136,7 +136,7 @@
  "crowboard-rev2-with-pimoroni": [],
  "cyclops": [],
  "cypher": [],
- "decen-tkl": [
+ "decentkl": [
   "hotswap"
  ],
  "decentkl-numpad": [
@@ -186,8 +186,7 @@
  "env-kb60-mxhs": [
   "hotswap"
  ],
- "env-kb65": [],
- "env-kb65-hs": [
+ "env-kb65": [
   "hotswap"
  ],
  "env-mcro": [],
@@ -349,7 +348,7 @@
  ],
  "layout-jopr": [],
  "lck75": [],
- "lefty": [],
+ "leftpaw": [],
  "lily58": [],
  "lily58-lite-rev3": [],
  "lily58-pro": [
@@ -453,7 +452,7 @@
  "phoebe-v2": [
   "hotswap"
  ],
- "phoenix-no1": [
+ "phoenix-project-no-1": [
   "hotswap"
  ],
  "piantor": [

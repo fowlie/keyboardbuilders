@@ -114,7 +114,7 @@
  "banime40": [
   "qmk"
  ],
- "baredev-rev1": [
+ "baredev": [
   "qmk"
  ],
  "barracuda": [
@@ -279,7 +279,7 @@
   "qmk"
  ],
  "cypher": [],
- "decen-tkl": [
+ "decentkl": [
   "qmk"
  ],
  "decentkl-numpad": [
@@ -365,9 +365,6 @@
   "qmk"
  ],
  "env-kb65": [
-  "qmk"
- ],
- "env-kb65-hs": [
   "qmk"
  ],
  "env-mcro": [
@@ -641,7 +638,7 @@
  "lck75": [
   "qmk"
  ],
- "lefty": [
+ "leftpaw": [
   "qmk"
  ],
  "lily58": [
@@ -811,7 +808,7 @@
  "phoebe-v2": [
   "qmk"
  ],
- "phoenix-no1": [
+ "phoenix-project-no-1": [
   "qmk"
  ],
  "piantor": [

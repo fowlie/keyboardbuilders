@@ -59,7 +59,7 @@
  "banime40": [
   "encoder"
  ],
- "baredev-rev1": [],
+ "baredev": [],
  "barracuda": [],
  "bartlepslit": [],
  "basketweave": [
@@ -143,7 +143,7 @@
  ],
  "cyclops": [],
  "cypher": [],
- "decen-tkl": [
+ "decentkl": [
   "display"
  ],
  "decentkl-numpad": [
@@ -200,7 +200,6 @@
  ],
  "env-kb60-mxhs": [],
  "env-kb65": [],
- "env-kb65-hs": [],
  "env-mcro": [
   "encoder"
  ],
@@ -352,7 +351,7 @@
   "encoder",
   "display"
  ],
- "lefty": [],
+ "leftpaw": [],
  "lily58": [],
  "lily58-lite-rev3": [
   "display"
@@ -455,7 +454,7 @@
  "paws60": [],
  "phoebe": [],
  "phoebe-v2": [],
- "phoenix-no1": [],
+ "phoenix-project-no-1": [],
  "piantor": [],
  "pica40": [
   "encoder"

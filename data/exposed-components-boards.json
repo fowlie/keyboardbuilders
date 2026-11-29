@@ -264,6 +264,13 @@
    "keys": 43
   }
  },
+ "baredev": {
+  "kicad/rev1/keyboard.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 77
+  }
+ },
  "baredev-rev1": {
   "kicad/rev1/keyboard.kicad_pcb": {
    "diodes": 0,
@@ -670,6 +677,13 @@
   }
  },
  "decen-tkl": {
+  "DecenTKL/Keyboard/DecentUSB.kicad_pcb": {
+   "diodes": 82,
+   "exposed": 0,
+   "keys": 82
+  }
+ },
+ "decentkl": {
   "DecenTKL/Keyboard/DecentUSB.kicad_pcb": {
    "diodes": 82,
    "exposed": 0,
@@ -1631,6 +1645,13 @@
    "keys": 81
   }
  },
+ "leftpaw": {
+  "lefty.kicad_pcb": {
+   "diodes": 84,
+   "exposed": 0,
+   "keys": 84
+  }
+ },
  "lefty": {
   "lefty.kicad_pcb": {
    "diodes": 84,
@@ -2174,6 +2195,18 @@
   }
  },
  "phoenix-no1": {
+  "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb": {
+   "diodes": 66,
+   "exposed": 0,
+   "keys": 66
+  },
+  "kicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb": {
+   "diodes": 70,
+   "exposed": 0,
+   "keys": 73
+  }
+ },
+ "phoenix-project-no-1": {
   "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb": {
    "diodes": 66,
    "exposed": 0,

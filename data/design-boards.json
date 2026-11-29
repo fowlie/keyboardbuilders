@@ -213,7 +213,7 @@
   ],
   "repo": "chrischrislolo/banime40"
  },
- "baredev-rev1": {
+ "baredev": {
   "paths": [
    "kicad/rev1/keyboard.kicad_pcb"
   ],
@@ -541,7 +541,7 @@
   ],
   "repo": "westfoxtrot/cypher_pcb"
  },
- "decen-tkl": {
+ "decentkl": {
   "paths": [
    "DecenTKL/Keyboard/DecentUSB.kicad_pcb"
   ],
@@ -718,13 +718,8 @@
  },
  "env-kb65": {
   "paths": [
+   "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb",
    "MainPCB/EnvKB65.kicad_pcb"
-  ],
-  "repo": "Envious-Data/Env-KB65M"
- },
- "env-kb65-hs": {
-  "paths": [
-   "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb"
   ],
   "repo": "Envious-Data/Env-KB65M"
  },
@@ -1290,7 +1285,7 @@
   ],
   "repo": "lyso1/lck75"
  },
- "lefty": {
+ "leftpaw": {
   "paths": [
    "lefty.kicad_pcb"
   ],
@@ -1661,7 +1656,7 @@
   ],
   "repo": "maxr1998/phoebe_keyboard"
  },
- "phoenix-no1": {
+ "phoenix-project-no-1": {
   "paths": [
    "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb",
    "kicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb"

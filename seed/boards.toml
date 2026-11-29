@@ -1144,10 +1144,10 @@ tree     = "qmk"
 id       = "chill/ghoul"
 source   = "chillkb/ghoultkl"
 boards   = ["ghoulTKL.kicad_pcb"]
-name     = "ghoul TKL"
+name     = "Ghoul TKL"
 verdict  = "confirmed"
 signal   = "sole"
-note     = "one board in the repo, one row -- nothing to choose"
+note     = "one board in the repo, one row -- nothing to choose Named 2026-11-29: README heading `# Ghoul TKL PCB`."
 
 [[entry]]
 tree     = "qmk"
@@ -1494,10 +1494,10 @@ tree     = "qmk"
 id       = "decent/tkl"
 source   = "bleroy/3d-junkyard"
 boards   = ["DecenTKL/Keyboard/DecentUSB.kicad_pcb"]
-name     = "Decen TKL"
+name     = "DecenTKL"
 verdict  = "confirmed"
 signal   = "human"
-note     = "The drafter took the NumPad board as a second revision; it is decent/numpad's own board (2026-11-29), so only the keyboard board stays here."
+note     = "The drafter took the NumPad board as a second revision; it is decent/numpad's own board (2026-11-29), so only the keyboard board stays here. Named 2026-11-29: QMK keyboard_name \"DecenTKL\", and its folder in the repo is DecenTKL."
 
 [[entry]]
 tree     = "qmk"
@@ -1534,10 +1534,10 @@ tree     = "qmk"
 id       = "dnlnm/cloak"
 source   = "dnlnm/cloak-xt-stm32"
 boards   = ["cloak-xt.kicad_pcb"]
-name     = "cloak xt"
+name     = "Cloak XT"
 verdict  = "confirmed"
 signal   = "sole"
-note     = "one board in the repo, one row -- nothing to choose"
+note     = "one board in the repo, one row -- nothing to choose Named 2026-11-29: README: \"PCB for Cloak XT\"."
 
 [[entry]]
 tree     = "qmk"
@@ -2184,10 +2184,10 @@ tree     = "qmk"
 id       = "handwired/baredev/rev1"
 source   = "manoshu/baredev"
 boards   = ["kicad/rev1/keyboard.kicad_pcb"]
-name     = "baredev rev1"
+name     = "BareDev"
 verdict  = "confirmed"
 signal   = "token"
-note     = "3 designs' worth of boards in the repo; matched on token"
+note     = "3 designs' worth of boards in the repo; matched on token Named 2026-11-29: README heading `# BareDev - A small, yet resourceful keyboard`; QMK keyboard_name \"BareDev (rev1)\", the only revision."
 
 [[entry]]
 tree     = "qmk"
@@ -3194,10 +3194,10 @@ tree     = "qmk"
 id       = "leftpaw"
 source   = "ryanchomistek/lefty"
 boards   = ["lefty.kicad_pcb"]
-name     = "lefty"
+name     = "LeftPaw"
 verdict  = "confirmed"
 signal   = "sole"
-note     = "one board in the repo, one row -- nothing to choose -- NAME UNVOUCHED: nothing outside the board path supports 'lefty'; the firmware record is 'leftpaw' and they share no token. Ticket 44 names a design by its board's directory, which is wrong when the directory names a version, a switch type or a template"
+note     = "one board in the repo, one row -- nothing to choose -- NAME UNVOUCHED: nothing outside the board path supports 'lefty'; the firmware record is 'leftpaw' and they share no token. Ticket 44 names a design by its board's directory, which is wrong when the directory names a version, a switch type or a template Named 2026-11-29: The repo is `lefty` with no README; QMK's record and the designer's case files call it leftpaw (\"leftpaw keyboard\" on Printables)."
 
 [[entry]]
 tree     = "qmk"
@@ -3514,10 +3514,10 @@ tree     = "qmk"
 id       = "mzmkb/slimdash/rev1"
 source   = "mizma/slimdash"
 boards   = ["hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad-rounded.kicad_pcb", "hardware-rev1/design_data/SlimDash-rev1-kicad/SlimDash-rev1-kicad.kicad_pcb", "hardware-rev1/ergogen/build/pcbs/slimdash.kicad_pcb"]
-name     = "slimdash"
+name     = "SlimDash"
 verdict  = "confirmed"
 signal   = "tied"
-note     = "3 candidates tie at 2.67 and agree on every fact the build reads, so the choice between them cannot change the record; all 3 taken as one design's revisions"
+note     = "3 candidates tie at 2.67 and agree on every fact the build reads, so the choice between them cannot change the record; all 3 taken as one design's revisions Named 2026-11-29: README heading `# SlimDash`."
 
 [[entry]]
 tree     = "qmk"
@@ -3824,10 +3824,10 @@ tree     = "qmk"
 id       = "rico/phoenix_project_no1"
 source   = "mymakercorner/phoenix_project_no1"
 boards   = ["kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb", "kicad_projects/typeS/Phoenix_Project_No1-TypeS.kicad_pcb"]
-name     = "phoenix no1"
+name     = "Phoenix Project No 1"
 verdict  = "confirmed"
 signal   = "tied"
-note     = "2 candidates tie at 2.80 and agree on every fact the build reads, so the choice between them cannot change the record; all 2 taken as one design's revisions"
+note     = "2 candidates tie at 2.80 and agree on every fact the build reads, so the choice between them cannot change the record; all 2 taken as one design's revisions Named 2026-11-29: README heading `# The Phoenix Project No 1`; QMK keyboard_name \"Phoenix Project No 1\"."
 
 [[entry]]
 tree     = "qmk"
@@ -4024,10 +4024,10 @@ tree     = "qmk"
 id       = "somei70"
 source   = "gzowski/somei70"
 boards   = ["PCB/somei70.kicad_pcb"]
-name     = "somei70"
+name     = "Somei70"
 verdict  = "confirmed"
 signal   = "sole"
-note     = "one board in the repo, one row -- nothing to choose"
+note     = "one board in the repo, one row -- nothing to choose Named 2026-11-29: README heading `# Somei70 - 70 Key mechanical keyboard`; QMK keyboard_name \"Somei70\"."
 
 [[entry]]
 tree     = "qmk"
@@ -5003,21 +5003,11 @@ note     = "Owner skipped this on /moderation 2026-11-24: the record fits more t
 tree     = "qmk"
 id       = "enviousdesign/65m"
 source   = "Envious-Data/Env-KB65M"
-boards   = ["MainPCB/EnvKB65.kicad_pcb"]
+boards   = ["MainPCB/EnvKB65.kicad_pcb", "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb"]
 name     = "Env KB65"
 verdict  = "confirmed"
 signal   = "human"
-note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug."
-
-[[entry]]
-tree     = "qmk"
-id       = "enviousdesign/65m"
-source   = "Envious-Data/Env-KB65M"
-boards   = ["MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb"]
-name     = "Env KB65 HS"
-verdict  = "confirmed"
-signal   = "human"
-note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug."
+note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug. Owner, 2026-11-29: the MX and MX hotswap boards are one design (same layouts and controller, only the switch mounting differs), so one row holds both boards."
 
 [[entry]]
 tree     = "qmk"

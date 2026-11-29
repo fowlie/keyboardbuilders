@@ -361,7 +361,7 @@
   ]
  },
  {
-  "slug": "baredev-rev1",
+  "slug": "baredev",
   "hardest": "smd_hand",
   "driven_by": [
    "diode",
@@ -971,7 +971,7 @@
   ]
  },
  {
-  "slug": "decen-tkl",
+  "slug": "decentkl",
   "hardest": "smd_hand",
   "driven_by": [
    "diode"
@@ -1305,16 +1305,6 @@
  },
  {
   "slug": "env-kb65",
-  "hardest": "smd_hand",
-  "driven_by": [
-   "diode"
-  ],
-  "footprints": [
-   "d_sod-123"
-  ]
- },
- {
-  "slug": "env-kb65-hs",
   "hardest": "smd_hand",
   "driven_by": [
    "diode"
@@ -2376,7 +2366,7 @@
   ]
  },
  {
-  "slug": "lefty",
+  "slug": "leftpaw",
   "hardest": "through_hole",
   "driven_by": [
    "diode"
@@ -3023,7 +3013,7 @@
   ]
  },
  {
-  "slug": "phoenix-no1",
+  "slug": "phoenix-project-no-1",
   "hardest": "smd_fine",
   "driven_by": [
    "ic",
