@@ -2073,3 +2073,25 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
     .fact-choices .fact-choice { flex-direction: row; align-items: center; }
     .fact-choices .fact-pic { flex: 0 0 6rem; align-self: stretch; padding: 0.5rem; }
 }
+
+/* The front page's two strips as tabs (owner, 2026-11-29); the script in index.kte builds
+   them, and without it the two headings above stay and the strips stack. */
+.picks-tabs { display: flex; gap: 1.25rem; margin: 0 0 0.75rem; border-bottom: 1px solid var(--edge); }
+.picks-tabs [role="tab"] {
+    font-family: var(--display);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    padding: 0 0 0.5rem;
+    cursor: pointer;
+}
+.picks-tabs [role="tab"][aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+.picks-tabs [role="tab"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* `.strip` sets display: grid, which beats the browser's own [hidden] rule. */
+.picks [hidden] { display: none; }

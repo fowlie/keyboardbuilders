@@ -6,6 +6,7 @@
 @param head: Head
 @param total: Int
 @param answers: List<AnswerTile>
+@param newlyAdded: List<DesignCard>
 @param featured: List<DesignCard>
 @param site: SiteUrl
 @param websiteLd: String
@@ -84,10 +85,66 @@
     <%-- THE SHOP WINDOW, BELOW THE FOLD. Six build photos, one per repo, each a link --
          kept when the page above it was redesigned, for the deep links it gives the
          site's highest-authority page. The same card as /designs. --%>
-    <h2 class="strip-head">A few of them, refreshed daily</h2>
-    <ul class="strip">
-        @for(card in featured)
-            <li>@template.designs.card(card = card, cls = "strip-card")</li>
-        @endfor
-    </ul>
+    <%-- TWO SETS, ONE PLACE (owner, 2026-11-29). Both strips are in the HTML, so every card
+         is a link a crawler sees and the page works without JavaScript: the script below
+         turns the two headings into tabs, and without it the strips just stack.
+         NEWLY ADDED: the six designs that reached the site last, newest first, from
+         seed/added.json, and only those with a build photo. --%>
+    <section class="picks">
+        <h2 class="strip-head" id="picks-daily" data-tab="Daily selection">A few of them, refreshed daily</h2>
+        <ul class="strip">
+            @for(card in featured)
+                <li>@template.designs.card(card = card, cls = "strip-card")</li>
+            @endfor
+        </ul>
+        <h2 class="strip-head" id="picks-new" data-tab="Newly added">Newly added</h2>
+        <ul class="strip new-strip">
+            @for(card in newlyAdded)
+                <li>@template.designs.card(card = card, cls = "strip-card new")</li>
+            @endfor
+        </ul>
+    </section>
+    <script>
+        (function () {
+            var picks = document.querySelector(".picks");
+            if (!picks) return;
+            var heads = picks.querySelectorAll("h2[data-tab]");
+            var list = document.createElement("div");
+            list.className = "picks-tabs";
+            list.setAttribute("role", "tablist");
+            var tabs = [];
+            function show(i, focus) {
+                tabs.forEach(function (t, j) {
+                    var on = i === j;
+                    t.setAttribute("aria-selected", on);
+                    t.tabIndex = on ? 0 : -1;
+                    heads[j].nextElementSibling.hidden = !on;
+                });
+                if (focus) tabs[i].focus();
+            }
+            heads.forEach(function (h, i) {
+                var panel = h.nextElementSibling;
+                var t = document.createElement("button");
+                t.type = "button";
+                t.id = h.id + "-tab";
+                t.textContent = h.dataset.tab;
+                t.setAttribute("role", "tab");
+                t.setAttribute("aria-controls", h.id + "-panel");
+                panel.id = h.id + "-panel";
+                panel.setAttribute("role", "tabpanel");
+                panel.setAttribute("aria-labelledby", t.id);
+                t.addEventListener("click", function () { show(i); });
+                t.addEventListener("keydown", function (e) {
+                    var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+                    if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); }
+                });
+                tabs.push(t);
+                list.appendChild(t);
+                h.hidden = true;
+            });
+            picks.insertBefore(list, picks.firstChild);
+            show(0);
+        })();
+    </script>
+
 `)

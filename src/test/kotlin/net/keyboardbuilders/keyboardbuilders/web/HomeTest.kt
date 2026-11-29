@@ -273,4 +273,36 @@ class HomeTest {
         assertEquals(claimed, linked, "the line under the search box and the link disagree about the size")
         assertTrue(claimed > 0)
     }
+
+    private fun newlyAdded(html: String) =
+        Regex("""class="strip-card new card" href="/designs/([^"]+)"""").findAll(html)
+            .map { it.groupValues[1] }.toList()
+
+    /** `seed/added.json`, the date each design first appeared on the site. */
+    private fun addedDates(): Map<String, String> =
+        tools.jackson.databind.json.JsonMapper.builder().build()
+            .readValue(javaClass.getResource("/seed/added.json")!!.readText(),
+                object : tools.jackson.core.type.TypeReference<Map<String, String>>() {})
+
+    /** `seed/photos.json`'s slugs: the designs with a curated build photo. */
+    private fun photographed(): Set<String> =
+        tools.jackson.databind.json.JsonMapper.builder().build()
+            .readValue(javaClass.getResource("/seed/photos.json")!!.readText(),
+                object : tools.jackson.core.type.TypeReference<Map<String, Any>>() {}).keys
+
+    /** Owner, 2026-11-29: "newly added" on the front page, only designs with a photo. Six,
+     *  newest first, and no photographed design left out that was added later than the
+     *  oldest one shown. */
+    @Test
+    fun `the newly added strip shows the most recently added designs, newest first`() {
+        val shown = newlyAdded(home())
+        val added = addedDates().filterKeys { it in photographed() }
+
+        assertEquals(6, shown.size, "expected six newly added designs, got $shown")
+        val dates = shown.map { added.getValue(it) }
+        assertEquals(dates.sortedDescending(), dates, "not newest first: ${shown.zip(dates)}")
+        val oldestShown = dates.last()
+        val missed = added.filter { (slug, date) -> date > oldestShown && slug !in shown }
+        assertTrue(missed.isEmpty(), "added after $oldestShown but not shown: $missed")
+    }
 }

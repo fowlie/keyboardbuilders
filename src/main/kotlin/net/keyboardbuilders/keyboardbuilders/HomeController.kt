@@ -7,6 +7,7 @@ import net.keyboardbuilders.keyboardbuilders.persistence.DesignQueries
 import net.keyboardbuilders.keyboardbuilders.web.DesignCard
 import net.keyboardbuilders.keyboardbuilders.web.Head
 import net.keyboardbuilders.keyboardbuilders.web.JsonLd
+import net.keyboardbuilders.keyboardbuilders.web.AddedDates
 import net.keyboardbuilders.keyboardbuilders.web.Photos
 import net.keyboardbuilders.keyboardbuilders.web.RepoActivity
 import net.keyboardbuilders.keyboardbuilders.web.Silhouettes
@@ -53,6 +54,7 @@ class HomeController(
     private val site: SiteUrl,
     private val photos: Photos,
     private val hearts: net.keyboardbuilders.keyboardbuilders.persistence.Hearts,
+    private val added: AddedDates,
 ) {
 
     /**
@@ -75,6 +77,7 @@ class HomeController(
         model.addAttribute("total", total)
         model.addAttribute("answers", answerTiles())
         model.addAttribute("featured", featured())
+        model.addAttribute("newlyAdded", newlyAdded())
         model.addAttribute("websiteLd", JsonLd.of(mapOf(
             "@context" to "https://schema.org",
             "@type" to "WebSite",
@@ -183,6 +186,25 @@ class HomeController(
             }
     }
 
+    /**
+     * The six designs added to the site most recently that have a build photo, newest first
+     * (owner, 2026-11-29: a strip of line drawings under the photo strip looked unfinished).
+     * Several often share a day -- a night's intake lands together -- and within one day the
+     * better-starred design goes first, then by name, so the order is stable.
+     */
+    private fun newlyAdded(): List<DesignCard> {
+        val newest = catalog.all()
+            .filter { photos.of(it.core.slug.value) != null }
+            .mapNotNull { d -> added.of(d.core.slug.value)?.let { d to it } }
+            .sortedWith(compareByDescending<Pair<Design, LocalDate>> { it.second }
+                .thenByDescending { activity.starsFor(it.first) ?: 0 }
+                .thenBy { it.first.core.name.value.lowercase() })
+            .take(NEWLY_ADDED)
+            .map { it.first }
+        val counts = hearts.forDesigns(newest)
+        return newest.map { it.toCard(it.toRow(silhouettes, activity, hearts = counts[it.core.slug.value]), photos, silhouettes) }
+    }
+
     /** The repo a design belongs to, or its own slug where it cites none. */
     private fun Design.repo(): String =
         core.sources.firstOrNull()?.url ?: core.slug.value
@@ -190,6 +212,9 @@ class HomeController(
     private companion object {
         /** Two rows of three on a laptop, one column on a phone. */
         const val FEATURED = 6
+
+        /** The same two rows of three as the daily strip. */
+        const val NEWLY_ADDED = 6
 
         /** The owner's floor for the shop window: "they should have at least 10 GH stars". */
         const val MIN_FEATURED_STARS = 10
