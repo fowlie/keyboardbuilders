@@ -273,6 +273,9 @@
   "qmk"
  ],
  "cypher": [],
+ "decentkl-numpad": [
+  "qmk"
+ ],
  "desire65": [
   "qmk"
  ],
@@ -325,6 +328,9 @@
  "dropout": [
   "qmk"
  ],
+ "dynamis": [
+  "qmk"
+ ],
  "eco-rev2": [
   "qmk"
  ],
@@ -347,6 +353,12 @@
   "qmk"
  ],
  "env-kb60-mxhs": [
+  "qmk"
+ ],
+ "env-kb65": [
+  "qmk"
+ ],
+ "env-kb65-hs": [
   "qmk"
  ],
  "env-mcro": [

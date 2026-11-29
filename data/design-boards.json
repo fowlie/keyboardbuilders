@@ -529,6 +529,12 @@
   ],
   "repo": "westfoxtrot/cypher_pcb"
  },
+ "decentkl-numpad": {
+  "paths": [
+   "DecenTKL/NumPad/DecentNumPad.kicad_pcb"
+  ],
+  "repo": "bleroy/3d-junkyard"
+ },
  "desire65": {
   "paths": [
    "kicad8/desire65.kicad_pcb"
@@ -637,6 +643,12 @@
   ],
   "repo": "enochchau/dropout-numpad"
  },
+ "dynamis": {
+  "paths": [
+   "dynamis.kicad_pcb"
+  ],
+  "repo": "bbrfkr/dynamis-keyboard"
+ },
  "eco-rev2": {
   "paths": [
    "ECO Keyboard/PCB Files/V2.1/Eco-Board.kicad_pcb"
@@ -685,6 +697,18 @@
    "KiCad Files/MainPCB_MX_HS/Env-KB60MXHS.kicad_pcb"
   ],
   "repo": "Envious-Data/Env-KB60F"
+ },
+ "env-kb65": {
+  "paths": [
+   "MainPCB/EnvKB65.kicad_pcb"
+  ],
+  "repo": "Envious-Data/Env-KB65M"
+ },
+ "env-kb65-hs": {
+  "paths": [
+   "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb"
+  ],
+  "repo": "Envious-Data/Env-KB65M"
  },
  "env-mcro": {
   "paths": [

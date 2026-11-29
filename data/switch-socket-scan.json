@@ -132,6 +132,9 @@
  "crowboard-rev2-with-pimoroni": [],
  "cyclops": [],
  "cypher": [],
+ "decentkl-numpad": [
+  "hotswap"
+ ],
  "desire65": [
   "hotswap"
  ],
@@ -155,6 +158,9 @@
  "drink-me-usb-micro": [],
  "drink-me-usb-mini": [],
  "dropout": [],
+ "dynamis": [
+  "hotswap"
+ ],
  "eco-rev2": [],
  "eek": [],
  "egg58v2": [
@@ -171,6 +177,10 @@
   "hotswap"
  ],
  "env-kb60-mxhs": [
+  "hotswap"
+ ],
+ "env-kb65": [],
+ "env-kb65-hs": [
   "hotswap"
  ],
  "env-mcro": [],

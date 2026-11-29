@@ -946,6 +946,18 @@
   ]
  },
  {
+  "slug": "decentkl-numpad",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "mcu",
+   "usb"
+  ],
+  "footprints": [
+   "qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
+   "usb_c_receptacle_hctl_hc-type-c-16p-01a"
+  ]
+ },
+ {
   "slug": "desire65",
   "hardest": "smd_fine",
   "driven_by": [
@@ -1166,6 +1178,18 @@
   ]
  },
  {
+  "slug": "dynamis",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "mcu",
+   "usb"
+  ],
+  "footprints": [
+   "qfn-44-1ep_7x7mm_p0.5mm_ep5.2x5.2mm",
+   "usb_c_receptacle_hro_type-c-31-m-12"
+  ]
+ },
+ {
   "slug": "eco-rev2",
   "hardest": null
  },
@@ -1242,6 +1266,26 @@
   ],
   "footprints": [
    "usb_c_type-c-31-m-14"
+  ]
+ },
+ {
+  "slug": "env-kb65",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
+  "slug": "env-kb65-hs",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
   ]
  },
  {

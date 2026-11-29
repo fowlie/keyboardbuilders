@@ -357,6 +357,48 @@
   },
   "unnamed": {}
  },
+ "Envious-Data/Env-KB65M\tMainPCB-HOTSWAP/EnvKB65HS.kicad_pcb": {
+  "accepts": {
+   "MX_Only:MXOnly-1U-Hotswap-Modified\tmx": 73
+  },
+  "drills": {
+   "MX 3.0": 146
+  },
+  "kinds": {
+   "either": 73
+  },
+  "names": {
+   "MX_Only:MXOnly-1U-Hotswap-Modified\teither\tsmd+thru_hole\tmx": 73
+  },
+  "positions": {
+   "mx": 73
+  },
+  "sockets": {
+   "mx": 73
+  },
+  "unnamed": {}
+ },
+ "Envious-Data/Env-KB65M\tMainPCB/EnvKB65.kicad_pcb": {
+  "accepts": {
+   "MX_Only:MXOnly-1U-NoLED\tmillmax+solder": 73
+  },
+  "drills": {
+   "MX 1.47": 146
+  },
+  "kinds": {
+   "solder": 73
+  },
+  "names": {
+   "MX_Only:MXOnly-1U-NoLED\tsolder\tthru_hole\t-": 73
+  },
+  "positions": {
+   "millmax+solder": 73
+  },
+  "sockets": {
+   "-": 73
+  },
+  "unnamed": {}
+ },
  "Envious-Data/Env-MCRO\tMainPCB_MX/EnvMCRO.kicad_pcb": {
   "accepts": {
    "MX_Only:MXOnly-1U-NoLED\tmillmax+solder": 12,
@@ -1364,6 +1406,41 @@
   },
   "unnamed": {}
  },
+ "bbrfkr/dynamis-keyboard\tdynamis.kicad_pcb": {
+  "accepts": {
+   "MX_Only:MXOnly-1.25U-Hotswap\tmx": 8,
+   "MX_Only:MXOnly-1.5U-Hotswap\tmx": 1,
+   "MX_Only:MXOnly-1.75U-Hotswap\tmx": 2,
+   "MX_Only:MXOnly-1U-Hotswap\tmx": 58,
+   "MX_Only:MXOnly-2.25U-Hotswap\tmx": 1,
+   "MX_Only:MXOnly-2.75U-Hotswap\tmx": 1,
+   "MX_Only:MXOnly-2U-Hotswap\tmx": 1,
+   "MX_Only:MXOnly-6.25U-Hotswap\tmx": 1
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 73
+  },
+  "names": {
+   "MX_Only:MXOnly-1.25U-Hotswap\tsocket\tsmd\tmx": 8,
+   "MX_Only:MXOnly-1.5U-Hotswap\tsocket\tsmd\tmx": 1,
+   "MX_Only:MXOnly-1.75U-Hotswap\tsocket\tsmd\tmx": 2,
+   "MX_Only:MXOnly-1U-Hotswap\tsocket\tsmd\tmx": 58,
+   "MX_Only:MXOnly-2.25U-Hotswap\tsocket\tsmd\tmx": 1,
+   "MX_Only:MXOnly-2.75U-Hotswap\tsocket\tsmd\tmx": 1,
+   "MX_Only:MXOnly-2U-Hotswap\tsocket\tsmd\tmx": 1,
+   "MX_Only:MXOnly-6.25U-Hotswap\tsocket\tsmd\tmx": 1
+  },
+  "positions": {
+   "mx": 73
+  },
+  "sockets": {
+   "mx": 73
+  },
+  "unnamed": {
+   "TS-1187A-B-A-B:SW_TS-1187A-B-A-B\t-": 1
+  }
+ },
  "bbrfkr/keyboards\tmolecule/molecule.kicad_pcb": {
   "accepts": {
    "molecule:CherryMX_Choc_Hotswap\tchoc+mx": 38,
@@ -1488,6 +1565,33 @@
   },
   "sockets": {
    "-": 96
+  },
+  "unnamed": {}
+ },
+ "bleroy/3d-junkyard\tDecenTKL/NumPad/DecentNumPad.kicad_pcb": {
+  "accepts": {
+   "DecenTKL:Kailh_socket_Choc_1-50U-XE\tchoc": 2,
+   "DecenTKL:Kailh_socket_MX_1-00U\tmx": 14,
+   "DecenTKL:Kailh_socket_MX_2-00U\tmx": 1,
+   "DecenTKL:Kailh_socket_MX_2-00U_V\tmx": 2
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 19
+  },
+  "names": {
+   "DecenTKL:Kailh_socket_Choc_1-50U-XE\tsocket\tsmd\tchoc": 2,
+   "DecenTKL:Kailh_socket_MX_1-00U\tsocket\tsmd\tmx": 14,
+   "DecenTKL:Kailh_socket_MX_2-00U\tsocket\tsmd\tmx": 1,
+   "DecenTKL:Kailh_socket_MX_2-00U_V\tsocket\tsmd\tmx": 2
+  },
+  "positions": {
+   "choc": 2,
+   "mx": 17
+  },
+  "sockets": {
+   "choc": 2,
+   "mx": 17
   },
   "unnamed": {}
  },

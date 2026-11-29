@@ -617,6 +617,16 @@
   "root": null,
   "stargazers_count": 323
  },
+ "bbrfkr/dynamis-keyboard": {
+  "archived": false,
+  "description": null,
+  "fork": false,
+  "full_name": "bbrfkr/dynamis-keyboard",
+  "parent": null,
+  "pushed_at": "2023-11-03T10:58:56Z",
+  "root": null,
+  "stargazers_count": 24
+ },
  "bbrfkr/keyboards": {
   "archived": false,
   "description": "keyboards source by bbrfkr",

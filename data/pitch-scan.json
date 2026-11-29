@@ -83,6 +83,18 @@
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
+ "Envious-Data/Env-KB65M\tMainPCB-HOTSWAP/EnvKB65HS.kicad_pcb": {
+  "confidence": 0.78,
+  "keys": 73,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "Envious-Data/Env-KB65M\tMainPCB/EnvKB65.kicad_pcb": {
+  "confidence": 0.78,
+  "keys": 73,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
  "Envious-Data/Env-MCRO\tMainPCB_MX/EnvMCRO.kicad_pcb": {
   "confidence": 1.0,
   "keys": 12,
@@ -290,6 +302,12 @@
  "b-karl/KBIC65\tkicad/pcb/kbic65.kicad_pcb": {
   "confidence": 0.95,
   "keys": 62,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "bbrfkr/dynamis-keyboard\tdynamis.kicad_pcb": {
+  "confidence": 0.81,
+  "keys": 58,
   "mm": 19.05,
   "pitch": "mx_19.05"
  },

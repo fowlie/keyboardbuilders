@@ -3959,6 +3959,84 @@
   "plate_footprints": 0,
   "switches": 0
  },
+ "bbrfkr/dynamis-keyboard\tcase/sandwitch/sandwitch.kicad_pcb": {
+  "bytes": 5520031,
+  "chips": [],
+  "families": [],
+  "footprints": 1,
+  "kind": "no-switch",
+  "names": {
+   "dynamis:logo": 1
+  },
+  "outline": true,
+  "path": "case/sandwitch/sandwitch.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
+ },
+ "bbrfkr/dynamis-keyboard\tdynamis.kicad_pcb": {
+  "bytes": 23641915,
+  "chips": [
+   "atmega32u4"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 199,
+  "kind": "board",
+  "names": {
+   "Capacitor_SMD:C_1206_3216Metric": 22,
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1,
+   "Diode_SMD:D_SOD-523": 1,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "MX_Only:MXOnly-1.25U-Hotswap": 8,
+   "MX_Only:MXOnly-1.5U-Hotswap": 1,
+   "MX_Only:MXOnly-1.75U-Hotswap": 2,
+   "MX_Only:MXOnly-1U-Hotswap": 58,
+   "MX_Only:MXOnly-2.25U-Hotswap": 1,
+   "MX_Only:MXOnly-2.25U-Hotswap-ReversedStabilizers": 1,
+   "MX_Only:MXOnly-2.25U-ReversedStabilizers-NoSwitch": 1,
+   "MX_Only:MXOnly-2.75U-Hotswap": 1,
+   "MX_Only:MXOnly-2.75U-Hotswap-ReversedStabilizers": 1,
+   "MX_Only:MXOnly-2U-Hotswap": 1,
+   "MX_Only:MXOnly-2U-Hotswap-ReversedStabilizers": 1,
+   "MX_Only:MXOnly-6.25U-Hotswap": 1,
+   "PMW3360DM-T2QU:PMW3360": 1,
+   "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 2,
+   "Resistor_SMD:R_1206_3216Metric": 13,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC12E_Vertical_H20mm": 1,
+   "SK6812MINI-E:SK6812MINIE": 5,
+   "TPD4E05U06DQAR:USON-10_L2.5-W1.0-P0.50-BL": 1,
+   "TS-1187A-B-A-B:SW_TS-1187A-B-A-B": 1,
+   "X322516MLB4SI:OSC-SMD_4P-L3.2-W2.5-BL": 1,
+   "dynamis:logo": 1,
+   "random-keyboard-parts:D_SOD-123-Pretty": 70
+  },
+  "outline": true,
+  "path": "dynamis.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 74,
+  "tracks": 1845
+ },
+ "bbrfkr/dynamis-keyboard\tplate/plate.kicad_pcb": {
+  "bytes": 8605474,
+  "chips": [],
+  "families": [],
+  "footprints": 1,
+  "kind": "no-switch",
+  "names": {
+   "dynamis:logo": 1
+  },
+  "outline": true,
+  "path": "plate/plate.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
+ },
  "bbrfkr/keyboards\tatom/atom.kicad_pcb": {
   "bytes": 1432894,
   "chips": [],
@@ -4365,6 +4443,7 @@
   "tracks": 0
  },
  "bleroy/3d-junkyard\tDecenTKL/NumPad/DecentNumPad.kicad_pcb": {
+  "bytes": 3301735,
   "chips": [
    "rp2040"
   ],
@@ -4372,27 +4451,28 @@
    "ChocV1",
    "MX"
   ],
-  "footprints": 130,
+  "footprints": 134,
   "kind": "board",
   "names": {
    "Capacitor_SMD:CP_Elec_10x10.5": 1,
-   "Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm": 1,
+   "Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm": 2,
    "Connector_PinSocket_2.54mm:PinSocket_2x19_P2.54mm_Vertical": 1,
    "Connector_USB:USB_A_Receptacle_GCT_USB1046": 3,
    "Connector_USB:USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A": 1,
-   "DecenTKL:C_0603_1608Metric": 41,
+   "DecenTKL:C_0603_1608Metric": 42,
    "DecenTKL:D_SOD-123": 19,
    "DecenTKL:Kailh_socket_Choc_1-50U-XE": 2,
    "DecenTKL:Kailh_socket_MX_1-00U": 14,
    "DecenTKL:Kailh_socket_MX_2-00U": 1,
    "DecenTKL:Kailh_socket_MX_2-00U_V": 2,
-   "DecenTKL:SK6812 MINI-EA": 21,
+   "DecenTKL:SK6812 MINI-EA": 22,
    "DecenTKL:SW_Push_1P1T_XKB_TS-1177A-C": 1,
    "Fuse:Fuse_1206_3216Metric": 1,
    "LOGO": 2,
    "Library:ScreamingAtTheRadio": 1,
    "MountingHole:MountingHole_2.2mm_M2_ISO7380_Pad": 4,
    "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm": 1,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
    "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm": 1,
    "Package_SO:SOIC-8_5.23x5.23mm_P1.27mm": 1,
    "Package_TO_SOT_SMD:SOT-223-3_TabPin2": 1,
@@ -4403,6 +4483,7 @@
   },
   "outline": true,
   "path": "DecenTKL/NumPad/DecentNumPad.kicad_pcb",
+  "pin_families": {},
   "plate_footprints": 0,
   "switches": 19,
   "tracks": 1531

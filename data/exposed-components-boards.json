@@ -655,6 +655,13 @@
    "keys": 91
   }
  },
+ "decentkl-numpad": {
+  "DecenTKL/NumPad/DecentNumPad.kicad_pcb": {
+   "diodes": 19,
+   "exposed": 0,
+   "keys": 19
+  }
+ },
  "desire65": {
   "kicad8/desire65.kicad_pcb": {
    "diodes": 67,
@@ -804,6 +811,13 @@
    "keys": 18
   }
  },
+ "dynamis": {
+  "dynamis.kicad_pcb": {
+   "diodes": 70,
+   "exposed": 0,
+   "keys": 71
+  }
+ },
  "eco-rev2": {
   "ECO Keyboard/PCB Files/V2.1/Eco-Board.kicad_pcb": {
    "diodes": 56,
@@ -863,6 +877,20 @@
    "diodes": 0,
    "exposed": 0,
    "keys": 65
+  }
+ },
+ "env-kb65": {
+  "MainPCB/EnvKB65.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 73
+  }
+ },
+ "env-kb65-hs": {
+  "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 73
   }
  },
  "env-mcro": {

@@ -141,6 +141,9 @@
  ],
  "cyclops": [],
  "cypher": [],
+ "decentkl-numpad": [
+  "joystick"
+ ],
  "desire65": [],
  "dilemma-diy-v2": [
   "trackpad"
@@ -175,6 +178,10 @@
  "dropout": [
   "encoder"
  ],
+ "dynamis": [
+  "encoder",
+  "trackball"
+ ],
  "eco-rev2": [],
  "eek": [],
  "egg58v2": [],
@@ -187,6 +194,8 @@
   "display"
  ],
  "env-kb60-mxhs": [],
+ "env-kb65": [],
+ "env-kb65-hs": [],
  "env-mcro": [
   "encoder"
  ],

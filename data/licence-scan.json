@@ -820,6 +820,34 @@
   "status": "ok",
   "truncated": false
  },
+ "bbrfkr/dynamis-keyboard": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE.md",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "1. There are no restrictions on the circuit board designs you make with our library compon",
+    "licence": "unclassified",
+    "path": "lib/LIB_PMW3360DM-T2QU/license.txt",
+    "root": false,
+    "vendored": true
+   },
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "lib/MX_Alps_Hybrid/LICENSE",
+    "root": false,
+    "vendored": true
+   }
+  ],
+  "repo": "bbrfkr/dynamis-keyboard",
+  "status": "ok",
+  "truncated": false
+ },
  "bbrfkr/keyboards": {
   "files": [
    {

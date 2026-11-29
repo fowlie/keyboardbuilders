@@ -797,6 +797,127 @@
    }
   ]
  },
+ "bbrfkr/dynamis-keyboard\tdynamis.kicad_pcb": {
+  "bom": "bom.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "C0,C1",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "part": "22pF"
+   },
+   {
+    "designator": "C2,C14,C18",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "part": "1\u03bcF"
+   },
+   {
+    "designator": "C3,C4,C5,C8,C9,C11,C13,C15,C17,C19",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "part": "0.1\u03bcF"
+   },
+   {
+    "designator": "C6,C10,C12,C16,C20",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "part": "10\u03bcF"
+   },
+   {
+    "designator": "C7,C21",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "part": "4.7\u03bcF"
+   },
+   {
+    "designator": "D00_00,D00_01,D00_02,D00_03,D00_04,D00_05,D00_06,D01_00,D01_01,D01_02,D01_03,D01_04,D01_05,D01_06,D02_00,D02_01,D02_02,D02_03,D02_04,D02_05,D02_06,D03_00,D03_01,D03_02,D03_03,D03_04,D03_05,D03_06,D04_00,D04_01,D04_02,D04_03,D04_04,D04_05,D04_06,D05_00,D05_01,D05_02,D05_03,D05_04,D05_05,D05_06,D06_00,D06_01,D06_02,D06_03,D06_04,D06_05,D06_06,D07_00,D07_01,D07_02,D07_03,D07_04,D07_05,D07_06,D08_00,D08_01,D08_02,D08_03,D08_04,D08_05,D08_06,D09_00,D09_01,D09_02,D09_03,D09_04,D09_05,D09_06",
+    "footprint": "random-keyboard-parts:D_SOD-123-Pretty",
+    "part": "D"
+   },
+   {
+    "designator": "ESDD0",
+    "footprint": "Diode_SMD:D_SOD-523",
+    "part": "ESD5Z5V0"
+   },
+   {
+    "designator": "F0",
+    "footprint": "Fuse:Fuse_1206_3216Metric",
+    "part": "SMD0805-050-16V"
+   },
+   {
+    "designator": "J0",
+    "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "part": "USB_C_Receptacle_USB2.0"
+   },
+   {
+    "designator": "R0,R1",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "22"
+   },
+   {
+    "designator": "R10",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "63.4K"
+   },
+   {
+    "designator": "R11",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "52.3k"
+   },
+   {
+    "designator": "R12",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "30.1k"
+   },
+   {
+    "designator": "R13",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "1M"
+   },
+   {
+    "designator": "R2,R5,R6",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "10k"
+   },
+   {
+    "designator": "R3,R4",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "5.1k"
+   },
+   {
+    "designator": "R7",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "39"
+   },
+   {
+    "designator": "R9",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "part": "37.4k"
+   },
+   {
+    "designator": "RESET_SW0",
+    "footprint": "TS-1187A-B-A-B:SW_TS-1187A-B-A-B",
+    "part": "TS-1187A-B-A-B"
+   },
+   {
+    "designator": "U0",
+    "footprint": "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm",
+    "part": "ATmega32U4-M"
+   },
+   {
+    "designator": "U2,U3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "part": "TPS73601DBV"
+   },
+   {
+    "designator": "U4",
+    "footprint": "TPD4E05U06DQAR:USON-10_L2.5-W1.0-P0.50-BL",
+    "part": "TPD4E05U06DQAR"
+   },
+   {
+    "designator": "Y0",
+    "footprint": "X322516MLB4SI:OSC-SMD_4P-L3.2-W2.5-BL",
+    "part": "16Mhz"
+   }
+  ]
+ },
  "bleroy/3d-junkyard\tAtari130MX/DecentXE-plate.kicad_pcb": {
   "bom": "Atari130MX/Fabrication/DecentXE-BOM.csv",
   "column": "value",
@@ -1118,282 +1239,6 @@
     "designator": "SWSPC1",
     "footprint": "Choc-6-25U-LED",
     "part": "SW_LED"
-   }
-  ]
- },
- "bleroy/3d-junkyard\tDecent400/Plate/Decent400-plate.kicad_pcb": {
-  "bom": "Decent400/Plate/production/bom.csv",
-  "column": "value",
-  "parts": [
-   {
-    "designator": "SW0",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "0"
-   },
-   {
-    "designator": "SW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "1"
-   },
-   {
-    "designator": "SW2",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "2"
-   },
-   {
-    "designator": "SW3",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "3"
-   },
-   {
-    "designator": "SW4",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "4"
-   },
-   {
-    "designator": "SW5",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "5"
-   },
-   {
-    "designator": "SW6",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "6"
-   },
-   {
-    "designator": "SW7",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "7"
-   },
-   {
-    "designator": "SW8",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "8"
-   },
-   {
-    "designator": "SW9",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "9"
-   },
-   {
-    "designator": "SWA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "A"
-   },
-   {
-    "designator": "SWB1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "B"
-   },
-   {
-    "designator": "SWBRK1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Break"
-   },
-   {
-    "designator": "SWC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "C"
-   },
-   {
-    "designator": "SWCOMMA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Comma"
-   },
-   {
-    "designator": "SWCPS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Caps"
-   },
-   {
-    "designator": "SWCTL1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Control"
-   },
-   {
-    "designator": "SWD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "D"
-   },
-   {
-    "designator": "SWDASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Dash"
-   },
-   {
-    "designator": "SWDEL1",
-    "footprint": "MX-1-75U-Hole",
-    "part": "Del"
-   },
-   {
-    "designator": "SWE1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "E"
-   },
-   {
-    "designator": "SWEQUAL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Equal"
-   },
-   {
-    "designator": "SWESC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Esc"
-   },
-   {
-    "designator": "SWF1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "F"
-   },
-   {
-    "designator": "SWG1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "G"
-   },
-   {
-    "designator": "SWGT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "GreaterThan"
-   },
-   {
-    "designator": "SWH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "H"
-   },
-   {
-    "designator": "SWI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "I"
-   },
-   {
-    "designator": "SWINV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Atari"
-   },
-   {
-    "designator": "SWJ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "J"
-   },
-   {
-    "designator": "SWK1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "K"
-   },
-   {
-    "designator": "SWL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "L"
-   },
-   {
-    "designator": "SWLT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "LessThan"
-   },
-   {
-    "designator": "SWM1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "M"
-   },
-   {
-    "designator": "SWN1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "N"
-   },
-   {
-    "designator": "SWO1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "O"
-   },
-   {
-    "designator": "SWP1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "P"
-   },
-   {
-    "designator": "SWPERIOD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Period"
-   },
-   {
-    "designator": "SWPLUS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Plus"
-   },
-   {
-    "designator": "SWQ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Q"
-   },
-   {
-    "designator": "SWR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "R"
-   },
-   {
-    "designator": "SWRET1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Return"
-   },
-   {
-    "designator": "SWS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "S"
-   },
-   {
-    "designator": "SWSEMI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Semicolon"
-   },
-   {
-    "designator": "SWSLASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Slash"
-   },
-   {
-    "designator": "SWSTAR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Star"
-   },
-   {
-    "designator": "SWT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "T"
-   },
-   {
-    "designator": "SWTAB1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Tab"
-   },
-   {
-    "designator": "SWU1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "U"
-   },
-   {
-    "designator": "SWV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "V"
-   },
-   {
-    "designator": "SWW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "W"
-   },
-   {
-    "designator": "SWX1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "X"
-   },
-   {
-    "designator": "SWY1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Y"
-   },
-   {
-    "designator": "SWZ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Z"
    }
   ]
  },
@@ -5640,42 +5485,6 @@
     "designator": "Y1",
     "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
     "part": "12MHz"
-   }
-  ]
- },
- "smores56/clog\tsteel-toe/pcb/steel-toe.kicad_pcb": {
-  "bom": "steel-toe/pcb/production/bom.csv",
-  "column": "value",
-  "parts": [
-   {
-    "designator": "+1, -1",
-    "footprint": "single-pin",
-    "part": "MountingHole_Pad"
-   },
-   {
-    "designator": "J0",
-    "footprint": "trrs",
-    "part": "AudioJack4dpb"
-   },
-   {
-    "designator": "SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9",
-    "footprint": "choc-switch-socket-only",
-    "part": "SW_Push"
-   },
-   {
-    "designator": "SW18, SW21",
-    "footprint": "smd_rst_sw",
-    "part": "SW_Push"
-   },
-   {
-    "designator": "SW19, SW20",
-    "footprint": "power-switch",
-    "part": "SW_SPDT"
-   },
-   {
-    "designator": "U1",
-    "footprint": "ProMicro_facedown_new_dual",
-    "part": "ProMicro_r"
    }
   ]
  },

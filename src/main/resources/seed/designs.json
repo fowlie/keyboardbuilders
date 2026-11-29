@@ -4771,13 +4771,24 @@
    {
     "family": "qmk",
     "path": "enviousdesign/65m",
-    "shield": null,
-    "targetMcu": "rp2040"
+    "shield": null
    }
   ],
   "layouts": [
    {
+    "keys": 71
+   },
+   {
     "keys": 70
+   },
+   {
+    "keys": 69
+   },
+   {
+    "keys": 68
+   },
+   {
+    "keys": 67
    }
   ],
   "switches": [
@@ -4785,6 +4796,10 @@
     "kind": "choc_v1"
    }
   ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
   "buildMethod": {
    "kind": "pcb"
   },
@@ -4813,10 +4828,6 @@
    "documentation": [
     "GPL-3.0"
    ]
-  },
-  "pitch": {
-   "kind": "mx_19.05",
-   "mm": 19.05
   },
   "hostPort": null,
   "summary": "A compact 65% design featuring ISO and ANSI layout support as well as a triple split spacebar. I designed this on a whim so its design can be considered somewhat quirky.",
@@ -7109,6 +7120,79 @@
   }
  },
  {
+  "name": "DecenTKL NumPad",
+  "slug": "decentkl-numpad",
+  "sources": [
+   "https://github.com/bleroy/3d-junkyard"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "decent/numpad",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 19
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   },
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "mcu",
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "rp2040"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-S-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-S-2.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 4,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "joystick"
+  ],
+  "splay": false,
+  "exposedComponents": false,
+  "powerSwitch": false
+ },
+ {
   "name": "desire65",
   "slug": "desire65",
   "sources": [
@@ -8473,6 +8557,79 @@
   ]
  },
  {
+  "name": "dynamis",
+  "slug": "dynamis",
+  "sources": [
+   "https://github.com/bbrfkr/dynamis-keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "bbrfkr/dynamis",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 69
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "mcu",
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega32u4"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 10,
+   "cols": 7,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder",
+   "trackball"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false
+ },
+ {
   "name": "ECO",
   "slug": "eco-rev2",
   "sources": [
@@ -9110,6 +9267,167 @@
     "copperLayers": 2
    }
   ]
+ },
+ {
+  "name": "Env KB65",
+  "slug": "env-kb65",
+  "sources": [
+   "https://github.com/Envious-Data/Env-KB65M"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "enviousdesign/65m",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 71
+   },
+   {
+    "keys": 70
+   },
+   {
+    "keys": 69
+   },
+   {
+    "keys": 68
+   },
+   {
+    "keys": 67
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rpi_pico"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 17,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "powerSwitch": false
+ },
+ {
+  "name": "Env KB65 HS",
+  "slug": "env-kb65-hs",
+  "sources": [
+   "https://github.com/Envious-Data/Env-KB65M"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "enviousdesign/65m",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 71
+   },
+   {
+    "keys": 70
+   },
+   {
+    "keys": 69
+   },
+   {
+    "keys": 68
+   },
+   {
+    "keys": 67
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rpi_pico"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 17,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "powerSwitch": false
  },
  {
   "name": "Env MCRO",
