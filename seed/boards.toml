@@ -972,12 +972,12 @@ note     = "the scan read this repo and found no switch-placing .kicad_pcb at al
 [[entry]]
 tree     = "qmk"
 id       = "bbrfkr/dynamis"
-source   = "bbrfkr/keyboards"
-boards   = []
-name     = ""
-verdict  = "no_board"
-signal   = "human"
-note     = "a moderator (fowlie) on /moderation (intake bot, backlog #117)"
+source   = "bbrfkr/dynamis-keyboard"
+boards   = ["dynamis.kicad_pcb"]
+name     = "dynamis"
+verdict  = "confirmed"
+signal   = "sole"
+note     = "Owner on /moderation answered \"not in the repo\" for bbrfkr/keyboards, which was the wrong repo: QMK's readme names bbrfkr/dynamis-keyboard under Hardware Availability, and its one board sits at the root (2026-11-29). The case and plate files are not boards."
 
 [[entry]]
 tree     = "qmk"
@@ -1483,21 +1483,21 @@ note     = "3 candidates tie at 4.00 and agree on every fact the build reads, so
 tree     = "qmk"
 id       = "decent/numpad"
 source   = "bleroy/3d-junkyard"
-boards   = []
-name     = ""
-verdict  = "drafted"
-signal   = "token"
-note     = "25 designs, best token match 'DecenTKL/Keyboard/DecentUSB.kicad_pcb' (2.50) but runner-up scores 2.50 -- too close to call"
+boards   = ["DecenTKL/NumPad/DecentNumPad.kicad_pcb"]
+name     = "DecenTKL NumPad"
+verdict  = "confirmed"
+signal   = "human"
+note     = "Owner skipped this on /moderation 2026-11-24 because only a 4-key keychain was offered. The NumPad board under the DecenTKL folder (which QMK's readme links) places 19 switches, the record's 19, on an RP2040. It had been taken as a revision of decent/tkl."
 
 [[entry]]
 tree     = "qmk"
 id       = "decent/tkl"
 source   = "bleroy/3d-junkyard"
-boards   = ["DecenTKL/Keyboard/DecentUSB.kicad_pcb", "DecenTKL/NumPad/DecentNumPad.kicad_pcb"]
+boards   = ["DecenTKL/Keyboard/DecentUSB.kicad_pcb"]
 name     = "Decen TKL"
 verdict  = "confirmed"
-signal   = "tied"
-note     = "20 candidates tie at 3.00 and agree on every fact the build reads, so the choice between them cannot change the record; all 2 taken as one design's revisions"
+signal   = "human"
+note     = "The drafter took the NumPad board as a second revision; it is decent/numpad's own board (2026-11-29), so only the keyboard board stays here."
 
 [[entry]]
 tree     = "qmk"
@@ -4993,11 +4993,31 @@ note     = "one board in the repo, one row -- nothing to choose"
 tree     = "qmk"
 id       = "enviousdesign/65m"
 source   = "Envious-Data/Env-KB65M"
-boards   = []
-name     = ""
-verdict  = "drafted"
-signal   = "token"
-note     = "3 designs, best token match 'MainPCB-ChocV2/EnvKB65.kicad_pcb' (2.33) but runner-up scores 2.33 -- too close to call"
+boards   = ["MainPCB-ChocV2/EnvKB65.kicad_pcb"]
+name     = "Choc V2 Env KB65"
+verdict  = "confirmed"
+signal   = "human"
+note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug."
+
+[[entry]]
+tree     = "qmk"
+id       = "enviousdesign/65m"
+source   = "Envious-Data/Env-KB65M"
+boards   = ["MainPCB/EnvKB65.kicad_pcb"]
+name     = "Env KB65"
+verdict  = "confirmed"
+signal   = "human"
+note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug."
+
+[[entry]]
+tree     = "qmk"
+id       = "enviousdesign/65m"
+source   = "Envious-Data/Env-KB65M"
+boards   = ["MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb"]
+name     = "Env KB65 HS"
+verdict  = "confirmed"
+signal   = "human"
+note     = "Owner skipped this on /moderation 2026-11-24: the record fits more than one board, and the question asked for one. Three boards, one row each (like clog): MX, MX hotswap and Choc V2. The MX boards place 73 switch footprints against the record's 67-71, so the board-first pass could never attach the record and they were on the site under no slug."
 
 [[entry]]
 tree     = "qmk"

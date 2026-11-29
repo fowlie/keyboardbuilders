@@ -1443,12 +1443,12 @@ note     = "url owner `bastardkb` matches neither maintainer `Quentin Lebastard`
 tree     = "qmk"
 id       = "bbrfkr/dynamis"
 name     = "dynamis"
-source   = "bbrfkr/keyboards"
+source   = "bbrfkr/dynamis-keyboard"
 path     = false
-stated   = "https://github.com/bbrfkr/keyboards"
-signal   = "qmk-url"
+stated   = "https://github.com/bbrfkr/dynamis-keyboard"
+signal   = "qmk-readme"
 verdict  = "confirmed"
-note     = "3 records share this repo (molecule, scatter42) -- normal under ticket 19; confirm the repo here, ticket 44 rules which record names the design"
+note     = "QMK's own readme names this repo under Hardware Availability; `url` names bbrfkr/keyboards, which holds molecule and scatter42 but no dynamis board. Corrected 2026-11-29 after the owner answered \"not in the repo\" on /moderation for the old repo. MIT licence, one board at the root."
 
 [[entry]]
 tree     = "qmk"
