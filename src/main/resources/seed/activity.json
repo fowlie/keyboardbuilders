@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T02:52:17Z",
+ "fetchedAt": "2026-11-30T03:15:21Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -188,6 +188,11 @@
    "lastPush": "2021-08-26T16:57:15Z",
    "archived": false
   },
+  "bbrfkr/dynamis-keyboard": {
+   "stars": 24,
+   "lastPush": "2023-11-03T10:58:56Z",
+   "archived": false
+  },
   "bbrfkr/keyboards": {
    "stars": 2,
    "lastPush": "2022-02-25T10:21:09Z",
@@ -209,6 +214,11 @@
    "lastPush": "2021-12-01T07:24:00Z",
    "archived": false
   },
+  "bleroy/3d-junkyard": {
+   "stars": 70,
+   "lastPush": "2026-11-29T16:24:50Z",
+   "archived": false
+  },
   "brickbots/chocv": {
    "stars": 189,
    "lastPush": "2023-01-24T19:30:34Z",
@@ -222,6 +232,11 @@
   "cgarcia2097/8-pack": {
    "stars": 14,
    "lastPush": "2020-07-07T03:52:50Z",
+   "archived": false
+  },
+  "chillkb/ghoultkl": {
+   "stars": 10,
+   "lastPush": "2025-06-30T02:07:19Z",
    "archived": false
   },
   "chrischrislolo/banime40": {
@@ -329,6 +344,11 @@
    "lastPush": "2025-10-07T02:50:46Z",
    "archived": false
   },
+  "dnlnm/cloak-xt-stm32": {
+   "stars": 0,
+   "lastPush": "2024-08-29T10:06:24Z",
+   "archived": false
+  },
   "doesntfazer/Budgy": {
    "stars": 27,
    "lastPush": "2024-04-05T15:30:03Z",
@@ -341,7 +361,7 @@
   },
   "drabaioli/sdrakb00": {
    "stars": 1,
-   "lastPush": "2025-07-21T15:01:13Z",
+   "lastPush": "2026-11-29T17:43:12Z",
    "archived": false
   },
   "dsanchezseco/punk75": {
@@ -485,7 +505,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7770,
+   "stars": 7772,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -501,7 +521,7 @@
    "renamedTo": "ixmachine/glyphkbd"
   },
   "geigeigeist/klor": {
-   "stars": 1212,
+   "stars": 1213,
    "lastPush": "2023-06-28T13:22:02Z",
    "archived": false
   },
@@ -533,6 +553,11 @@
   "gumorr/gummykey": {
    "stars": 0,
    "lastPush": "2023-01-27T19:35:51Z",
+   "archived": false
+  },
+  "gzowski/somei70": {
+   "stars": 3,
+   "lastPush": "2024-09-28T15:19:42Z",
    "archived": false
   },
   "hardware7253/koca58": {
@@ -607,12 +632,12 @@
    "archived": false
   },
   "illness072/elephant42": {
-   "stars": 138,
+   "stars": 139,
    "lastPush": "2022-05-19T10:37:38Z",
    "archived": false
   },
   "imchipwood/dumbpad": {
-   "stars": 521,
+   "stars": 522,
    "lastPush": "2026-03-04T01:52:59Z",
    "archived": false
   },
@@ -647,7 +672,7 @@
    "archived": false
   },
   "josefadamcik/soflekeyboard": {
-   "stars": 2577,
+   "stars": 2578,
    "lastPush": "2026-02-20T00:18:10Z",
    "archived": false
   },
@@ -868,8 +893,13 @@
    "archived": false
   },
   "makotokurauchi/helix": {
-   "stars": 1009,
+   "stars": 1008,
    "lastPush": "2022-11-20T22:01:11Z",
+   "archived": false
+  },
+  "manoshu/baredev": {
+   "stars": 1,
+   "lastPush": "2022-03-07T03:02:59Z",
    "archived": false
   },
   "marcocampione/Hem-keyboard": {
@@ -934,13 +964,18 @@
    "lastPush": "2021-09-28T20:12:35Z",
    "archived": false
   },
+  "mizma/slimdash": {
+   "stars": 0,
+   "lastPush": "2025-05-04T16:07:23Z",
+   "archived": false
+  },
   "mkdl/unix60": {
    "stars": 62,
    "lastPush": "2021-09-17T12:48:08Z",
    "archived": false
   },
   "mmccoyd/hillside": {
-   "stars": 453,
+   "stars": 454,
    "lastPush": "2025-07-13T01:58:04Z",
    "archived": false
   },
@@ -952,6 +987,11 @@
   "mohoyt/litl": {
    "stars": 75,
    "lastPush": "2025-03-21T09:48:21Z",
+   "archived": false
+  },
+  "mymakercorner/phoenix_project_no1": {
+   "stars": 3,
+   "lastPush": "2024-07-13T18:15:07Z",
    "archived": false
   },
   "mythosmann/tg4x": {
@@ -1000,7 +1040,7 @@
    "archived": false
   },
   "notquiterightx/AONAMI": {
-   "stars": 14,
+   "stars": 15,
    "lastPush": "2026-11-24T11:03:11Z",
    "archived": false
   },
@@ -1107,6 +1147,11 @@
   "rtitmuss/torn": {
    "stars": 692,
    "lastPush": "2022-05-31T06:34:37Z",
+   "archived": false
+  },
+  "ryanchomistek/lefty": {
+   "stars": 0,
+   "lastPush": "2025-05-28T05:08:59Z",
    "archived": false
   },
   "sakurachari/yosino58": {

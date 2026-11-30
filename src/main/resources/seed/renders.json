@@ -237,6 +237,13 @@
   "path": "pcb/banime40/banime40.kicad_pcb",
   "png": "64b6bcf0b983763a6ee799a3f4981035"
  },
+ "baredev": {
+  "alternates": 0,
+  "glb": "2c4cde26ef8ea146737a6909c788d052",
+  "glbBytes": 8630636,
+  "path": "kicad/rev1/keyboard.kicad_pcb",
+  "png": "a3b99b3c03a740db86220ac81621f59f"
+ },
  "barracuda": {
   "alternates": 0,
   "glb": "34b095cea5c69d89d40bd6471df2319c",
@@ -426,6 +433,13 @@
   "path": "kicad/chouchou.kicad_pcb",
   "png": "8c9c101d8ebbb4dcb0c69079c09c0b15"
  },
+ "cloak-xt": {
+  "alternates": 0,
+  "glb": "c3fc0502466b51208e043e46e8c916f5",
+  "glbBytes": 9379892,
+  "path": "cloak-xt.kicad_pcb",
+  "png": "e7e1fb8ddf8c914bae6395910ca14d7a"
+ },
  "clog-v1": {
   "alternates": 0,
   "glb": "bec5f814413c5b307612102bac7fa14f",
@@ -601,6 +615,13 @@
   "path": "cypher.kicad_pcb",
   "png": "89418efca0f7e8ca32ecc1e5348ddca6"
  },
+ "decentkl-numpad": {
+  "alternates": 0,
+  "glb": "da688cc2491ca76af6084c8c63c6b3f1",
+  "glbBytes": 18012860,
+  "path": "DecenTKL/NumPad/DecentNumPad.kicad_pcb",
+  "png": "73c3b64510f986330a9f5a98c89a95dc"
+ },
  "desire65": {
   "alternates": 0,
   "glb": "c1f5ab7d3d7afe082ddc457ea3c88de3",
@@ -720,6 +741,13 @@
   "path": "pcb/dropout.kicad_pcb",
   "png": "c0b323176cb21641a4527cd3c072980b"
  },
+ "dynamis": {
+  "alternates": 0,
+  "glb": "9ae8442fbef215961aab4a958b3bcdfc",
+  "glbBytes": 13305584,
+  "path": "dynamis.kicad_pcb",
+  "png": "52bab394fec3d6bb7da7bd17eb1e4ba1"
+ },
  "eco-rev2": {
   "alternates": 0,
   "glb": "6647ebcd6aca4843956d0cf9c4065349",
@@ -775,6 +803,13 @@
   "glbBytes": 8795452,
   "path": "KiCad Files/MainPCB_MX_HS/Env-KB60MXHS.kicad_pcb",
   "png": "2698e77306ce724742e3511ba20be2ba"
+ },
+ "env-kb65": {
+  "alternates": 1,
+  "glb": "9f715a537bca44aad9e2fce8069d94cf",
+  "glbBytes": 7421712,
+  "path": "MainPCB-HOTSWAP/EnvKB65HS.kicad_pcb",
+  "png": "376f8c68aa5aa115bc7cc148552f1850"
  },
  "env-mcro": {
   "alternates": 1,
@@ -1392,6 +1427,13 @@
   "path": "LCK75gerbers&parts/LCK75.kicad_pcb",
   "png": "e24ee7067569d754274dd73d6b4fadd1"
  },
+ "leftpaw": {
+  "alternates": 0,
+  "glb": "a9fc2edff7212fea0bb28d5ec1915599",
+  "glbBytes": 7677900,
+  "path": "lefty.kicad_pcb",
+  "png": "1d8a0ae1fa7dbd35201da52548d15937"
+ },
  "lily58": {
   "alternates": 0,
   "glb": "5b0a1eacbec4efd9490dc37510aefc7c",
@@ -1791,6 +1833,13 @@
   "path": "pcb_v2/pcb.kicad_pcb",
   "png": "c39079fe4c555ca73e9980cf9592652b"
  },
+ "phoenix-project-no-1": {
+  "alternates": 1,
+  "glb": "4727d8936cfba31cf7773ca8d1264c36",
+  "glbBytes": 11403060,
+  "path": "kicad_projects/typeH/Phoenix_Project_No1-TypeH.kicad_pcb",
+  "png": "fde437d393118d0dae1710c6514c71b9"
+ },
  "piantor": {
   "alternates": 1,
   "glb": "6a8bc6ae1db2c81c16dbf0465a217ea5",
@@ -2126,6 +2175,13 @@
   "glbBytes": 4057568,
   "path": "SL40.kicad_pcb",
   "png": "e6697cbcaa058f168354cffbf1539d80"
+ },
+ "slimdash": {
+  "alternates": 2,
+  "glb": "2c34673b48278e8552bf4ca76fffe53f",
+  "glbBytes": 1755360,
+  "path": "hardware-rev1/ergogen/build/pcbs/slimdash.kicad_pcb",
+  "png": "f0e1872ea6d15f3b69a790c9e3e5eca6"
  },
  "slime88": {
   "alternates": 0,

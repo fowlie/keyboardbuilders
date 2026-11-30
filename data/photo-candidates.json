@@ -687,6 +687,23 @@
       }
     ]
   },
+  "baredev": {
+    "repo": "https://github.com/manoshu/baredev",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/manoshu/baredev/main/images/layout_render.png",
+        "alt": "Keyboard Layout"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/manoshu/baredev/main/images/pcb_preview.png",
+        "alt": "PCB preview on KiCad"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/manoshu/baredev/main/images/proto_case.png",
+        "alt": "Prototype case"
+      }
+    ]
+  },
   "barracuda": {
     "repo": "https://github.com/knaruo/barracuda",
     "images": [
@@ -1143,21 +1160,6 @@
       }
     ]
   },
-  "choc-v2-env-kb65": {
-    "repo": "https://github.com/Envious-Data/Env-KB65M",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Envious-Data/Env-KB65M/main/EnvKB65.jpg",
-        "alt": "",
-        "path": "EnvKB65.jpg"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Envious-Data/Env-KB65M/main/BottomPCB/graphictest.png",
-        "alt": "",
-        "path": "BottomPCB/graphictest.png"
-      }
-    ]
-  },
   "chocofi": {
     "repo": "https://github.com/pashutk/chocofi",
     "images": [
@@ -1341,6 +1343,51 @@
       {
         "url": "https://raw.githubusercontent.com/sotoba/craftwalk/images/craftwalk_ender.jpg",
         "alt": ""
+      }
+    ]
+  },
+  "decentkl": {
+    "repo": "https://github.com/bleroy/3d-junkyard",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL.jpg",
+        "alt": "",
+        "path": "DecenTKL/Media/DecenTKL.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-back.png",
+        "alt": "",
+        "path": "DecenTKL/Media/DecenTKL-back.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-front.png",
+        "alt": "",
+        "path": "DecenTKL/Media/DecenTKL-front.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-plate.png",
+        "alt": "",
+        "path": "DecenTKL/Media/DecenTKL-plate.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPad-back.png",
+        "alt": "",
+        "path": "DecenTKL/Media/NumPad-back.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPad-front.png",
+        "alt": "",
+        "path": "DecenTKL/Media/NumPad-front.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPadPlate.png",
+        "alt": "",
+        "path": "DecenTKL/Media/NumPadPlate.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/atascii_font.png",
+        "alt": "",
+        "path": "DecenTKL/Media/atascii_font.png"
       }
     ]
   },
@@ -1855,6 +1902,19 @@
       }
     ]
   },
+  "dynamis": {
+    "repo": "https://github.com/bbrfkr/dynamis-keyboard",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/bbrfkr/dynamis-keyboard/images/images/sandwitch-dynamis.jpg",
+        "alt": "dynamis"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bbrfkr/dynamis-keyboard/images/images/supported-layout.png",
+        "alt": "supported-layout"
+      }
+    ]
+  },
   "eek": {
     "repo": "https://github.com/klackygears/eek_doc",
     "images": [
@@ -2203,6 +2263,16 @@
       }
     ]
   },
+  "env-kb65": {
+    "repo": "https://github.com/Envious-Data/Env-KB65M",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/Envious-Data/Env-KB65M/main/EnvKB65.jpg",
+        "alt": "",
+        "path": "EnvKB65.jpg"
+      }
+    ]
+  },
   "env-mcro": {
     "repo": "https://github.com/Envious-Data/Env-MCRO",
     "images": [
@@ -2527,6 +2597,24 @@
       {
         "url": "https://raw.githubusercontent.com/kaylynb/mechllama-g35/master/images/kle-v2.png",
         "alt": "G35 Layout"
+      }
+    ]
+  },
+  "ghoul-tkl": {
+    "repo": "https://github.com/chillkb/ghoultkl",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/chillkb/ghoultkl/main/img/pcb_bottom.jpg",
+        "alt": "image"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/chillkb/ghoultkl/main/img/keyboard-layout.png",
+        "alt": "image"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/chillkb/ghoultkl/main/img/pcb_top.jpg",
+        "alt": "",
+        "path": "img/pcb_top.jpg"
       }
     ]
   },
@@ -4684,6 +4772,65 @@
       }
     ]
   },
+  "phoenix-project-no-1": {
+    "repo": "https://github.com/mymakercorner/phoenix_project_no1",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/TypeS_Layout.png",
+        "alt": "Type S Layout"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/Phoenix_Project_No1-TypeS-Back.jpg",
+        "alt": "Type S Render"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/TypeH_Layout.png",
+        "alt": "Type H Layout"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/Phoenix_Project_No1-TypeH-Back.jpg",
+        "alt": "Type H Render"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/full_plate.jpg",
+        "alt": "Full Plate"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/half_plate.jpg",
+        "alt": "Half Plate"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_Gerber_Loaded.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_Gerber_Loaded.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_Highspec_Options_Custom.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_Highspec_Options_Custom.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_Highspec_Options_Default.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_Highspec_Options_Default.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_Not_Logged.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_Not_Logged.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_PCBA_Page2.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_PCBA_Page2.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mymakercorner/phoenix_project_no1/main/images/JLCPCB_PCBA_Page3.jpg",
+        "alt": "",
+        "path": "images/JLCPCB_PCBA_Page3.jpg"
+      }
+    ]
+  },
   "piantor": {
     "repo": "https://github.com/beekeeb/piantor",
     "images": [
@@ -6132,6 +6279,68 @@
       }
     ]
   },
+  "slimdash": {
+    "repo": "https://github.com/mizma/slimdash",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/Assets/SlimDash_Logo-small.png",
+        "alt": "SlimDash-Logo"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/Assets/SlimDash_Build_Sample.jpg",
+        "alt": "SlimDash rev.1"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/PCB1.jpg",
+        "alt": "PCB Image"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY001.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY001.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY002.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY002.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY003.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY003.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY004.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY004.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY005.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY005.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY006.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY006.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY007.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY007.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY008.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY008.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mizma/slimdash/main/hardware-rev1/Assets/ASSEMBLY009.jpg",
+        "alt": "",
+        "path": "hardware-rev1/Assets/ASSEMBLY009.jpg"
+      }
+    ]
+  },
   "slime88": {
     "repo": "https://github.com/zykrah/slime88",
     "images": [
@@ -6318,6 +6527,33 @@
         "url": "https://raw.githubusercontent.com/josefadamcik/soflekeyboard/master/Sofle_v1/Case/3D_Print/images/trrs_and_usb_plug.png",
         "alt": "",
         "path": "Sofle_v1/Case/3D_Print/images/trrs_and_usb_plug.png"
+      }
+    ]
+  },
+  "somei70": {
+    "repo": "https://github.com/gzowski/somei70",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/gzowski/somei70/main/images/pcb.jpg",
+        "alt": "Somei70"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gzowski/somei70/main/images/guideimages.jpg",
+        "alt": "Guide Images"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gzowski/somei70/main/images/layout.jpg",
+        "alt": "Layout"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gzowski/somei70/main/images/SocketDiodeLED.jpeg",
+        "alt": "",
+        "path": "images/SocketDiodeLED.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gzowski/somei70/main/images/pcb2.jpg",
+        "alt": "",
+        "path": "images/pcb2.jpg"
       }
     ]
   },
