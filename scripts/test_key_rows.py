@@ -173,8 +173,8 @@ class LayoutSize(unittest.TestCase):
     def test_tkl_is_the_full_width_without_a_numpad(self):
         self.assertEqual("tkl", self.size(function=True, arrows=True, width=18.25, height=6.5))
 
-    def test_a_numpad_makes_it_ninety_six_or_full_size_by_width(self):
-        self.assertEqual("96", self.size(function=True, arrows=True, numpad=17, width=19.5, height=6.5))
+    def test_a_numpad_makes_it_full_size_at_full_width_only(self):
+        self.assertIsNone(self.size(function=True, arrows=True, numpad=17, width=19.5, height=6.5))
         self.assertEqual("100", self.size(function=True, arrows=True, numpad=17, width=22.5, height=6.5))
 
     def test_forty_is_four_rows_with_no_number_row(self):

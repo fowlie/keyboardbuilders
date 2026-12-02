@@ -1062,7 +1062,6 @@ enum class LayoutSize(val token: String, val label: String) {
     SixtyFive("65", "65%"),
     SeventyFive("75", "75%"),
     Tkl("tkl", "TKL (80%)"),
-    NinetySix("96", "96%"),
     Full("100", "Full size (100%)"),
     ;
 

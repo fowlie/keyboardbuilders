@@ -178,8 +178,8 @@ def numpad_keys(plain):
 
 
 def layout_size(number_row, function_row, arrows, numpad, width, height):
-    """The size a one-piece, row-staggered or ortho board is sold as ("60", "65", "75",
-    "tkl", "96", "100", "40"), or None.
+    """The size a one-piece, row-staggered or ortho board is sold as ("40", "60", "65",
+    "75", "tkl", "100"), or None.
 
     Owner, 2026-12-02: search by 65%, 75%. The names are conventions, so each is pinned to
     the dedicated keys this file already reads plus the layout's width and height in key
@@ -191,7 +191,9 @@ def layout_size(number_row, function_row, arrows, numpad, width, height):
     if numpad >= NUMPAD_YES:
         if not (number_row and function_row and 6 <= height <= 7.5):
             return None
-        return "100" if 21 <= width <= 23 else "96" if 18.5 <= width < 21 else None
+        # A compact numpad board (about 19 wide) has a name, "96%", the owner never met
+        # (2026-12-02); it stays Unknown rather than be called full size.
+        return "100" if 21 <= width <= 23 else None
     if numpad:
         return None
     if number_row and function_row and arrows and 6 <= height <= 7:

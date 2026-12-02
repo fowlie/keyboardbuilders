@@ -427,7 +427,7 @@ class SeoTest {
     fun `a filtered page says in its title what it is filtered to`() {
         val title = Regex("<title>([^<]*)</title>").find(head("/designs?body=split"))!!.groupValues[1]
 
-        assertTrue("split" in title, title)
+        assertTrue("Split" in title, title)
         assertFalse(title == "Designs · Keyboard Builders", "still the shared title")
     }
 }

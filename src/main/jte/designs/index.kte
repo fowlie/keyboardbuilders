@@ -101,8 +101,8 @@
             @for(chip in applied)
                 <span class="chip">
                     @if(chip.group != null)
-                        <a class="chip-label" href="#filter-${chip.group}"
-                           title="Show this filter">${chip.label}</a>
+                        <span class="chip-label"><a class="chip-group" href="#filter-${chip.group}"
+                           title="Show this filter">${chip.name}</a>: ${chip.value}</span>
                     @else
                         <span class="chip-label">${chip.label}</span>
                     @endif
@@ -206,7 +206,7 @@
     // A chip's link to its rail group: on a phone the rail is folded away, so unfold it
     // first or the jump lands on nothing.
     document.addEventListener("click", function (e) {
-        var link = e.target.closest && e.target.closest("a.chip-label");
+        var link = e.target.closest && e.target.closest("a.chip-group");
         var toggle = document.getElementById("rail-toggle");
         if (link && toggle) toggle.checked = true;
     });

@@ -18,6 +18,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.FacetValue
 import net.keyboardbuilders.keyboardbuilders.domain.Term
 import net.keyboardbuilders.keyboardbuilders.domain.forShorthand
 import net.keyboardbuilders.keyboardbuilders.domain.readingFor
+import net.keyboardbuilders.keyboardbuilders.facet.facet
 import net.keyboardbuilders.keyboardbuilders.persistence.DesignQueries
 import org.springframework.http.HttpStatus
 import org.springframework.stereotype.Controller
@@ -515,8 +516,13 @@ internal fun indexHead(
 }
 
 /** One applied filter, as a chip: what it says and the URL that removes it. */
-/** [group] is the rail group's URL key, for the chip's link to it; null for the search. */
-data class AppliedFilter(val label: String, val without: String, val group: String? = null)
+/**
+ * One chip: "[name]: [value]". [group] is the rail group's URL key, so the name can link
+ * to it (owner, 2026-12-02: the name is the link, not the value); null for the search.
+ */
+data class AppliedFilter(val name: String, val value: String, val without: String, val group: String? = null) {
+    val label: String get() = "$name: $value"
+}
 
 /** One zero-recovery offer: drop this filter and find this many. */
 data class Relaxed(val label: String, val count: Int, val href: String)
@@ -555,14 +561,15 @@ private fun link(
 /** The applied filters, as chips. The search is one of them and is removable like one. */
 private fun chips(facets: Facets, q: String?, sort: String? = null): List<AppliedFilter> = buildList {
     if (!q.isNullOrBlank()) {
-        add(AppliedFilter("search: $q", link(facets, q, sort, keepText = false)))
+        add(AppliedFilter("Search", q, link(facets, q, sort, keepText = false)))
     }
     facets.groups.forEach { group ->
         add(AppliedFilter(
             // `terms`, NOT `values`: `values` is the exact half of the group, so a chip
             // built from it renders "keys:" with nothing after it once bands exist.
-            label = "${group.key.param.replace('_', ' ')}: " +
-                group.terms.joinToString(" or ") { it.token },
+            // The rail's own words (owner, 2026-12-02): "Size: 65%", not "size: 65".
+            name = group.key.facet.heading,
+            value = group.terms.joinToString(" or ") { group.key.facet.label(it.token) ?: it.token },
             without = link(facets, q, sort, without = group),
             group = group.key.param,
         ))

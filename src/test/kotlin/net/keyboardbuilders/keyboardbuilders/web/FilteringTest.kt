@@ -103,8 +103,9 @@ class FilteringTest {
 
         val after = mockMvc.get(keepsPitch).andReturn().response
         assertEquals(200, after.status)
-        assertTrue("pitch: choc" in after.contentAsString, "the surviving filter was dropped too")
-        assertTrue("body: split" !in after.contentAsString, "the removed filter came back")
+        val left = after.contentAsString.substringAfter("class=\"chips\"").substringBefore("</p>")
+        assertTrue("#filter-pitch" in left, "the surviving filter was dropped too")
+        assertTrue("#filter-body" !in left, "the removed filter came back")
     }
 
     @Test
@@ -112,7 +113,7 @@ class FilteringTest {
         val html = page("?pitch=choc").contentAsString
 
         assertTrue("class=\"chip\"" in html, "no chip rendered")
-        assertTrue("choc" in html.substringAfter("class=\"chips\"").substringBefore("</p>"))
+        assertTrue("Choc" in html.substringAfter("class=\"chips\"").substringBefore("</p>"))
     }
 
     /**
@@ -183,7 +184,7 @@ class FilteringTest {
     fun `the search shows as a removable chip and the box keeps what was typed`() {
         val html = page("?q=sofle&pitch=choc").contentAsString
 
-        assertTrue("search: sofle" in html, "no chip for the search")
+        assertTrue("Search: sofle" in html, "no chip for the search")
         assertTrue("""value="sofle"""" in html, "the box did not keep the query")
     }
 
@@ -486,7 +487,7 @@ class FilteringTest {
         val html = page("?pitch=choc&size=65").contentAsString
 
         for (param in listOf("pitch", "size")) {
-            assertTrue("""class="chip-label" href="#filter-$param"""" in html, "no chip link to $param")
+            assertTrue("""class="chip-group" href="#filter-$param"""" in html, "no chip link to $param")
             assertTrue("""id="filter-$param"""" in html, "no rail group $param to land on")
         }
     }

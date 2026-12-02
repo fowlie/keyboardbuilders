@@ -12207,7 +12207,6 @@
   "numberRow": true,
   "functionRow": true,
   "arrowKeys": true,
-  "layoutSize": "96",
   "pcb": {
    "drawn": "board",
    "widthMm": 381.0,
@@ -32349,7 +32348,6 @@
   "numberRow": true,
   "functionRow": true,
   "arrowKeys": true,
-  "layoutSize": "96",
   "pcb": {
    "drawn": "board",
    "widthMm": 385.76,
