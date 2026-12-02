@@ -74,3 +74,30 @@ class ReferenceCountingEncoderPushes(unittest.TestCase):
             ref = firmware_reference({"slug": "kb", "firmware": [{"path": "kb"}]}, {4},
                                      pathlib.Path(root), {})
         self.assertEqual(6, len(ref))
+
+
+class KleKeys(unittest.TestCase):
+    """Issue #44: a kit design with no board file is drawn from its VIA definition's KLE
+    layout -- Killer Whale's QMK LAYOUT puts every key at x = 0, y = 0."""
+
+    def test_keys_advance_by_width_and_offsets(self):
+        import build_silhouettes
+        rows = [["0,0", {"x": 1}, "0,1"], [{"y": 0.5, "w": 2}, "1,0", "1,1"]]
+        self.assertEqual(build_silhouettes.kle_keys(rows), [
+            {"x": 0, "y": 0, "w": 1, "h": 1}, {"x": 2, "y": 0, "w": 1, "h": 1},
+            {"x": 0, "y": 1.5, "w": 2, "h": 1}, {"x": 2, "y": 1.5, "w": 1, "h": 1}])
+
+    def test_only_each_options_first_choice_and_only_switches(self):
+        import build_silhouettes
+        rows = [["0,0\n\n\n0,0", "0,1\n\n\n0,1", "\n\n\n0,0\n\n\n\n\n\ne0", "0,2"]]
+        self.assertEqual([k["x"] for k in build_silhouettes.kle_keys(rows)], [0, 3])
+
+
+class KleSkip(unittest.TestCase):
+    """Killer Whale's VIA file also lays out its D-pad, joystick press and toggle switch,
+    which are matrix positions but not keys; seed/kits.toml names them to leave out."""
+
+    def test_named_matrix_positions_are_left_out(self):
+        import build_silhouettes
+        rows = [["0,0", "0,6", "0,1"]]
+        self.assertEqual([k["x"] for k in build_silhouettes.kle_keys(rows, skip={"0,6"})], [0, 2])

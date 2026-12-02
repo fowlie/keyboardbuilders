@@ -854,6 +854,61 @@ def family_rulings(path, published):
     return out
 
 
+STATED_KIT_FACTS = ("hardestComponent", "switchMounts", "splay", "stagger", "pitch",
+                    "exposedComponents", "powerSwitch", "hostPort", "summary",
+                    # The page a summary was quoted from, where the README describes nothing.
+                    "summarySource")
+
+
+def kit_designs(path, published):
+    """Designs whose PCB is SOLD rather than published, from CONFIRMED rows of seed/kits.toml.
+
+    The owner's rule, 2026-12-02 (issue #44, Killer Whale): "if it's possible to buy the
+    PCB then it's OK". Such a design has no board file, so neither pass above has
+    anything to read; every fact here is stated by a person and taken as written. What
+    is not stated stays Unknown -- no pitch, wiring, splay or stagger is guessed at.
+
+    `published` is every slug the corpus already publishes: a kit row may not shadow
+    one, which would publish two designs under one URL.
+    """
+    p = pathlib.Path(path)
+    if not p.exists():
+        return []
+    out = []
+    for e in tomllib.loads(p.read_text()).get("entry", []):
+        if e.get("verdict") != "confirmed":
+            continue
+        if e["slug"] in published:
+            raise SystemExit(f"seed/kits.toml: slug {e['slug']!r} is already published")
+        halves = e.get("halves", 1)
+        out.append({
+            "name": e["name"],
+            "slug": e["slug"],
+            # The repo, then any page a fact was read from (kbd.news for Killer Whale's
+            # summary). NOT the shop: it is the row's eligibility evidence and stays in
+            # seed/kits.toml, unpublished (owner, 2026-12-02).
+            "sources": [f"https://github.com/{e['repo']}", *e.get("sources", [])],
+            "firmware": [{"family": "qmk", "path": e["firmware"], "shield": None,
+                          "targetMcu": e["mcu"]}],
+            "layouts": [{"keys": e["keys"]}],
+            "switches": [{"kind": s} for s in e["switches"]],
+            "pitch": None,
+            "buildMethod": {"kind": "pcb"},
+            "hardestComponent": None,
+            "controller": {"kind": "socket", "footprints": e["controller"]},
+            "body": ({"kind": "split", "halves": halves, "reversible": e.get("reversible"),
+                      "link": e.get("link", [])}
+                     if halves > 1 else {"kind": "unibody"}),
+            # No licence file, the case the corpus already publishes as Unstated.
+            "licensing": {"hardware": [], "firmware": [], "documentation": []},
+            **({"extensions": e["extensions"]} if e.get("extensions") else {}),
+            # Facts the board scans would measure, stated instead where the design's own
+            # docs settle them. Absent stays absent: Unknown, never a default.
+            **{k: e[k] for k in STATED_KIT_FACTS if k in e},
+        })
+    return out
+
+
 def family_sources(path):
     """`[{name, source}]` for every CONFIRMED family, sorted by name. Backlog #107.
 
@@ -2408,6 +2463,11 @@ def main():
 
     # -- families, backlog #107 ---------------------------------------------------------
     #
+    # -- designs whose PCB is sold, not published (issue #44) ----------------------------
+    kits = kit_designs(REPO/"seed/kits.toml", {d["slug"] for d in designs})
+    designs.extend(kits)
+    print(f"{len(kits)} designs from seed/kits.toml (PCB sold, no board file)")
+
     # After every rename, so a row is keyed by the slug the site actually publishes.
     families = family_rulings(REPO/"seed/families.toml", {d["slug"] for d in designs})
     for d in designs:

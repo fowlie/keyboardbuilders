@@ -319,3 +319,84 @@ class ContradictsBoard(unittest.TestCase):
     def test_a_board_naming_no_chip_contradicts_nothing(self):
         # Silence is Unknown, never a disagreement.
         self.assertFalse(build_seed.contradicts_board(BuiltFor(None, "atmega32u4", False), None))
+
+
+class KitDesigns(unittest.TestCase):
+    """Owner, 2026-12-02: a design whose PCB can be BOUGHT is listable, even with no board
+    file published. Such a design has nothing for the board-first or firmware-first pass to
+    read, so its facts are stated by hand in seed/kits.toml and taken as written."""
+
+    ROW = {"name": "Killer Whale", "slug": "killer-whale", "repo": "Taro-Hayashi/KillerWhale",
+           "shop": "https://shop.yushakobo.jp/products/7948", "firmware": "killerwhale/duo",
+           "mcu": "rp2040", "keys": 68, "halves": 2, "link": ["trrs"],
+           "controller": ["rpi_pico"], "switches": ["mx"],
+           "extensions": ["trackball", "joystick", "display"], "verdict": "confirmed",
+           "note": "n"}
+
+    def write(self, *rows):
+        import tempfile, pathlib
+        lines = []
+        for r in rows:
+            lines.append("[[entry]]")
+            for k, v in r.items():
+                lines.append(f"{k} = {json_toml(v)}")
+        p = pathlib.Path(tempfile.mkdtemp())/"kits.toml"
+        p.write_text("\n".join(lines))
+        return p
+
+    def test_a_confirmed_row_becomes_a_design_citing_its_repo_not_the_shop(self):
+        [d] = build_seed.kit_designs(self.write(self.ROW), set())
+        self.assertEqual(d["slug"], "killer-whale")
+        # The shop is kept in seed/kits.toml as the eligibility evidence, not published
+        # (owner, 2026-12-02).
+        self.assertEqual(d["sources"], ["https://github.com/Taro-Hayashi/KillerWhale"])
+        self.assertEqual(d["firmware"], [{"family": "qmk", "path": "killerwhale/duo",
+                                          "shield": None, "targetMcu": "rp2040"}])
+        self.assertEqual(d["layouts"], [{"keys": 68}])
+        self.assertEqual(d["body"], {"kind": "split", "halves": 2, "reversible": None,
+                                     "link": ["trrs"]})
+        self.assertEqual(d["controller"], {"kind": "socket", "footprints": ["rpi_pico"]})
+        self.assertEqual(d["buildMethod"], {"kind": "pcb"})
+        self.assertEqual(d["switches"], [{"kind": "mx"}])
+
+    def test_no_licence_file_is_unstated_in_all_three_slots(self):
+        [d] = build_seed.kit_designs(self.write(self.ROW), set())
+        self.assertEqual(d["licensing"], {"hardware": [], "firmware": [], "documentation": []})
+
+    def test_stated_facts_pass_through_and_unstated_ones_stay_absent(self):
+        row = dict(self.ROW, splay=False, switchMounts=["mx_socket"], powerSwitch=False,
+                   exposedComponents=False, hardestComponent={"parts": ["ic"], "tier": "smd_hand"})
+        [d] = build_seed.kit_designs(self.write(row), set())
+        self.assertIs(d["splay"], False)
+        self.assertEqual(d["switchMounts"], ["mx_socket"])
+        self.assertIs(d["powerSwitch"], False)
+        self.assertIs(d["exposedComponents"], False)
+        self.assertEqual(d["hardestComponent"], {"parts": ["ic"], "tier": "smd_hand"})
+        self.assertNotIn("stagger", d)
+
+    def test_a_quoted_summary_keeps_its_source_and_a_stated_reversible_reaches_the_body(self):
+        row = dict(self.ROW, summary="A board.", summarySource="https://kbd.news/x.html",
+                   reversible=True)
+        [d] = build_seed.kit_designs(self.write(row), set())
+        self.assertEqual((d["summary"], d["summarySource"]), ("A board.", "https://kbd.news/x.html"))
+        self.assertIs(d["body"]["reversible"], True)
+
+    def test_further_sources_follow_the_repo(self):
+        [d] = build_seed.kit_designs(self.write(dict(self.ROW, sources=["https://kbd.news/x.html"])), set())
+        self.assertEqual(d["sources"], ["https://github.com/Taro-Hayashi/KillerWhale",
+                                        "https://kbd.news/x.html"])
+
+    def test_a_drafted_row_publishes_nothing(self):
+        self.assertEqual(build_seed.kit_designs(self.write(dict(self.ROW, verdict="drafted")), set()), [])
+
+    def test_a_slug_the_corpus_already_publishes_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            build_seed.kit_designs(self.write(self.ROW), {"killer-whale"})
+
+
+def json_toml(v):
+    """Enough TOML for the fixture: JSON for scalars and lists, an inline table for a dict."""
+    import json
+    if isinstance(v, dict):
+        return "{" + ", ".join(f"{k} = {json_toml(x)}" for k, x in v.items()) + "}"
+    return json.dumps(v)

@@ -1436,6 +1436,43 @@ def notch_iso_enter(rects):
     return rects
 
 
+def kle_keys(rows, skip=frozenset()):
+    """The switches in a VIA definition's KLE `keymap`, as `geometry` takes them.
+
+    Issue #44: a kit design (seed/kits.toml) has no board file, and Killer Whale's QMK
+    LAYOUT puts every key at 0, 0 -- its VIA file is the only place its shape is stated.
+
+    Plain KLE: `x`/`y` offset the next key, `w`/`h` size it and then reset, a key moves
+    the cursor right by its width, and each row starts one unit down at x = 0. Rotation
+    is not read; a file that uses it is refused rather than drawn unrotated.
+
+    KEPT: legends with a matrix position (`row,col`, VIA's legend 0) in the first choice
+    of every layout option (legend 3, `option,choice`). An encoder (legend 9, `eN`) has
+    no matrix position and is not a switch. `skip` names matrix positions (`"row,col"`)
+    that are not keys either -- a D-pad's buttons, a joystick press.
+    """
+    keys, y = [], 0.0
+    for row in rows:
+        x, w, h = 0.0, 1, 1
+        for item in row:
+            if isinstance(item, dict):
+                if {"r", "rx", "ry"} & set(item):
+                    raise ValueError("kle_keys does not read rotated KLE")
+                x += item.get("x", 0)
+                y += item.get("y", 0)
+                w, h = item.get("w", w), item.get("h", h)
+                continue
+            legends = item.split("\n")
+            option = legends[3] if len(legends) > 3 else ""
+            if (legends[0] and legends[0] not in skip
+                    and (not option or option.split(",")[1] == "0")):
+                keys.append({"x": x, "y": y, "w": w, "h": h})
+            x += w
+            w, h = 1, 1
+        y += 1
+    return keys
+
+
 def geometry(keys):
     """Key rectangles in KEY UNITS, origin at the top-left of the bounding box.
 
@@ -1717,8 +1754,31 @@ def main():
     fills = board_fills.load(designs, keycap_scan, unit_of=unit_of)
     from_fills = []
 
+    # KIT DESIGNS (issue #44) are drawn from their own VIA file's KLE, read from the tree
+    # seed/kits.toml names. A missing checkout or a count that disagrees is a skip, said.
+    kit_kle = {e["slug"]: e for e in tomllib.loads((REPO/"seed/kits.toml").read_text())
+               .get("entry", []) if e.get("kle")} if (REPO/"seed/kits.toml").exists() else {}
+
     for design in designs:
         declared = {l["keys"] for l in design["layouts"]}
+        kit = kit_kle.get(design["slug"])
+        if kit:
+            path = (reg.local(kit["tree"]) or pathlib.Path("/nonexistent"))/kit["kle"]
+            if not path.exists():
+                skipped.append((design["slug"], f"no checkout of {kit['tree']} ({path})"))
+                continue
+            keys = kle_keys(json.loads(path.read_text())["layouts"]["keymap"],
+                            skip=set(kit.get("kle_skip", [])))
+            if len(keys) not in declared:
+                skipped.append((design["slug"], f"its KLE draws {len(keys)} keys"))
+                continue
+            drawn = geometry(keys)
+            # Same rule as the firmware path below: a key unit is 19.05 mm only on MX spacing.
+            if (design.get("pitch") or {}).get("kind") == "mx_19.05":
+                drawn["mm"] = 19.05
+            drawn["from"] = f"{kit['repo']}/{kit['kle']}"
+            out[design["slug"]] = drawn
+            continue
         fill = fills.get(design["slug"])
         if fill:
             drawn = ruled_fill_geometry(fill["caps"], fill["unit"], fill["hand"])
