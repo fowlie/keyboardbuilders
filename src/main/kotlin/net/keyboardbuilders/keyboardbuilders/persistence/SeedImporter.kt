@@ -64,6 +64,8 @@ class SeedImporter(
      */
     @Value("classpath:seed/controllers.json") private val controllers: Resource,
     @Value("classpath:seed/firmwares.json") private val firmwares: Resource,
+    /** The repo photos, for the `photo` facet; approved uploads are read from the database. */
+    @Value("classpath:seed/photos.json") private val photos: Resource,
     private val unpublished: Unpublished,
     private val corrections: Corrections,
 ) {
@@ -85,6 +87,10 @@ class SeedImporter(
     /** Which firmware runs on which chip family, and which does wireless. */
     private val rules by lazy { FirmwareCatalog(mapper, firmwares).rules }
 
+    private val seedPhotos by lazy {
+        photos.inputStream.use { mapper.readTree(it).propertyNames().asSequence().toSet() }
+    }
+
     /** How many rows of each kind the last run wrote. Returned so a caller can log it. */
     data class Imported(val designs: Int, val facets: Int)
 
@@ -104,6 +110,9 @@ class SeedImporter(
         val fixes = corrections.applied()
         val published = designs.filter { it.core.slug.value !in withdrawn }.map { it.corrected(fixes) }
 
+        val withPhoto = seedPhotos + db.sql("SELECT slug FROM photo_upload WHERE status = 'approved'")
+            .query(String::class.java).list().filterNotNull()
+        val catalogue = Catalogue(boards, rules, withPhoto)
         var facets = 0
         for (design in published) {
             val slug = design.core.slug.value
@@ -126,7 +135,7 @@ class SeedImporter(
             db.sql("UPDATE design SET head_id = ? WHERE id = ?")
                 .params(revisionId, designId).update()
 
-            facets += writeFacets(designId, design, boards, rules)
+            facets += writeFacets(designId, design, catalogue)
             writeSearchRow(designId, revisionId, design, alive[design.core.sources
                 .firstNotNullOfOrNull { repoOf(it.url) }])
         }
@@ -196,15 +205,9 @@ class SeedImporter(
      * selectable ("34-key boards") and range-queryable, with `value` holding the same
      * number as text.
      */
-    private fun writeFacets(
-        designId: Long,
-        design: Design,
-        boards: List<ControllerBoard>,
-        rules: FirmwareRules,
-    ): Int {
+    private fun writeFacets(designId: Long, design: Design, catalogue: Catalogue): Int {
         // Each facet projects its own rows -- `facet/`, one file per facet, has what
         // each writes and why. `FacetKey.entries` is every facet, exhaustively.
-        val catalogue = Catalogue(boards, rules)
         val rows = FacetKey.entries.flatMap { key ->
             key.facet.project(design, catalogue).map { Triple(key.param, it.token, it.num) }
         }

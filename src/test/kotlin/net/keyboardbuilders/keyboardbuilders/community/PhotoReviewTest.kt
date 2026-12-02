@@ -105,4 +105,23 @@ class PhotoReviewTest {
         assertTrue(bucket.keys.isEmpty())
         assertFalse(onDisk(u))
     }
+
+    // -- The photo filter follows the review (owner, 2026-12-02) ----------------------
+
+    @Autowired lateinit var queries: net.keyboardbuilders.keyboardbuilders.persistence.DesignQueries
+
+    private fun withPhoto() = queries.slugsMatching(
+        net.keyboardbuilders.keyboardbuilders.domain.Facets.parse(mapOf("photo" to listOf("yes")))).orEmpty()
+
+    @Test
+    fun `a yes puts the design under Has a photo at once, and removing takes it out`() {
+        val u = waiting()
+        assertFalse("abacus" in withPhoto(), "abacus has no seed photo; the fixture assumes so")
+
+        review.approve(u.id, "fowlie")
+        assertTrue("abacus" in withPhoto())
+
+        review.remove(u.id)
+        assertFalse("abacus" in withPhoto())
+    }
 }

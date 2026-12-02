@@ -369,7 +369,7 @@ class FacetRailTest {
         assertEquals(5, Regex("""<details class="rail-acc" id="[^"]+" open>""").findAll(top).count(), top)
         assertEquals(listOf("Shape", "Electronics", "Building it"),
             Regex("""<h3 class="rail-section">([^<]+)</h3>""").findAll(more).map { it.groupValues[1] }.toList())
-        assertEquals(21 - 5, headings(more).size, headings(more).toString())
+        assertEquals(22 - 5, headings(more).size, headings(more).toString())
     }
 
     @Test

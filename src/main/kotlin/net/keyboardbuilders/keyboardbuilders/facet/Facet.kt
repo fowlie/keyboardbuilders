@@ -72,10 +72,11 @@ abstract class Facet(val key: FacetKey) {
 data class FacetRow(val token: String, val num: Int? = null)
 
 /**
- * What a projection may read besides the design. Only [ConnectivityFacet] reads it: for a
- * socketed design, wireless is a property of the (design, controller) pair, not the design.
+ * What a projection may read besides the design. [ConnectivityFacet] reads the boards and
+ * rules: for a socketed design, wireless is a property of the (design, controller) pair.
+ * [PhotoFacet] reads [withPhoto], the slugs with a seed photo or an approved upload.
  */
-class Catalogue(val boards: List<ControllerFacts>, val rules: FirmwareRules)
+class Catalogue(val boards: List<ControllerFacts>, val rules: FirmwareRules, val withPhoto: Set<String>)
 
 /** `ProMicro` -> `pro_micro`, so a facet value reads the way a URL should. */
 internal fun String.snake(): String =
@@ -102,7 +103,7 @@ val FacetKey.section: RailSection get() = when (this) {
     FacetKey.ArrowKeys, FacetKey.Pitch -> RailSection.Shape
     FacetKey.ControllerFootprint, FacetKey.Firmware, FacetKey.Ext, FacetKey.PowerSwitch,
     FacetKey.ExposedComponents -> RailSection.Electronics
-    FacetKey.SmdRequired, FacetKey.BuildMethod, FacetKey.License -> RailSection.Building
+    FacetKey.SmdRequired, FacetKey.BuildMethod, FacetKey.License, FacetKey.Photo -> RailSection.Building
 }
 
 val FacetKey.facet: Facet get() = when (this) {
@@ -124,6 +125,7 @@ val FacetKey.facet: Facet get() = when (this) {
     FacetKey.SmdRequired -> SmdRequiredFacet
     FacetKey.Connectivity -> ConnectivityFacet
     FacetKey.License -> LicenseFacet
+    FacetKey.Photo -> PhotoFacet
     FacetKey.Pitch -> PitchFacet
     FacetKey.Ext -> ExtFacet
     FacetKey.ExposedComponents -> ExposedComponentsFacet

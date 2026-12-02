@@ -906,8 +906,9 @@ nav.pages .spent { color: var(--rule); }
 }
 .chip-drop:hover, .chip-drop:focus-visible { color: var(--fg); background: var(--rule); }
 .chip-drop svg { display: block; }
-a.chip-group { color: inherit; text-decoration: underline dotted; text-underline-offset: 0.2em; }
-a.chip-group:hover, a.chip-group:focus-visible { text-decoration: underline; }
+/* No underline (owner, 2026-12-02): the pointer says it is a link. */
+a.chip-group { color: inherit; text-decoration: none; cursor: pointer; }
+a.chip-group:hover, a.chip-group:focus-visible { color: var(--accent); }
 /* Where a chip's link lands: a little room above, and a short flash so the eye finds it. */
 .rail-acc { scroll-margin-top: 1rem; }
 .rail-acc:target > summary { animation: rail-landed 1.6s ease-out; }

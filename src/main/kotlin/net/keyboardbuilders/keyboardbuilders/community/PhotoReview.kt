@@ -19,6 +19,8 @@ class PhotoReview(
     private val uploads: PhotoUploads,
     private val store: PhotoStore,
     private val bucket: Bucket,
+    /** Re-run after a yes or a removal, so the `photo` filter follows the review at once. */
+    private val importer: net.keyboardbuilders.keyboardbuilders.persistence.SeedImporter,
 ) {
     /** Bucket first: if it refuses, the photo stays waiting rather than approved and lost. */
     @Synchronized
@@ -26,7 +28,7 @@ class PhotoReview(
         val upload = uploads.get(id)?.takeIf { it.status == Upload.Status.WAITING } ?: return false
         val bytes = store.bytes(upload.jpg) ?: error("photo ${upload.jpg} is missing from disk")
         bucket.put(key(upload.jpg), bytes, "image/jpeg")
-        return uploads.approve(id, by)
+        return uploads.approve(id, by).also { if (it) importer.importAll() }
     }
 
     @Synchronized
@@ -41,6 +43,7 @@ class PhotoReview(
     fun remove(id: Long) {
         val upload = uploads.get(id) ?: return
         uploads.remove(id)
+        if (upload.status == Upload.Status.APPROVED) importer.importAll()
         if (uploads.inUse(upload.jpg)) return
         if (upload.status == Upload.Status.APPROVED) bucket.delete(key(upload.jpg))
         store.delete(upload.jpg)

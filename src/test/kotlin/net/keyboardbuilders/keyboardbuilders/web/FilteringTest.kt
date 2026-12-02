@@ -491,4 +491,15 @@ class FilteringTest {
             assertTrue("""id="filter-$param"""" in html, "no rail group $param to land on")
         }
     }
+
+    /** Every design answers: a seed photo from its repo, or an approved upload, or none yet. */
+    @Test
+    fun `the photo filter splits the whole catalogue in two`() {
+        val all = found(page("").contentAsString)
+        val yes = found(page("?photo=yes").contentAsString)
+        val no = found(page("?photo=no").contentAsString)
+
+        assertEquals(all, yes + no)
+        assertTrue("/designs/3w6\"" in page("?photo=yes&q=3w6").contentAsString)
+    }
 }

@@ -151,6 +151,14 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
      */
     Connectivity("connectivity"),
     License("license"),
+
+    /**
+     * Has the design a photo of an assembled build (owner, 2026-12-02): the seed's photo
+     * from its repo, or a community upload a moderator approved. Every design answers,
+     * so a builder finds the proven ones and a contributor the pages wanting a photo.
+     * An approval re-runs the import (`PhotoReview`), so the rail follows it at once.
+     */
+    Photo("photo"),
     Pitch("pitch"),
 
     /**
