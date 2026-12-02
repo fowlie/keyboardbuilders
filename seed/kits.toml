@@ -1,0 +1,53 @@
+# seed/kits.toml -- designs whose PCB is sold, not published.
+#
+# Owner's rule, 2026-12-02 (issue #44): "if it's possible to buy the PCB then it's OK".
+# A design here has no board file, so the build has nothing to measure; every fact is
+# stated by a person from the design's own repo and firmware, and anything not stated
+# stays Unknown. Read by scripts/build_seed.py's `kit_designs`.
+#
+#   repo        the design's own repo: build manual, firmware, printable parts
+#   shop        where the PCB (or the kit holding it) is sold -- the eligibility evidence;
+#               not published (owner, 2026-12-02)
+#   firmware    the QMK record's path, as `qmk compile -kb` takes it
+#   controller  the dev-board footprints the PCB takes
+#   summary, summarySource  optional: a sentence quoted verbatim, and the page it is
+#               quoted from when that is not the design's README
+#   sources     optional: further pages a fact was read from, listed under Sources
+#   tree, kle   optional: a registered checkout and the VIA file in it whose KLE draws
+#               the silhouette (scripts/build_silhouettes.py)
+#   verdict     `confirmed` publishes; anything else does not
+
+[[entry]]
+name       = "Killer Whale"
+slug       = "killer-whale"
+repo       = "Taro-Hayashi/KillerWhale"
+shop       = "https://shop.yushakobo.jp/products/7948"
+tree       = "killerwhale"                  # seed/trees.toml
+kle        = "qmk_firmware/killer_whale_duo.json"  # VIA file; its FULL layout draws the silhouette
+# The VIA file's matrix positions that are not keys: per hand, the D-pad's four directions,
+# the joystick press and the ADD unit's toggle switch (labels in keyboard.json). 68 - 12 = 56.
+kle_skip   = ["3,6", "1,6", "2,6", "4,6", "0,6", "4,3", "11,6", "9,6", "10,6", "8,6", "7,6", "11,3"]
+firmware   = "killerwhale/duo"
+mcu        = "rp2040"
+keys       = 56  # 28 MX per hand, the kit as sold: TOP unit 24 hotswap sockets, SIDE (trackball) 2, ADD 2 (build manual parts lists); kbd.news: "a 28-key one-handed device", "26-30 MX keys per half"
+halves     = 2
+# reversible: kbd.news says the PCBs are, but the page renders that as "order it once", wrong for
+# a kit sold one half at a time -- left Unknown until the page can say it for a kit.
+link       = ["trrs"]
+controller = ["rpi_pico"]
+hostPort   = "kit_dev_board_usb_c"  # the BASE unit's parts list: "Type-C Raspberry Pico" -- the catalogue's Pico is micro-USB
+switches   = ["mx", "choc_v2"]  # MX per the manual; Choc v2 is the owner's reading (2026-12-02) -- its pins fit the MX hotswap sockets. The repo never names Choc.
+extensions = ["trackball", "joystick", "dpad", "display", "encoder"]  # the side unit is ONE of trackball, D-pad, joystick or wheel (doc/rightside/3_SIDE_*.md); the ADD unit's wheel is the encoder
+# Read from the build manual, doc/rightside/*.md, 2026-12-02:
+switchMounts      = ["mx_socket"]   # every unit's switch positions take MX hotswap sockets
+splay             = false           # owner's call
+pitch             = {kind = "mx_19.05", mm = 19.05}  # owner's call: MX switches, MX hotswap sockets, Cherry-MX-compatible keycaps (README); no file states millimetres
+stagger           = "column"        # owner's call; the VIA layout's six finger columns start at 1.25, 1.0, 0.25, 0, 0.25, 0.5u (stagger_kind says ortho on it -- fitted on board files, not tuned for this)
+exposedComponents = false           # diodes go in from the PCB's back side (TOP, SIDE, ADD units)
+powerSwitch       = false           # wired; the ADD unit's toggle switch swaps left/right keymaps
+hardestComponent  = {parts = ["ic", "led"], tier = "smd_hand"}  # BSS138 (SOT-23) and SK6812MINI-E, both on the LED circuit
+summary       = "The Killer Whale, a split keyboard with versatile thumb cluster options by Taro Hayashi, is making its rounds in the Japanese community."
+summarySource = "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+sources    = ["https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"]  # the summary, key count, photo  # the README describes nothing; kbd.news's lede, verbatim (owner's choice, 2026-12-02)
+verdict    = "confirmed"
+note       = "Issue #44, 2026-12-02. A kit sold by Yushakobo; the repo holds the build manual, QMK firmware (qmk_firmware/keyboards/killerwhale/duo, not upstream) and STLs for the 3D-printed add-ons, but no PCB files and no licence. keyboard.json: RP2040, split over serial, one LAYOUT of 68 (34 per hand, side and top units included); the manual says 26 to 30 MX switches per hand and a Raspberry Pi Pico per hand, joined by a TRS/TRRS cable. rules.mk: PMW3360 (trackball), JOYSTICK_ENABLE, OLED. `solo` is the one-handed build of the same kit, left out. Wiring left Unknown: matrix_pins lists the same seven pins as rows and cols, a round-robin matrix the wiring model does not describe."

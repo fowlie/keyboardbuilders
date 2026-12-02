@@ -15916,6 +15916,85 @@
   }
  },
  {
+  "name": "Killer Whale",
+  "slug": "killer-whale",
+  "sources": [
+   "https://github.com/Taro-Hayashi/KillerWhale",
+   "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "killerwhale/duo",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 56
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v2"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "led"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rpi_pico"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "extensions": [
+   "trackball",
+   "joystick",
+   "dpad",
+   "display",
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "hostPort": "kit_dev_board_usb_c",
+  "summary": "The Killer Whale, a split keyboard with versatile thumb cluster options by Taro Hayashi, is making its rounds in the Japanese community.",
+  "summarySource": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+ },
+ {
   "name": "kintsugi",
   "slug": "kintsugi",
   "sources": [

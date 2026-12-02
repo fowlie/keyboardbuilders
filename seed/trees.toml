@@ -151,3 +151,12 @@ ref     = "main"
 local   = "~/code/notquiterightx-zmk-config-aonami"
 records = "boards/shields"
 note    = "2026-11-25, owner's request. AONAMI's ZMK shield was never submitted upstream; it lives in the designer's own config repo at boards/shields/aonami (id aonami, siblings aonami_left/aonami_right, requires seeeduino_xiao_ble), the shape `temper` has. Head a3e20f0 (2026-11-23)."
+
+[[entry]]
+id      = "killerwhale"
+reader  = "qmk"
+url     = "https://github.com/Taro-Hayashi/KillerWhale"
+ref     = "main"
+local   = "~/code/taro-hayashi-killerwhale"
+within  = "qmk_firmware"
+note    = "2026-12-02, issue #44. Killer Whale is a kit (seed/kits.toml) with no board file; this checkout is registered for its VIA file, qmk_firmware/killer_whale_duo.json, the one place its key positions are stated (its QMK LAYOUT puts every key at 0, 0). The QMK record sits at qmk_firmware/keyboards/killerwhale, so the tree starts one folder down (`within`), like `pando`. Head 4761db6 (2026-11-07)."
