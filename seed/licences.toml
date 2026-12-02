@@ -222,3 +222,12 @@ documentation = ["CERN-OHL-S-2.0"]
 verdict       = "confirmed"
 signal        = "human"
 note          = "Read 2026-11-25: one root LICENSE, CERN Open Hardware Licence v2 Strongly Reciprocal, covering the repo, which holds the Ergogen config, the PCB, the case and the docs. The firmware is not in this repo: it is the shield in notquiterightx/zmk-config-aonami, which states no licence, so firmware is Unstated."
+
+[[entry]]
+repo          = "heyitscassio/tenax"
+hardware      = ["CERN-OHL-P-2.0"]
+firmware      = []
+documentation = ["CERN-OHL-P-2.0"]
+verdict       = "confirmed"
+signal        = "human"
+note          = "Read 2026-12-02: one root LICENSE, \"copyright (c) 2022 Cássio Ribeiro Alves de Ávila / CERN Open Hardware Licence Version 2 - Permissive\", covering the repo (PCB, plates, README). GitHub reads it as NOASSERTION. The firmware is not in this repo: it is keyboards/tenax on the author's qmk_firmware fork, which is QMK's GPL-2.0 tree, but the record itself states nothing, so firmware is Unstated, as Temper's."

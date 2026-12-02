@@ -1,0 +1,11 @@
+# seed/extensions-overrides.toml -- a person's ruling on what a design has room for.
+# Applied by build_seed.py's apply_extension_rulings, after the extras scan.
+#
+# The scan proves presence and never absence, so `[]` in designs.json means Unknown. A
+# design ruled here to have room for NOTHING is written as `extensionsNone` instead, and
+# the page says "nothing". `extensions = []` is the only ruling the build accepts so far.
+
+[[entry]]
+slug       = "tenax"
+extensions = []
+note       = "Owner, 2026-12-02. README Features: \"No rgb\", \"No oled\", \"No buzzer\"; kbd.news: \"without diodes but also RGB, OLED display, buzzer, rotary encoders or any similar gimmicks\"."

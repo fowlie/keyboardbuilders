@@ -1510,3 +1510,11 @@ summary  = "Pando58 is a modern RP2040 Zero-based 58-key column staggered split 
 verdict  = "confirmed"
 signal   = "definitional"
 note     = "2026-09-29. The README's first sentence, verbatim."
+
+[[entry]]
+slug     = "tenax"
+source   = "heyitscassio/tenax"
+summary  = "Tenax is a direct pin/diodeless split keyboard, based on the Blackpill dev board."
+verdict  = "confirmed"
+signal   = "human"
+note     = "Owner's request, 2026-12-02. The README's first sentence, verbatim; it runs on as \". with pinkie splay.\", left off as a fragment."

@@ -235,3 +235,11 @@ reversible = true
 verdict = "confirmed"
 signal  = "human"
 note    = "2026-10-02, owner-prompted by a build photo (r/ErgoMechKeyboards r7hrhr) showing one nice!nano face up and the other face down. The board file says the same: `Architeuthis dux/architeuthis_dux.kicad_pcb` is ONE HAND, 17 key positions (the design's 34 is 17 x 2), and the folder holds no other board, so one PCB makes both halves. Each position carries Kailh socket pads on BOTH copper faces (34 smd pads on F.Cu, 34 on B.Cu) plus a plated solder footprint; the Pro Micro footprint is a plain 24-hole one, which serves the flipped half with the controller mounted face-down; the TRRS footprint is `TRRS-PJ-320A-dual`."
+
+[[entry]]
+slug    = "tenax"
+name    = "Tenax"
+halves  = 2
+verdict = "confirmed"
+signal  = "human"
+note    = "2026-12-02. The README: \"Tenax is a direct pin/diodeless split keyboard\", two BlackPills and two TRRS jacks in its BOM. The QMK record is legacy -- SPLIT_KEYBOARD = yes only in rules.mk -- so the reader sees no split flag. NOT REVERSIBLE, but left Unknown here: the page says \"left and right PCBs differ, order both\" for false, and Tenax is ONE panel ordered once -- tenax.kicad_pcb is one panel holding both halves -- 36 CherryMX_Hotswap, 2 BlackPill_STLINK, 2 MJ-4PP-9 TRRS, 4 Breakaway_Tabs -- snapped apart into a left and a right board, and config.h scans them with different pin maps (DIRECT_PINS, DIRECT_PINS_RIGHT)."

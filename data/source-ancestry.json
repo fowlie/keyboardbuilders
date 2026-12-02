@@ -1745,6 +1745,16 @@
   "root": null,
   "stargazers_count": 125
  },
+ "heyitscassio/tenax": {
+  "archived": false,
+  "description": "Tenax is a direct pin/diodeless split keyboard.",
+  "fork": false,
+  "full_name": "heyitscassio/tenax",
+  "parent": null,
+  "pushed_at": "2022-12-14T17:52:06Z",
+  "root": null,
+  "stargazers_count": 40
+ },
  "horrortroll/keebproj": {
   "archived": false,
   "description": "This repository is warehouse of my keyboard architecture.",

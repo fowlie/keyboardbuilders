@@ -2956,6 +2956,13 @@
    "keys": 18
   }
  },
+ "tenax": {
+  "tenax.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 36
+  }
+ },
  "tenkey-plusplus": {
   "kicad/tenkey_plusplus.kicad_pcb": {
    "diodes": 21,

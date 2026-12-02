@@ -2217,6 +2217,10 @@
   ]
  },
  {
+  "slug": "killer-whale",
+  "hardest": null
+ },
+ {
   "slug": "kintsugi",
   "hardest": "smd_hand",
   "driven_by": [
@@ -4055,6 +4059,16 @@
   ],
   "footprints": [
    "d_smd_th"
+  ]
+ },
+ {
+  "slug": "tenax",
+  "hardest": "through_hole",
+  "driven_by": [
+   "connector"
+  ],
+  "footprints": [
+   "mj-4pp-9_1side"
   ]
  },
  {

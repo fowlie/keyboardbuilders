@@ -14258,6 +14258,28 @@
   "switches": 182,
   "tracks": 2365
  },
+ "heyitscassio/tenax\ttenax.kicad_pcb": {
+  "bytes": 6097345,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 54,
+  "kind": "board",
+  "names": {
+   "tenax:BlackPill_STLINK": 2,
+   "tenax:Breakaway_Tabs": 4,
+   "tenax:CherryMX_Hotswap": 36,
+   "tenax:M2_HOLE_v2": 10,
+   "tenax:MJ-4PP-9_1side": 2
+  },
+  "outline": true,
+  "path": "tenax.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 36,
+  "tracks": 331
+ },
  "horrortroll/keebproj\tkeeb65/oled/oled_ssd1357.kicad_pcb": {
   "families": [],
   "footprints": 22,

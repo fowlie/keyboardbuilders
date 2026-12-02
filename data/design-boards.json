@@ -2237,6 +2237,12 @@
   ],
   "repo": "raeedcho/temper"
  },
+ "tenax": {
+  "paths": [
+   "tenax.kicad_pcb"
+  ],
+  "repo": "heyitscassio/tenax"
+ },
  "tenkey-plusplus": {
   "paths": [
    "kicad/tenkey_plusplus.kicad_pcb"

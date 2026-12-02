@@ -322,3 +322,11 @@ ancestors = [{kind = "family", name = "Sweep"}]
 verdict   = "confirmed"
 signal    = "human"
 note      = "README: \"A WIP fork of David Barr's Sweep\" (links davidphilipbarr/Sweep, which holds all six Sweeps). 2026-11-25: credited as the family Sweep, not each member (owner)."
+
+[[entry]]
+slug      = "tenax"
+name      = "Tenax"
+ancestors = [{kind = "held", slug = "architeuthis-dux"}, {kind = "external", name = "Fifi", url = "https://github.com/raychengy/fifi_split_keeb"}, {kind = "held", slug = "cantor"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "Owner, 2026-12-02, from the author's own words in kbd.news's write-up of 2022-09-27 (pasted by the owner): \"The keyboards that mainly inspired me were: Architeuthis dux for the splay, Fifi for the stagger ... and Cantor for the use of a blackpill instead of a pro micro\". INSPIRATIONS, credited as based_on by the owner's ruling -- a departure from KLOR's row, where five stated inspirations were left out. Fifi is not in this corpus; raychengy/fifi_split_keeb is its repo."

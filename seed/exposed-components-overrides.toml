@@ -32,3 +32,8 @@ note    = "Owner, 2026-10-04: yes, after seeing its board render (rendered that 
 slug    = "fruity60"
 exposed = true
 note    = "Owner, 2026-10-04: yes, after seeing its board render (rendered that day; it had none). Already measured yes; pinned so a threshold change cannot flip it."
+
+[[entry]]
+slug    = "tenax"
+exposed = false
+note    = "Owner, 2026-12-02: no. Diodeless, so the diode measurement has nothing to read; the photos show nothing on show."

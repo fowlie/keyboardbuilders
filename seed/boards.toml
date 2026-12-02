@@ -5608,3 +5608,13 @@ verdict  = "confirmed"
 signal   = "human"
 note     = "2026-11-25. One reversible PCB used for both halves (README: \"Reversible PCB\"), Ergogen's committed output: 20 `ceoloide:switch_choc_v1_v2` and 20 diodes, one EC11 encoder, a XIAO, a power switch and a JST battery connector -- 2 x 20 = the README's 40 keys. The shield's physical layout has 42 positions, 21 a hand: the encoder's press is a key."
 
+
+[[entry]]
+tree     = "tenax"
+id       = "tenax"
+source   = "heyitscassio/tenax"
+boards   = ["tenax.kicad_pcb"]
+name     = "Tenax"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-02. The repo's one board, at its root; the .bak beside it and the tenax-backups zips are KiCad's own backups, not designs."

@@ -4573,6 +4573,25 @@
   },
   "unnamed": {}
  },
+ "heyitscassio/tenax\ttenax.kicad_pcb": {
+  "accepts": {
+   "tenax:CherryMX_Hotswap\tmx": 36
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 36
+  },
+  "names": {
+   "tenax:CherryMX_Hotswap\tsocket\tsmd\tmx": 36
+  },
+  "positions": {
+   "mx": 36
+  },
+  "sockets": {
+   "mx": 36
+  },
+  "unnamed": {}
+ },
  "horrortroll/keebproj\tpaws60/pcb/rev1/paws-60-pcb.kicad_pcb": {
   "accepts": {
    "MX_Only:MXOnly-1.25U-Hotswap\tmx": 8,

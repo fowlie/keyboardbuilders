@@ -15950,6 +15950,7 @@
   "buildMethod": {
    "kind": "pcb"
   },
+  "pcbFiles": "not_published",
   "hardestComponent": {
    "parts": [
     "ic",
@@ -29721,6 +29722,92 @@
    {
     "kind": "held",
     "slug": "chocofi"
+   }
+  ]
+ },
+ {
+  "name": "Tenax",
+  "slug": "tenax",
+  "sources": [
+   "https://github.com/heyitscassio/tenax"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "tenax",
+    "shield": null,
+    "targetMcu": "stm32f401"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 36
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "connector"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "black_pill"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-P-2.0"
+   ],
+   "firmware": [],
+   "documentation": [
+    "CERN-OHL-P-2.0"
+   ]
+  },
+  "hostPort": null,
+  "summary": "Tenax is a direct pin/diodeless split keyboard, based on the Blackpill dev board.",
+  "extensionsNone": true,
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": true,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "architeuthis-dux"
+   },
+   {
+    "kind": "external",
+    "name": "Fifi",
+    "url": "https://github.com/raychengy/fifi_split_keeb"
+   },
+   {
+    "kind": "held",
+    "slug": "cantor"
    }
   ]
  },

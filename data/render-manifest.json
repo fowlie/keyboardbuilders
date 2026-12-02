@@ -6304,6 +6304,17 @@
    "png"
   ]
  },
+ "tenax\ttenax.kicad_pcb": {
+  "board_sha256": "9f464e754a0c577c4cdd308f48d4b14e961e1c16ae7eba659d85a6268c0d122c",
+  "glb": "0543ee62c0566fbc0a9e1c5b99ee9956",
+  "glb_bytes": 2622232,
+  "glb_renderer": "kicad10.0.5-full/export-glb/mask-silk-tracks-opaquecore/3",
+  "path": "tenax.kicad_pcb",
+  "png": "5ce3675378ea840a8a14054704182e98",
+  "png_renderer": "kicad10.0.5-full/render/high-persp-rot-30,0,25-transparent-1400x900/2",
+  "repo": "heyitscassio/tenax",
+  "uploaded": []
+ },
  "tenkey-plusplus\tkicad/tenkey_plusplus.kicad_pcb": {
   "board_sha256": "ee53d06c89d41b2eef95493fa9c488ba8f586793930f6ff30be776468a7b92e6",
   "glb": "781705bbc87a0a90f8fff959c9e6d77d",

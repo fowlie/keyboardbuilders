@@ -1079,6 +1079,12 @@
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
+ "heyitscassio/tenax\ttenax.kicad_pcb": {
+  "confidence": 0.83,
+  "keys": 36,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
  "horrortroll/keebproj\tpaws60/pcb/rev1/paws-60-pcb.kicad_pcb": {
   "confidence": 0.94,
   "keys": 51,

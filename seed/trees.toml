@@ -160,3 +160,11 @@ ref     = "main"
 local   = "~/code/taro-hayashi-killerwhale"
 within  = "qmk_firmware"
 note    = "2026-12-02, issue #44. Killer Whale is a kit (seed/kits.toml) with no board file; this checkout is registered for its VIA file, qmk_firmware/killer_whale_duo.json, the one place its key positions are stated (its QMK LAYOUT puts every key at 0, 0). The QMK record sits at qmk_firmware/keyboards/killerwhale, so the tree starts one folder down (`within`), like `pando`. Head 4761db6 (2026-11-07)."
+
+[[entry]]
+id     = "tenax"
+reader = "qmk"
+url    = "https://github.com/heyitscassio/qmk_firmware"
+ref    = "master"
+local  = "~/code/heyitscassio-qmk-firmware"
+note   = "2026-12-02, owner's request. Tenax's QMK record was never merged upstream; it is keyboards/tenax on the author's own fork, master, the Cheapino precedent. A LEGACY record: split is declared only in rules.mk (SPLIT_KEYBOARD), the direct-pin wiring only in config.h, so the reader sees 36 keys and no split -- seed/bodies.toml rules the halves. Checked out sparse, that one directory, head 4fe4181 (2023-03-08)."

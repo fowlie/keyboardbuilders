@@ -2484,6 +2484,13 @@
   "path": "pcb/temper.kicad_pcb",
   "png": "13ad20da9efb18c4857d7caa69ad7e29"
  },
+ "tenax": {
+  "alternates": 0,
+  "glb": "0543ee62c0566fbc0a9e1c5b99ee9956",
+  "glbBytes": 2622232,
+  "path": "tenax.kicad_pcb",
+  "png": "5ce3675378ea840a8a14054704182e98"
+ },
  "tenkey-plusplus": {
   "alternates": 0,
   "glb": "781705bbc87a0a90f8fff959c9e6d77d",

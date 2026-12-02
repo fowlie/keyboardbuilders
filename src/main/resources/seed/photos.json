@@ -1080,5 +1080,11 @@
     "height": 750,
     "sourceUrl": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html",
     "credit": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+  },
+  "tenax": {
+    "jpg": "49118f94e07ddc6fb04e0ed2b8759c85",
+    "width": 1280,
+    "height": 720,
+    "sourceUrl": "https://github.com/heyitscassio/tenax"
   }
 }
