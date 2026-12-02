@@ -37,7 +37,7 @@
             <input type="hidden" name="${entry.key}" value="${entry.value}">
         @endfor
         <input type="search" id="q" name="q" value="${q}"
-               placeholder="Search by name" aria-label="Search designs by name"
+               placeholder="Name, or layout like 3x5+3" aria-label="Search designs by name or layout"
                autocomplete="off" spellcheck="false">
         <button type="submit">Search</button>
     </form>

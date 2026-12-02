@@ -150,7 +150,7 @@ class HomeTest {
         assertTrue("""name="q"""" in form, form)
     }
 
-    private data class Answer(val href: String, val count: Int, val pictured: String?)
+    private data class Answer(val href: String, val count: Int, val pictured: String?, val drawnKeys: Int? = null)
 
     private fun answers(html: String): List<Answer> =
         html.substringAfter("<ul class=\"answers\">").substringBefore("</ul>")
@@ -159,6 +159,7 @@ class HomeTest {
                     href = Regex("""href="([^"]+)"""").find(tile)!!.groupValues[1].replace("&amp;", "&"),
                     count = Regex("""class="answer-count">(\d+) design""").find(tile)!!.groupValues[1].toInt(),
                     pictured = Regex("""aria-label="([^,"]+)""").find(tile)?.groupValues?.get(1),
+                    drawnKeys = Regex("""aria-label="[^,"]+, (\d+) keys""").find(tile)?.groupValues?.get(1)?.toInt(),
                 )
             }
 
@@ -176,13 +177,36 @@ class HomeTest {
 
     /** Both sides of the corpus, so the answers are a way in and not a highlight reel. */
     @Test
-    fun `the answers are real links into the facet grammar, split and unibody both`() {
+    fun `the answers are real links into the facet grammar`() {
         val links = answers(home()).map { it.href }
 
         assertTrue(links.size >= 4, "expected several answers, got $links")
         assertTrue(links.all { it.startsWith("/designs?") }, links.toString())
         assertTrue(links.any { "body=split" in it }, links.toString())
-        assertTrue(links.any { "body=unibody" in it }, links.toString())
+    }
+
+    /** A tile never draws a board at a size its own link leaves out: Small split (36 keys or
+     *  fewer) once showed Corne at 42 keys, because Corne also has a 36-key layout. */
+    @Test
+    fun `a tile's drawing fits its own key range`() {
+        for (answer in answers(home())) {
+            val range = Regex("""keys=(\d*)-(\d*)""").find(answer.href) ?: continue
+            val drawn = answer.drawnKeys ?: error("${answer.href} draws no board with a key count")
+            val (lo, hi) = range.destructured
+            assertTrue(lo.isEmpty() || drawn >= lo.toInt(), "${answer.href} draws $drawn keys")
+            assertTrue(hi.isEmpty() || drawn <= hi.toInt(), "${answer.href} draws $drawn keys")
+        }
+    }
+
+    /** Owner, 2026-11-30: a trial against the split tile, the only one GoatCounter showed
+     *  people using -- a small split, which readers were already narrowing to by hand, and
+     *  knobs, to see whether a feature draws more than a shape. */
+    @Test
+    fun `small splits and knobs are answers`() {
+        val links = answers(home()).map { it.href }
+
+        assertTrue(links.any { "body=split" in it && "keys=21-36" in it }, links.toString())
+        assertTrue(links.any { "ext=encoder" in it }, links.toString())
     }
 
     /**
@@ -224,11 +248,11 @@ class HomeTest {
      * where a slim switch looks exactly like a tall one.
      */
     @Test
-    fun `wireless and low-profile show an icon rather than a board`() {
+    fun `wireless and knobs show an icon rather than a board`() {
         val tiles = home().substringAfter("<ul class=\"answers\">").substringBefore("</ul>")
             .split("<a class=\"answer\"").drop(1)
 
-        for (param in listOf("connectivity=wireless", "switch_footprint=choc_v1")) {
+        for (param in listOf("connectivity=wireless", "ext=encoder")) {
             val tile = tiles.firstOrNull { param in it } ?: error("no answer links to $param")
             assertTrue("class=\"answer-icon\"" in tile, "$param draws no icon")
             assertTrue("class=\"silhouette\"" !in tile, "$param still draws a board")

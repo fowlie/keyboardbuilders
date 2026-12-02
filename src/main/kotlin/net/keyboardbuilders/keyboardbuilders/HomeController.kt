@@ -31,6 +31,9 @@ data class Answer(
     val params: List<Pair<String, String>>,
     /** Drawn instead of a board, for an answer no board outline can show. */
     val icon: AnswerIcon? = null,
+    /** The board to draw, by slug, where the owner picked one; the ranked rule below
+     *  stands in when it is missing or unpublished. */
+    val picture: String? = null,
 ) {
     val href: String get() = "/designs?" + params.joinToString("&") { (k, v) -> "$k=$v" }
 }
@@ -40,7 +43,7 @@ data class Answer(
  * above, a wireless board is any board, and a slim switch looks exactly like a tall
  * one -- so a drawing on those tiles shows nothing about the answer.
  */
-enum class AnswerIcon { Wireless, LowProfile }
+enum class AnswerIcon { Wireless, Knob }
 
 /** An [Answer] as drawn: how many designs it leads to, and one of them pictured. */
 data class AnswerTile(val answer: Answer, val count: Int, val silhouette: String?)
@@ -123,10 +126,17 @@ class HomeController(
         return ANSWERS.map { answer ->
             val params = answer.params.groupBy({ it.first }, { it.second })
             val slugs = queries.slugsMatching(Facets.parse(params)) ?: emptyList()
-            val picture = if (answer.icon != null) null else slugs.asSequence()
-                .mapNotNull { bySlug[it] }
-                .firstOrNull { silhouettes.isDrawn(it.core.slug.value) && it.repo() !in pictured }
-                ?.also { pictured.add(it.repo()) }
+            val keys = params["keys"]?.firstOrNull()?.split('-')
+                ?.let { (lo, hi) -> (lo.toIntOrNull() ?: 0)..(hi.toIntOrNull() ?: Int.MAX_VALUE) }
+            // DRAWN INSIDE ITS OWN RANGE: a board matches a key range on any one of its layouts,
+            // but is drawn at its largest -- Corne matched "36 or fewer" and showed 42 keys.
+            fun fits(d: Design) = silhouettes.isDrawn(d.core.slug.value) && d.repo() !in pictured &&
+                (keys == null || (silhouettes.keysFor(d.core.slug.value)?.size ?: -1) in keys)
+            val candidates = slugs.mapNotNull { bySlug[it] }
+            val picture = if (answer.icon != null) null else
+                (candidates.firstOrNull { it.core.slug.value == answer.picture && fits(it) }
+                    ?: candidates.firstOrNull { fits(it) })
+                    ?.also { pictured.add(it.repo()) }
             AnswerTile(answer, slugs.size, picture?.toRow(silhouettes)?.silhouette)
         }
     }
@@ -241,8 +251,13 @@ class HomeController(
          * FOUR, NOT SIX (owner's call, 2026-09-26): "Tiny" and "Full-size" were dropped.
          * Both were size answers, and size is one click away in the rail.
          *
-         * BOTH SIDES OF THE CORPUS, split and unibody, so a reader who does not want an
-         * ergonomic split has as direct an answer as one who does.
+         * A TRIAL FROM 2026-11-30 (owner): GoatCounter showed "Split in two" with 225 views of
+         * its list and the other three with 23-38. "One piece" and "Low-profile" made way for
+         * "Small split" (readers were already narrowing to it by hand) and "Knobs" (does a
+         * feature draw more than a shape?). Compare tile views after two or three weeks.
+         *
+         * NO UNIBODY ANSWER DURING THE TRIAL: "One piece" drew 38 views in three months. A
+         * reader after one still has the search box and the rail's body filter.
          *
          * NONE IS EMPTY, and `HomeTest` follows each link to hold that: #41 found over a
          * third of two-facet combinations match nothing.
@@ -252,13 +267,14 @@ class HomeController(
          * seen on this page now.
          */
         val ANSWERS = listOf(
-            Answer("Split in two", "One half per hand, shoulders open", listOf("body" to "split")),
-            Answer("One piece", "A single board of 60 to 90 keys, like most keyboards",
-                listOf("body" to "unibody", "keys" to "60-90")),
-            Answer("Low-profile", "Kailh Choc switches, a slimmer board",
-                listOf("switch_footprint" to "choc_v1"), AnswerIcon.LowProfile),
+            Answer("Split in two", "One half per hand, shoulders open", listOf("body" to "split"),
+                picture = "corne-cherry-v4"),
+            Answer("Small split", "36 keys or fewer, every key under a finger",
+                listOf("body" to "split", "keys" to "21-36"), picture = "sweep-2"),
             Answer("Wireless", "No cable between you and the computer",
                 listOf("connectivity" to "wireless"), AnswerIcon.Wireless),
+            Answer("Knobs", "A dial to turn, for volume or scrolling",
+                listOf("ext" to "encoder"), AnswerIcon.Knob),
         )
     }
 }
