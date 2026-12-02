@@ -268,7 +268,7 @@ class HomeController(
          */
         val ANSWERS = listOf(
             Answer("Split in two", "One half per hand, shoulders open", listOf("body" to "split"),
-                picture = "corne-cherry-v4"),
+                picture = "redox-rev1"),
             Answer("Small split", "36 keys or fewer, every key under a finger",
                 listOf("body" to "split", "keys" to "21-36"), picture = "sweep-2"),
             Answer("Wireless", "No cable between you and the computer",

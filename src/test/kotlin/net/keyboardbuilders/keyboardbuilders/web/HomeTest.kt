@@ -227,6 +227,16 @@ class HomeTest {
         }
     }
 
+    /** The owner's picks (2026-12-02: the Redox for "Split in two"). A pick that stops being
+     *  drawn falls back to the ranked rule without a sound, so this is where it shows. */
+    @Test
+    fun `an answer draws the board the owner picked for it`() {
+        val pictured = answers(home()).associate { it.href to it.pictured }
+
+        assertEquals("redox rev1", pictured["/designs?body=split"])
+        assertEquals("Sweep 2", pictured["/designs?body=split&keys=21-36"])
+    }
+
     /**
      * Stars-first ranking puts the same few boards at the top of most answers -- a Sofle is
      * split AND low-profile AND wireless -- so taken raw, three tiles drew the same keyboard.
