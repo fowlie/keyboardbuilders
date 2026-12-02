@@ -59,4 +59,16 @@
             <li>@template.designs.card(card = card, cls = "strip-card")</li>
         @endfor
     </ul>
+
+    <%-- THE DESIGNS OUTSIDE THE FAMILY THAT CREDIT IT (owner, 2026-12-03): the same
+         heading and strip its members' pages draw, plus those crediting a single member.
+         No section when nothing does. --%>
+    @if(!family.derived.isEmpty())
+        <h2 class="strip-head derived-head">Derived from the ${family.name} family</h2>
+        <ul class="strip derived-strip">
+            @for(card in family.derived)
+                <li>@template.designs.card(card = card, cls = "strip-card")</li>
+            @endfor
+        </ul>
+    @endif
 `)

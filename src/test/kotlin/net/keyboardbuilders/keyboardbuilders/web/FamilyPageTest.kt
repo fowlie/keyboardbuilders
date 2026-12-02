@@ -211,4 +211,19 @@ class FamilyPageTest {
         assertTrue(""", built"""" in cherry, cherry)
         assertFalse("/renders/" in cherry, cherry)
     }
+
+    /**
+     * Owner, 2026-12-03: the designs derived from a family belong on its own page, not only
+     * on its members'. Both kinds of credit count: one naming the whole family (KLOR names
+     * Sofle) and one naming a single member (Sofle Pico names Sofle Choc).
+     */
+    @Test
+    fun `a family page lists the designs derived from it`() {
+        val page = html("/designs/families/sofle")
+        val derived = page.substringAfter("Derived from the Sofle family").substringBefore("</ul>")
+
+        for (slug in listOf("klor", "lime", "sofle-pico")) {
+            assertTrue("href=\"/designs/$slug\"" in derived, "$slug missing: $derived")
+        }
+    }
 }

@@ -2,6 +2,7 @@ package net.keyboardbuilders.keyboardbuilders.web
 
 import net.keyboardbuilders.keyboardbuilders.catalog.DesignCatalog
 import net.keyboardbuilders.keyboardbuilders.catalog.FamilyRecord
+import net.keyboardbuilders.keyboardbuilders.domain.Ancestor
 import net.keyboardbuilders.keyboardbuilders.domain.Body
 import net.keyboardbuilders.keyboardbuilders.domain.Design
 import net.keyboardbuilders.keyboardbuilders.domain.FamilyName
@@ -48,6 +49,22 @@ fun familyMembers(name: FamilyName, catalog: DesignCatalog): List<Design> =
 
 fun familyHref(name: FamilyName): String = "/designs/families/${name.slug.value}"
 
+/**
+ * The designs outside the family whose confirmed `basedOn` credits it: the whole family
+ * (KLOR names Sofle) or one member of it (Sofle Pico names Sofle Choc). For the family
+ * page (owner, 2026-12-03), sorted by name.
+ */
+fun familyDerivatives(name: FamilyName, catalog: DesignCatalog): List<Design> {
+    fun credits(a: Ancestor) = when (a) {
+        is Ancestor.Family -> a.name == name
+        is Ancestor.Held -> catalog.bySlug(a.slug.value)?.extras?.family?.knownOrNull() == name
+        is Ancestor.External -> false
+    }
+    return catalog.all()
+        .filter { d -> d.extras.family.knownOrNull() != name && d.extras.basedOn.knownOrNull().orEmpty().any(::credits) }
+        .sortedBy { it.core.name.value.lowercase() }
+}
+
 // ---------------------------------------------------------------------------------------
 // The family page, /designs/families/{slug}.
 //
@@ -81,6 +98,8 @@ data class FamilyPage(
     val variants: List<FamilyVariant>,
     val rows: List<FamilyCompareRow>,
     val cards: List<DesignCard>,
+    /** [familyDerivatives], as cards; empty draws no section. */
+    val derived: List<DesignCard> = emptyList(),
 ) {
     val href: String get() = "/designs/families/$slug"
 

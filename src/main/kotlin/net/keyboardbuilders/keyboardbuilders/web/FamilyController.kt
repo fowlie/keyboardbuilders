@@ -82,6 +82,12 @@ class FamilyController(
     private fun pageFor(record: FamilyRecord, renderFirst: Boolean): FamilyPage? {
         val designs = familyMembers(record.name, catalog)
         val counts = hearts.forDesigns(designs)
+        val derived = familyDerivatives(record.name, catalog)
+        val derivedCounts = hearts.forDesigns(derived)
+        val derivedCards = derived.map { d ->
+            d.toCard(d.toRow(silhouettes, activity, hearts = derivedCounts[d.core.slug.value]), photos, silhouettes,
+                     render = if (renderFirst) renders.of(d.core.slug.value) else null)
+        }
         return familyPage(record, designs.map { design ->
             FamilyMember(
                 design = design,
@@ -95,7 +101,7 @@ class FamilyController(
                     render = if (renderFirst) renders.of(design.core.slug.value) else null,
                 ),
             )
-        })
+        })?.copy(derived = derivedCards)
     }
 }
 
