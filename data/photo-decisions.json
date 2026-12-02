@@ -638,5 +638,21 @@
   "supercrisp-orbiter": {
     "url": "https://raw.githubusercontent.com/kjeller/orbiter_keyboard/main/banner.jpg",
     "repo": "https://github.com/kjeller/orbiter_keyboard"
+  },
+  "baredev": {
+    "url": "https://raw.githubusercontent.com/manoshu/baredev/main/images/proto_case.png",
+    "repo": "https://github.com/manoshu/baredev"
+  },
+  "decentkl": {
+    "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL.jpg",
+    "repo": "https://github.com/bleroy/3d-junkyard"
+  },
+  "dynamis": {
+    "url": "https://raw.githubusercontent.com/bbrfkr/dynamis-keyboard/images/images/sandwitch-dynamis.jpg",
+    "repo": "https://github.com/bbrfkr/dynamis-keyboard"
+  },
+  "slimdash": {
+    "url": "https://raw.githubusercontent.com/mizma/slimdash/main/Assets/SlimDash_Build_Sample.jpg",
+    "repo": "https://github.com/mizma/slimdash"
   }
 }
