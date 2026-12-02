@@ -198,15 +198,14 @@ class HomeTest {
         }
     }
 
-    /** Owner, 2026-11-30: a trial against the split tile, the only one GoatCounter showed
-     *  people using -- a small split, which readers were already narrowing to by hand, and
-     *  knobs, to see whether a feature draws more than a shape. */
+    /** Owner, 2026-11-30: a small split, which readers were already narrowing to by hand.
+     *  2026-12-03: 65%, the size most non-ergo builders buy, in place of knobs. */
     @Test
-    fun `small splits and knobs are answers`() {
+    fun `small splits and 65 percent boards are answers`() {
         val links = answers(home()).map { it.href }
 
         assertTrue(links.any { "body=split" in it && "keys=21-36" in it }, links.toString())
-        assertTrue(links.any { "ext=encoder" in it }, links.toString())
+        assertTrue("/designs?size=65" in links, links.toString())
     }
 
     /**
@@ -258,11 +257,11 @@ class HomeTest {
      * where a slim switch looks exactly like a tall one.
      */
     @Test
-    fun `wireless and knobs show an icon rather than a board`() {
+    fun `wireless shows an icon rather than a board`() {
         val tiles = home().substringAfter("<ul class=\"answers\">").substringBefore("</ul>")
             .split("<a class=\"answer\"").drop(1)
 
-        for (param in listOf("connectivity=wireless", "ext=encoder")) {
+        for (param in listOf("connectivity=wireless")) {
             val tile = tiles.firstOrNull { param in it } ?: error("no answer links to $param")
             assertTrue("class=\"answer-icon\"" in tile, "$param draws no icon")
             assertTrue("class=\"silhouette\"" !in tile, "$param still draws a board")

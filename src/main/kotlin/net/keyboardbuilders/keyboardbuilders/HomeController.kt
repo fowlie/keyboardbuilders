@@ -43,7 +43,7 @@ data class Answer(
  * above, a wireless board is any board, and a slim switch looks exactly like a tall
  * one -- so a drawing on those tiles shows nothing about the answer.
  */
-enum class AnswerIcon { Wireless, Knob }
+enum class AnswerIcon { Wireless }
 
 /** An [Answer] as drawn: how many designs it leads to, and one of them pictured. */
 data class AnswerTile(val answer: Answer, val count: Int, val silhouette: String?)
@@ -256,7 +256,10 @@ class HomeController(
          * "Small split" (readers were already narrowing to it by hand) and "Knobs" (does a
          * feature draw more than a shape?). Compare tile views after two or three weeks.
          *
-         * NO UNIBODY ANSWER DURING THE TRIAL: "One piece" drew 38 views in three months. A
+         * KNOBS MADE WAY FOR 65% (owner, 2026-12-03), once size became searchable: the
+         * size most builders who don't type on a split buy, and 23 designs to show them.
+         *
+         * NO UNIBODY ANSWER DURING THE TRIAL (until 65% above): "One piece" drew 38 views in three months. A
          * reader after one still has the search box and the rail's body filter.
          *
          * NONE IS EMPTY, and `HomeTest` follows each link to hold that: #41 found over a
@@ -271,10 +274,10 @@ class HomeController(
                 picture = "redox-rev1"),
             Answer("Small split", "36 keys or fewer, every key under a finger",
                 listOf("body" to "split", "keys" to "21-36"), picture = "sweep-2"),
+            Answer("65%", "One piece with a number row and arrow keys, no F row",
+                listOf("size" to "65")),
             Answer("Wireless", "No cable between you and the computer",
                 listOf("connectivity" to "wireless"), AnswerIcon.Wireless),
-            Answer("Knobs", "A dial to turn, for volume or scrolling",
-                listOf("ext" to "encoder"), AnswerIcon.Knob),
         )
     }
 }
