@@ -1239,6 +1239,26 @@ data class DesignExtras(
     val powerSwitch: Recorded<Boolean> = Recorded.Unknown,
 
     /**
+     * A dedicated row of keys above the letters, read off the firmware
+     * (`measure_key_rows.py`, owner 2026-12-02: "having them on a layer doesn't count").
+     * A row is where keys sit, not what the keymap puts on them: Avalanche's default
+     * keymap puts F-keys on its top row and it still has a number row. The keymap finds
+     * the letters and the firmware's key positions find the rows, so a `false` is a
+     * measured answer. `Unknown` is a design with no letter block (a macropad), no key
+     * positions, or a layout that does not match its own keymap.
+     */
+    val numberRow: Recorded<Boolean> = Recorded.Unknown,
+
+    /** A dedicated row above the number row, read as [numberRow] is. */
+    val functionRow: Recorded<Boolean> = Recorded.Unknown,
+
+    /**
+     * All four arrows as keys of their own on the base layer -- not on a layer, and not a
+     * Shift that taps Up. `Unknown` where the base layer holds a key the reader can't read.
+     */
+    val arrowKeys: Recorded<Boolean> = Recorded.Unknown,
+
+    /**
      * The receptacle on this design's own board that the computer's cable plugs into —
      * [HostPort], `build_seed.host_port`. Set on a soldered board, and on the few one-piece
      * socketed boards that place a pass-through receptacle of their own. `Unknown` on

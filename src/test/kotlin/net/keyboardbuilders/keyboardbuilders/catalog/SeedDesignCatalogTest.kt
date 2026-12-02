@@ -330,6 +330,25 @@ class SeedDesignCatalogTest {
     }
 
     /**
+     * Owner, 2026-12-02: a dedicated number row, function row and arrow keys, never ones
+     * on a layer. `measure_key_rows.py` reads them off the firmware's key positions:
+     * Avalanche's top row holds F-keys in its default keymap and is still a number row,
+     * the mx5160's F-key column is no function row, and a Corne has neither.
+     */
+    @Test
+    fun `number row, function row and arrow keys, against boards whose answer is known`() {
+        fun of(slug: String) = catalog.bySlug(slug)?.extras?.let {
+            Triple(it.numberRow.knownOrNull(), it.functionRow.knownOrNull(), it.arrowKeys.knownOrNull())
+        }
+
+        assertEquals(Triple(true, false, false), of("avalanche-hotswap"))
+        assertEquals(Triple(true, false, false), of("mx-5160"))
+        assertEquals(Triple(true, true, true), of("decentkl"))
+        assertEquals(Triple(false, false, false), of("corne-cherry-v4"))
+        assertEquals(Triple(true, false, true), of("kbic65"))
+    }
+
+    /**
      * Owner, 2026-10-04: measure the board size now. `measure_board_size.py` gives each
      * board's size where the outline is surely that board, what one file holds, and a
      * split's halves apart where they differ. Corne v4 joins its halves by tabs in one

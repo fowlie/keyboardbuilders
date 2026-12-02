@@ -284,7 +284,9 @@ internal fun Set<SourceRef>.credit(): Credit? =
  * there, not a row silently dropped -- see [sectioned].
  */
 enum class SpecSection(val heading: String, val labels: List<String>) {
-    Shape("Shape", listOf("Body", "Split link", "Splay", "Stagger", "Key spacing")),
+    Shape("Shape", listOf(
+        "Body", "Split link", "Splay", "Stagger", "Key spacing", "Number row", "Function row", "Arrow keys",
+    )),
     Switches("Switches", listOf("Switch footprint", "Hotswap")),
     Electronics("Electronics", listOf(
         "Controller", "Connectivity", "USB port", "Firmware", "Firmware targets", "Key wiring", "Room for",
@@ -829,6 +831,21 @@ fun Design.toPage(
                     learnHref = "/learn/${LearnTopic.Stagger.slug}",
                 )
             },
+            // Measured yes/no like `Splay`, read off the firmware (`DesignExtras.numberRow`).
+            *listOf(
+                "Number row" to extras.numberRow,
+                "Function row" to extras.functionRow,
+                "Arrow keys" to extras.arrowKeys,
+            ).map { (label, value) ->
+                SpecLine(
+                    label,
+                    when (value) {
+                        Recorded.Unknown -> NOT_RECORDED
+                        is Recorded.Known -> if (value.value) "yes" else "no"
+                    },
+                    recorded = value is Recorded.Known,
+                )
+            }.toTypedArray(),
             SpecLine(
                 "Switch footprint",
                 core.switches.map { it.describe() }.sorted().joinToString(", "),

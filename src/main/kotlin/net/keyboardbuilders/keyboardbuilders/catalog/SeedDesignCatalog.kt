@@ -193,6 +193,10 @@ internal data class SeedDesign(
     val exposedComponents: Boolean? = null,
     /** `scripts/measure_power_switch.py`. Null is `Recorded.Unknown`; both values are measured. */
     val powerSwitch: Boolean? = null,
+    /** `scripts/measure_key_rows.py`, all three. Null is `Recorded.Unknown`; both values are measured. */
+    val numberRow: Boolean? = null,
+    val functionRow: Boolean? = null,
+    val arrowKeys: Boolean? = null,
     /** Backlog #97, `build_seed.host_port`. Null is `Recorded.Unknown`. */
     val hostPort: String? = null,
     /**
@@ -399,6 +403,9 @@ internal fun SeedDesign.toDomain() = Design(
         stagger = stagger?.let { Recorded.Known(it.toStagger()) } ?: Recorded.Unknown,
         exposedComponents = exposedComponents?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         powerSwitch = powerSwitch?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        numberRow = numberRow?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        functionRow = functionRow?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        arrowKeys = arrowKeys?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         hostPort = hostPort?.let { Recorded.Known(it.toHostPort()) } ?: Recorded.Unknown,
         boardSize = pcb.toBoardSize(),
         boardDrawn = pcb?.drawn?.let { Recorded.Known(it.toBoardDrawn()) } ?: Recorded.Unknown,

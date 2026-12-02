@@ -785,6 +785,19 @@ class DesignPresentationTest {
     }
 
     @Test
+    fun `number row, function row and arrow keys print as a yes or no under Shape`() {
+        fun line(extras: DesignExtras, label: String) = design(extras = extras).toPage(silhouettes)
+            .specSections.single { it.heading == "Shape" }.lines.single { it.label == label }
+
+        assertEquals("yes", line(DesignExtras(numberRow = Recorded.Known(true)), "Number row").value)
+        assertEquals("no", line(DesignExtras(functionRow = Recorded.Known(false)), "Function row").value)
+        assertEquals("yes", line(DesignExtras(arrowKeys = Recorded.Known(true)), "Arrow keys").value)
+        for (label in listOf("Number row", "Function row", "Arrow keys")) {
+            assertFalse(line(DesignExtras(), label).recorded, label)
+        }
+    }
+
+    @Test
     fun `exposed components prints as a yes or no under Electronics, and the gap as not recorded`() {
         fun line(extras: DesignExtras) = design(extras = extras).toPage(silhouettes)
             .specSections.single { it.heading == "Electronics" }.lines.single { it.label == "Exposed components" }
@@ -802,7 +815,8 @@ class DesignPresentationTest {
 
         assertEquals(listOf("Shape", "Switches", "Electronics", "Building it"),
                      page.specSections.map { it.heading })
-        assertEquals(listOf("Body", "Split link", "Splay", "Stagger", "Key spacing"),
+        assertEquals(listOf("Body", "Split link", "Splay", "Stagger", "Key spacing",
+                            "Number row", "Function row", "Arrow keys"),
                      page.specSections[0].lines.map { it.label })
         assertEquals(listOf("Switch footprint", "Hotswap"),
                      page.specSections[1].lines.map { it.label })

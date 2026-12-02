@@ -349,6 +349,22 @@ class FacetRailTest {
         assertTrue(after in 1..<before, "power_switch=yes did not narrow the corpus: $after of $before")
     }
 
+    // -- number row, function row, arrow keys: measured yes/no, read off the firmware --
+
+    @Test
+    fun `number row, function row and arrow keys each offer yes before no and narrow the list`() {
+        for ((heading, param) in listOf("Number row" to "number_row", "Function row" to "function_row",
+                                        "Arrow keys" to "arrow_keys")) {
+            val above = group(page(), heading).substringBefore("<hr")
+            assertTrue(above.indexOf("$param=yes") in 0..<above.indexOf("$param=no"),
+                "$heading: yes is missing, or buried under no")
+            // By the printed total: a number row is on more designs than one page shows.
+            val before = total(page())
+            val after = total(page("?$param=yes"))
+            assertTrue(after in 1..<before, "$param=yes did not narrow the corpus: $after of $before")
+        }
+    }
+
     // -- exposed components: a measured yes/no, same shape as splay ------------------
 
     @Test

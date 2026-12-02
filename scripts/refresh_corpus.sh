@@ -92,10 +92,11 @@ measure() {
   python3 scripts/measure_build_difficulty.py
   python3 scripts/measure_switch_sockets.py
   python3 scripts/measure_layout_names.py --zmk "$zmk"
-  # These two read designs.json itself, not only design-boards.json, so they must
+  # These three read designs.json itself, not only design-boards.json, so they must
   # follow a build.
   python3 scripts/measure_splay.py
   python3 scripts/measure_stagger.py
+  python3 scripts/measure_key_rows.py --qmk "$qmk" --zmk "$zmk"
   # These three read only what their caches lack, and were never scheduled: a design the
   # bot added had no switch mounts, exposed-components or power-switch answer (2026-10-04).
   python3 scripts/measure_switch_pads.py

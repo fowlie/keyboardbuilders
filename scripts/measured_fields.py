@@ -72,6 +72,10 @@ def fields(repo):
         load(repo, "exposedComponents", "data/exposed-components-scan.json",
              "seed/exposed-components-overrides.toml", "exposed"),
         load(repo, "powerSwitch", "data/power-switch-scan.json"),
+        # Read off the firmware, not the board: measure_key_rows.py.
+        load(repo, "numberRow", "data/number-row-scan.json"),
+        load(repo, "functionRow", "data/function-row-scan.json"),
+        load(repo, "arrowKeys", "data/arrow-keys-scan.json"),
     ]
 
 

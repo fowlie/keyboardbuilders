@@ -90,6 +90,9 @@ val FacetKey.facet: Facet get() = when (this) {
     FacetKey.Keys -> KeysFacet
     FacetKey.Splay -> SplayFacet
     FacetKey.Stagger -> StaggerFacet
+    FacetKey.NumberRow -> NumberRowFacet
+    FacetKey.FunctionRow -> FunctionRowFacet
+    FacetKey.ArrowKeys -> ArrowKeysFacet
     FacetKey.SwitchFootprint -> SwitchFootprintFacet
     FacetKey.Hotswap -> HotswapFacet
     FacetKey.ControllerFootprint -> ControllerFootprintFacet

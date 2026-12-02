@@ -67,6 +67,19 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
      * kinds fits -- `touhoupad-v2`, a hand-shaped gamepad rather than a keyboard grid).
      */
     Stagger("stagger"),
+
+    /**
+     * A dedicated number row, function row and arrow keys, owner-requested 2026-12-02:
+     * "having them on a layer doesn't count". [DesignExtras.numberRow] has the rule.
+     * Measured yes/no like `splay`, read off the firmware rather than the board.
+     *
+     * Measured 2026-12-02 over the 394-design seed: number row 130 yes, 160 no; function
+     * row 19 yes, 271 no; arrow keys 106 yes, 264 no. The rest are not recorded, most of
+     * them macropads with no letters to stand a row above.
+     */
+    NumberRow("number_row"),
+    FunctionRow("function_row"),
+    ArrowKeys("arrow_keys"),
     SwitchFootprint("switch_footprint"),
 
     /**
