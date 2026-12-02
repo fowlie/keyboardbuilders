@@ -99,6 +99,26 @@ class SeedExtensionsTest {
             parseDesign(""", "hostPort": "kit_dev_board_usb_c"""").extras.hostPort)
     }
 
+    @Test
+    fun `unpublished PCB files come through, and absent stays unknown`() {
+        assertEquals(false, parseDesign(""", "pcbFiles": "not_published"""").extras.pcbFilesPublished)
+        assertEquals(null, parseDesign("").extras.pcbFilesPublished)
+    }
+
+    /** Owner, 2026-12-02, on Tenax ("No rgb, No oled, No buzzer"): a PERSON may rule room
+     *  for nothing. It is its own flag, so `[]` keeps meaning Unknown. */
+    @Test
+    fun `a ruled room for nothing is known and empty`() {
+        assertEquals(Recorded.Known(emptySet()), parseDesign(""", "extensionsNone": true""").extras.extensions)
+    }
+
+    @Test
+    fun `room for nothing beside a found extension is a contradiction`() {
+        assertFailsWith<IllegalArgumentException> {
+            parseDesign(""", "extensionsNone": true, "extensions": ["encoder"]""")
+        }
+    }
+
     /** Owner, 2026-12-02: Killer Whale's D-pad side unit (issue #44), stated in seed/kits.toml. */
     @Test
     fun `a d-pad comes through`() {

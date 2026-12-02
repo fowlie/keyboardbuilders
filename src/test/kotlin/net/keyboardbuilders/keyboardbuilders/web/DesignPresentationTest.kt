@@ -235,6 +235,19 @@ class DesignPresentationTest {
         assertEquals("/designs?ext=trackpad", line.terms.single().href)
     }
 
+    /** Tenax (owner, 2026-12-02): a ruled empty set reads "nothing", and is recorded. */
+    @Test
+    fun `a board ruled to have room for nothing says nothing`() {
+        val line = spec(
+            design(extras = DesignExtras(extensions = Recorded.Known(emptySet()))).toPage(silhouettes),
+            "Room for",
+        )
+
+        assertEquals("nothing", line.value)
+        assertTrue(line.recorded)
+        assertTrue(line.terms.isEmpty())
+    }
+
     /** Killer Whale (2026-12-02): the URL value is `dpad`, but a reader reads "D-pad". */
     @Test
     fun `a d-pad reads as D-pad and links by its parameter`() {
@@ -1048,25 +1061,32 @@ class DesignPresentationTest {
         assertNull(design().toPage(silhouettes).summary)
     }
 
+    /** Credited by name only; the link lives under Sources (owner, 2026-12-02). */
     @Test
     fun `a summary with no source of its own is credited to the project's README`() {
         val page = design(extras = DesignExtras(summary = Recorded.Known("A board."))).toPage(silhouettes)
 
         assertEquals("From the project\u2019s README", page.summaryCredit)
-        assertEquals("https://example.com/board", page.summarySource)
     }
 
-    /** Killer Whale (2026-12-02): its README describes nothing, so the sentence is kbd.news's.
-     *  Credited by name; the link lives under Sources (owner, same day). */
+    /** Killer Whale (2026-12-02): its README describes nothing, so the sentence is kbd.news's. */
     @Test
-    fun `a summary quoted from elsewhere is credited by name, without a link`() {
+    fun `a summary quoted from elsewhere is credited by that page's name`() {
         val page = design(extras = DesignExtras(
             summary = Recorded.Known("A board."),
             summarySource = SourceRef("https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"),
         )).toPage(silhouettes)
 
         assertEquals("From kbd.news", page.summaryCredit)
-        assertNull(page.summarySource)
+    }
+
+    /** Killer Whale (owner, 2026-12-02): listed because its PCB can be bought, and the
+     *  page must say its PCB files are not open. */
+    @Test
+    fun `a design whose PCB is only sold says its PCB files are not published`() {
+        val line = spec(design(extras = DesignExtras(pcbFilesPublished = false)).toPage(silhouettes), "PCB files")
+
+        assertEquals("not published, the PCB is sold as a kit", line.value)
     }
 
     @Test

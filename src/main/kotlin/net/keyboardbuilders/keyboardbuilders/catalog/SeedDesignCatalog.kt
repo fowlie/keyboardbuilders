@@ -136,6 +136,8 @@ internal data class SeedDesign(
     val summary: String? = null,
     /** The page [summary] was quoted from, or absent for the design's own README. */
     val summarySource: String? = null,
+    /** `"not_published"` for a kit whose PCB is sold but whose files are not open. */
+    val pcbFiles: String? = null,
     /**
      * How a keypress reaches the MCU, read from the design's own QMK metadata by
      * `qmk_metadata.wiring` (backlog #58, Door B's SWITCHES section). Null is
@@ -154,6 +156,12 @@ internal data class SeedDesign(
      * measurement that settled it.
      */
     val extensions: List<String>? = null,
+    /**
+     * A PERSON's ruling that the design has room for nothing (Tenax, owner, 2026-12-02:
+     * "No rgb, No oled, No buzzer"). Its own flag because `[]` must keep meaning Unknown;
+     * only seed/extensions-overrides.toml writes it, never a scan.
+     */
+    val extensionsNone: Boolean = false,
     /**
      * What the design's switch positions accept: `solder`, `mx_socket`, `choc_socket`,
      * `millmax`. Written by build_seed.py from `measure_switch_pads.py`. Absent is
@@ -367,12 +375,20 @@ internal fun SeedDesign.toDomain() = Design(
     extras = DesignExtras(
         summary = summary?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         summarySource = summarySource?.let { SourceRef(it) },
+        pcbFilesPublished = when (pcbFiles) {
+            null -> null
+            "not_published" -> false
+            else -> throw IllegalArgumentException("unknown pcbFiles '$pcbFiles'")
+        },
         basedOn = basedOn.toBasedOn(),
         family = family?.let { Recorded.Known(FamilyName(it)) } ?: Recorded.Unknown,
         wiring = wiring.toWiring(),
         // `takeIf { it.isNotEmpty() }`, so `[]` and a missing key are one value. An
         // empty list carries no evidence, and evidence is all this field ever holds.
-        extensions = extensions?.takeIf { it.isNotEmpty() }
+        extensions = if (extensionsNone) {
+            require(extensions.isNullOrEmpty()) { "$slug: room for nothing, yet extensions $extensions" }
+            Recorded.Known(emptySet())
+        } else extensions?.takeIf { it.isNotEmpty() }
             ?.let { Recorded.Known(it.map(String::toExtension).toSet()) }
             ?: Recorded.Unknown,
         switchMounts = switchMounts?.let {

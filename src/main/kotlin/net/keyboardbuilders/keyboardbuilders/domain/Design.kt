@@ -1126,6 +1126,9 @@ data class DesignExtras(
     /** Where [summary] was quoted from when it is NOT the design's own README -- null is
      *  the README, the first source. Killer Whale's README describes nothing (2026-12-02). */
     val summarySource: SourceRef? = null,
+    /** False where the PCB is only sold and its design files are not published (a kit,
+     *  listable under the owner's buyable-PCB rule, 2026-12-02). Null is Unknown. */
+    val pcbFilesPublished: Boolean? = null,
     val basedOn: Recorded<Set<Ancestor>> = Recorded.Unknown,
     /** Unknown until a person rules: most of the corpus has no family row yet, and that is
      *  a gap in the ruling, not a claim that the board is a keyboard of its own. */

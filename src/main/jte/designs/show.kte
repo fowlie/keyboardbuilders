@@ -338,12 +338,11 @@
     <%-- THE SUMMARY IS A QUOTATION AND IT SAYS SO. The sentence is the author's, copied
          verbatim from their README, and printing it unattributed would be this site
          claiming to have written a description of someone else's keyboard. The credit
-         line is not decoration: it is what makes the claim checkable in one click, and
-         seed/summaries.toml only drafts a row where the repo holds ONE design, so the
-         first source is always the repo the sentence was read from.
-         Except where the README describes nothing (Killer Whale, 2026-12-02): then the
-         sentence is quoted from another page, credited by name here and linked under
-         Sources (owner, same day).
+         line names where it was read: the project's README (seed/summaries.toml only
+         drafts a row where the repo holds ONE design, so that is the repo under Sources),
+         or, where the README describes nothing, the page it was quoted from instead
+         (Killer Whale, 2026-12-02). Plain text either way: the link is under Sources,
+         not repeated here (owner, same day).
 
          NOTE FOR THE NEXT EDIT: a backtick anywhere in here, even inside a comment,
          closes the content block this template is wrapped in and the error you get
@@ -351,14 +350,7 @@
     @if(design.summary != null)
         <blockquote class="summary">
             <p>${design.summary}</p>
-            @if(design.summarySource != null)
-                <footer>${design.summaryCredit} &middot;
-                    <a class="external" href="${design.summarySource}" target="_blank"
-                       rel="nofollow noopener" title="Opens in a new tab">${design.summarySource}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
-                </footer>
-            @else
-                <footer>${design.summaryCredit}</footer>
-            @endif
+            <footer>${design.summaryCredit}</footer>
         </blockquote>
     @else
         <p class="summary unrecorded">No summary recorded.</p>

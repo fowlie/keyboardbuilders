@@ -290,7 +290,7 @@ enum class SpecSection(val heading: String, val labels: List<String>) {
         "Controller", "Connectivity", "USB port", "Firmware", "Firmware targets", "Key wiring", "Room for",
         "Power switch", "Exposed components",
     )),
-    Building("Building it", listOf("Build method", "Soldering", "SMD required")),
+    Building("Building it", listOf("Build method", "PCB files", "Soldering", "SMD required")),
 }
 
 data class SpecSectionView(val heading: String, val lines: List<SpecLine>)
@@ -317,12 +317,9 @@ data class DesignPage(
     val shape: List<String>,
     val electronics: List<String>,
     val summary: String?,
-    /** The line under the summary: the README's, or the page it was quoted from. */
+    /** The line under the summary: the README's, or the page it was quoted from. Plain
+     *  text: the link lives under Sources (owner, 2026-12-02). */
     val summaryCredit: String = "From the project\u2019s README",
-    /** Where that credit links: the design's README (its first source), or null for a
-     *  sentence quoted from another page, which is credited by name and listed under
-     *  Sources instead (owner, 2026-12-02). */
-    val summarySource: String? = null,
     val layouts: List<LayoutView>,
     /** What the page title calls the design -- "42-key split keyboard". See [headline]. */
     val headline: String = "",
@@ -709,8 +706,6 @@ fun Design.toPage(
         summaryCredit = extras.summarySource
             ?.let { "From " + (java.net.URI(it.url).host?.removePrefix("www.") ?: it.url) }
             ?: "From the project\u2019s README",
-        summarySource = if (extras.summarySource != null) null
-            else core.sources.map { it.url }.sorted().firstOrNull(),
         // Sorted so the page reads the same on every request; `Set` gives no order worth
         // showing a user, and the biggest arrangement is the one people recognise. Its own
         // row gets `mainSilhouette` rather than a second call to `renderLayout`: that only
@@ -740,6 +735,9 @@ fun Design.toPage(
         specSections = sectioned(listOfNotNull(
             core.pitchLine(),
             SpecLine("Build method", core.buildMethod.describe()),
+            // Only where it is known NOT to be: every other design was read from a published
+            // board file, and a line saying so on 400 pages would say nothing.
+            if (extras.pcbFilesPublished == false) SpecLine("PCB files", "not published, the PCB is sold as a kit") else null,
             core.buildMethod.solderingLine(),
             core.buildMethod.smdRequired.let { smd ->
                 SpecLine(
@@ -919,7 +917,8 @@ fun Design.toPage(
                 fun said(value: String) = if (value == "dpad") "D-pad" else value
                 SpecLine(
                     "Room for",
-                    room?.joinToString(", ") { said(it) } ?: NOT_RECORDED,
+                    room?.ifEmpty { null }?.joinToString(", ") { said(it) }
+                        ?: if (room != null) "nothing" else NOT_RECORDED,
                     recorded = ext is Recorded.Known,
                     // `ux.md` §3.1 — every detail page a lateral-exploration surface, and the
                     // only place a reader meets "trackpad", which earns no rail checkbox.

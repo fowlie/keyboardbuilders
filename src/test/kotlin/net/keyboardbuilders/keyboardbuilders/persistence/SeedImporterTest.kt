@@ -151,7 +151,8 @@ class SeedImporterTest {
     fun `extensions project what we found evidence of, and nothing else`() {
         importer.importAll()
 
-        val withEvidence = catalog.all().count { it.extras.extensions is Recorded.Known }
+        // A ruled "room for nothing" (Tenax, 2026-12-02) is Known and empty: nothing to filter on.
+        val withEvidence = catalog.all().count { it.extras.extensions.knownOrNull()?.isNotEmpty() == true }
 
         assertTrue(withEvidence > 0, "no design has an extension, so this proves nothing")
         assertTrue(withEvidence < catalog.all().size, "every design has one, so this proves nothing")
