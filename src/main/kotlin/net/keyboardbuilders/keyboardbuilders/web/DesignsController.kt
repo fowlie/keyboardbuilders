@@ -144,7 +144,6 @@ class DesignsController(
             model.addAttribute("page", Page.of(1, total = 0))
             model.addAttribute("rail", railFor(queries.rail(facets, q), facets, q, sort))
             model.addAttribute("q", q.orEmpty())
-            model.addAttribute("carry", carried(facets))
             model.addAttribute("pageQuery", pageQuery(facets, q, sort))
             model.addAttribute(
                 "head",
@@ -172,7 +171,6 @@ class DesignsController(
         model.addAttribute("relaxations", emptyList<Relaxed>())
         model.addAttribute("rail", railFor(queries.rail(facets, q), facets, q, sort))
         model.addAttribute("q", q.orEmpty())
-        model.addAttribute("carry", carried(facets))
         model.addAttribute("pageQuery", pageQuery(facets, q, sort))
         model.addAttribute("head", indexHead(site, chips(facets, q, sort), shown, chosenSort))
         return ModelAndView("designs/index")
@@ -556,7 +554,3 @@ private fun chips(facets: Facets, q: String?, sort: String? = null): List<Applie
         ))
     }
 }
-
-/** The facets, as hidden inputs, so submitting the search form does not drop them. */
-private fun carried(facets: Facets): Map<String, String> =
-    facets.groups.associate { g -> g.key.param to g.terms.joinToString(",") { it.token } }

@@ -16,7 +16,6 @@
 @param relaxations: List<Relaxed> = listOf()
 @param rail: List<RailGroup> = listOf()
 @param q: String = ""
-@param carry: Map<String, String> = mapOf()
 @param pageQuery: String = ""
 @param head: Head
 @param site: SiteUrl
@@ -28,13 +27,10 @@
          no framework -- the Ctrl/Cmd+K shortcut at the foot of this file is an
          enhancement on top, never the way in. Forgejo #25.
 
-         The applied facets ride along as hidden inputs because a GET form REPLACES the
-         whole query string: without these, searching from a filtered page silently
-         clears every filter the reader had set and returns more results than before. --%>
+         A SEARCH STARTS OVER (owner, 2026-12-02). The filters used to ride along as
+         hidden inputs, so searching 3x5+3 from a 3x5+2 page stacked both; a search box
+         is where a reader goes to begin again, and the rail is where they narrow. --%>
     <form class="find" method="get" action="/designs" role="search">
-        @for(entry in carry.entries)
-            <input type="hidden" name="${entry.key}" value="${entry.value}">
-        @endfor
         <input type="search" id="q" name="q" value="${q}"
                placeholder="Name, or layout like 3x5+3" aria-label="Search designs by name or layout"
                autocomplete="off" spellcheck="false">

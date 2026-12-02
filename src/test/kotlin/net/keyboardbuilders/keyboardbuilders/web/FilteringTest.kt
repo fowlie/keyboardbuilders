@@ -179,21 +179,6 @@ class FilteringTest {
         assertTrue(both in 1..text, "text and facets must intersect: $both vs $text")
     }
 
-    /**
-     * A GET FORM REPLACES THE WHOLE QUERY STRING. Without the facets carried as hidden
-     * inputs, searching from a filtered page silently clears every filter the reader
-     * set and returns MORE results than before -- a widening they did not ask for, from
-     * a control that looks like it only adds a constraint.
-     */
-    @Test
-    fun `the form carries the applied facets so submitting it does not clear them`() {
-        val html = page("?pitch=choc&body=split").contentAsString
-        val form = html.substringAfter("<form class=\"find\"").substringBefore("</form>")
-
-        assertTrue("""name="pitch" value="choc"""" in form, "pitch was not carried: $form")
-        assertTrue("""name="body" value="split"""" in form, "body was not carried: $form")
-    }
-
     @Test
     fun `the search shows as a removable chip and the box keeps what was typed`() {
         val html = page("?q=sofle&pitch=choc").contentAsString
