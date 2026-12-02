@@ -946,6 +946,24 @@ details.rail-acc summary::before { content: "\25b8"; display: inline-block; widt
 details.rail-acc[open] summary::before { content: "\25be"; }
 details.rail-acc fieldset.facet { margin-top: 0.3rem; }
 
+/* "More filters": the groups past the common five, headed like the design page. */
+details.rail-more { margin-top: 0.6rem; border-top: 1px solid var(--rule); padding-top: 0.5rem; }
+details.rail-more summary.rail-more-toggle {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 0.2rem 0.3rem;
+    list-style: none;
+}
+details.rail-more summary.rail-more-toggle::-webkit-details-marker { display: none; }
+details.rail-more summary.rail-more-toggle::before { content: "\25b8"; display: inline-block; width: 0.9em; }
+details.rail-more[open] summary.rail-more-toggle::before { content: "\25be"; }
+h3.rail-section {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin: 0.8rem 0.3rem 0.2rem;
+}
+
 fieldset.facet { border: 1px solid var(--rule); border-radius: 6px; margin: 0; padding: 0.6rem 0.8rem 0.8rem; }
 fieldset.facet ul { list-style: none; margin: 0; padding: 0; }
 fieldset.facet li { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.1rem 0; font-size: 0.92rem; }

@@ -349,6 +349,38 @@ class FacetRailTest {
         assertTrue(after in 1..<before, "power_switch=yes did not narrow the corpus: $after of $before")
     }
 
+    // -- common filters on top, the rest under "More filters" (owner, 2026-12-02) ------
+
+    private fun headings(html: String) =
+        Regex("<summary>([^<]+)</summary>").findAll(html).map { it.groupValues[1] }.toList()
+
+    /** The rail split at the "More filters" control: what is above it, and what is inside. */
+    private fun railParts(html: String): Pair<String, String> {
+        val rail = html.substringAfter("<aside class=\"rail\"").substringBefore("</aside>")
+        return rail.substringBefore("<details class=\"rail-more\"") to
+            rail.substringAfter("<details class=\"rail-more\"")
+    }
+
+    @Test
+    fun `five common filters sit open on top, and the rest under More filters by section`() {
+        val (top, more) = railParts(page())
+
+        assertEquals(listOf("Body", "Keys", "Switch footprint", "Hotswap", "Connectivity"), headings(top))
+        assertEquals(5, Regex("""<details class="rail-acc" open>""").findAll(top).count(), top)
+        assertEquals(listOf("Shape", "Electronics", "Building it"),
+            Regex("""<h3 class="rail-section">([^<]+)</h3>""").findAll(more).map { it.groupValues[1] }.toList())
+        assertEquals(19 - 5, headings(more).size, headings(more).toString())
+    }
+
+    @Test
+    fun `More filters stays closed until a filter inside it is ticked`() {
+        fun control(query: String) = Regex("""<details class="rail-more"[^>]*>""").find(page(query))!!.value
+
+        assertEquals("""<details class="rail-more">""", control(""))
+        assertEquals("""<details class="rail-more">""", control("?body=split"))
+        assertEquals("""<details class="rail-more" open>""", control("?splay=yes"))
+    }
+
     // -- number row, function row, arrow keys: measured yes/no, read off the firmware --
 
     @Test

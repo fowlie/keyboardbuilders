@@ -1,3 +1,6 @@
+@import net.keyboardbuilders.keyboardbuilders.web.commonGroups
+@import net.keyboardbuilders.keyboardbuilders.web.moreSections
+@import net.keyboardbuilders.keyboardbuilders.web.moreOpen
 @import net.keyboardbuilders.keyboardbuilders.web.AppliedFilter
 @import net.keyboardbuilders.keyboardbuilders.web.Head
 @import net.keyboardbuilders.keyboardbuilders.web.SiteUrl
@@ -76,9 +79,24 @@
             @if(!applied.isEmpty())<span class="n">${applied.size}</span>@endif
         </label>
         <aside class="rail" aria-label="Filters">
-            @for(group in rail)
+            @for(group in commonGroups(rail))
                 @template.designs.facetGroup(group = group)
             @endfor
+            <%-- EVERYTHING ELSE BEHIND ONE CONTROL (owner, 2026-12-02): nineteen groups had
+                 grown past a screen. Headed by the design page's own sections. Which
+                 facet goes where, and when this opens, is FacetRail.kt's decision. --%>
+            !{val more = moreSections(rail)}
+            @if(!more.isEmpty())
+                <details class="rail-more" open="${moreOpen(rail)}">
+                    <summary class="rail-more-toggle">More filters</summary>
+                    @for(section in more)
+                        <h3 class="rail-section">${section.heading}</h3>
+                        @for(group in section.groups)
+                            @template.designs.facetGroup(group = group)
+                        @endfor
+                    @endfor
+                </details>
+            @endif
         </aside>
     @endif
     <div class="results-col">

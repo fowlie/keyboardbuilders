@@ -3,7 +3,9 @@ package net.keyboardbuilders.keyboardbuilders.web
 import net.keyboardbuilders.keyboardbuilders.domain.FacetKey
 import net.keyboardbuilders.keyboardbuilders.domain.Facets
 import net.keyboardbuilders.keyboardbuilders.facet.Facet
+import net.keyboardbuilders.keyboardbuilders.facet.RailSection
 import net.keyboardbuilders.keyboardbuilders.facet.facet
+import net.keyboardbuilders.keyboardbuilders.facet.section
 import net.keyboardbuilders.keyboardbuilders.persistence.DesignQueries
 import java.net.URLEncoder
 import java.nio.charset.StandardCharsets
@@ -74,7 +76,28 @@ data class RailGroup(
      * filter is the ratchet `contract.md` §3 rules against.
      */
     val openByDefault: Boolean,
+    /** Where on the rail it goes. The switch picker's groups are all [RailSection.Common]. */
+    val section: RailSection = RailSection.Common,
+    /** Whether the reader has ticked anything in it, the unrecorded tier included. */
+    val selected: Boolean = false,
 )
+
+/** A "More filters" heading and the groups under it. */
+data class RailSectionView(val heading: String, val groups: List<RailGroup>)
+
+/** The groups drawn open on top. */
+fun commonGroups(rail: List<RailGroup>): List<RailGroup> = rail.filter { it.section == RailSection.Common }
+
+/** The rest, by section, in [RailSection] order; a section with no group is left out. */
+fun moreSections(rail: List<RailGroup>): List<RailSectionView> =
+    RailSection.entries.filter { it != RailSection.Common }
+        .map { s -> RailSectionView(s.heading, rail.filter { it.section == s }) }
+        .filter { it.groups.isNotEmpty() }
+
+/** "More filters" opens on its own when it holds a ticked filter: hiding an applied filter
+ *  is the ratchet `contract.md` §3 rules against, the same rule each group follows. */
+fun moreOpen(rail: List<RailGroup>): Boolean =
+    rail.any { it.section != RailSection.Common && it.selected }
 
 /** Build the rail the template renders, from the counts the query layer produced. */
 fun railFor(
@@ -120,7 +143,9 @@ fun railFor(
                 }.sortedByDescending { it.count }
             }.orEmpty(),
             unrecorded = options.firstOrNull { it.value == Facets.UNKNOWN },
-            openByDefault = group.key.facet.openByDefault || options.any { it.selected },
+            openByDefault = group.key.section == RailSection.Common || options.any { it.selected },
+            section = group.key.section,
+            selected = options.any { it.selected },
         )
     }
 

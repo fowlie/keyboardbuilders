@@ -9,7 +9,6 @@ object KeysFacet : Facet(FacetKey.Keys) {
         design.core.layouts.map { FacetRow(it.keys.value.toString(), it.keys.value) }
 
     override val heading = "Keys"
-    override val openByDefault = true
 
     /**
      * The bands the rail offers, instead of one checkbox per value.

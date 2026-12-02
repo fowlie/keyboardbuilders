@@ -35,9 +35,6 @@ abstract class Facet(val key: FacetKey) {
     /** The rail group's heading. */
     abstract val heading: String
 
-    /** Whether the rail draws this group expanded when nothing in it is selected. */
-    open val openByDefault: Boolean = false
-
     /**
      * The values this facet offers as checkboxes, in this order, or empty for "whatever
      * the corpus has, by count".
@@ -83,6 +80,30 @@ class Catalogue(val boards: List<ControllerFacts>, val rules: FirmwareRules)
 /** `ProMicro` -> `pro_micro`, so a facet value reads the way a URL should. */
 internal fun String.snake(): String =
     replace(Regex("(?<=[a-z0-9])(?=[A-Z])"), "_").lowercase()
+
+/**
+ * Where the rail puts a facet (owner, 2026-12-02: the list of groups had grown long enough
+ * to scroll past). [Common] is the questions a newcomer asks first, drawn open on top; the
+ * rest sit under one "More filters" control, headed by the design page's own sections so
+ * the two pages share one vocabulary (`SpecSection`).
+ */
+enum class RailSection(val heading: String) {
+    Common(""),
+    Shape("Shape"),
+    Electronics("Electronics"),
+    Building("Building it"),
+}
+
+/** Exhaustive, so a new facet does not compile until it has a place on the rail. */
+val FacetKey.section: RailSection get() = when (this) {
+    FacetKey.Body, FacetKey.Keys, FacetKey.SwitchFootprint, FacetKey.Hotswap,
+    FacetKey.Connectivity -> RailSection.Common
+    FacetKey.Link, FacetKey.Splay, FacetKey.Stagger, FacetKey.NumberRow, FacetKey.FunctionRow,
+    FacetKey.ArrowKeys, FacetKey.Pitch -> RailSection.Shape
+    FacetKey.ControllerFootprint, FacetKey.Firmware, FacetKey.Ext, FacetKey.PowerSwitch,
+    FacetKey.ExposedComponents -> RailSection.Electronics
+    FacetKey.SmdRequired, FacetKey.BuildMethod, FacetKey.License -> RailSection.Building
+}
 
 val FacetKey.facet: Facet get() = when (this) {
     FacetKey.Body -> BodyFacet

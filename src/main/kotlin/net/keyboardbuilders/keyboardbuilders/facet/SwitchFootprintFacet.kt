@@ -25,7 +25,6 @@ object SwitchFootprintFacet : Facet(FacetKey.SwitchFootprint) {
         }
 
     override val heading = "Switch footprint"
-    override val openByDefault = true
     override val notApplicable = "No switches on this board"
     override val words = mapOf(
         "mx" to "MX",
