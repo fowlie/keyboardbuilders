@@ -46,7 +46,7 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
     /**
      * 40%, 60%, 65%, 75%, TKL, 96%, full size: [DesignExtras.layoutSize]. Typing `65%` in
      * the search box lands here. Measured 2026-12-02 over the 394-design seed: 40% 31,
-     * 60% 12, 65% 23, 75% 4, TKL 6, 96% 2, full 2; splits are `not_applicable`.
+     * 60% 12, 65% 23, 75% 4, TKL 6, 96% 2, full 2. Splits answer nothing.
      */
     Size("size"),
 

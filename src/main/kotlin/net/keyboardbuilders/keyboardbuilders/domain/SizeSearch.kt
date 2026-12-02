@@ -24,5 +24,4 @@ private val NAMES = mapOf(
     "full size" to LayoutSize.Full,
     "fullsize" to LayoutSize.Full,
     "full-size" to LayoutSize.Full,
-    "1800" to LayoutSize.NinetySix,
 )

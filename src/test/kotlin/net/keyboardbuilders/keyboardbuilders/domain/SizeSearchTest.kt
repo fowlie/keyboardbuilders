@@ -21,7 +21,6 @@ class SizeSearchTest {
     @Test
     fun `full size goes by its names`() {
         for (typed in listOf("100%", "full size", "fullsize", "full-size")) assertEquals(LayoutSize.Full, parseSizeQuery(typed), typed)
-        assertEquals(LayoutSize.NinetySix, parseSizeQuery("1800"))
     }
 
     @Test
