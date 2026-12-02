@@ -272,3 +272,18 @@ moderator = "fowlie"
 repo = "Pyae2014K/Pyae-s-Split"
 verdict = "design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "DylanRitchings/corvid"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "GuiUzeda/Ufle"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Marc-Blanco/NeoKB"
+verdict = "design"
+moderator = "fowlie"
