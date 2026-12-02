@@ -20,6 +20,10 @@ build itself.
 `src/main/resources/seed/designs.json` on start, and lets you act as any designer at
 `/dev/sign-in-as?login=<github login>`, with no GitHub app needed.
 
+After editing `seed/*.toml`, run `scripts/dev_reload.sh`. It rebuilds `designs.json` and
+the silhouettes, and the running `bootRun` restarts itself in about a second with the new
+data. There is no need to stop the server.
+
 ## What is where
 
 | | |
