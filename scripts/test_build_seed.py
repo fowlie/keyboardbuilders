@@ -358,6 +358,8 @@ class KitDesigns(unittest.TestCase):
         self.assertEqual(d["controller"], {"kind": "socket", "footprints": ["rpi_pico"]})
         self.assertEqual(d["buildMethod"], {"kind": "pcb"})
         self.assertEqual(d["switches"], [{"kind": "mx"}])
+        # Every kit, by definition: its PCB is sold and its files are not open.
+        self.assertEqual(d["pcbFiles"], "not_published")
 
     def test_no_licence_file_is_unstated_in_all_three_slots(self):
         [d] = build_seed.kit_designs(self.write(self.ROW), set())
@@ -400,3 +402,25 @@ def json_toml(v):
     if isinstance(v, dict):
         return "{" + ", ".join(f"{k} = {json_toml(x)}" for k, x in v.items()) + "}"
     return json.dumps(v)
+
+
+class ExtensionRulings(unittest.TestCase):
+    """Tenax (owner, 2026-12-02): a person may rule a design has room for nothing. It is
+    written as its own flag, `extensionsNone`, because `[]` on the wire means Unknown."""
+
+    def write(self, text):
+        import tempfile, pathlib
+        p = pathlib.Path(tempfile.mkdtemp())/"extensions-overrides.toml"
+        p.write_text(text)
+        return p
+
+    def test_room_for_nothing_sets_the_flag_and_drops_any_list(self):
+        designs = [{"slug": "tenax", "extensions": ["encoder"]}, {"slug": "other"}]
+        build_seed.apply_extension_rulings(designs, self.write(
+            '[[entry]]\nslug = "tenax"\nextensions = []\nnote = "n"\n'))
+        self.assertEqual(designs, [{"slug": "tenax", "extensionsNone": True}, {"slug": "other"}])
+
+    def test_a_ruling_naming_no_published_design_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            build_seed.apply_extension_rulings([{"slug": "other"}], self.write(
+                '[[entry]]\nslug = "gone"\nextensions = []\nnote = "n"\n'))

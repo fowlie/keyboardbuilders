@@ -860,6 +860,31 @@ STATED_KIT_FACTS = ("hardestComponent", "switchMounts", "splay", "stagger", "pit
                     "summarySource")
 
 
+def apply_extension_rulings(designs, path):
+    """A person's rulings on what a design has room for, from seed/extensions-overrides.toml.
+
+    Only "room for nothing" so far (Tenax, owner, 2026-12-02: its README lists "No rgb, No
+    oled, No buzzer"). The scan proves presence, never absence, so `[]` on the wire stays
+    Unknown and a ruled nothing is its own flag, `extensionsNone`. A ruling naming no
+    published design stops the build, like every other override file.
+    """
+    p = pathlib.Path(path)
+    if not p.exists():
+        return 0
+    by_slug = {d["slug"]: d for d in designs}
+    applied = 0
+    for e in tomllib.loads(p.read_text()).get("entry", []):
+        d = by_slug.get(e["slug"])
+        if d is None:
+            raise SystemExit(f"{p.name}: {e['slug']!r} is not a published design")
+        if e["extensions"]:
+            raise SystemExit(f"{p.name}: {e['slug']!r}: only room for nothing can be ruled")
+        d.pop("extensions", None)
+        d["extensionsNone"] = True
+        applied += 1
+    return applied
+
+
 def kit_designs(path, published):
     """Designs whose PCB is SOLD rather than published, from CONFIRMED rows of seed/kits.toml.
 
@@ -894,6 +919,8 @@ def kit_designs(path, published):
             "switches": [{"kind": s} for s in e["switches"]],
             "pitch": None,
             "buildMethod": {"kind": "pcb"},
+            # What makes a kit a kit: the page says its PCB files are not open.
+            "pcbFiles": "not_published",
             "hardestComponent": None,
             "controller": {"kind": "socket", "footprints": e["controller"]},
             "body": ({"kind": "split", "halves": halves, "reversible": e.get("reversible"),
@@ -2279,6 +2306,8 @@ def main():
             applied += 1
     print(f"{applied} designs given the extensions their own boards place "
           f"({len(designs) - applied} with no evidence either way)")
+    ruled = apply_extension_rulings(designs, REPO/"seed/extensions-overrides.toml")
+    print(f"{ruled} designs ruled to have room for nothing (seed/extensions-overrides.toml)")
 
     # -- switchMounts: what the switch positions accept, read off the pads -------------
     #
