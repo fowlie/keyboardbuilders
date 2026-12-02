@@ -287,3 +287,28 @@ moderator = "fowlie"
 repo = "Marc-Blanco/NeoKB"
 verdict = "design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "Kasperls/Ble34-bluetooth-keyboard"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Lucas-Luwa/steno-keyboard"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "LucasFerreira2D/teclado-60-abnt2"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Maka8295/lazydragon64"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Mario76-soldier/Mario_Keypad"
+verdict = "design"
+moderator = "fowlie"
