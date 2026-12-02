@@ -6313,7 +6313,10 @@
   "png": "5ce3675378ea840a8a14054704182e98",
   "png_renderer": "kicad10.0.5-full/render/high-persp-rot-30,0,25-transparent-1400x900/2",
   "repo": "heyitscassio/tenax",
-  "uploaded": []
+  "uploaded": [
+   "glb",
+   "png"
+  ]
  },
  "tenkey-plusplus\tkicad/tenkey_plusplus.kicad_pcb": {
   "board_sha256": "ee53d06c89d41b2eef95493fa9c488ba8f586793930f6ff30be776468a7b92e6",
