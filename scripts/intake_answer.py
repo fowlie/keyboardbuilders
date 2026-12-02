@@ -28,6 +28,7 @@ THE CHOICES:
                `n`     source = false, verdict = confirmed: "I looked, no repo is known"
     discovery  `y`     seed/discoveries.toml, verdict = design: queued for importing
                `n`     verdict = not_design: never asked about again
+               `later` verdict = unfinished: asked again ASK_AGAIN_DAYS later
 
 A decline carries the fingerprint of the images shown, so a README that changes is asked
 about again (see intake_ask.py). A board or source question whose choices changed since it
@@ -98,8 +99,13 @@ def choice(q, reply):
     raise NotAnAnswer(f"{reply!r} is not one of the question's answers")
 
 
-def append_discovery(path, repo, verdict, by):
-    """One [[entry]] per answer, in the ruling-file shape the rest of seed/ uses."""
+# How long a design still being worked on waits before it is asked about again.
+ASK_AGAIN_DAYS = 30
+
+
+def append_discovery(path, repo, verdict, by, today=None):
+    """One [[entry]] per answer, in the ruling-file shape the rest of seed/ uses. An
+    `unfinished` answer carries the date to ask again."""
     if not path.exists():
         path.write_text(
             "# seed/discoveries.toml -- repos found on GitHub that a moderator ruled on.\n"
@@ -108,11 +114,15 @@ def append_discovery(path, repo, verdict, by):
             "#\n"
             "#   design       an open keyboard design: queued for importing\n"
             "#   not_design   not one (a keymap, a tool, a case only, ...): never asked again\n"
+            "#   unfinished   a design, not finished yet: asked again on `ask_again`\n"
             "#\n"
             "# The build reads nothing here yet. A `design` row publishes nothing by itself;\n"
             "# it is the queue #105's step 2 (reading firmware inside the repo) works from.\n")
     with path.open("a") as f:
         f.write(f'\n[[entry]]\nrepo = "{repo}"\nverdict = "{verdict}"\nmoderator = "{by}"\n')
+        if verdict == "unfinished":
+            when = (today or datetime.date.today()) + datetime.timedelta(days=ASK_AGAIN_DAYS)
+            f.write(f'ask_again = "{when.isoformat()}"\n')
 
 
 def append_decline(slug, verdict, fp, by):
@@ -222,7 +232,7 @@ class Run:
         return None
 
     def discovery(self, q, picked, by, key, fp):
-        verdict = "design" if picked == "y" else "not_design"
+        verdict = {"y": "design", "n": "not_design", "later": "unfinished"}[picked]
         append_discovery(DISCOVERIES, key, verdict, by)
         self.lines.append(f"{key}: {verdict}")
         return None

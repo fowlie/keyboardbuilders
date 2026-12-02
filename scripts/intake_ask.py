@@ -40,7 +40,9 @@ fork, licence) -- gets one yes/no question. The row's verdict is the only thing 
 
 DISCOVERY. A repo `discover_repos.py` found on GitHub -- created lately, holding a KiCad
 board, not in the corpus -- that has no answer in `seed/discoveries.toml` gets one yes/no
-question (#105). Yes queues it for importing; no is final.
+question (#105). Yes queues it for importing; no is final. "Not finished yet" (a design
+still being worked on, owner 2026-12-02) asks again once its `ask_again` date has come, as
+a new question: the site keeps one answer per question id.
 
 THE CAP IS SHARED OUT BY WEIGHT across the kinds (pick), so a backlog of one kind
 cannot keep another off the queue.
@@ -60,6 +62,7 @@ import sys
 import tomllib
 import urllib.parse
 from collections import defaultdict
+from datetime import date, timedelta
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 SCRATCH = REPO / "data"
@@ -326,28 +329,52 @@ def source_questions():
 LICENCE_WORDS = {None: "none found", "NOASSERTION": "a file GitHub can't identify"}
 
 
-def ruled_discoveries():
-    """Repos the owner has already answered for, lowercased."""
+def discovery_rulings(rows, today):
+    """`(ruled, rounds)` from seed/discoveries.toml's rows, repos lowercased.
+
+    `ruled` holds every repo not to ask about today: its latest answer is yes or no, or
+    "not finished" with an `ask_again` date still to come. `rounds` counts each repo's
+    "not finished" answers, which makes an asked-again question a new one."""
+    latest, rounds = {}, {}
+    for r in rows:
+        repo = r["repo"].lower()
+        latest[repo] = r
+        if r["verdict"] == "unfinished":
+            rounds[repo] = rounds.get(repo, 0) + 1
+    ruled = {repo for repo, r in latest.items()
+             if r["verdict"] != "unfinished" or r["ask_again"] > today.isoformat()}
+    return ruled, rounds
+
+
+def discovery_rows():
     if not DISCOVERIES.exists():
-        return set()
-    return {r["repo"].lower() for r in tomllib.loads(DISCOVERIES.read_text())["entry"]}
+        return []
+    return tomllib.loads(DISCOVERIES.read_text())["entry"]
 
 
-def discovery_questions(found=None, ruled=None):
+def ruled_discoveries(today=None):
+    """Repos not to ask about today, lowercased."""
+    return discovery_rulings(discovery_rows(), today or date.today())[0]
+
+
+def discovery_questions(found=None, ruled=None, rounds=None):
     """One yes/no per repo `discover_repos.py` found that nobody has ruled on (#105).
 
     The key is the repo itself and the fingerprint is fixed: the question is "is this a
-    keyboard design", which a new commit does not change, so a `n` is final.
+    keyboard design", which a new commit does not change, so a `n` is final. Each "not
+    finished yet" answer moves the fingerprint on, so asking again is a new question.
     """
     if found is None:
         found = json.loads(DISCOVERED.read_text()) if DISCOVERED.exists() else {}
     if ruled is None:
-        ruled = ruled_discoveries()
+        ruled, rounds = discovery_rulings(discovery_rows(), date.today())
+    rounds = rounds or {}
     questions = []
     for repo, c in sorted(found.get("candidates", {}).items()):
         if repo.lower() in ruled:
             continue
-        fp = fingerprint([repo])
+        n = rounds.get(repo.lower(), 0)
+        fp = fingerprint([repo] + ([f"unfinished {n}"] if n else []))
         pcb = c["pcb"][:5] + ([f"… and {len(c['pcb']) - 5} more"] if len(c["pcb"]) > 5 else [])
         lines = [
             f"**Is [{repo}](https://github.com/{repo}) a keyboard design the site should "
@@ -363,7 +390,8 @@ def discovery_questions(found=None, ruled=None):
             "",
             "Firmware signs: " + (", ".join(c["firmware"]) or "none found (that proves "
                                   "nothing either way)"),
-        ]
+        ] + (["", f"Asked before: not finished yet ({n} time{'s' if n > 1 else ''})."]
+              if n else [])
         questions.append(question("discovery", repo, fp,
                                   f"Found: is {repo} a keyboard design?", lines))
     return questions
@@ -377,7 +405,7 @@ def choices_for(kind, n):
     yes_no = [{"reply": "y", "label": "Yes"}, {"reply": "n", "label": "No"}]
     numbered = [{"reply": str(i), "label": str(i)} for i in range(1, (n or 0) + 1)]
     return {
-        "discovery": yes_no,
+        "discovery": yes_no + [{"reply": "later", "label": "Not finished yet"}],
         "source": [{"reply": "y", "label": "Yes, that's its repo"},
                    {"reply": "n", "label": "No repo is known"}],
         "photo": numbered + [{"reply": "none", "label": "None of these"},

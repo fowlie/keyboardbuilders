@@ -29,8 +29,9 @@ SCHEMA = """CREATE TABLE moderation_answer (question_id TEXT PRIMARY KEY, reply 
 class Choices(unittest.TestCase):
 
     def test_yes_no_kinds(self):
-        for kind in ("discovery", "source"):
-            self.assertEqual([c["reply"] for c in choices_for(kind, None)], ["y", "n"], kind)
+        self.assertEqual([c["reply"] for c in choices_for("source", None)], ["y", "n"])
+        self.assertEqual([c["reply"] for c in choices_for("discovery", None)],
+                         ["y", "n", "later"])
 
     def test_a_photo_offers_each_image_then_none_and_skip(self):
         self.assertEqual([c["reply"] for c in choices_for("photo", 3)],
@@ -70,7 +71,7 @@ class Question(unittest.TestCase):
         self.assertNotIn("<!--", self.q["body"])
 
     def test_it_carries_its_buttons(self):
-        self.assertEqual([c["reply"] for c in self.q["choices"]], ["y", "n"])
+        self.assertEqual([c["reply"] for c in self.q["choices"]], ["y", "n", "later"])
 
     def test_a_photo_question_carries_its_candidates_as_data(self):
         cand = {"repo": "https://github.com/a/kbd",
@@ -130,6 +131,21 @@ class Answers(unittest.TestCase):
         self.assertEqual(first, ([q["id"]], []))
         self.assertEqual(again, ([], []), "applied answers are not applied twice")
         self.assertEqual(rows, [{"repo": "a/kbd", "verdict": "design", "moderator": "fowlie"}])
+
+    def test_not_finished_yet_is_recorded_to_ask_again(self):
+        q = discovery_questions(FOUND, ruled=set())[0]
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            questions = d / "questions.json"
+            write_questions_file(questions, [q])
+            db = self.db(d, [(q["id"], "later", "fowlie")])
+            discoveries = d / "discoveries.toml"
+            with mock.patch.object(intake_answer, "DISCOVERIES", discoveries):
+                result = site_answers(intake_answer.Run(), questions, db, d / "applied.json")
+            rows = tomllib.loads(discoveries.read_text())["entry"]
+        self.assertEqual(result, ([q["id"]], []))
+        self.assertEqual([(r["repo"], r["verdict"]) for r in rows], [("a/kbd", "unfinished")])
+        self.assertIn("ask_again", rows[0])
 
     def test_an_answer_not_marked_applied_is_applied_again(self):
         """Marking happens after the commit; if the commit fails, the answer comes back."""

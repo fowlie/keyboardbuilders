@@ -5,10 +5,11 @@ import sys
 import tempfile
 import tomllib
 import unittest
+from datetime import date
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from intake_answer import append_discovery  # noqa: E402
-from intake_ask import discovery_questions, pick  # noqa: E402
+from intake_ask import discovery_questions, discovery_rulings, pick  # noqa: E402
 
 FOUND = {"candidates": {
     "a/kbd": {"description": "a wireless split", "stars": 4, "licence": "MIT",
@@ -99,6 +100,60 @@ class AutoApprove(unittest.TestCase):
         from auto_approve_discoveries import safe_unruled
         found = {"candidates": {"a/x": self.SAFE, "B/Y": self.SAFE}}
         self.assertEqual(["a/x"], safe_unruled(found, {"b/y"}))
+
+
+class NotFinishedYet(unittest.TestCase):
+    """A third answer: a design, but not finished. Asked again after a wait (owner,
+    2026-12-02), so the answers can later show which signs mark a finished design."""
+
+    def rows(self, *rows):
+        return [{"repo": r, "verdict": v, "moderator": "fowlie", **extra}
+                for r, v, extra in rows]
+
+    def test_the_question_offers_not_finished_yet(self):
+        q = discovery_questions(FOUND, ruled=set())[0]
+        self.assertIn({"reply": "later", "label": "Not finished yet"}, q["choices"])
+
+    def test_the_answer_is_recorded_with_the_date_to_ask_again(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = pathlib.Path(d) / "discoveries.toml"
+            append_discovery(path, "a/kbd", "unfinished", "fowlie", today=date(2026, 12, 2))
+            rows = tomllib.loads(path.read_text())["entry"]
+        self.assertEqual(rows, [{"repo": "a/kbd", "verdict": "unfinished", "moderator": "fowlie",
+                                 "ask_again": "2027-01-01"}])
+
+    def test_it_waits_until_the_date_then_is_asked_again(self):
+        rows = self.rows(("a/kbd", "unfinished", {"ask_again": "2027-01-01"}))
+        before, _ = discovery_rulings(rows, date(2026, 12, 31))
+        on, _ = discovery_rulings(rows, date(2027, 1, 1))
+        self.assertEqual({"a/kbd"}, before)
+        self.assertEqual(set(), on)
+
+    def test_the_latest_answer_wins(self):
+        rows = self.rows(("a/kbd", "unfinished", {"ask_again": "2027-01-01"}),
+                         ("A/kbd", "design", {}))
+        ruled, _ = discovery_rulings(rows, date(2027, 2, 1))
+        self.assertEqual({"a/kbd"}, ruled)
+
+    def test_asking_again_is_a_new_question(self):
+        """The site keeps one answer per question id; reusing the id would show the
+        question as already answered and the bot would skip it as applied."""
+        first = discovery_questions(FOUND, ruled=set())[0]
+        again = discovery_questions(FOUND, ruled=set(), rounds={"a/kbd": 1})[0]
+        self.assertEqual("a/kbd", again["slug"])
+        self.assertNotEqual(first["id"], again["id"])
+        self.assertIn("not finished", again["body"])
+
+    def test_rounds_count_the_not_finished_answers(self):
+        rows = self.rows(("a/kbd", "unfinished", {"ask_again": "2027-01-01"}),
+                         ("a/kbd", "unfinished", {"ask_again": "2027-02-01"}))
+        _, rounds = discovery_rulings(rows, date(2027, 3, 1))
+        self.assertEqual({"a/kbd": 2}, rounds)
+
+    def test_auto_approve_leaves_a_not_finished_repo_to_the_owner(self):
+        from auto_approve_discoveries import settled_or_owners
+        rows = self.rows(("a/kbd", "unfinished", {"ask_again": "2027-01-01"}))
+        self.assertIn("a/kbd", settled_or_owners(rows, date(2027, 2, 1)))
 
 
 if __name__ == "__main__":
