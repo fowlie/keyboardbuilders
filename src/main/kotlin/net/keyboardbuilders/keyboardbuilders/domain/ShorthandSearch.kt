@@ -33,6 +33,8 @@ data class ShorthandQuery(
      *  re-derived re-spelling that could drift from what they typed. */
     val asTyped: String,
     val perHand: Int,
+    /** The thumb keys per hand: the number after `+`, or the thumb rectangle's size. */
+    val thumbs: Int,
 ) {
     init {
         require(perHand > 0) { "a shorthand with no keys is not a shorthand" }
@@ -73,11 +75,11 @@ fun parseShorthandQuery(raw: String): ShorthandQuery? {
     val text = raw.trim()
     EXTENDED.matchEntire(text)?.let { m ->
         val (rows, cols, thumbRows, thumbCols) = m.destructured.toList().map(String::toInt)
-        return ShorthandQuery(text, rows * cols + thumbRows * thumbCols)
+        return ShorthandQuery(text, rows * cols + thumbRows * thumbCols, thumbRows * thumbCols)
     }
     SIMPLE.matchEntire(text)?.let { m ->
         val (rows, cols, thumbs) = m.destructured
-        return ShorthandQuery(text, rows.toInt() * cols.toInt() + thumbs.toInt())
+        return ShorthandQuery(text, rows.toInt() * cols.toInt() + thumbs.toInt(), thumbs.toInt())
     }
     return null
 }
@@ -85,7 +87,7 @@ fun parseShorthandQuery(raw: String): ShorthandQuery? {
 /** The one reading a request actually searches — chosen once, by [Facets.readingFor], and
  *  read by both the query (`Facets.forShorthand`) and the interpretation line, so the two
  *  can never say different things about what was searched. */
-data class ShorthandReading(val keys: Int, val body: String)
+data class ShorthandReading(val keys: Int, val body: String, val thumbs: Int? = null)
 
 /**
  * Which of [shorthand]'s two counts applies, and the `body` it is paired with — never the
@@ -101,25 +103,28 @@ data class ShorthandReading(val keys: Int, val body: String)
 fun Facets.readingFor(shorthand: ShorthandQuery): ShorthandReading {
     val onlyUnibody = of(FacetKey.Body).map { it.token }.let { "unibody" in it && "split" !in it }
     return if (onlyUnibody) ShorthandReading(shorthand.ifUnibody, "unibody")
-    else ShorthandReading(shorthand.ifSplit, "split")
+    else ShorthandReading(shorthand.ifSplit, "split", shorthand.thumbs)
 }
 
 /**
- * [facets] with [reading] turned into a `keys` selection AND a matching `body` selection.
+ * [facets] with [reading] turned into a `keys` selection, a matching `body` selection
+ * and, on a split, the `thumb_keys` the `+3` asks for.
  *
- * NEVER PERSISTED TO THE URL. This is built fresh from `q` on every request and handed
- * only to the ONE query that answers it — `chips`, `rail`, `carry` and everything else
- * that renders the page still read the PARSED, unmodified [Facets], so the page shows
- * exactly the filters its own URL states. The shorthand's effect is legible in the
- * interpretation line, never as a phantom "keys"/"body" chip a bookmark never asked for.
+ * THE URL THE SEARCH REDIRECTS TO (owner, 2026-12-02). This used to stay invisible, a
+ * query-only substitution with an "interpretation line" above the results, and it cost
+ * the page its rail, which left the cards in one column; and with no thumb filter,
+ * `3x5+2` listed boards with three thumb keys. As ordinary filters the search is chips a
+ * reader can drop one at a time, and the rail counts are right.
  */
 fun Facets.forShorthand(reading: ShorthandReading): Facets {
     fun merge(key: FacetKey, value: String) =
         Selection(key, of(key) + Term.Exact(FacetValue(value)))
 
-    val replaced = groups.filterNot { it.key == FacetKey.Keys || it.key == FacetKey.Body }
-    return Facets(
-        (replaced + merge(FacetKey.Keys, reading.keys.toString()) + merge(FacetKey.Body, reading.body))
-            .sortedBy { it.key.ordinal },
+    val asked = listOfNotNull(
+        merge(FacetKey.Keys, reading.keys.toString()),
+        merge(FacetKey.Body, reading.body),
+        reading.thumbs?.let { merge(FacetKey.ThumbKeys, it.toString()) },
     )
+    val replaced = groups.filterNot { g -> asked.any { it.key == g.key } }
+    return Facets((replaced + asked).sortedBy { it.key.ordinal })
 }

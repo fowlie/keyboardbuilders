@@ -76,6 +76,8 @@ def fields(repo):
         load(repo, "numberRow", "data/number-row-scan.json"),
         load(repo, "functionRow", "data/function-row-scan.json"),
         load(repo, "arrowKeys", "data/arrow-keys-scan.json"),
+        load(repo, "thumbKeys", "data/thumb-keys-scan.json", "seed/thumb-keys-overrides.toml",
+             "thumbs"),
     ]
 
 

@@ -31,6 +31,16 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
      * TRRS (4 of them also USB-C), 6 Ethernet, 2 USB-C alone, 8 the scan named nothing on.
      */
     Link("link"),
+
+    /**
+     * Thumb keys per hand on a split, owner-requested 2026-12-02 so a `3x5+3` search can
+     * ask for the `+3`. [DesignExtras.thumbKeys] has how it is read. Not numeric: the
+     * counts are few and named exactly, and a one-piece board answers `not_applicable`.
+     *
+     * Measured 2026-12-02 over the 394-design seed: 89 of 157 splits answer (2 thumbs 40,
+     * 3 thumbs 40, the rest 1, 4, 5 or 9).
+     */
+    ThumbKeys("thumb_keys"),
     Keys("keys", numeric = true),
 
     /**

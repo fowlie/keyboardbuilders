@@ -1,0 +1,11 @@
+# seed/thumb-keys-overrides.toml -- thumb keys per hand, where the owner found
+# `measure_key_rows.py` wrong.
+#
+# The measurement takes the author's own QMK layout name first (`LAYOUT_split_3x5_2`).
+# That name belongs to the FIRMWARE, and a design that borrows another board's firmware
+# because the key count matches inherits the other board's name with it.
+
+[[entry]]
+slug   = "sepia-officinalis"
+thumbs = 3
+note   = "owner, 2026-12-02; its own PCB: four 3-key columns, a 2-key pinky column, 3 thumb keys. It borrows A. dux's 3x5_2 firmware."

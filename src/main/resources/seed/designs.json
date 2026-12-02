@@ -80,6 +80,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -1651,7 +1652,8 @@
   "powerSwitch": true,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "architeuthis dux",
@@ -1734,6 +1736,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 129.86,
@@ -3219,6 +3222,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -3893,7 +3897,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 2
  },
  {
   "name": "Budgy rev2 Chergo",
@@ -3964,7 +3969,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 2
  },
  {
   "name": "Buzzard",
@@ -4051,6 +4057,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 149.99,
@@ -4242,6 +4249,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 138.8,
@@ -4321,6 +4329,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 120.9,
@@ -4609,6 +4618,7 @@
   "exposedComponents": false,
   "powerSwitch": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 132.53,
@@ -5148,7 +5158,8 @@
   "powerSwitch": true,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "chocofly",
@@ -5545,6 +5556,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 128.0,
@@ -5684,6 +5696,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "family": "Clog"
  },
  {
@@ -6005,6 +6018,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -6123,6 +6137,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -6219,6 +6234,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 159.27,
@@ -6295,6 +6311,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
@@ -6363,6 +6380,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.77,
@@ -6440,6 +6458,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.76,
@@ -6517,6 +6536,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.74,
@@ -6594,6 +6614,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.77,
@@ -6671,6 +6692,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 112.75,
@@ -6748,6 +6770,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 114.35,
@@ -6825,6 +6848,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 100.06,
@@ -7816,6 +7840,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 134.01,
@@ -8006,6 +8031,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 4
@@ -8096,6 +8122,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 4
@@ -8759,7 +8786,8 @@
   "powerSwitch": true,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 4
  },
  {
   "name": "drink me usb c",
@@ -10623,6 +10651,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "widthMm": 108.53,
@@ -10702,6 +10731,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -10779,6 +10809,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -10856,6 +10887,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "widthMm": 108.53,
@@ -10937,6 +10969,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -11015,6 +11048,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -11093,6 +11127,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -11171,6 +11206,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -11332,6 +11368,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 92.0,
@@ -13270,6 +13307,7 @@
   "exposedComponents": false,
   "powerSwitch": false,
   "arrowKeys": false,
+  "thumbKeys": 5,
   "pcb": {
    "drawn": "half",
    "widthMm": 142.88,
@@ -14433,6 +14471,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 95.0,
@@ -14520,6 +14559,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 152.35,
@@ -14622,6 +14662,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 152.35,
@@ -14716,6 +14757,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 152.35,
@@ -14813,6 +14855,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 152.8,
@@ -14918,6 +14961,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -15024,6 +15068,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 152.8,
@@ -15453,6 +15498,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 135.58,
@@ -15709,6 +15755,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 139.26,
@@ -15783,6 +15830,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 139.24,
@@ -15857,6 +15905,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 139.24,
@@ -18419,7 +18468,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 4
  },
  {
   "name": "m0110a qmk",
@@ -18976,7 +19026,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "masonry",
@@ -19725,7 +19776,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "Mochi40",
@@ -22589,6 +22641,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 138.8,
@@ -22690,6 +22743,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -22866,6 +22920,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 4,
   "pcb": {
    "drawn": "half",
    "widthMm": 137.01,
@@ -23001,6 +23056,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 4,
   "pcb": {
    "drawn": "half",
    "widthMm": 138.97,
@@ -23106,6 +23162,7 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
+  "thumbKeys": 1,
   "pcb": {
    "drawn": "half",
    "widthMm": 154.94,
@@ -23194,6 +23251,7 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
+  "thumbKeys": 1,
   "pcb": {
    "drawn": "half",
    "widthMm": 137.8,
@@ -24534,6 +24592,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 100.0,
@@ -25799,6 +25858,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "family": "Clog"
  },
  {
@@ -25881,6 +25941,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 121.18,
@@ -26317,6 +26378,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 138.11,
@@ -27751,6 +27813,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "widthMm": 111.63,
@@ -27940,6 +28003,7 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 5,
   "pcb": {
    "drawn": "half",
    "widthMm": 163.05,
@@ -28215,6 +28279,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 116.01,
@@ -28302,6 +28367,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 116.01,
@@ -28388,6 +28454,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 111.67,
@@ -28551,6 +28618,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 116.01,
@@ -28636,6 +28704,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.0,
@@ -28717,6 +28786,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "family": "Clog"
  },
  {
@@ -28983,6 +29053,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29073,6 +29144,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29163,6 +29235,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29323,6 +29396,7 @@
   "stagger": "column",
   "powerSwitch": false,
   "arrowKeys": false,
+  "thumbKeys": 9,
   "pcb": {
    "drawn": "half",
    "widthMm": 183.64,
@@ -29402,6 +29476,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29485,6 +29560,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29568,6 +29644,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 113.47,
@@ -29654,6 +29731,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 108.96,
@@ -29745,6 +29823,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
@@ -29829,6 +29908,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "half",
    "widthMm": 113.49,
@@ -29922,6 +30002,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "widthMm": 107.23,
@@ -30008,6 +30089,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 2,
   "pcb": {
    "drawn": "both halves",
    "widthMm": 113.47,
@@ -30083,7 +30165,8 @@
   "powerSwitch": true,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "Swept Corne 3x6",
@@ -30152,7 +30235,8 @@
   "powerSwitch": true,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "swoop mx",
@@ -30240,6 +30324,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 114.03,
@@ -30677,6 +30762,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "basedOn": [
    {
     "kind": "held",
@@ -31004,6 +31090,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 4,
   "pcb": {
    "drawn": "half",
    "widthMm": 140.72,
@@ -32344,6 +32431,7 @@
   "stagger": "column",
   "powerSwitch": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 115.5,
@@ -32429,6 +32517,7 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
+  "thumbKeys": 3,
   "pcb": {
    "drawn": "half",
    "widthMm": 114.65,

@@ -285,7 +285,7 @@ internal fun Set<SourceRef>.credit(): Credit? =
  */
 enum class SpecSection(val heading: String, val labels: List<String>) {
     Shape("Shape", listOf(
-        "Body", "Split link", "Splay", "Stagger", "Key spacing", "Number row", "Function row", "Arrow keys",
+        "Body", "Split link", "Thumb keys", "Splay", "Stagger", "Key spacing", "Number row", "Function row", "Arrow keys",
     )),
     Switches("Switches", listOf("Switch footprint", "Hotswap")),
     Electronics("Electronics", listOf(
@@ -798,6 +798,11 @@ fun Design.toPage(
                 val named = split.links.knownOrNull()?.let { it.cables() ?: it.bridge() }
                 named?.let { SpecLine("Split link", it) }
                     ?: SpecLine("Split link", NOT_RECORDED, recorded = false)
+            },
+            // Splits only, as the link above: "per hand" means nothing on one piece.
+            (core.body as? Body.Split)?.let {
+                val thumbs = extras.thumbKeys.knownOrNull()
+                SpecLine("Thumb keys", thumbs?.let { "$it per hand" } ?: NOT_RECORDED, recorded = thumbs != null)
             },
             // Same two-states-plus-ignorance shape as `SMD required` above, and for the
             // same reason it is a genuine yes/no: `DesignExtras.splay`'s own doc comment.

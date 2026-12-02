@@ -3,6 +3,7 @@ package net.keyboardbuilders.keyboardbuilders.domain
 import org.junit.jupiter.api.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
+import kotlin.test.assertTrue
 
 class ShorthandSearchTest {
 
@@ -100,5 +101,26 @@ class ShorthandSearchTest {
         val merged = facets.forShorthand(ShorthandReading(36, "split"))
         val tokens = merged.of(FacetKey.Keys).map { it.token }.toSet()
         assertEquals(setOf("37-49", "36"), tokens)
+    }
+
+    // -- Thumb keys, owner 2026-12-02: "3x5+3" asks for three thumb keys too ----------
+
+    @Test
+    fun `the number after the plus is the thumb keys per hand`() {
+        assertEquals(3, parseShorthandQuery("3x5+3")!!.thumbs)
+        assertEquals(6, parseShorthandQuery("5x6_2x3")!!.thumbs)
+    }
+
+    @Test
+    fun `a split reading asks for the thumb count as well`() {
+        val facets = Facets.none.forShorthand(Facets.none.readingFor(parseShorthandQuery("3x5+3")!!))
+        assertEquals(setOf("3"), facets.of(FacetKey.ThumbKeys).map { it.token }.toSet())
+    }
+
+    @Test
+    fun `a unibody reading asks for no thumb count, since thumb keys per hand is a split's question`() {
+        val unibody = Facets.parse(mapOf("body" to listOf("unibody")))
+        val facets = unibody.forShorthand(unibody.readingFor(parseShorthandQuery("3x5+3")!!))
+        assertTrue(facets.of(FacetKey.ThumbKeys).isEmpty())
     }
 }

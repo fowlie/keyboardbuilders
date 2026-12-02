@@ -5,6 +5,10 @@ The rules are `key_rows.py`'s. This finds, for each of a design's firmware recor
 default keymap and the position of every key, and writes one `{slug: true/false}` file
 per field for `measured_fields.py`. A slug missing from a file is Unknown.
 
+THUMB KEYS, on splits only, are first what the author states: a QMK layout named
+`LAYOUT_split_3x5_3` says three. Only where no record states it does the measured count
+(`key_rows.thumb_keys`, which leaves the unclear cases Unknown) stand in.
+
 A DESIGN WITH SEVERAL RECORDS (revisions, or a QMK and a ZMK record) takes the answer
 its readable records agree on. Records that disagree leave it Unknown and are printed,
 since a revision that gained a row is a fact a person should look at, not average.
@@ -27,7 +31,7 @@ from build_silhouettes import merged_layouts  # noqa: E402
 from zmk_physical_layouts import physical_layouts  # noqa: E402
 
 FIELDS = {"numberRow": "number-row-scan.json", "functionRow": "function-row-scan.json",
-          "arrowKeys": "arrow-keys-scan.json"}
+          "arrowKeys": "arrow-keys-scan.json", "thumbKeys": "thumb-keys-scan.json"}
 
 
 def qmk_keymap(record_dir, root):
@@ -73,7 +77,7 @@ def read_qmk(kb_id, root):
     taps = [key_rows.qmk_tap(t) for t in tokens]
     plain = [key_rows.qmk_plain(t) for t in tokens]
     pos = qmk_positions(kb_id, root, macro, len(tokens)) if macro else None
-    return taps, plain, pos
+    return taps, plain, pos, key_rows.stated_thumbs(macro)
 
 
 def read_zmk(shield, local, upstream):
@@ -89,15 +93,19 @@ def read_zmk(shield, local, upstream):
     plain = [key_rows.zmk_plain(b) for b in bindings]
     layout = physical_layouts(where, upstream).get(len(bindings))
     pos = [(k[0] + k[2] / 2, k[1] + k[3] / 2) for k in layout["keys"]] if layout else None
-    return taps, plain, pos
+    return taps, plain, pos, None
 
 
-def answers(reading):
-    """`{field: True/False}` from one record's reading; a field it can't answer is absent."""
-    taps, plain, pos = reading
+def answers(reading, split):
+    """`{field: value}` from one record's reading; a field it can't answer is absent.
+    `statedThumbs` is kept apart from the measured `thumbKeys` so the stated one can win."""
+    taps, plain, pos, stated = reading
     out = {"arrowKeys": key_rows.arrow_keys(plain)}
     if pos:
         out["numberRow"], out["functionRow"] = key_rows.rows_above(taps, pos)
+    if split:
+        out["statedThumbs"] = stated
+        out["thumbKeys"] = key_rows.thumb_keys(taps, pos) if pos else None
     return {k: v for k, v in out.items() if v is not None}
 
 
@@ -140,8 +148,12 @@ def main():
                 if shield and shield.get("dir"):
                     reading = read_zmk(shield, reg.local(tree), upstream_zmk)
             if reading:
-                readings.append(answers(reading))
+                readings.append(answers(reading, (d.get("body") or {}).get("kind") == "split"))
         found, disputed = agree(readings)
+        stated = found.pop("statedThumbs", None)
+        if stated is not None:
+            found["thumbKeys"] = stated
+            disputed = [f for f in disputed if f != "thumbKeys"]
         for field, value in found.items():
             out[field][d["slug"]] = value
         if disputed:
@@ -149,6 +161,11 @@ def main():
 
     for field, name in FIELDS.items():
         (REPO/"data"/name).write_text(json.dumps(out[field], indent=1, sort_keys=True) + "\n")
+        if field == "thumbKeys":
+            tally = collections.Counter(out[field].values())
+            print(f"  {field:<12} " + ", ".join(f"{n} thumbs: {c}" for n, c in sorted(tally.items()))
+                  + f"   -> data/{name}")
+            continue
         yes = sum(out[field].values())
         print(f"  {field:<12} yes {yes:>4}   no {len(out[field]) - yes:>4}   "
               f"unknown {len(designs) - len(out[field]):>4}   -> data/{name}")

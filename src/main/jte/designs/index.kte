@@ -8,8 +8,6 @@
 @import net.keyboardbuilders.keyboardbuilders.web.Page
 @import net.keyboardbuilders.keyboardbuilders.web.RailGroup
 @import net.keyboardbuilders.keyboardbuilders.web.Relaxed
-@import net.keyboardbuilders.keyboardbuilders.domain.ShorthandQuery
-@import net.keyboardbuilders.keyboardbuilders.domain.ShorthandReading
 @param rows: List<DesignRow>
 @param cards: List<net.keyboardbuilders.keyboardbuilders.web.DesignCard> = listOf()
 @param total: Int
@@ -18,8 +16,6 @@
 @param relaxations: List<Relaxed> = listOf()
 @param rail: List<RailGroup> = listOf()
 @param q: String = ""
-@param shorthand: ShorthandQuery? = null
-@param shorthandReading: ShorthandReading? = null
 @param carry: Map<String, String> = mapOf()
 @param pageQuery: String = ""
 @param head: Head
@@ -44,21 +40,6 @@
                autocomplete="off" spellcheck="false">
         <button type="submit">Search</button>
     </form>
-
-    @if(shorthand != null && shorthandReading != null)
-        <%-- ux.md 2.2: "the interpretation line is always shown when a non-free-text
-             grammar matched" -- so a misparse is obvious at a glance rather than after
-             scrolling confusing results. States the ONE reading actually searched
-             (ShorthandSearch.kt's ShorthandReading) -- an earlier cut showed both
-             split and unibody counts while only ever searching a plain OR of both
-             numbers with no body check, which is exactly what let keypads and small
-             unibody boards leak into a split search. No flip link and no "search as
-             text instead" escape hatch yet -- narrower first cut, not forgotten. --%>
-        <p class="interpretation">
-            Read as a layout: <strong>${shorthand.asTyped}</strong> &rarr;
-            ${shorthandReading.keys} keys, ${shorthandReading.body}
-        </p>
-    @endif
 
     <div class="search">
     @if(!rail.isEmpty())

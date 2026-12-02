@@ -197,6 +197,7 @@ internal data class SeedDesign(
     val numberRow: Boolean? = null,
     val functionRow: Boolean? = null,
     val arrowKeys: Boolean? = null,
+    val thumbKeys: Int? = null,
     /** Backlog #97, `build_seed.host_port`. Null is `Recorded.Unknown`. */
     val hostPort: String? = null,
     /**
@@ -406,6 +407,7 @@ internal fun SeedDesign.toDomain() = Design(
         numberRow = numberRow?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         functionRow = functionRow?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         arrowKeys = arrowKeys?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        thumbKeys = thumbKeys?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         hostPort = hostPort?.let { Recorded.Known(it.toHostPort()) } ?: Recorded.Unknown,
         boardSize = pcb.toBoardSize(),
         boardDrawn = pcb?.drawn?.let { Recorded.Known(it.toBoardDrawn()) } ?: Recorded.Unknown,

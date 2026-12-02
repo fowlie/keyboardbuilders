@@ -348,6 +348,16 @@ class SeedDesignCatalogTest {
         assertEquals(Triple(true, false, true), of("kbic65"))
     }
 
+    /** The author's own layout name first (`LAYOUT_split_3x5_3`), the key positions second. */
+    @Test
+    fun `thumb keys per hand, against splits whose count is known`() {
+        fun of(slug: String) = catalog.bySlug(slug)?.extras?.thumbKeys?.knownOrNull()
+
+        assertEquals(3, of("corne-cherry-v4"))
+        assertEquals(2, of("sweep-2"))
+        assertEquals(null, of("lily58"))
+    }
+
     /**
      * Owner, 2026-10-04: measure the board size now. `measure_board_size.py` gives each
      * board's size where the outline is surely that board, what one file holds, and a

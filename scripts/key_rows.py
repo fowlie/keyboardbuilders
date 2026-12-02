@@ -44,6 +44,10 @@ F_ROW_ABOVE = (-2.6, -0.6)
 ARROWS = ("UP", "DOWN", "LEFT", "RIGHT")
 TOP_ROWS = ("QWERTYUIOP", "QWFPGJLUY", "QWFPBJLUY")
 OTHER = "OTHER"       # a key this reads, which is none of the keys asked about
+# The punctuation that shares the letter rows (`; , . / '`), both firmwares' spellings. It
+# belongs to the finger block, so a thumb count must not mistake it for a thumb key.
+PUNCTUATION = {"SCLN", "SEMICOLON", "SEMI", "COMM", "COMMA", "DOT", "PERIOD", "SLSH",
+               "SLASH", "FSLH", "QUOT", "QUOTE", "SQT", "APOS", "APOSTROPHE"}
 
 
 # -- Rows -----------------------------------------------------------------------------
@@ -93,6 +97,69 @@ def _in_order(keys, pos):
             xs = [pos[keys.index(ch)][0] for ch in run]
             return all(a < b for a, b in zip(xs, xs[1:]))
     return True
+
+
+# -- Thumb keys -----------------------------------------------------------------------
+
+STATED_THUMBS = re.compile(r"LAYOUT_split_(\d+)x(\d+)_(\d+)")
+# Which letters a hand types, for the layouts default keymaps use.
+LEFT_HANDS = (("QWERT", set("QWERTASDFGZXCVB")), ("QWFPG", set("QWFPGARSTDZXCVB")),
+              ("QWFPB", set("QWFPBARSTGZXCDV")))
+THUMB_BELOW = 0.5      # how far under the bottom of the finger block a thumb key sits
+AMBIGUOUS_BELOW = 0.2  # closer than THUMB_BELOW but further than this: can't tell
+
+
+def stated_thumbs(macro):
+    """Thumb keys per hand as the author names the layout (`LAYOUT_split_3x5_3`), or None."""
+    m = STATED_THUMBS.fullmatch(macro or "")
+    return int(m[3]) if m else None
+
+
+def thumb_keys(keys, pos):
+    """Thumb keys per hand on a split, measured, or None (Unknown).
+
+    Ticket 04 found thumb count is partly a claim about how a board is held: a_dux and
+    cradio place identical keys and state 2 and 3. So this counts only what is clear --
+    keys well below the bottom of the finger block (letters and their punctuation) and
+    under the inner half of the hand -- and is Unknown wherever a key sits at an in-between
+    height, under the outer fingers, or the two hands disagree. Scored 2026-12-02 against
+    the 87 QMK layouts whose own name states the count: 58 right, 4 wrong, 25 Unknown.
+    """
+    letters = [i for i, k in enumerate(keys) if k and len(k) == 1 and k.isalpha()]
+    if len(letters) < MIN_LETTERS or not _in_order(keys, pos):
+        return None
+    left = next((hand for run, hand in LEFT_HANDS if all(ch in keys for ch in run)), None)
+    if left is None:
+        return None
+    block = set(letters) | {i for i, k in enumerate(keys) if k == "PUNCT"}
+    lx = [pos[i][0] for i in letters if keys[i] in left]
+    rx = [pos[i][0] for i in letters if keys[i] not in left]
+    if not lx or not rx or max(lx) >= min(rx):
+        return None
+    mid = (max(lx) + min(rx)) / 2
+    counts = []
+    for is_left in (True, False):
+        def on_hand(x):
+            return (x < mid) == is_left
+        hand = [i for i in block if on_hand(pos[i][0])]
+        xs = [pos[i][0] for i in hand]
+        inner, outer = (max(xs), min(xs)) if is_left else (min(xs), max(xs))
+        count = 0
+        for k, (x, y) in enumerate(pos):
+            if k in block or not on_hand(x):
+                continue
+            # The bottom of the finger block above this key: its own column, or the
+            # column beside it for a column with no letter (an outer pinky column).
+            above = [pos[i][1] for i in hand if abs(pos[i][0] - x) <= 1.1]
+            floor = max(above) if above else max(pos[i][1] for i in hand)
+            if floor + AMBIGUOUS_BELOW < y <= floor + THUMB_BELOW:
+                return None
+            if y > floor + THUMB_BELOW:
+                if abs(x - inner) > abs(x - outer):
+                    return None
+                count += 1
+        counts.append(count)
+    return counts[0] if counts[0] == counts[1] else None
 
 
 def arrow_keys(plain):
@@ -193,6 +260,8 @@ def _name(key):
         return m[1]
     if re.fullmatch(r"F([1-9]|1[0-9]|2[0-4])", key) or re.fullmatch(r"[A-Z]", key):
         return key
+    if key in PUNCTUATION:
+        return "PUNCT"
     return {"UP": "UP", "UP_ARROW": "UP", "UARW": "UP",
             "DOWN": "DOWN", "DOWN_ARROW": "DOWN", "DARW": "DOWN",
             "LEFT": "LEFT", "LEFT_ARROW": "LEFT", "LARW": "LEFT",

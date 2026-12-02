@@ -797,6 +797,15 @@ class DesignPresentationTest {
         }
     }
 
+
+    @Test
+    fun `a split's thumb keys print per hand under Shape, and the gap as not recorded`() {
+        fun line(extras: DesignExtras) = design(body = twoHalves, extras = extras).toPage(silhouettes)
+            .specSections.single { it.heading == "Shape" }.lines.single { it.label == "Thumb keys" }
+
+        assertEquals("3 per hand", line(DesignExtras(thumbKeys = Recorded.Known(3))).value)
+        assertFalse(line(DesignExtras()).recorded)
+    }
     @Test
     fun `exposed components prints as a yes or no under Electronics, and the gap as not recorded`() {
         fun line(extras: DesignExtras) = design(extras = extras).toPage(silhouettes)
@@ -815,7 +824,7 @@ class DesignPresentationTest {
 
         assertEquals(listOf("Shape", "Switches", "Electronics", "Building it"),
                      page.specSections.map { it.heading })
-        assertEquals(listOf("Body", "Split link", "Splay", "Stagger", "Key spacing",
+        assertEquals(listOf("Body", "Split link", "Thumb keys", "Splay", "Stagger", "Key spacing",
                             "Number row", "Function row", "Arrow keys"),
                      page.specSections[0].lines.map { it.label })
         assertEquals(listOf("Switch footprint", "Hotswap"),

@@ -472,4 +472,20 @@ class FilteringTest {
         assertTrue(rows(mockMvc.get(offered).andReturn().response.contentAsString) > 0,
             "the recovery link led to another empty page")
     }
+
+    // -- Layout shorthand becomes ordinary filters, owner 2026-12-02 ----------------
+
+    @Test
+    fun `a layout search redirects to its filters, thumb keys included`() {
+        val sent = mockMvc.get("/designs") { param("q", "3x5+2") }.andReturn().response
+        assertEquals(302, sent.status)
+        assertEquals("/designs?body=split&keys=34&thumb_keys=2", sent.redirectedUrl)
+    }
+
+    @Test
+    fun `a layout search read as one piece asks no thumb count, and keeps the reader's other filters`() {
+        assertEquals("/designs?body=unibody&keys=18&pitch=choc",
+                     mockMvc.get("/designs?body=unibody&pitch=choc") { param("q", "3x5+3") }
+                         .andReturn().response.redirectedUrl)
+    }
 }

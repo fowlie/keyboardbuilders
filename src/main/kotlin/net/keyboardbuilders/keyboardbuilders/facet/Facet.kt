@@ -98,7 +98,7 @@ enum class RailSection(val heading: String) {
 val FacetKey.section: RailSection get() = when (this) {
     FacetKey.Body, FacetKey.Keys, FacetKey.SwitchFootprint, FacetKey.Hotswap,
     FacetKey.Connectivity -> RailSection.Common
-    FacetKey.Link, FacetKey.Splay, FacetKey.Stagger, FacetKey.NumberRow, FacetKey.FunctionRow,
+    FacetKey.Link, FacetKey.ThumbKeys, FacetKey.Splay, FacetKey.Stagger, FacetKey.NumberRow, FacetKey.FunctionRow,
     FacetKey.ArrowKeys, FacetKey.Pitch -> RailSection.Shape
     FacetKey.ControllerFootprint, FacetKey.Firmware, FacetKey.Ext, FacetKey.PowerSwitch,
     FacetKey.ExposedComponents -> RailSection.Electronics
@@ -108,6 +108,7 @@ val FacetKey.section: RailSection get() = when (this) {
 val FacetKey.facet: Facet get() = when (this) {
     FacetKey.Body -> BodyFacet
     FacetKey.Link -> LinkFacet
+    FacetKey.ThumbKeys -> ThumbKeysFacet
     FacetKey.Keys -> KeysFacet
     FacetKey.Splay -> SplayFacet
     FacetKey.Stagger -> StaggerFacet

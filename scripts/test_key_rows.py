@@ -6,7 +6,7 @@ import pathlib
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from key_rows import (arrow_keys, qmk_base_layer, qmk_plain, qmk_tap, rows_above,  # noqa: E402
+from key_rows import (arrow_keys, stated_thumbs, thumb_keys, qmk_base_layer, qmk_plain, qmk_tap, rows_above,  # noqa: E402
                       zmk_base_layer, zmk_plain, zmk_tap)
 
 LETTERS = ["QWERTYUIOP", "ASDFGHJKL;", "ZXCVBNM,./"]
@@ -89,6 +89,60 @@ class Rows(unittest.TestCase):
         self.assertEqual((None, None), rows_above(keys, pos))
 
 
+def split_hands(thumbs_at, letters=LETTERS):
+    """A 3x5 split: QWERT/ASDFG/ZXCVB at x 0-4, the right hand at x 7-11, punctuation
+    named PUNCT as the keymap reader names it, and thumb keys at the given (dx, dy) from
+    each hand's inner bottom corner, mirrored."""
+    keys, pos = [], []
+    for r, row in enumerate(letters):
+        for c, ch in enumerate(row):
+            keys.append(ch if ch.isalpha() else "PUNCT")
+            pos.append((c + 0.5 + (2 if c >= 5 else 0), r + 0.5))
+    for dx, dy in thumbs_at:
+        keys += ["OTHER", "OTHER"]
+        pos += [(4.5 + dx, 2.5 + dy), (7.5 - dx, 2.5 + dy)]
+    return keys, pos
+
+
+class Thumbs(unittest.TestCase):
+
+    def test_keys_below_the_inner_columns_are_thumb_keys(self):
+        self.assertEqual(3, thumb_keys(*split_hands([(-1, 1.2), (0, 1.1), (1, 1.3)])))
+
+    def test_punctuation_belongs_to_the_finger_block(self):
+        """The right hand's ; , . / sit under letters and are not thumbs."""
+        keys, pos = split_hands([(0, 1.1), (1, 1.3)])
+        self.assertEqual(2, thumb_keys(keys, pos))
+
+    def test_an_outer_pinky_column_is_not_a_thumb(self):
+        """Corne's Esc and Shift beside the letters have no letter above them."""
+        keys, pos = split_hands([(0, 1.1), (1, 1.3)])
+        keys += ["OTHER"] * 6
+        pos += [(-0.5, y) for y in (0.5, 1.5, 2.5)] + [(12.5, y) for y in (0.5, 1.5, 2.5)]
+        self.assertEqual(2, thumb_keys(keys, pos))
+
+    def test_a_key_at_nearly_letter_height_is_unknown(self):
+        """elrgo_s and Dilemma: where a thumb key ends and the bottom row begins is a claim
+        about how the board is held, which positions cannot settle (ticket 04)."""
+        self.assertIsNone(thumb_keys(*split_hands([(0, 0.35), (1, 1.3)])))
+
+    def test_a_key_under_the_outer_fingers_is_unknown(self):
+        """A Dactyl's bottom row sits under the ring finger, where no thumb reaches."""
+        self.assertIsNone(thumb_keys(*split_hands([(-3, 1.0), (1, 1.3)])))
+
+    def test_hands_that_disagree_are_unknown(self):
+        keys, pos = split_hands([(0, 1.1)])
+        keys.append("OTHER")
+        pos.append((4.5 + 1, 2.5 + 1.3))
+        self.assertIsNone(thumb_keys(keys, pos))
+
+    def test_the_layout_name_states_it(self):
+        self.assertEqual(3, stated_thumbs("LAYOUT_split_3x5_3"))
+        self.assertEqual(4, stated_thumbs("LAYOUT_split_4x6_4"))
+        self.assertIsNone(stated_thumbs("LAYOUT"))
+        self.assertIsNone(stated_thumbs("LAYOUT_split_5x6_2x3"))
+
+
 class Arrows(unittest.TestCase):
 
     def test_all_four_plain_arrows(self):
@@ -146,6 +200,7 @@ class QmkKeymap(unittest.TestCase):
         self.assertEqual("1", qmk_tap("KC_1"))
         self.assertEqual("F11", qmk_tap("KC_F11"))
         self.assertEqual("RIGHT", qmk_tap("KC_RGHT"))
+        self.assertEqual("PUNCT", qmk_tap("KC_SCLN"))
         self.assertEqual("RIGHT", qmk_plain("KC_RIGHT"))
         self.assertEqual("OTHER", qmk_tap("LCTL(KC_UP)"), "a chord is not an arrow key")
         self.assertIsNone(qmk_tap("___BASE_L1___"), "an unresolved macro hides keys")
@@ -195,6 +250,8 @@ class ZmkKeymap(unittest.TestCase):
                          [zmk_tap(b) for b in zmk_base_layer(text)])
 
     def test_tap_names(self):
+        self.assertEqual("PUNCT", zmk_tap(["&kp", "FSLH"]))
+        self.assertEqual("PUNCT", zmk_tap(["&kp", "SEMI"]))
         self.assertEqual("RIGHT", zmk_tap(["&kp", "RIGHT_ARROW"]))
         self.assertEqual("F12", zmk_tap(["&kp", "F12"]))
         self.assertEqual("1", zmk_tap(["&kp", "NUMBER_1"]))

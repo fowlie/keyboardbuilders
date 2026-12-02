@@ -1259,6 +1259,15 @@ data class DesignExtras(
     val arrowKeys: Recorded<Boolean> = Recorded.Unknown,
 
     /**
+     * Thumb keys per hand, on a split: the author's own QMK layout name first
+     * (`LAYOUT_split_3x5_3`), then the keys the firmware places below each hand's letter
+     * block (`key_rows.thumb_keys`), which leaves Unknown where the two hands disagree or
+     * a key could be a low pinky key. `seed/thumb-keys-overrides.toml` corrects a design
+     * that borrows another board's firmware. Unknown on every one-piece board.
+     */
+    val thumbKeys: Recorded<Int> = Recorded.Unknown,
+
+    /**
      * The receptacle on this design's own board that the computer's cable plugs into —
      * [HostPort], `build_seed.host_port`. Set on a soldered board, and on the few one-piece
      * socketed boards that place a pass-through receptacle of their own. `Unknown` on

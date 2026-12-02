@@ -12,7 +12,6 @@ import net.keyboardbuilders.keyboardbuilders.domain.Facets
 import net.keyboardbuilders.keyboardbuilders.domain.Selection
 import net.keyboardbuilders.keyboardbuilders.domain.Sort
 import net.keyboardbuilders.keyboardbuilders.domain.UnreadableQuery
-import net.keyboardbuilders.keyboardbuilders.domain.ShorthandQuery
 import net.keyboardbuilders.keyboardbuilders.domain.parseShorthandQuery
 import net.keyboardbuilders.keyboardbuilders.domain.forShorthand
 import net.keyboardbuilders.keyboardbuilders.domain.readingFor
@@ -94,19 +93,14 @@ class DesignsController(
             throw ResponseStatusException(HttpStatus.BAD_REQUEST, unreadable.message)
         }
 
-        // ux.md §2.2's shorthand grammar, SCOPED DOWN to a key-count guess rather than an
-        // exact match on the stored (and 0%-populated) `Shorthand` fact — see
-        // `ShorthandSearch.kt`'s own doc comment for why. `q` still holds the reader's own
-        // "3x6+3" for the search box and the "search:" chip; only the QUERY gets the
-        // substitution, via a `Facets` that never reaches the URL or the rail.
-        val shorthand = q?.let(::parseShorthandQuery)
-        val reading = shorthand?.let(facets::readingFor)
-        val (queryFacets, queryText) = when (reading) {
-            null -> facets to q
-            else -> facets.forShorthand(reading) to null
+        // ux.md §2.2's shorthand grammar, SCOPED DOWN to key count, body and thumb keys
+        // rather than an exact match on the stored (and 0%-populated) `Shorthand` fact --
+        // `ShorthandSearch.kt` has why. 302, not 301: what `3x5+3` means is this build's
+        // reading, and a better one should not be stuck in a browser's cache.
+        q?.let(::parseShorthandQuery)?.let { shorthand ->
+            val asked = facets.forShorthand(facets.readingFor(shorthand))
+            return ModelAndView(RedirectView("/designs?${pageQuery(asked, null, sort)}"))
         }
-        model.addAttribute("shorthand", shorthand)
-        model.addAttribute("shorthandReading", reading)
 
         // The FILTER is SQL; the RENDERING still comes from the seed file. Deliberately
         // a hybrid: `design_facet` is the only thing that can answer a facet query, and
@@ -118,7 +112,7 @@ class DesignsController(
         // `catalog.all()`'s order, which is alphabetical. Every query-layer test passed
         // while Sofle and Lily58 -- the two most-starred designs in the corpus -- sat on
         // page two under S and L, and the index opened on `3 W6`, `41 1350` and `45`.
-        val matched = queries.slugsMatching(queryFacets, queryText, chosenSort)
+        val matched = queries.slugsMatching(facets, q, chosenSort)
         // Doubles as the membership test, so the rank and the filter cannot disagree.
         val rank = (matched ?: queries.allRanked(chosenSort)).withIndex()
             .associate { (position, slug) -> slug to position }
@@ -148,7 +142,7 @@ class DesignsController(
             model.addAttribute("rows", emptyList<DesignRow>())
             model.addAttribute("total", 0)
             model.addAttribute("page", Page.of(1, total = 0))
-            model.addAttribute("rail", railForQuery(shorthand, queries, facets, q, sort))
+            model.addAttribute("rail", railFor(queries.rail(facets, q), facets, q, sort))
             model.addAttribute("q", q.orEmpty())
             model.addAttribute("carry", carried(facets))
             model.addAttribute("pageQuery", pageQuery(facets, q, sort))
@@ -163,10 +157,7 @@ class DesignsController(
         } catch (refused: NoSuchPage) {
             throw ResponseStatusException(HttpStatus.NOT_FOUND, refused.message)
         }
-        // `queryFacets`, not `facets`: a shorthand search's key count never reaches the
-        // URL (`railForQuery`'s own doc comment), but it is exactly as much this design's
-        // reason for being in the list, and the card should picture it the same way.
-        val keysFilter = queryFacets.of(FacetKey.Keys)
+        val keysFilter = facets.of(FacetKey.Keys)
         val onPage = all.slice(shown.range)
         val heartCounts = hearts.forDesigns(onPage)
         model.addAttribute("rows", onPage.map { it.toRow(silhouettes, activity, keysFilter, heartCounts[it.core.slug.value]) })
@@ -179,36 +170,12 @@ class DesignsController(
         model.addAttribute("page", shown)
         model.addAttribute("applied", chips(facets, q, sort))
         model.addAttribute("relaxations", emptyList<Relaxed>())
-        model.addAttribute("rail", railForQuery(shorthand, queries, facets, q, sort))
+        model.addAttribute("rail", railFor(queries.rail(facets, q), facets, q, sort))
         model.addAttribute("q", q.orEmpty())
         model.addAttribute("carry", carried(facets))
         model.addAttribute("pageQuery", pageQuery(facets, q, sort))
         model.addAttribute("head", indexHead(site, chips(facets, q, sort), shown, chosenSort))
         return ModelAndView("designs/index")
-    }
-
-    /**
-     * The rail, suppressed rather than wrong, while a shorthand search is active.
-     *
-     * `DesignQueries.rail`'s counts and `FacetRail.toggled`'s hrefs are BOTH built from
-     * the same `(facets, text)` pair (`FacetRail.kt`'s own doc comment on `toggled`: "this
-     * function is built from `facets` alone" was already a bug fixed once for exactly this
-     * reason). There is no clean way today to hand the rail "count as if `keys` were
-     * 21-or-42" while still linking as if the box still said `q=3x6+3` — the two would
-     * need separating inside `FacetRail.kt`, which is a bigger, separately-reviewable
-     * change than this feature earns on its own. Counting against the literal text
-     * "3x6+3" would zero every option next to a non-empty result list, which is a worse
-     * bug than no rail at all — so this cuts the corner honestly instead of quietly.
-     */
-    private fun railForQuery(
-        shorthand: ShorthandQuery?,
-        queries: DesignQueries,
-        facets: Facets,
-        q: String?,
-        sort: String?,
-    ): List<RailGroup> = when (shorthand) {
-        null -> railFor(queries.rail(facets, q), facets, q, sort)
-        else -> emptyList()
     }
 
     /**
