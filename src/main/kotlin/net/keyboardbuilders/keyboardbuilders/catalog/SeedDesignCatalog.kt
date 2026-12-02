@@ -134,6 +134,8 @@ internal data class SeedDesign(
      * repo the sentence was read from.
      */
     val summary: String? = null,
+    /** The page [summary] was quoted from, or absent for the design's own README. */
+    val summarySource: String? = null,
     /**
      * How a keypress reaches the MCU, read from the design's own QMK metadata by
      * `qmk_metadata.wiring` (backlog #58, Door B's SWITCHES section). Null is
@@ -364,6 +366,7 @@ internal fun SeedDesign.toDomain() = Design(
     ),
     extras = DesignExtras(
         summary = summary?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        summarySource = summarySource?.let { SourceRef(it) },
         basedOn = basedOn.toBasedOn(),
         family = family?.let { Recorded.Known(FamilyName(it)) } ?: Recorded.Unknown,
         wiring = wiring.toWiring(),
@@ -430,6 +433,7 @@ private fun String.toHostPort(): HostPort = when (this) {
     "micro_b" -> HostPort.OnBoard(UsbPort.MicroB)
     "mini_b" -> HostPort.OnBoard(UsbPort.MiniB)
     "daughterboard" -> HostPort.Daughterboard
+    "kit_dev_board_usb_c" -> HostPort.KitDevBoard(UsbPort.UsbC)
     else -> throw IllegalArgumentException("unknown host port '$this'")
 }
 
@@ -448,6 +452,7 @@ private fun String.toExtension(): Extension = when (this) {
     "trackball" -> Extension.Trackball
     "trackpad" -> Extension.Trackpad
     "joystick" -> Extension.Joystick
+    "dpad" -> Extension.DPad
     else -> throw IllegalArgumentException("unknown extension '$this'")
 }
 

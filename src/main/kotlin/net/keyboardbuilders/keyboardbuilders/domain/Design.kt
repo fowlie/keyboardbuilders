@@ -1016,7 +1016,8 @@ sealed interface Controller {
  * part — the rule this codebase already applies to switches and controllers.
  */
 // Joystick added 2026-11-25 (owner, on Lime), read from QMK's JOYSTICK_ENABLE.
-enum class Extension { Encoder, Display, Speaker, Haptic, Trackball, Trackpad, Joystick }
+// DPad added 2026-12-02 (owner, on Killer Whale's side unit), stated in seed/kits.toml.
+enum class Extension { Encoder, Display, Speaker, Haptic, Trackball, Trackpad, Joystick, DPad }
 
 /** A USB receptacle's shape — what decides which cable a builder needs. Backlog #97. */
 enum class UsbPort { UsbC, MicroB, MiniB }
@@ -1035,6 +1036,13 @@ sealed interface HostPort {
      * shape is then the daughterboard's, which the design does not pick.
      */
     data object Daughterboard : HostPort
+
+    /**
+     * A kit ships its own dev board, and that board's port is stated: Killer Whale's kit
+     * includes a Type-C Pico where the catalogue's Pico is micro-USB (2026-12-02). Still
+     * the dev board's port, so the page says so -- but not the builder's choice.
+     */
+    data class KitDevBoard(val port: UsbPort) : HostPort
 }
 
 /**
@@ -1115,6 +1123,9 @@ value class FamilyName(val value: String) {
 
 data class DesignExtras(
     val summary: Recorded<String> = Recorded.Unknown,
+    /** Where [summary] was quoted from when it is NOT the design's own README -- null is
+     *  the README, the first source. Killer Whale's README describes nothing (2026-12-02). */
+    val summarySource: SourceRef? = null,
     val basedOn: Recorded<Set<Ancestor>> = Recorded.Unknown,
     /** Unknown until a person rules: most of the corpus has no family row yet, and that is
      *  a gap in the ruling, not a claim that the board is a keyboard of its own. */

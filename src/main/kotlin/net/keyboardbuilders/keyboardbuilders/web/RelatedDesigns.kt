@@ -138,6 +138,7 @@ class RelatedDesigns(private val catalog: DesignCatalog) {
         Extension.Trackball -> "a trackball"
         Extension.Trackpad -> "a trackpad"
         Extension.Joystick -> "a joystick"
+        Extension.DPad -> "a D-pad"
     }
 }
 

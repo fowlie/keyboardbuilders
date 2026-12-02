@@ -63,6 +63,15 @@ class UsbPortTest {
                      design(soldered, Recorded.Known(HostPort.Daughterboard)).usbPortFor(emptyList()))
     }
 
+    /** Killer Whale (2026-12-02): the kit ships a Type-C Pico, the catalogue's Pico is micro-USB. */
+    @Test
+    fun `a kit's own dev board answers over the catalogue`() {
+        val answer = design(hostPort = Recorded.Known(HostPort.KitDevBoard(UsbPort.UsbC)))
+            .usbPortFor(listOf(proMicro))
+
+        assertEquals(UsbPortAnswer.OnDevBoard(mapOf(UsbPort.UsbC to listOf("the one in the kit"))), answer)
+    }
+
     @Test
     fun `a soldered board with no readable receptacle is unrecorded, not guessed`() {
         assertEquals(UsbPortAnswer.Unrecorded, design(soldered).usbPortFor(listOf(niceNano)))

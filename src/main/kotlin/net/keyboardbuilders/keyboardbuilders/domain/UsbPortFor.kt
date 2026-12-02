@@ -33,6 +33,7 @@ fun Design.usbPortFor(boards: List<ControllerFacts>): UsbPortAnswer {
     when (val own = extras.hostPort.knownOrNull()) {
         is HostPort.OnBoard -> return UsbPortAnswer.OnBoard(own.port)
         HostPort.Daughterboard -> return UsbPortAnswer.Daughterboard
+        is HostPort.KitDevBoard -> return UsbPortAnswer.OnDevBoard(mapOf(own.port to listOf("the one in the kit")))
         null -> {}
     }
     val socket = core.controller as? Controller.Socket ?: return UsbPortAnswer.Unrecorded

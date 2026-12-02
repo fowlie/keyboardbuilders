@@ -317,6 +317,12 @@ data class DesignPage(
     val shape: List<String>,
     val electronics: List<String>,
     val summary: String?,
+    /** The line under the summary: the README's, or the page it was quoted from. */
+    val summaryCredit: String = "From the project\u2019s README",
+    /** Where that credit links: the design's README (its first source), or null for a
+     *  sentence quoted from another page, which is credited by name and listed under
+     *  Sources instead (owner, 2026-12-02). */
+    val summarySource: String? = null,
     val layouts: List<LayoutView>,
     /** What the page title calls the design -- "42-key split keyboard". See [headline]. */
     val headline: String = "",
@@ -700,6 +706,11 @@ fun Design.toPage(
         facts = factSentence(connectivity),
         electronics = electronicsChips(),
         summary = extras.summary.knownOrNull(),
+        summaryCredit = extras.summarySource
+            ?.let { "From " + (java.net.URI(it.url).host?.removePrefix("www.") ?: it.url) }
+            ?: "From the project\u2019s README",
+        summarySource = if (extras.summarySource != null) null
+            else core.sources.map { it.url }.sorted().firstOrNull(),
         // Sorted so the page reads the same on every request; `Set` gives no order worth
         // showing a user, and the biggest arrangement is the one people recognise. Its own
         // row gets `mainSilhouette` rather than a second call to `renderLayout`: that only
@@ -903,14 +914,17 @@ fun Design.toPage(
             // every other unrecorded fact on this page.
             extras.extensions.let { ext ->
                 val room = ext.knownOrNull()?.map { it.name.lowercase() }?.sorted()
+                // The URL value is the enum's name; the words are a reader's. Only the
+                // D-pad differs (2026-12-02): "dpad" is a parameter, not a word.
+                fun said(value: String) = if (value == "dpad") "D-pad" else value
                 SpecLine(
                     "Room for",
-                    room?.joinToString(", ") ?: NOT_RECORDED,
+                    room?.joinToString(", ") { said(it) } ?: NOT_RECORDED,
                     recorded = ext is Recorded.Known,
                     // `ux.md` §3.1 — every detail page a lateral-exploration surface, and the
                     // only place a reader meets "trackpad", which earns no rail checkbox.
                     terms = room.orEmpty().map {
-                        SpecTerm(it, "/designs?${FacetKey.Ext.param}=$it")
+                        SpecTerm(said(it), "/designs?${FacetKey.Ext.param}=$it")
                     },
                 )
             },

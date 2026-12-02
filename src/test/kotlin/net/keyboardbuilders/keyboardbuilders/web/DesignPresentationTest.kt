@@ -235,6 +235,20 @@ class DesignPresentationTest {
         assertEquals("/designs?ext=trackpad", line.terms.single().href)
     }
 
+    /** Killer Whale (2026-12-02): the URL value is `dpad`, but a reader reads "D-pad". */
+    @Test
+    fun `a d-pad reads as D-pad and links by its parameter`() {
+        val line = spec(
+            design(extras = DesignExtras(extensions = Recorded.Known(setOf(Extension.DPad))))
+                .toPage(silhouettes),
+            "Room for",
+        )
+
+        assertEquals("D-pad", line.value)
+        assertEquals(listOf("D-pad"), line.terms.map { it.text })
+        assertEquals("/designs?ext=dpad", line.terms.single().href)
+    }
+
     // -- key wiring on a split: one half's scan, said as one half's ----------------------
 
     private fun wiringRow(keys: Int, body: Body, wiring: KeyWiring) = spec(
@@ -1032,6 +1046,27 @@ class DesignPresentationTest {
     @Test
     fun `an extra nobody filled in leaves the summary null for the template to handle`() {
         assertNull(design().toPage(silhouettes).summary)
+    }
+
+    @Test
+    fun `a summary with no source of its own is credited to the project's README`() {
+        val page = design(extras = DesignExtras(summary = Recorded.Known("A board."))).toPage(silhouettes)
+
+        assertEquals("From the project\u2019s README", page.summaryCredit)
+        assertEquals("https://example.com/board", page.summarySource)
+    }
+
+    /** Killer Whale (2026-12-02): its README describes nothing, so the sentence is kbd.news's.
+     *  Credited by name; the link lives under Sources (owner, same day). */
+    @Test
+    fun `a summary quoted from elsewhere is credited by name, without a link`() {
+        val page = design(extras = DesignExtras(
+            summary = Recorded.Known("A board."),
+            summarySource = SourceRef("https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"),
+        )).toPage(silhouettes)
+
+        assertEquals("From kbd.news", page.summaryCredit)
+        assertNull(page.summarySource)
     }
 
     @Test

@@ -2,6 +2,9 @@ package net.keyboardbuilders.keyboardbuilders.catalog
 
 import net.keyboardbuilders.keyboardbuilders.domain.Extension
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
+import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
+import net.keyboardbuilders.keyboardbuilders.domain.HostPort
+import net.keyboardbuilders.keyboardbuilders.domain.UsbPort
 import org.junit.jupiter.api.Test
 import tools.jackson.module.kotlin.jacksonObjectMapper
 import tools.jackson.module.kotlin.readValue
@@ -23,7 +26,11 @@ class SeedExtensionsTest {
 
     private val mapper = jacksonObjectMapper()
 
-    private fun parse(extensions: String?) = mapper.readValue<SeedDesign>(
+    private fun parse(extensions: String?) =
+        parseDesign(extensions?.let { ""","extensions": $it""" } ?: "")
+
+    /** The minimal seed design with [tail] appended inside the object, e.g. `, "k": 1`. */
+    private fun parseDesign(tail: String) = mapper.readValue<SeedDesign>(
         """
         {
           "name": "Test", "slug": "test",
@@ -35,7 +42,7 @@ class SeedExtensionsTest {
           "controller": {"kind": "socket", "footprints": ["pro_micro"]},
           "body": {"kind": "unibody"},
           "licensing": {"hardware": ["Mit"], "firmware": [], "documentation": []}
-          ${extensions?.let { ""","extensions": $it""" } ?: ""}
+          $tail
         }
         """.trimIndent()
     ).toDomain()
@@ -78,5 +85,23 @@ class SeedExtensionsTest {
     @Test
     fun `a joystick comes through`() {
         assertEquals(Recorded.Known(setOf(Extension.Joystick)), parse("""["joystick"]""").extras.extensions)
+    }
+
+    @Test
+    fun `a summary source comes through as a source ref`() {
+        assertEquals(SourceRef("https://kbd.news/x.html"),
+            parseDesign(""", "summary": "A board.", "summarySource": "https://kbd.news/x.html"""").extras.summarySource)
+    }
+
+    @Test
+    fun `a kit's own dev board port comes through`() {
+        assertEquals(Recorded.Known(HostPort.KitDevBoard(UsbPort.UsbC)),
+            parseDesign(""", "hostPort": "kit_dev_board_usb_c"""").extras.hostPort)
+    }
+
+    /** Owner, 2026-12-02: Killer Whale's D-pad side unit (issue #44), stated in seed/kits.toml. */
+    @Test
+    fun `a d-pad comes through`() {
+        assertEquals(Recorded.Known(setOf(Extension.DPad)), parse("""["dpad"]""").extras.extensions)
     }
 }
