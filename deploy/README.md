@@ -413,6 +413,15 @@ registrar, and remove `/var/lib/goatcounter` plus the old `goatcounter-*.db.gz` 
 `/var/backups/keyboardbuilders` once you are sure you want the history gone. The ufw rule
 for port 8082 can go too.
 
+### The server's side: GoAccess (2026-12-02)
+
+GoatCounter sees only browsers that run its script. `deploy/traffic-report.sh` runs
+GoAccess on the server over Caddy's access logs and saves an HTML report here, so it also
+counts crawlers, scrapers and people GoatCounter misses. `--blocked` reports on what the
+Caddyfile turned away instead: those requests go to `blocked.log`, not `access.log`, so a
+scraper flood cannot roll a week of real traffic out of the 60 MiB kept.
+GoAccess is a Debian package on the box (`apt install goaccess`) and runs only when asked.
+
 ## Monitoring (Forgejo #28)
 
 Spring Boot Actuator on a **separate loopback port** (`9091`), polled by **StatLite**, a
