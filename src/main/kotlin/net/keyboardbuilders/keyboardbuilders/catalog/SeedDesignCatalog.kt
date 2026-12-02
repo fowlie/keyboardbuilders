@@ -1,6 +1,7 @@
 package net.keyboardbuilders.keyboardbuilders.catalog
 
 import net.keyboardbuilders.keyboardbuilders.domain.Ancestor
+import net.keyboardbuilders.keyboardbuilders.domain.LayoutSize
 import net.keyboardbuilders.keyboardbuilders.domain.BoardDrawn
 import net.keyboardbuilders.keyboardbuilders.domain.BoardOutline
 import net.keyboardbuilders.keyboardbuilders.domain.BoardSize
@@ -198,6 +199,7 @@ internal data class SeedDesign(
     val functionRow: Boolean? = null,
     val arrowKeys: Boolean? = null,
     val thumbKeys: Int? = null,
+    val layoutSize: String? = null,
     /** Backlog #97, `build_seed.host_port`. Null is `Recorded.Unknown`. */
     val hostPort: String? = null,
     /**
@@ -408,6 +410,9 @@ internal fun SeedDesign.toDomain() = Design(
         functionRow = functionRow?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         arrowKeys = arrowKeys?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         thumbKeys = thumbKeys?.let { Recorded.Known(it) } ?: Recorded.Unknown,
+        layoutSize = layoutSize?.let { token ->
+            Recorded.Known(requireNotNull(LayoutSize.of(token)) { "unknown layout size '$token'" })
+        } ?: Recorded.Unknown,
         hostPort = hostPort?.let { Recorded.Known(it.toHostPort()) } ?: Recorded.Unknown,
         boardSize = pcb.toBoardSize(),
         boardDrawn = pcb?.drawn?.let { Recorded.Known(it.toBoardDrawn()) } ?: Recorded.Unknown,

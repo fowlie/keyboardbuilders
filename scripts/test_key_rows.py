@@ -6,7 +6,7 @@ import pathlib
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from key_rows import (arrow_keys, stated_thumbs, thumb_keys, qmk_base_layer, qmk_plain, qmk_tap, rows_above,  # noqa: E402
+from key_rows import (arrow_keys, layout_size, numpad_keys, zmk_plain, stated_thumbs, thumb_keys, qmk_base_layer, qmk_plain, qmk_tap, rows_above,  # noqa: E402
                       zmk_base_layer, zmk_plain, zmk_tap)
 
 LETTERS = ["QWERTYUIOP", "ASDFGHJKL;", "ZXCVBNM,./"]
@@ -153,6 +153,41 @@ class Arrows(unittest.TestCase):
 
     def test_an_unreadable_key_makes_it_unknown(self):
         self.assertIsNone(arrow_keys(["A", None, "UP"]))
+
+
+class LayoutSize(unittest.TestCase):
+    """Widths and heights in key units, from boards named for their size (2026-12-02)."""
+
+    def size(self, number=True, function=False, arrows=False, numpad=0, width=15, height=5):
+        return layout_size(number, function, arrows, numpad, width, height)
+
+    def test_sixty_has_a_number_row_and_nothing_more(self):
+        self.assertEqual("60", self.size())
+
+    def test_sixty_five_adds_arrows_in_a_column_wider(self):
+        self.assertEqual("65", self.size(arrows=True, width=16))
+
+    def test_seventy_five_adds_a_function_row_on_the_same_width(self):
+        self.assertEqual("75", self.size(function=True, arrows=True, width=16.5, height=6.5))
+
+    def test_tkl_is_the_full_width_without_a_numpad(self):
+        self.assertEqual("tkl", self.size(function=True, arrows=True, width=18.25, height=6.5))
+
+    def test_a_numpad_makes_it_ninety_six_or_full_size_by_width(self):
+        self.assertEqual("96", self.size(function=True, arrows=True, numpad=17, width=19.5, height=6.5))
+        self.assertEqual("100", self.size(function=True, arrows=True, numpad=17, width=22.5, height=6.5))
+
+    def test_forty_is_four_rows_with_no_number_row(self):
+        self.assertEqual("40", self.size(number=False, width=12, height=4))
+
+    def test_a_shape_no_size_names_is_unknown(self):
+        self.assertIsNone(self.size(arrows=True, width=17, height=8))       # ErgoDone's 8 rows
+        self.assertIsNone(self.size(function=True, arrows=True, numpad=17, width=25.75, height=7.5))
+        self.assertIsNone(self.size(number=None))
+
+    def test_numpad_keys_in_either_firmware(self):
+        self.assertEqual(3, numpad_keys([qmk_plain("KC_P1"), qmk_plain("KC_KP_ENTER"),
+                                         zmk_plain(["&kp", "KP_N7"]), qmk_plain("KC_P")]))
 
 
 class QmkKeymap(unittest.TestCase):

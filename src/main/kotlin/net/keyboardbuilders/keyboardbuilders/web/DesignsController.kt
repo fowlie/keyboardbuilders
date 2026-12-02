@@ -13,6 +13,9 @@ import net.keyboardbuilders.keyboardbuilders.domain.Selection
 import net.keyboardbuilders.keyboardbuilders.domain.Sort
 import net.keyboardbuilders.keyboardbuilders.domain.UnreadableQuery
 import net.keyboardbuilders.keyboardbuilders.domain.parseShorthandQuery
+import net.keyboardbuilders.keyboardbuilders.domain.parseSizeQuery
+import net.keyboardbuilders.keyboardbuilders.domain.FacetValue
+import net.keyboardbuilders.keyboardbuilders.domain.Term
 import net.keyboardbuilders.keyboardbuilders.domain.forShorthand
 import net.keyboardbuilders.keyboardbuilders.domain.readingFor
 import net.keyboardbuilders.keyboardbuilders.persistence.DesignQueries
@@ -99,6 +102,15 @@ class DesignsController(
         // reading, and a better one should not be stuck in a browser's cache.
         q?.let(::parseShorthandQuery)?.let { shorthand ->
             val asked = facets.forShorthand(facets.readingFor(shorthand))
+            return ModelAndView(RedirectView("/designs?${pageQuery(asked, null, sort)}"))
+        }
+        // `65%`, `TKL`: the size filter, the same way (`SizeSearch.kt`).
+        q?.let(::parseSizeQuery)?.let { size ->
+            val asked = Facets(
+                (facets.groups.filterNot { it.key == FacetKey.Size } +
+                    Selection(FacetKey.Size, setOf(Term.Exact(FacetValue(size.token)))))
+                    .sortedBy { it.key.ordinal },
+            )
             return ModelAndView(RedirectView("/designs?${pageQuery(asked, null, sort)}"))
         }
 

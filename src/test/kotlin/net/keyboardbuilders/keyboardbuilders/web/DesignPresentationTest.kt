@@ -1,6 +1,7 @@
 package net.keyboardbuilders.keyboardbuilders.web
 
 import net.keyboardbuilders.keyboardbuilders.catalog.ControllerCatalog
+import net.keyboardbuilders.keyboardbuilders.domain.LayoutSize
 import net.keyboardbuilders.keyboardbuilders.domain.Ancestor
 import net.keyboardbuilders.keyboardbuilders.domain.BuildMethod
 import net.keyboardbuilders.keyboardbuilders.domain.Body
@@ -797,6 +798,15 @@ class DesignPresentationTest {
         }
     }
 
+
+    @Test
+    fun `a layout size prints under Shape`() {
+        fun size(extras: DesignExtras) = design(extras = extras).toPage(silhouettes)
+            .specSections.single { it.heading == "Shape" }.lines.single { it.label == "Size" }.value
+
+        assertEquals("65%", size(DesignExtras(layoutSize = Recorded.Known(LayoutSize.SixtyFive))))
+        assertEquals("TKL (80%)", size(DesignExtras(layoutSize = Recorded.Known(LayoutSize.Tkl))))
+    }
 
     @Test
     fun `a split's thumb keys print per hand under Shape, and the gap as not recorded`() {

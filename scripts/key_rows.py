@@ -169,6 +169,42 @@ def arrow_keys(plain):
     return all(a in plain for a in ARROWS)
 
 
+NUMPAD = re.compile(r"P[0-9]|P(?:SLS|AST|MNS|PLS|ENT|DOT|CMM|EQL)|KP_\w+")
+NUMPAD_YES = 10   # a numpad's 17 keys, less the few a compact board folds onto others
+
+
+def numpad_keys(plain):
+    return sum(k == "NUMPAD" for k in plain)
+
+
+def layout_size(number_row, function_row, arrows, numpad, width, height):
+    """The size a one-piece, row-staggered or ortho board is sold as ("60", "65", "75",
+    "tkl", "96", "100", "40"), or None.
+
+    Owner, 2026-12-02: search by 65%, 75%. The names are conventions, so each is pinned to
+    the dedicated keys this file already reads plus the layout's width and height in key
+    units, fitted against the boards named for their size (`60`, `65`, `75`, `tkl` in the
+    name all agree). A shape between two of them, or bigger than full size, is None.
+    `width` and `height` are the layout's extent, not its key centres."""
+    if number_row is None or function_row is None or arrows is None:
+        return None
+    if numpad >= NUMPAD_YES:
+        if not (number_row and function_row and 6 <= height <= 7.5):
+            return None
+        return "100" if 21 <= width <= 23 else "96" if 18.5 <= width < 21 else None
+    if numpad:
+        return None
+    if number_row and function_row and arrows and 6 <= height <= 7:
+        return "75" if 15.75 <= width <= 17.25 else "tkl" if 17.75 <= width <= 18.75 else None
+    if number_row and not function_row and height <= 5.5:
+        if arrows:
+            return "65" if 15.75 <= width <= 17.25 else None
+        return "60" if 14.75 <= width <= 15.25 else None
+    if not number_row and not function_row and height <= 4.25 and 11.5 <= width <= 15.25:
+        return "40"
+    return None
+
+
 # -- Shared parsing -------------------------------------------------------------------
 
 def _strip_comments(text):
@@ -262,6 +298,8 @@ def _name(key):
         return key
     if key in PUNCTUATION:
         return "PUNCT"
+    if NUMPAD.fullmatch(key):
+        return "NUMPAD"
     return {"UP": "UP", "UP_ARROW": "UP", "UARW": "UP",
             "DOWN": "DOWN", "DOWN_ARROW": "DOWN", "DARW": "DOWN",
             "LEFT": "LEFT", "LEFT_ARROW": "LEFT", "LARW": "LEFT",

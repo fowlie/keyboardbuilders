@@ -5,6 +5,10 @@ The rules are `key_rows.py`'s. This finds, for each of a design's firmware recor
 default keymap and the position of every key, and writes one `{slug: true/false}` file
 per field for `measured_fields.py`. A slug missing from a file is Unknown.
 
+LAYOUT SIZE (60%, 65%, TKL...) is `key_rows.layout_size`, asked only of a one-piece board
+that is not column-staggered: the names belong to the row-staggered (and ortho 40%) world,
+and an Atreus is not a 40%.
+
 THUMB KEYS, on splits only, are first what the author states: a QMK layout named
 `LAYOUT_split_3x5_3` says three. Only where no record states it does the measured count
 (`key_rows.thumb_keys`, which leaves the unclear cases Unknown) stand in.
@@ -31,7 +35,8 @@ from build_silhouettes import merged_layouts  # noqa: E402
 from zmk_physical_layouts import physical_layouts  # noqa: E402
 
 FIELDS = {"numberRow": "number-row-scan.json", "functionRow": "function-row-scan.json",
-          "arrowKeys": "arrow-keys-scan.json", "thumbKeys": "thumb-keys-scan.json"}
+          "arrowKeys": "arrow-keys-scan.json", "thumbKeys": "thumb-keys-scan.json",
+          "layoutSize": "layout-size-scan.json"}
 
 
 def qmk_keymap(record_dir, root):
@@ -48,7 +53,8 @@ def qmk_keymap(record_dir, root):
 
 
 def qmk_positions(kb_id, root, macro, count):
-    """Key centres for the layout `macro` names, if it has `count` keys."""
+    """`(key centres, (width, height))` for the layout `macro` names, if it has `count`
+    keys; the extent is the layout's edges in key units."""
     info = {}
     parts = kb_id.split("/")
     for i in range(len(parts)):
@@ -63,7 +69,14 @@ def qmk_positions(kb_id, root, macro, count):
     layout = merged_layouts(kb_id, root).get(macro)
     if not layout or len(layout["layout"]) != count:
         return None
-    return [(k["x"] + k.get("w", 1) / 2, k["y"] + k.get("h", 1) / 2) for k in layout["layout"]]
+    keys = [(k["x"], k["y"], k.get("w", 1), k.get("h", 1)) for k in layout["layout"]]
+    return [(x + w / 2, y + h / 2) for x, y, w, h in keys], extent(keys)
+
+
+def extent(keys):
+    """`(width, height)` of `(x, y, w, h)` keys, unrotated."""
+    return (round(max(x + w for x, _, w, _ in keys) - min(x for x, *_ in keys), 2),
+            round(max(y + h for _, y, _, h in keys) - min(y for _, y, *_ in keys), 2))
 
 
 def read_qmk(kb_id, root):
@@ -76,8 +89,8 @@ def read_qmk(kb_id, root):
     macro, tokens = layer
     taps = [key_rows.qmk_tap(t) for t in tokens]
     plain = [key_rows.qmk_plain(t) for t in tokens]
-    pos = qmk_positions(kb_id, root, macro, len(tokens)) if macro else None
-    return taps, plain, pos, key_rows.stated_thumbs(macro)
+    pos, size = (qmk_positions(kb_id, root, macro, len(tokens)) if macro else None) or (None, None)
+    return taps, plain, pos, key_rows.stated_thumbs(macro), size
 
 
 def read_zmk(shield, local, upstream):
@@ -93,16 +106,20 @@ def read_zmk(shield, local, upstream):
     plain = [key_rows.zmk_plain(b) for b in bindings]
     layout = physical_layouts(where, upstream).get(len(bindings))
     pos = [(k[0] + k[2] / 2, k[1] + k[3] / 2) for k in layout["keys"]] if layout else None
-    return taps, plain, pos, None
+    return taps, plain, pos, None, extent([k[:4] for k in layout["keys"]]) if layout else None
 
 
-def answers(reading, split):
+def answers(reading, split, column=False):
     """`{field: value}` from one record's reading; a field it can't answer is absent.
     `statedThumbs` is kept apart from the measured `thumbKeys` so the stated one can win."""
-    taps, plain, pos, stated = reading
+    taps, plain, pos, stated, size = reading
     out = {"arrowKeys": key_rows.arrow_keys(plain)}
     if pos:
         out["numberRow"], out["functionRow"] = key_rows.rows_above(taps, pos)
+        if not split and not column and size:
+            out["layoutSize"] = key_rows.layout_size(
+                out["numberRow"], out["functionRow"], out["arrowKeys"],
+                key_rows.numpad_keys(plain), *size)
     if split:
         out["statedThumbs"] = stated
         out["thumbKeys"] = key_rows.thumb_keys(taps, pos) if pos else None
@@ -148,7 +165,8 @@ def main():
                 if shield and shield.get("dir"):
                     reading = read_zmk(shield, reg.local(tree), upstream_zmk)
             if reading:
-                readings.append(answers(reading, (d.get("body") or {}).get("kind") == "split"))
+                readings.append(answers(reading, (d.get("body") or {}).get("kind") == "split",
+                                        d.get("stagger") == "column"))
         found, disputed = agree(readings)
         stated = found.pop("statedThumbs", None)
         if stated is not None:
@@ -161,9 +179,9 @@ def main():
 
     for field, name in FIELDS.items():
         (REPO/"data"/name).write_text(json.dumps(out[field], indent=1, sort_keys=True) + "\n")
-        if field == "thumbKeys":
+        if field in ("thumbKeys", "layoutSize"):
             tally = collections.Counter(out[field].values())
-            print(f"  {field:<12} " + ", ".join(f"{n} thumbs: {c}" for n, c in sorted(tally.items()))
+            print(f"  {field:<12} " + ", ".join(f"{n}: {c}" for n, c in sorted(tally.items()))
                   + f"   -> data/{name}")
             continue
         yes = sum(out[field].values())

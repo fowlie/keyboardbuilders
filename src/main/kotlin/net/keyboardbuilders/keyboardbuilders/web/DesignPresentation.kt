@@ -285,7 +285,7 @@ internal fun Set<SourceRef>.credit(): Credit? =
  */
 enum class SpecSection(val heading: String, val labels: List<String>) {
     Shape("Shape", listOf(
-        "Body", "Split link", "Thumb keys", "Splay", "Stagger", "Key spacing", "Number row", "Function row", "Arrow keys",
+        "Body", "Size", "Split link", "Thumb keys", "Splay", "Stagger", "Key spacing", "Number row", "Function row", "Arrow keys",
     )),
     Switches("Switches", listOf("Switch footprint", "Hotswap")),
     Electronics("Electronics", listOf(
@@ -799,6 +799,9 @@ fun Design.toPage(
                 named?.let { SpecLine("Split link", it) }
                     ?: SpecLine("Split link", NOT_RECORDED, recorded = false)
             },
+            // Only where measured: most one-piece boards (macropads, ergo boards) are sold
+            // as no size at all, so a "not recorded" line would read as a gap.
+            extras.layoutSize.knownOrNull()?.let { SpecLine("Size", it.label) },
             // Splits only, as the link above: "per hand" means nothing on one piece.
             (core.body as? Body.Split)?.let {
                 val thumbs = extras.thumbKeys.knownOrNull()

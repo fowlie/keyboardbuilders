@@ -473,4 +473,10 @@ class FilteringTest {
                      mockMvc.get("/designs?body=unibody&pitch=choc") { param("q", "3x5+3") }
                          .andReturn().response.redirectedUrl)
     }
+
+    @Test
+    fun `a size search redirects to the size filter`() {
+        assertEquals("/designs?size=65",
+                     mockMvc.get("/designs") { param("q", "65%") }.andReturn().response.redirectedUrl)
+    }
 }

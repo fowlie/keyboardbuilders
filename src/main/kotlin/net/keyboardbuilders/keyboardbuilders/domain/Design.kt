@@ -1052,6 +1052,25 @@ sealed interface HostPort {
  */
 enum class Stagger { Ortho, Row, Column }
 
+/**
+ * The size a one-piece keyboard is sold as, read off its firmware: [DesignExtras.layoutSize].
+ * [token] is the URL's word for it, [label] the reader's.
+ */
+enum class LayoutSize(val token: String, val label: String) {
+    Forty("40", "40%"),
+    Sixty("60", "60%"),
+    SixtyFive("65", "65%"),
+    SeventyFive("75", "75%"),
+    Tkl("tkl", "TKL (80%)"),
+    NinetySix("96", "96%"),
+    Full("100", "Full size (100%)"),
+    ;
+
+    companion object {
+        fun of(token: String) = entries.firstOrNull { it.token == token }
+    }
+}
+
 // ---------------------------------------------------------------------------
 // based_on — crediting an ancestor design. Backlog #24, resolved by ticket 22
 // (ticket 22).
@@ -1266,6 +1285,14 @@ data class DesignExtras(
      * that borrows another board's firmware. Unknown on every one-piece board.
      */
     val thumbKeys: Recorded<Int> = Recorded.Unknown,
+
+    /**
+     * 60%, 65%, TKL... (owner, 2026-12-02). `key_rows.layout_size`: the dedicated rows,
+     * arrows and numpad this file already reads, plus the layout's width and height in
+     * key units, fitted against boards named for their size. Asked only of one-piece
+     * boards that are not column-staggered; a shape between two sizes stays Unknown.
+     */
+    val layoutSize: Recorded<LayoutSize> = Recorded.Unknown,
 
     /**
      * The receptacle on this design's own board that the computer's cable plugs into —

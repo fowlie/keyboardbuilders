@@ -1,5 +1,6 @@
 package net.keyboardbuilders.keyboardbuilders.catalog
 
+import net.keyboardbuilders.keyboardbuilders.domain.LayoutSize
 import net.keyboardbuilders.keyboardbuilders.domain.Ancestor
 import net.keyboardbuilders.keyboardbuilders.domain.BoardDrawn
 import net.keyboardbuilders.keyboardbuilders.domain.FamilyName
@@ -356,6 +357,16 @@ class SeedDesignCatalogTest {
         assertEquals(3, of("corne-cherry-v4"))
         assertEquals(2, of("sweep-2"))
         assertEquals(null, of("lily58"))
+    }
+
+    @Test
+    fun `layout size, against boards named for theirs`() {
+        fun of(slug: String) = catalog.bySlug(slug)?.extras?.layoutSize?.knownOrNull()
+
+        assertEquals(LayoutSize.SixtyFive, of("kbic65"))
+        assertEquals(LayoutSize.Tkl, of("decentkl"))
+        assertEquals(LayoutSize.Sixty, of("paws60"))
+        assertEquals(null, of("corne-cherry-v4"))
     }
 
     /**
