@@ -14,7 +14,7 @@
 
      `<details>` rather than script, since v0.5 loads none. Which groups open is
      `FacetRail.kt`'s decision, never this template's. --%>
-<details class="rail-acc" open="${group.openByDefault}">
+<details class="rail-acc" id="filter-${group.key}" open="${group.openByDefault}">
 <summary>${group.heading}</summary>
 <fieldset class="facet">
     <ul>

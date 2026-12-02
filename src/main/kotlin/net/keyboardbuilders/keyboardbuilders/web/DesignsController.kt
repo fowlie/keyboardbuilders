@@ -515,7 +515,8 @@ internal fun indexHead(
 }
 
 /** One applied filter, as a chip: what it says and the URL that removes it. */
-data class AppliedFilter(val label: String, val without: String)
+/** [group] is the rail group's URL key, for the chip's link to it; null for the search. */
+data class AppliedFilter(val label: String, val without: String, val group: String? = null)
 
 /** One zero-recovery offer: drop this filter and find this many. */
 data class Relaxed(val label: String, val count: Int, val href: String)
@@ -563,6 +564,7 @@ private fun chips(facets: Facets, q: String?, sort: String? = null): List<Applie
             label = "${group.key.param.replace('_', ' ')}: " +
                 group.terms.joinToString(" or ") { it.token },
             without = link(facets, q, sort, without = group),
+            group = group.key.param,
         ))
     }
 }

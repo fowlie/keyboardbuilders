@@ -91,12 +91,21 @@
                  and it is the same URL grammar as the rest of this page. The LABEL is not
                  a link, so clicking a chip to read it cannot throw the filter away.
 
+                 The label of a facet chip links to its group on the rail (owner,
+                 2026-12-02), which a ticked filter already holds open, so no script is
+                 needed to land on it; the one below only opens the rail on a phone.
+
                  NO BACKTICKS IN HERE. This template is one big content block delimited by
                  them, so a backtick even inside a comment closes it, and the error names a
                  line far away. Same note is on designs/show.kte. --%>
             @for(chip in applied)
                 <span class="chip">
-                    <span class="chip-label">${chip.label}</span>
+                    @if(chip.group != null)
+                        <a class="chip-label" href="#filter-${chip.group}"
+                           title="Show this filter">${chip.label}</a>
+                    @else
+                        <span class="chip-label">${chip.label}</span>
+                    @endif
                     <a class="chip-drop" href="${chip.without}"
                        aria-label="Remove filter: ${chip.label}" title="Remove this filter">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
@@ -194,6 +203,13 @@
      with scripting off -- so a shortcut that only makes an existing control faster to
      reach keeps that guarantee exactly. Forgejo #25. --%>
 <script>
+    // A chip's link to its rail group: on a phone the rail is folded away, so unfold it
+    // first or the jump lands on nothing.
+    document.addEventListener("click", function (e) {
+        var link = e.target.closest && e.target.closest("a.chip-label");
+        var toggle = document.getElementById("rail-toggle");
+        if (link && toggle) toggle.checked = true;
+    });
     document.addEventListener("keydown", function (e) {
         if (!(e.metaKey || e.ctrlKey) || e.key.toLowerCase() !== "k") return;
         var box = document.getElementById("q");

@@ -906,6 +906,12 @@ nav.pages .spent { color: var(--rule); }
 }
 .chip-drop:hover, .chip-drop:focus-visible { color: var(--fg); background: var(--rule); }
 .chip-drop svg { display: block; }
+a.chip-label { color: inherit; text-decoration: none; }
+a.chip-label:hover, a.chip-label:focus-visible { text-decoration: underline; }
+/* Where a chip's link lands: a little room above, and a short flash so the eye finds it. */
+.rail-acc { scroll-margin-top: 1rem; }
+.rail-acc:target > summary { animation: rail-landed 1.6s ease-out; }
+@keyframes rail-landed { from { background: var(--rule); } to { background: transparent; } }
 .chips .clear { font-size: 0.85rem; color: var(--muted); }
 
 .recover { border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.2rem; }

@@ -479,4 +479,15 @@ class FilteringTest {
         assertEquals("/designs?size=65",
                      mockMvc.get("/designs") { param("q", "65%") }.andReturn().response.redirectedUrl)
     }
+
+    /** Owner, 2026-12-02: a chip's label takes the reader to its group on the rail. */
+    @Test
+    fun `a filter chip links to its own group on the rail`() {
+        val html = page("?pitch=choc&size=65").contentAsString
+
+        for (param in listOf("pitch", "size")) {
+            assertTrue("""class="chip-label" href="#filter-$param"""" in html, "no chip link to $param")
+            assertTrue("""id="filter-$param"""" in html, "no rail group $param to land on")
+        }
+    }
 }
