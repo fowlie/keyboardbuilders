@@ -2009,6 +2009,48 @@
   "mm": 17.0,
   "pitch": "choc_18x17"
  },
+ "piit79/discipad\tpro/discipad-pro.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 20,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "piit79/discipline\tdiscipline-pcb.kicad_pcb": {
+  "confidence": 0.93,
+  "keys": 59,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "piit79/donegal-c\tdonegal-c.kicad_pcb": {
+  "confidence": 0.93,
+  "keys": 54,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "piit79/lumberjack-pro-keyboard\tlumberjack-pro-keyboard.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 60,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "piit79/mysteripad\tmysteripad_pcb.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 16,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "piit79/plaid-c\tpcb/plaid.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 44,
+  "mm": 19.0,
+  "pitch": "mx_19.05"
+ },
+ "piit79/rev57lp\tpcb/rev57lp.kicad_pcb": {
+  "confidence": 0.88,
+  "keys": 57,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
  "pimentoso/touhoupad_v2\tkicad/project.kicad_pcb": {
   "confidence": 1.0,
   "keys": 10,

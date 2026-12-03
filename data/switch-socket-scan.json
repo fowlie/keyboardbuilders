@@ -152,7 +152,9 @@
   "hotswap"
  ],
  "discipad": [],
+ "discipad-pro": [],
  "discipline": [],
+ "discipline-v1-5": [],
  "dizzy40": [],
  "dk60": [],
  "dm9records-ergoinu": [],
@@ -160,6 +162,7 @@
   "hotswap"
  ],
  "dolphin": [],
+ "donegal-c": [],
  "draculad": [],
  "drink-me-usb-c": [],
  "drink-me-usb-micro": [],
@@ -365,6 +368,7 @@
   "hotswap"
  ],
  "lumberjack": [],
+ "lumberjack-pro": [],
  "lunakey-mini": [
   "hotswap"
  ],
@@ -409,6 +413,7 @@
  "morizon-choc": [],
  "morizon-mx": [],
  "mx-5160": [],
+ "mysteripad": [],
  "mysterium": [],
  "nack": [
   "hotswap"
@@ -486,6 +491,7 @@
  ],
  "pix": [],
  "plaid": [],
+ "plaid-c": [],
  "plain60-c": [],
  "pluckey": [],
  "pluto12": [],
@@ -505,6 +511,9 @@
   "hotswap"
  ],
  "redox-rev1": [],
+ "rev57lp": [
+  "hotswap"
+ ],
  "reviung34": [],
  "reviung34-split": [
   "hotswap"

@@ -1086,7 +1086,27 @@
   ]
  },
  {
+  "slug": "discipad-pro",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085-offset-pads"
+  ]
+ },
+ {
   "slug": "discipline",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085"
+  ]
+ },
+ {
+  "slug": "discipline-v1-5",
   "hardest": "smd_fine",
   "driven_by": [
    "usb"
@@ -1151,6 +1171,16 @@
   "footprints": [
    "package_sot-23-6",
    "conn_hro-type-c-31-m-12"
+  ]
+ },
+ {
+  "slug": "donegal-c",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085-offset-pads"
   ]
  },
  {
@@ -2467,6 +2497,16 @@
   ]
  },
  {
+  "slug": "lumberjack-pro",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085-offset-pads"
+  ]
+ },
+ {
   "slug": "lunakey-mini",
   "hardest": "smd_hand",
   "driven_by": [
@@ -2764,6 +2804,16 @@
   "footprints": [
    "hro-type-c-31-m-13",
    "usblc6-2sc6"
+  ]
+ },
+ {
+  "slug": "mysteripad",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085-offset-pads"
   ]
  },
  {
@@ -3173,6 +3223,16 @@
   ]
  },
  {
+  "slug": "plaid-c",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_gct_usb4085-offset-pads"
+  ]
+ },
+ {
   "slug": "plain60-c",
   "hardest": "smd_fine",
   "driven_by": [
@@ -3311,6 +3371,16 @@
   ],
   "footprints": [
    "trrs-pj-320a-dual"
+  ]
+ },
+ {
+  "slug": "rev57lp",
+  "hardest": "through_hole",
+  "driven_by": [
+   "connector"
+  ],
+  "footprints": [
+   "pinheader_1x02_p2.54mm_vertical"
   ]
  },
  {

@@ -5628,3 +5628,74 @@ name     = "MagSplit"
 verdict  = "confirmed"
 signal   = "human"
 note     = "2026-12-03, on the owner's go-ahead to fix it. The two halves of one split: MagSplitMain and MagSplitSecondary each place 27 switches, and the record firmware/magsplit has 54 keys on LAYOUT_ortho_staggered_5x12 with split enabled. Without this row the board-first pass published each half as its own design (mag-split, mag-split-secondary). The modules/ boards (DialPad, MacroPad) are attachments with their own records."
+
+
+[[entry]]
+tree     = "piit79-qmk"
+id       = "42keebs/plaid_c"
+source   = "piit79/plaid-c"
+boards   = ["pcb/plaid.kicad_pcb"]
+name     = "Plaid-C"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/rev57lp"
+source   = "piit79/rev57lp"
+boards   = ["pcb/rev57lp.kicad_pcb"]
+name     = "Rev57LP"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-qmk"
+id       = "42keebs/donegal_c"
+source   = "piit79/donegal-c"
+boards   = ["donegal-c.kicad_pcb"]
+name     = "Donegal-C"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/mysteripad"
+source   = "piit79/mysteripad"
+boards   = ["mysteripad_pcb.kicad_pcb"]
+name     = "Mysteripad"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/discipad"
+source   = "piit79/discipad"
+boards   = ["pro/discipad-pro.kicad_pcb"]
+name     = "Discipad Pro"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/discipline"
+source   = "piit79/discipline"
+boards   = ["discipline-pcb.kicad_pcb"]
+name     = "Discipline v1.5"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/lumberjack_pro"
+source   = "piit79/lumberjack-pro-keyboard"
+boards   = ["lumberjack-pro-keyboard.kicad_pcb"]
+name     = "Lumberjack Pro"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03. The switch PCB; the repo's other .kicad_pcb files are plates and bottom panels."

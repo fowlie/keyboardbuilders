@@ -7523,3 +7523,82 @@ stated   = "https://github.com/soundsewcrazy/Scarab"
 signal   = "discovery"
 verdict  = "confirmed"
 note     = "2026-12-03: the owner ruled soundsewcrazy/Scarab a design (seed/discoveries.toml); the record `qmk_files/omnidross_scarab/dynastinae/promicro` sits in that repo, so it is its own source."
+
+# 42. KEEBS REDESIGNS, 2026-12-03 (#118, owner): each the shop's own PCB in a repo of piit79's.
+
+[[entry]]
+tree     = "piit79-qmk"
+id       = "42keebs/plaid_c"
+name     = "Plaid-C"
+source   = "piit79/plaid-c"
+path     = false
+stated   = "https://github.com/piit79/plaid-c"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. README: \"an updated version modified to use USB-C instead of Mini USB by piit79\"; a fork of hsgw/plaid. Record: Plaid-C, 47/48 keys (MIT/grid), ATmega328P, USBaspLoader."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/rev57lp"
+name     = "Rev57LP"
+source   = "piit79/rev57lp"
+path     = false
+stated   = "https://github.com/piit79/rev57lp"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. README: 57 keys, inspired by Reviung41, Choc V1 hotswap; a fork of fredbabe/reviung_ish_pcb with \"further modifications made by 42. Keebs\". Record: 57 keys on LAYOUT_ergo5x12, ATmega32U4."
+
+[[entry]]
+tree     = "piit79-qmk"
+id       = "42keebs/donegal_c"
+name     = "Donegal-C"
+source   = "piit79/donegal-c"
+path     = false
+stated   = "https://github.com/piit79/donegal-c"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. README: a fork of Yiancar's Gingham, via gipetto's Gingerham, \"further modified and refined by piit79\" (USB-C). Record keyboard_name still says Gingham: 63/64 keys, 60% ANSI/ISO."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/mysteripad"
+name     = "Mysteripad"
+source   = "piit79/mysteripad"
+path     = false
+stated   = "https://github.com/piit79/mysteripad"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. README: a through-hole hotswap numpad matching the Mysterium, 17-22 keys, 0-4 encoders. Not a fork. Record: 22 positions on LAYOUT_numpad_6x4, ATmega328P. The product page: inspired by Discipad, created from scratch -- inspiration, not based_on."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/discipad"
+name     = "Discipad Pro"
+source   = "piit79/discipad"
+path     = false
+stated   = "https://github.com/piit79/discipad"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. A fork of coseyfannitutti/discipad; the Pro board is pro/discipad-pro.kicad_pcb (the root board is the original's). Record 42keebs/discipad: 20 positions on LAYOUT_numpad_5x4."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/discipline"
+name     = "Discipline v1.5"
+source   = "piit79/discipline"
+path     = false
+stated   = "https://github.com/piit79/discipline"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. A fork of coseyfannitutti/discipline whose default branch is v1.5; the product page: \"Based on Discipline V1 and modified by 42. Keebs\" (ANSI and ISO, optional encoder). Record: 69/70 keys, LAYOUT_65_ansi/iso, ATmega32A."
+
+[[entry]]
+tree     = "piit79-vial"
+id       = "42keebs/lumberjack_pro"
+name     = "Lumberjack Pro"
+source   = "piit79/lumberjack-pro-keyboard"
+path     = false
+stated   = "https://github.com/piit79/lumberjack-pro-keyboard"
+signal   = "dev-seed"
+verdict  = "confirmed"
+note     = "Added on the owner's request. README: a hotswap 5x12 ortho PCB for the Frood or nice!nano, fits standard 60% tray-mount cases; the product page: \"Redesigned by 42. Keebs based on the original design by Paul James a.k.a. peej\". Record: 61 keys, Frood."

@@ -166,7 +166,13 @@
   "trackpad"
  ],
  "discipad": [],
+ "discipad-pro": [
+  "encoder"
+ ],
  "discipline": [],
+ "discipline-v1-5": [
+  "encoder"
+ ],
  "dizzy40": [],
  "dk60": [],
  "dm9records-ergoinu": [],
@@ -174,6 +180,9 @@
   "encoder"
  ],
  "dolphin": [],
+ "donegal-c": [
+  "display"
+ ],
  "draculad": [
   "encoder"
  ],
@@ -373,6 +382,9 @@
   "display"
  ],
  "lumberjack": [],
+ "lumberjack-pro": [
+  "encoder"
+ ],
  "lunakey-mini": [
   "display"
  ],
@@ -428,6 +440,9 @@
  "morizon-choc": [],
  "morizon-mx": [],
  "mx-5160": [],
+ "mysteripad": [
+  "encoder"
+ ],
  "mysterium": [],
  "nack": [],
  "nafuda": [],
@@ -480,6 +495,9 @@
   "display"
  ],
  "plaid": [],
+ "plaid-c": [
+  "display"
+ ],
  "plain60-c": [
   "speaker"
  ],
@@ -506,6 +524,7 @@
   "display"
  ],
  "redox-rev1": [],
+ "rev57lp": [],
  "reviung34": [],
  "reviung34-split": [],
  "reviung41": [],

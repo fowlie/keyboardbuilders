@@ -94,3 +94,56 @@ sells   = "kit"
 url     = "https://shop.yushakobo.jp/products/7948"
 checked = "2026-12-02"
 by      = "fowlie"
+
+# -- 42. Keebs' own redesigns, 2026-12-03: each kit page links the design's piit79 repo. --
+
+# Plaid Pro Hotswap (42keebs' page links piit79/plaid-c) is NOT plaid-c: that board places
+# Mill-Max/solder pads, no hotswap sockets (board scan, 2026-12-03). Its PCB is not in the repo.
+
+[[sells]]
+design  = "rev57lp"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/rev57lp-50-low-profile-hotswap-ergo-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "donegal-c"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/with-discrete-mcu/donegal-c-60-keyboard-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "mysteripad"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/with-discrete-mcu/mysteripad-hotswap-numpad-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "discipad-pro"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/with-discrete-mcu/discipad-pro-hotswap-numpad-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "discipline-v1-5"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/with-discrete-mcu/discipline-65-ansi-iso-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "lumberjack-pro"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/lumberjack-pro-hotswap-50-ortho-kit/"
+checked = "2026-12-03"
+by      = "agent"

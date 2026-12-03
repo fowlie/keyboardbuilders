@@ -3276,6 +3276,76 @@
   "root": null,
   "stargazers_count": 8
  },
+ "piit79/discipad": {
+  "archived": false,
+  "description": "17-key numpad assembled with only through hole components, including usb type-c",
+  "fork": true,
+  "full_name": "piit79/discipad",
+  "parent": "coseyfannitutti/discipad",
+  "pushed_at": "2023-10-02T09:04:30Z",
+  "root": "coseyfannitutti/discipad",
+  "stargazers_count": 9
+ },
+ "piit79/discipline": {
+  "archived": false,
+  "description": "65% keyboard assembled with only through hole components, including usb type-c",
+  "fork": true,
+  "full_name": "piit79/discipline",
+  "parent": "coseyfannitutti/discipline",
+  "pushed_at": "2023-10-19T13:44:32Z",
+  "root": "coseyfannitutti/discipline",
+  "stargazers_count": 6
+ },
+ "piit79/donegal-c": {
+  "archived": false,
+  "description": "a fork of the gingham keyboard pcb which keeps the iso 60% layout but drops the i/o expander. ",
+  "fork": true,
+  "full_name": "piit79/donegal-c",
+  "parent": "itsnoteasy/gingerham",
+  "pushed_at": "2022-12-07T09:43:33Z",
+  "root": "itsnoteasy/gingerham",
+  "stargazers_count": 4
+ },
+ "piit79/lumberjack-pro-keyboard": {
+  "archived": false,
+  "description": "5x12 ortholinear through-hole component keyboard PCB for standard 60% cases",
+  "fork": true,
+  "full_name": "piit79/lumberjack-pro-keyboard",
+  "parent": "peej/lumberjack-keyboard",
+  "pushed_at": "2026-01-22T09:34:20Z",
+  "root": "peej/lumberjack-keyboard",
+  "stargazers_count": 2
+ },
+ "piit79/mysteripad": {
+  "archived": false,
+  "description": "A through-hole mechanical numpad with an extra row to match the Mysterium keyboard",
+  "fork": false,
+  "full_name": "piit79/mysteripad",
+  "parent": null,
+  "pushed_at": "2022-08-27T16:02:52Z",
+  "root": null,
+  "stargazers_count": 12
+ },
+ "piit79/plaid-c": {
+  "archived": false,
+  "description": "12x4 ortholinear usb keyboard made by Through Hole components ONLY.",
+  "fork": true,
+  "full_name": "piit79/plaid-c",
+  "parent": "hsgw/plaid",
+  "pushed_at": "2023-05-29T00:11:14Z",
+  "root": "hsgw/plaid",
+  "stargazers_count": 31
+ },
+ "piit79/rev57lp": {
+  "archived": false,
+  "description": "Ergonomic low-profile keyboard using Choc switches inspired by Reviung41 with added number row",
+  "fork": true,
+  "full_name": "piit79/rev57lp",
+  "parent": "fredbabe/reviung_ish_pcb",
+  "pushed_at": "2024-03-27T15:36:16Z",
+  "root": "fredbabe/reviung_ish_pcb",
+  "stargazers_count": 19
+ },
  "pimentoso/touhoupad_v2": {
   "archived": false,
   "description": "Mechanical gamepad to play Touhou Project games. New version with pcb.",

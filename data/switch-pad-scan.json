@@ -8755,6 +8755,179 @@
   },
   "unnamed": {}
  },
+ "piit79/discipad\tpro/discipad-pro.kicad_pcb": {
+  "accepts": {
+   "discipad:Kailh_MX_Socket-swapped-pads\tmx": 20
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 20
+  },
+  "names": {
+   "discipad:Kailh_MX_Socket-swapped-pads\tsocket\tsmd\tmx": 20
+  },
+  "positions": {
+   "mx": 20
+  },
+  "sockets": {
+   "mx": 20
+  },
+  "unnamed": {}
+ },
+ "piit79/discipline\tdiscipline-pcb.kicad_pcb": {
+  "accepts": {
+   "cftkb:SW_Cherry_MX1A_1.00u_PCB-NOSCREEN\tmillmax+solder": 59,
+   "cftkb:SW_Cherry_MX1A_1.25u_PCBNOSCREEN\tmillmax+solder": 9,
+   "cftkb:SW_Cherry_MX1A_1.50u_PCBNOSCREEN\tmillmax+solder": 6,
+   "cftkb:SW_Cherry_MX1A_1.75u_PCBNOSCREEN\tmillmax+solder": 2,
+   "cftkb:SW_Cherry_MX1A_2.00u_PCBNOSCREEN\tmillmax+solder": 1,
+   "cftkb:SW_Cherry_MX1A_2.25u_PCBNOSCREEN\tmillmax+solder": 2
+  },
+  "drills": {
+   "MX 1.5": 158
+  },
+  "kinds": {
+   "solder": 79
+  },
+  "names": {
+   "cftkb:SW_Cherry_MX1A_1.00u_PCB-NOSCREEN\tsolder\tthru_hole\t-": 59,
+   "cftkb:SW_Cherry_MX1A_1.25u_PCBNOSCREEN\tsolder\tthru_hole\t-": 9,
+   "cftkb:SW_Cherry_MX1A_1.50u_PCBNOSCREEN\tsolder\tthru_hole\t-": 6,
+   "cftkb:SW_Cherry_MX1A_1.75u_PCBNOSCREEN\tsolder\tthru_hole\t-": 2,
+   "cftkb:SW_Cherry_MX1A_2.00u_PCBNOSCREEN\tsolder\tthru_hole\t-": 1,
+   "cftkb:SW_Cherry_MX1A_2.25u_PCBNOSCREEN\tsolder\tthru_hole\t-": 2
+  },
+  "positions": {
+   "millmax+solder": 79
+  },
+  "sockets": {
+   "-": 79
+  },
+  "unnamed": {}
+ },
+ "piit79/donegal-c\tdonegal-c.kicad_pcb": {
+  "accepts": {
+   "MX_Only:MXOnly-1.25U-NoLED\tmillmax+solder": 10,
+   "MX_Only:MXOnly-1.5U-NoLED\tmillmax+solder": 6,
+   "MX_Only:MXOnly-1.75U-NoLED\tmillmax+solder": 1,
+   "MX_Only:MXOnly-1U-NoLED\tmillmax+solder": 54,
+   "MX_Only:MXOnly-2.25U-NoLED\tmillmax+solder": 2,
+   "MX_Only:MXOnly-2.75U-NoLED\tmillmax+solder": 1,
+   "MX_Only:MXOnly-2U-NoLED\tmillmax+solder": 1
+  },
+  "drills": {
+   "MX 1.47": 150
+  },
+  "kinds": {
+   "solder": 75
+  },
+  "names": {
+   "MX_Only:MXOnly-1.25U-NoLED\tsolder\tthru_hole\t-": 10,
+   "MX_Only:MXOnly-1.5U-NoLED\tsolder\tthru_hole\t-": 6,
+   "MX_Only:MXOnly-1.75U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Only:MXOnly-1U-NoLED\tsolder\tthru_hole\t-": 54,
+   "MX_Only:MXOnly-2.25U-NoLED\tsolder\tthru_hole\t-": 2,
+   "MX_Only:MXOnly-2.75U-NoLED\tsolder\tthru_hole\t-": 1,
+   "MX_Only:MXOnly-2U-NoLED\tsolder\tthru_hole\t-": 1
+  },
+  "positions": {
+   "millmax+solder": 75
+  },
+  "sockets": {
+   "-": 75
+  },
+  "unnamed": {}
+ },
+ "piit79/lumberjack-pro-keyboard\tlumberjack-pro-keyboard.kicad_pcb": {
+  "accepts": {
+   "42keebs:Kailh_MX_Socket-swapped-pads+EC11_with_cutouts\tmillmax+mx+solder": 1,
+   "42keebs:Kailh_MX_Socket-swapped-pads-with-cutout\tmx": 60
+  },
+  "drills": {
+   "MX 1.0": 5,
+   "MX 1.5": 2,
+   "MX 1.9": 2,
+   "MX 3.0": 1
+  },
+  "kinds": {
+   "either": 1,
+   "socket": 60
+  },
+  "names": {
+   "42keebs:Kailh_MX_Socket-swapped-pads+EC11_with_cutouts\teither\tsmd+thru_hole\tmx": 1,
+   "42keebs:Kailh_MX_Socket-swapped-pads-with-cutout\tsocket\tsmd\tmx": 60
+  },
+  "positions": {
+   "millmax+mx+solder": 1,
+   "mx": 60
+  },
+  "sockets": {
+   "mx": 61
+  },
+  "unnamed": {}
+ },
+ "piit79/mysteripad\tmysteripad_pcb.kicad_pcb": {
+  "accepts": {
+   "42keebs:Kailh_MX_Socket-swapped-pads\tmx": 16
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 16
+  },
+  "names": {
+   "42keebs:Kailh_MX_Socket-swapped-pads\tsocket\tsmd\tmx": 16
+  },
+  "positions": {
+   "mx": 16
+  },
+  "sockets": {
+   "mx": 16
+  },
+  "unnamed": {}
+ },
+ "piit79/plaid-c\tpcb/plaid.kicad_pcb": {
+  "accepts": {
+   "42keebs:MX-Choc-1U-NoLED\tmillmax+solder": 46,
+   "42keebs:MX-Choc-1U-NoLED-opposite\tmillmax+solder": 2
+  },
+  "drills": {
+   "ChocV1+MX 1.2": 96,
+   "ChocV1+MX 1.47": 96
+  },
+  "kinds": {
+   "solder": 48
+  },
+  "names": {
+   "42keebs:MX-Choc-1U-NoLED\tsolder\tthru_hole\t-": 46,
+   "42keebs:MX-Choc-1U-NoLED-opposite\tsolder\tthru_hole\t-": 2
+  },
+  "positions": {
+   "millmax+solder": 48
+  },
+  "sockets": {
+   "-": 48
+  },
+  "unnamed": {}
+ },
+ "piit79/rev57lp\tpcb/rev57lp.kicad_pcb": {
+  "accepts": {
+   "42keebs:Kailh_socket_PG1350_with_cutouts\tchoc": 57
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 57
+  },
+  "names": {
+   "42keebs:Kailh_socket_PG1350_with_cutouts\tsocket\tsmd\tchoc": 57
+  },
+  "positions": {
+   "choc": 57
+  },
+  "sockets": {
+   "choc": 57
+  },
+  "unnamed": {}
+ },
  "pimentoso/touhoupad_v2\tkicad/project.kicad_pcb": {
   "accepts": {
    "Keebio-Parts:MX_PCB_100H\tmillmax+solder": 10

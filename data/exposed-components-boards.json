@@ -739,7 +739,21 @@
    "keys": 17
   }
  },
+ "discipad-pro": {
+  "pro/discipad-pro.kicad_pcb": {
+   "diodes": 22,
+   "exposed": 22,
+   "keys": 20
+  }
+ },
  "discipline": {
+  "discipline-pcb.kicad_pcb": {
+   "diodes": 71,
+   "exposed": 70,
+   "keys": 71
+  }
+ },
+ "discipline-v1-5": {
   "discipline-pcb.kicad_pcb": {
    "diodes": 71,
    "exposed": 70,
@@ -779,6 +793,13 @@
    "diodes": 24,
    "exposed": 0,
    "keys": 27
+  }
+ },
+ "donegal-c": {
+  "donegal-c.kicad_pcb": {
+   "diodes": 68,
+   "exposed": 68,
+   "keys": 68
   }
  },
  "draculad": {
@@ -1800,6 +1821,13 @@
    "keys": 62
   }
  },
+ "lumberjack-pro": {
+  "lumberjack-pro-keyboard.kicad_pcb": {
+   "diodes": 61,
+   "exposed": 61,
+   "keys": 61
+  }
+ },
  "lunakey-mini": {
   "mini/rev6/pcb/lunakey_mini.kicad_pcb": {
    "diodes": 44,
@@ -2006,6 +2034,13 @@
    "diodes": 91,
    "exposed": 91,
    "keys": 97
+  }
+ },
+ "mysteripad": {
+  "mysteripad_pcb.kicad_pcb": {
+   "diodes": 24,
+   "exposed": 24,
+   "keys": 16
   }
  },
  "mysterium": {
@@ -2333,6 +2368,13 @@
    "keys": 49
   }
  },
+ "plaid-c": {
+  "pcb/plaid.kicad_pcb": {
+   "diodes": 50,
+   "exposed": 50,
+   "keys": 48
+  }
+ },
  "plain60-c": {
   "plain60-c.kicad_pcb": {
    "diodes": 65,
@@ -2462,6 +2504,13 @@
    "diodes": 35,
    "exposed": 0,
    "keys": 35
+  }
+ },
+ "rev57lp": {
+  "pcb/rev57lp.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 57
   }
  },
  "reviung34": {

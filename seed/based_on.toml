@@ -330,3 +330,52 @@ ancestors = [{kind = "held", slug = "architeuthis-dux"}, {kind = "external", nam
 verdict   = "confirmed"
 signal    = "human"
 note      = "Owner, 2026-12-02, from the author's own words in kbd.news's write-up of 2022-09-27 (pasted by the owner): \"The keyboards that mainly inspired me were: Architeuthis dux for the splay, Fifi for the stagger ... and Cantor for the use of a blackpill instead of a pro micro\". INSPIRATIONS, credited as based_on by the owner's ruling -- a departure from KLOR's row, where five stated inspirations were left out. Fifi is not in this corpus; raychengy/fifi_split_keeb is its repo."
+
+
+[[entry]]
+slug      = "plaid-c"
+name      = "Plaid-C"
+ancestors = [{kind = "held", slug = "plaid"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+[[entry]]
+slug      = "rev57lp"
+name      = "Rev57LP"
+ancestors = [{kind = "external", name = "reviung-ish", url = "https://github.com/fredbabe/reviung_ish_pcb"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+[[entry]]
+slug      = "donegal-c"
+name      = "Donegal-C"
+ancestors = [{kind = "held", slug = "yiancardesigns-gingham"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+[[entry]]
+slug      = "discipad-pro"
+name      = "Discipad Pro"
+ancestors = [{kind = "held", slug = "discipad"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+[[entry]]
+slug      = "discipline-v1-5"
+name      = "Discipline v1.5"
+ancestors = [{kind = "held", slug = "discipline"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+[[entry]]
+slug      = "lumberjack-pro"
+name      = "Lumberjack Pro"
+ancestors = [{kind = "held", slug = "lumberjack"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."

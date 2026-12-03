@@ -589,11 +589,23 @@
   ],
   "repo": "coseyfannitutti/discipad"
  },
+ "discipad-pro": {
+  "paths": [
+   "pro/discipad-pro.kicad_pcb"
+  ],
+  "repo": "piit79/discipad"
+ },
  "discipline": {
   "paths": [
    "discipline-pcb.kicad_pcb"
   ],
   "repo": "coseyfannitutti/discipline"
+ },
+ "discipline-v1-5": {
+  "paths": [
+   "discipline-pcb.kicad_pcb"
+  ],
+  "repo": "piit79/discipline"
  },
  "dizzy40": {
   "paths": [
@@ -624,6 +636,12 @@
    "dolphin.kicad_pcb"
   ],
   "repo": "evyd13/fin-pad"
+ },
+ "donegal-c": {
+  "paths": [
+   "donegal-c.kicad_pcb"
+  ],
+  "repo": "piit79/donegal-c"
  },
  "draculad": {
   "paths": [
@@ -1356,6 +1374,12 @@
   ],
   "repo": "peej/lumberjack-keyboard"
  },
+ "lumberjack-pro": {
+  "paths": [
+   "lumberjack-pro-keyboard.kicad_pcb"
+  ],
+  "repo": "piit79/lumberjack-pro-keyboard"
+ },
  "lunakey-mini": {
   "paths": [
    "mini/rev6/pcb/lunakey_mini.kicad_pcb"
@@ -1512,6 +1536,12 @@
    "mx-5160/mx-5160.kicad_pcb"
   ],
   "repo": "evyd13/mx-5160"
+ },
+ "mysteripad": {
+  "paths": [
+   "mysteripad_pcb.kicad_pcb"
+  ],
+  "repo": "piit79/mysteripad"
  },
  "mysterium": {
   "paths": [
@@ -1743,6 +1773,12 @@
   ],
   "repo": "hsgw/plaid"
  },
+ "plaid-c": {
+  "paths": [
+   "pcb/plaid.kicad_pcb"
+  ],
+  "repo": "piit79/plaid-c"
+ },
  "plain60-c": {
   "paths": [
    "plain60-c.kicad_pcb"
@@ -1828,6 +1864,12 @@
    "redox/pcb/rev1.0/kicad_files/redox_rev1.kicad_pcb"
   ],
   "repo": "mattdibi/redox-keyboard"
+ },
+ "rev57lp": {
+  "paths": [
+   "pcb/rev57lp.kicad_pcb"
+  ],
+  "repo": "piit79/rev57lp"
  },
  "reviung34": {
   "paths": [

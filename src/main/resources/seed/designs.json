@@ -8323,6 +8323,94 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Discipad Pro",
+  "slug": "discipad-pro",
+  "sources": [
+   "https://github.com/piit79/discipad"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/discipad",
+    "shield": null,
+    "targetMcu": "atmega328p"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 20
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega328p"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 4,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "ortho",
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "arrowKeys": false,
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "discipad"
+   }
+  ],
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/with-discrete-mcu/discipad-pro-hotswap-numpad-kit/"
+   }
+  ]
+ },
+ {
   "name": "discipline",
   "slug": "discipline",
   "sources": [
@@ -8420,6 +8508,99 @@
    }
   ],
   "pcbFiles": "source"
+ },
+ {
+  "name": "Discipline v1.5",
+  "slug": "discipline-v1-5",
+  "sources": [
+   "https://github.com/piit79/discipline"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/discipline",
+    "shield": null,
+    "targetMcu": "atmega32a"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   },
+   {
+    "keys": 69
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega32a"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 15,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": true,
+  "layoutSize": "65",
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "discipline"
+   }
+  ],
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/with-discrete-mcu/discipline-65-ansi-iso-kit/"
+   }
+  ]
  },
  {
   "name": "dizzy40",
@@ -8828,6 +9009,88 @@
    "copperLayers": 2
   },
   "pcbFiles": "source"
+ },
+ {
+  "name": "Donegal-C",
+  "slug": "donegal-c",
+  "sources": [
+   "https://github.com/piit79/donegal-c"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/donegal_c",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 64
+   },
+   {
+    "keys": 63
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": null
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "extensions": [
+   "display"
+  ],
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "yiancardesigns-gingham"
+   }
+  ],
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/with-discrete-mcu/donegal-c-60-keyboard-kit/"
+   }
+  ]
  },
  {
   "name": "DracuLad",
@@ -18732,6 +18995,97 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Lumberjack Pro",
+  "slug": "lumberjack-pro",
+  "sources": [
+   "https://github.com/piit79/lumberjack-pro-keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/lumberjack_pro",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 61
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 11,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "ortho",
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": true,
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "lumberjack"
+   }
+  ],
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/lumberjack-pro-hotswap-50-ortho-kit/"
+   }
+  ]
+ },
+ {
   "name": "lunakey mini",
   "slug": "lunakey-mini",
   "sources": [
@@ -20911,6 +21265,86 @@
    "copperLayers": 2
   },
   "pcbFiles": "source"
+ },
+ {
+  "name": "Mysteripad",
+  "slug": "mysteripad",
+  "sources": [
+   "https://github.com/piit79/mysteripad"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/mysteripad",
+    "shield": null,
+    "targetMcu": "atmega328p"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 22
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega328p"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 4,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "arrowKeys": false,
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/with-discrete-mcu/mysteripad-hotswap-numpad-kit/"
+   }
+  ]
  },
  {
   "name": "mysterium",
@@ -24066,6 +24500,97 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Plaid-C",
+  "slug": "plaid-c",
+  "sources": [
+   "https://github.com/piit79/plaid-c"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/plaid_c",
+    "shield": null,
+    "targetMcu": "atmega328p"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 48
+   },
+   {
+    "keys": 47
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   },
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.0
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "atmega328p"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 4,
+   "cols": 12,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "display"
+  ],
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "ortho",
+  "exposedComponents": true,
+  "powerSwitch": false,
+  "numberRow": false,
+  "functionRow": false,
+  "arrowKeys": true,
+  "layoutSize": "40",
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "plaid"
+   }
+  ],
+  "pcbFiles": "source"
+ },
+ {
   "name": "plain60 c",
   "slug": "plain60-c",
   "sources": [
@@ -25168,6 +25693,95 @@
    "copperLayers": 2
   },
   "pcbFiles": "source"
+ },
+ {
+  "name": "Rev57LP",
+  "slug": "rev57lp",
+  "sources": [
+   "https://github.com/piit79/rev57lp"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "42keebs/rev57lp",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 57
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "connector"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 12,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": true,
+  "stagger": "column",
+  "powerSwitch": true,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "basedOn": [
+   {
+    "kind": "external",
+    "name": "reviung-ish",
+    "url": "https://github.com/fredbabe/reviung_ish_pcb"
+   }
+  ],
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/rev57lp-50-low-profile-hotswap-ergo-kit/"
+   }
+  ]
  },
  {
   "name": "reviung34",

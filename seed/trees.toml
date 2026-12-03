@@ -249,3 +249,22 @@ ref     = "main"
 local   = "~/code/soundsewcrazy-scarab"
 records = "qmk_files/omnidross_scarab"
 note    = "2026-12-03, taken in by import_discoveries.py (backlog #105 step 2): the owner ruled the repo a design, and its QMK record lives in the repo."
+
+# 42. KEEBS (piit79), 2026-12-03, owner's request (#118): the shop's own redesigns, each with
+# its PCB in a repo of piit79's and its record under keyboards/42keebs on one of two forks.
+# Checked out sparse locally, keyboards/42keebs only.
+[[entry]]
+id     = "piit79-qmk"
+reader = "qmk"
+url    = "https://github.com/piit79/qmk_firmware"
+ref    = "master"
+local  = "~/code/piit79-qmk-firmware"
+note   = "2026-12-03. 42. Keebs' QMK fork: keyboards/42keebs holds plaid_c and donegal_c, which its Vial fork lacks."
+
+[[entry]]
+id     = "piit79-vial"
+reader = "qmk"
+url    = "https://github.com/piit79/vial-qmk"
+ref    = "vial"
+local  = "~/code/piit79-vial-qmk"
+note   = "2026-12-03. 42. Keebs' Vial fork, branch vial: the newer records (lumberjack_pro, rev57lp, mysteripad, discipad, discipline); lumberjack-pro-keyboard's README links it as the firmware."

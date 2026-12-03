@@ -304,8 +304,14 @@
  "discipad": [
   "qmk"
  ],
+ "discipad-pro": [
+  "piit79-vial"
+ ],
  "discipline": [
   "qmk"
+ ],
+ "discipline-v1-5": [
+  "piit79-vial"
  ],
  "dizzy40": [
   "qmk"
@@ -321,6 +327,9 @@
  ],
  "dolphin": [
   "qmk"
+ ],
+ "donegal-c": [
+  "piit79-qmk"
  ],
  "draculad": [
   "qmk"
@@ -664,6 +673,9 @@
  "lumberjack": [
   "qmk"
  ],
+ "lumberjack-pro": [
+  "piit79-vial"
+ ],
  "lunakey-mini": [
   "qmk"
  ],
@@ -741,6 +753,9 @@
  ],
  "mx-5160": [
   "qmk"
+ ],
+ "mysteripad": [
+  "piit79-vial"
  ],
  "mysterium": [
   "qmk"
@@ -853,6 +868,9 @@
  "plaid": [
   "qmk"
  ],
+ "plaid-c": [
+  "piit79-qmk"
+ ],
  "plain60-c": [
   "qmk"
  ],
@@ -892,6 +910,9 @@
  ],
  "redox-rev1": [
   "zmk"
+ ],
+ "rev57lp": [
+  "piit79-vial"
  ],
  "reviung34": [
   "zmk"
