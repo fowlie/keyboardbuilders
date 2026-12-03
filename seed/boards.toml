@@ -5618,3 +5618,13 @@ name     = "Tenax"
 verdict  = "confirmed"
 signal   = "human"
 note     = "2026-12-02. The repo's one board, at its root; the .bak beside it and the tenax-backups zips are KiCad's own backups, not designs."
+
+[[entry]]
+tree     = "cbeniaris-magsplit"
+id       = "magsplit"
+source   = "Cbeniaris/MagSplit"
+boards   = ["main/magSplitMain/MagSplitMain.kicad_pcb", "main/magSplitSecondary/MagSplitSecondary.kicad_pcb"]
+name     = "MagSplit"
+verdict  = "confirmed"
+signal   = "human"
+note     = "2026-12-03, on the owner's go-ahead to fix it. The two halves of one split: MagSplitMain and MagSplitSecondary each place 27 switches, and the record firmware/magsplit has 54 keys on LAYOUT_ortho_staggered_5x12 with split enabled. Without this row the board-first pass published each half as its own design (mag-split, mag-split-secondary). The modules/ boards (DialPad, MacroPad) are attachments with their own records."

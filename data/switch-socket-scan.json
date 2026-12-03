@@ -347,6 +347,9 @@
   "hotswap"
  ],
  "layout-jopr": [],
+ "lazydragon64": [
+  "hotswap"
+ ],
  "lck75": [],
  "leftpaw": [],
  "lily58": [],
@@ -368,11 +371,16 @@
  "m0110a-qmk": [],
  "m0116-usb": [],
  "m3n3van-rev2": [],
+ "macro-pad": [],
  "macro3": [],
  "macrocat": [
   "hotswap"
  ],
+ "macropad4x4v2": [
+  "hotswap"
+ ],
  "madjax-macropad": [],
+ "magsplit": [],
  "maple-computing-minidox-rev1": [],
  "masonry": [
   "hotswap"
@@ -490,6 +498,7 @@
   "hotswap"
  ],
  "punk75": [],
+ "pw13": [],
  "qez": [],
  "quefrency-rev1": [],
  "redherring": [
@@ -518,6 +527,7 @@
  "romeo": [],
  "rosaline": [],
  "rosaline-ortho": [],
+ "ruby66": [],
  "sango": [
   "hotswap"
  ],
@@ -583,6 +593,9 @@
   "hotswap"
  ],
  "splitreus": [],
+ "splittie-qmk": [
+  "hotswap"
+ ],
  "squiggle-36": [],
  "squiggle-goldberg": [],
  "squiggle-low-profile": [],

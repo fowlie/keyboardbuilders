@@ -85,6 +85,16 @@
   "root": "davidphilipbarr/Sweep",
   "stargazers_count": 162
  },
+ "AdJakub/Tznami-pw1.3": {
+  "archived": false,
+  "description": "60% keyboard",
+  "fork": false,
+  "full_name": "AdJakub/Tznami-pw1.3",
+  "parent": null,
+  "pushed_at": "2026-10-12T00:08:18Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "Aidan-OS/Mochi40": {
   "archived": false,
   "description": "A 40% keyboard with an OLED and rotary encoder",
@@ -115,6 +125,26 @@
   "root": null,
   "stargazers_count": 14
  },
+ "Anisur0012/micropad": {
+  "archived": false,
+  "description": null,
+  "fork": false,
+  "full_name": "Anisur0012/micropad",
+  "parent": null,
+  "pushed_at": "2026-11-24T07:47:10Z",
+  "root": null,
+  "stargazers_count": 0
+ },
+ "Bananaking23/splittie": {
+  "archived": false,
+  "description": "I am going to design a board about 18.5x18.5mm in size, it will include leds, kailh switches and diodes, and i am going to create a split keyboard with it.",
+  "fork": false,
+  "full_name": "Bananaking23/splittie",
+  "parent": null,
+  "pushed_at": "2026-10-26T10:45:46Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "Bastardkb/Dilemma": {
   "archived": false,
   "description": null,
@@ -144,6 +174,16 @@
   "pushed_at": "2019-08-10T07:32:25Z",
   "root": null,
   "stargazers_count": 22
+ },
+ "Cbeniaris/MagSplit": {
+  "archived": false,
+  "description": "Split keyboard with magnetic connectors for module attachment!",
+  "fork": false,
+  "full_name": "Cbeniaris/MagSplit",
+  "parent": null,
+  "pushed_at": "2026-12-02T04:25:28Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "Dbroqua/DK60": {
   "archived": false,
@@ -205,6 +245,16 @@
   "root": null,
   "stargazers_count": 47
  },
+ "FishyNavi/keyboard": {
+  "archived": false,
+  "description": "Cool HE keyboard i designed myself!",
+  "fork": false,
+  "full_name": "FishyNavi/keyboard",
+  "parent": null,
+  "pushed_at": "2026-11-02T14:15:25Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "Frooastside/Frooastboard": {
   "archived": false,
   "description": null,
@@ -244,6 +294,16 @@
   "pushed_at": "2022-04-27T14:15:00Z",
   "root": null,
   "stargazers_count": 67
+ },
+ "Maka8295/lazydragon64": {
+  "archived": false,
+  "description": "lazydragon64 split keyboard",
+  "fork": false,
+  "full_name": "Maka8295/lazydragon64",
+  "parent": null,
+  "pushed_at": "2026-12-02T16:49:47Z",
+  "root": null,
+  "stargazers_count": 4
  },
  "MangoIV/dracuLad": {
   "archived": false,
@@ -2866,6 +2926,16 @@
  "monksoffunk/zinc": {
   "error": "gh: Not Found (HTTP 404)"
  },
+ "monstercameron/OmarKeyboard": {
+  "archived": false,
+  "description": "A keyboard made for Omarchy: labeled keys for desks, windows and launchers around a US layout. RP2040, QMK, per-key lights, KiCad and Blender sources.",
+  "fork": false,
+  "full_name": "monstercameron/OmarKeyboard",
+  "parent": null,
+  "pushed_at": "2026-11-18T23:22:57Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "mrninhvn/meow65-pcb": {
   "archived": false,
   "description": "Meow65 Hotswap PCB, compatible with Meow65 & Bakeneko65 V3 Keyboard",
@@ -3319,6 +3389,16 @@
   "root": null,
   "stargazers_count": 690
  },
+ "rubychill/ruby66": {
+  "archived": false,
+  "description": "my 66 key split ergo keyboard",
+  "fork": false,
+  "full_name": "rubychill/ruby66",
+  "parent": null,
+  "pushed_at": "2026-11-26T06:31:02Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "ryanchomistek/lefty": {
   "archived": false,
   "description": null,
@@ -3611,6 +3691,16 @@
   "pushed_at": "2021-06-13T12:59:20Z",
   "root": null,
   "stargazers_count": 3
+ },
+ "soundsewcrazy/Scarab": {
+  "archived": false,
+  "description": "Build files for the Omnidross Scarab Keyboard",
+  "fork": false,
+  "full_name": "soundsewcrazy/Scarab",
+  "parent": null,
+  "pushed_at": "2026-11-28T16:27:26Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "spaceboards/spaceboardshardware": {
   "archived": false,

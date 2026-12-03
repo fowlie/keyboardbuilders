@@ -17,6 +17,12 @@
   "mm": 17.1,
   "pitch": "choc_18x17"
  },
+ "AdJakub/Tznami-pw1.3\thardware/pw67.kicad_pcb": {
+  "confidence": 0.88,
+  "keys": 52,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
  "Aidan-OS/Mochi40\tPCB/PCB.kicad_pcb": {
   "confidence": 0.95,
   "keys": 40,
@@ -34,6 +40,18 @@
   "keys": 34,
   "mm": 19.0,
   "pitch": "mx_19.05"
+ },
+ "Anisur0012/micropad\tkicad/macropad.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 16,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "Bananaking23/splittie\tmodular keyboard pcbs/modular keyboard pcbs.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 20,
+  "mm": 20.0,
+  "pitch": "other"
  },
  "Bastardkb/Dilemma\t3x5_2/dilemma.kicad_pcb": {
   "confidence": 0.88,
@@ -57,6 +75,24 @@
   "confidence": 0.86,
   "keys": 56,
   "mm": 19.0,
+  "pitch": "mx_19.05"
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
+  "confidence": 0.93,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
+  "confidence": 0.81,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "Cbeniaris/MagSplit\tmodules/MacroPad/MacroPad.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 12,
+  "mm": 19.05,
   "pitch": "mx_19.05"
  },
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
@@ -2043,6 +2079,12 @@
   "confidence": 0.89,
   "keys": 19,
   "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "rubychill/ruby66\truby66.kicad_pcb": {
+  "confidence": 0.97,
+  "keys": 33,
+  "mm": 19.0,
   "pitch": "mx_19.05"
  },
  "ryanchomistek/lefty\tlefty.kicad_pcb": {

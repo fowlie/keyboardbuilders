@@ -347,6 +347,7 @@
   "encoder"
  ],
  "layout-jopr": [],
+ "lazydragon64": [],
  "lck75": [
   "encoder",
   "display"
@@ -380,6 +381,9 @@
  "m3n3van-rev2": [
   "encoder"
  ],
+ "macro-pad": [
+  "encoder"
+ ],
  "macro3": [
   "encoder"
  ],
@@ -387,9 +391,14 @@
   "encoder",
   "display"
  ],
+ "macropad4x4v2": [
+  "encoder",
+  "display"
+ ],
  "madjax-macropad": [
   "encoder"
  ],
+ "magsplit": [],
  "maple-computing-minidox-rev1": [],
  "masonry": [],
  "meson": [],
@@ -489,6 +498,7 @@
  "punk75": [
   "encoder"
  ],
+ "pw13": [],
  "qez": [],
  "quefrency-rev1": [],
  "redherring": [
@@ -512,6 +522,7 @@
  "romeo": [],
  "rosaline": [],
  "rosaline-ortho": [],
+ "ruby66": [],
  "sango": [],
  "scatter42": [],
  "schwann-rev0-5b": [],
@@ -566,6 +577,10 @@
   "display"
  ],
  "splitreus": [],
+ "splittie-qmk": [
+  "encoder",
+  "display"
+ ],
  "squiggle-36": [],
  "squiggle-goldberg": [],
  "squiggle-low-profile": [],

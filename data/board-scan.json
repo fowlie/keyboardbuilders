@@ -97,6 +97,32 @@
   "switches": 42,
   "tracks": 1300
  },
+ "AdJakub/Tznami-pw1.3\thardware/pw67.kicad_pcb": {
+  "bytes": 929140,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 128,
+  "kind": "board",
+  "names": {
+   "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal": 61,
+   "PCM_marbastlib-mx:STAB_MX_2.25u": 2,
+   "PCM_marbastlib-mx:STAB_MX_2.75u": 1,
+   "PCM_marbastlib-mx:STAB_MX_2u": 1,
+   "PCM_marbastlib-mx:STAB_MX_6.25u": 1,
+   "PCM_marbastlib-mx:SW_MX_1.25u": 7,
+   "PCM_marbastlib-mx:SW_MX_1.5u": 2,
+   "PCM_marbastlib-mx:SW_MX_1u": 52,
+   "pw13_controller:KB2040_numbered": 1
+  },
+  "outline": true,
+  "path": "hardware/pw67.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 66,
+  "tracks": 650
+ },
  "Aidan-OS/Mochi40\tPCB/Hotswap PCB.kicad_pcb": {
   "bytes": 2269573,
   "chips": [],
@@ -277,6 +303,67 @@
   "plate_footprints": 0,
   "switches": 68,
   "tracks": 1889
+ },
+ "Anisur0012/micropad\tkicad/macropad.kicad_pcb": {
+  "bytes": 730303,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 79,
+  "kind": "board",
+  "names": {
+   "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder": 17,
+   "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder": 1,
+   "Connector_Audio:Jack_3.5mm_PJ320D_Horizontal": 1,
+   "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal": 1,
+   "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal": 16,
+   "MountingHole:MountingHole_2.2mm_M2": 4,
+   "Package_TO_SOT_SMD:SOT-23-5": 1,
+   "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder": 3,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "macropad:LED_SK6812MINI-E_Reverse": 16,
+   "macropad:OLED_0.91in_128x32_Header": 1,
+   "macropad:ProMicro_RP2040_CE": 1,
+   "macropad:SW_MX_Hotswap_Kailh_1u": 16
+  },
+  "outline": true,
+  "path": "kicad/macropad.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 16,
+  "tracks": 1029
+ },
+ "Bananaking23/splittie\tmodular keyboard pcbs/modular keyboard pcbs.kicad_pcb": {
+  "bytes": 1902249,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 338,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical": 37,
+   "MountingHole:MountingHole_2.2mm_M2": 3,
+   "Panelization:MouseBite-Slot_2.0x2.0mm_outset_D0.5mm_P0.85mm_3h": 35,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "ScottoKeebs_Components:Diode_SOD-123": 20,
+   "ScottoKeebs_Components:LED_SK6812MINI": 20,
+   "ScottoKeebs_Components:OLED_128x32": 1,
+   "ScottoKeebs_Hotswap:Hotswap_MX_1.00u": 20,
+   "ScottoKeebs_MCU:RP2040_Pro_Micro": 1,
+   "TestPoint:TestPoint_Pad_1.0x1.0mm": 200
+  },
+  "outline": true,
+  "path": "modular keyboard pcbs/modular keyboard pcbs.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 20,
+  "tracks": 1989
  },
  "Bastardkb/Dilemma\t3x5_2/dilemma.kicad_pcb": {
   "bytes": 2712950,
@@ -527,6 +614,126 @@
   "plate_footprints": 0,
   "switches": 4,
   "tracks": 64
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
+  "bytes": 999672,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 63,
+  "kind": "board",
+  "names": {
+   "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder": 3,
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical": 1,
+   "Diode_SMD:D_SOD-123": 27,
+   "HC-PJ-320A-3P-D:HC-PJ-320A-3P-D": 1,
+   "Package_TO_SOT_SMD:SOT-23-6": 1,
+   "Package_TO_SOT_SMD:SOT-23-6_Handsoldering": 1,
+   "ProMicro:ProMicro": 1,
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB": 27
+  },
+  "outline": true,
+  "path": "main/magSplitMain/MagSplitMain.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 508
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
+  "bytes": 977000,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 57,
+  "kind": "board",
+  "names": {
+   "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical": 1,
+   "Diode_SMD:D_SOD-123": 27,
+   "HC-PJ-320A-3P-D:HC-PJ-320A-3P-D": 1,
+   "ProMicro:ProMicro": 1,
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB": 27
+  },
+  "outline": true,
+  "path": "main/magSplitSecondary/MagSplitSecondary.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 430
+ },
+ "Cbeniaris/MagSplit\tmodules/DialPad/DialPad.kicad_pcb": {
+  "bytes": 242269,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 16,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder": 4,
+   "Package_TO_SOT_SMD:SOT-23-6": 1,
+   "ProMicro:ProMicro": 1,
+   "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder": 4,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB": 4
+  },
+  "outline": true,
+  "path": "modules/DialPad/DialPad.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 4,
+  "tracks": 86
+ },
+ "Cbeniaris/MagSplit\tmodules/DialPad/_restore_backup_2026-11-21T10-24-06-063/DialPad.kicad_pcb": {
+  "bytes": 230749,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 16,
+  "kind": "board",
+  "names": {
+   "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB": 4,
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder": 4,
+   "Package_TO_SOT_SMD:SOT-23-6": 1,
+   "ProMicro:ProMicro": 1,
+   "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder": 4,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1
+  },
+  "outline": true,
+  "path": "modules/DialPad/_restore_backup_2026-11-21T10-24-06-063/DialPad.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 4,
+  "tracks": 86
+ },
+ "Cbeniaris/MagSplit\tmodules/MacroPad/MacroPad.kicad_pcb": {
+  "bytes": 511268,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 29,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical": 1,
+   "Diode_SMD:D_SOD-123": 12,
+   "Package_TO_SOT_SMD:SOT-23-6": 1,
+   "ProMicro:ProMicro": 1,
+   "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB": 12
+  },
+  "outline": true,
+  "path": "modules/MacroPad/MacroPad.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 12,
+  "tracks": 256
  },
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
   "bytes": 886958,
@@ -918,6 +1125,47 @@
   "switches": 24,
   "tracks": 310
  },
+ "FishyNavi/keyboard\tpcb/keyboard.kicad_pcb": {
+  "bytes": 2360500,
+  "chips": [
+   "stm32g431"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 169,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_TL3342": 2,
+   "Capacitor_SMD:C_0805_2012Metric": 18,
+   "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV": 1,
+   "Connector_Wire:SolderWire-1sqmm_1x05_P5.4mm_D1.4mm_OD2.7mm": 1,
+   "Keyboard:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom_Oval": 5,
+   "Keyboard:SOT-23-3_HE_SENSOR": 61,
+   "LOGO": 1,
+   "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom": 1,
+   "PCM_Mounting_Keyboard_Stabilizer:Stabilizer_Cherry_MX_2.00u": 4,
+   "PCM_Mounting_Keyboard_Stabilizer:Stabilizer_Cherry_MX_6.25u": 1,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_1.00u_no_pins": 46,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_1.25u_no_pins": 7,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_1.50u_no_pins": 2,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_1.75u_no_pins": 1,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_2.00u_no_pins": 1,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_2.25u_no_pins": 2,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_2.75u_no_pins": 1,
+   "PCM_Switch_Keyboard_Cherry_MX:SW_Cherry_MX_PCB_6.25u_no_pins": 1,
+   "Package_QFP:LQFP-48_7x7mm_P0.5mm": 1,
+   "Package_SO:TSSOP-16_4.4x5mm_P0.65mm": 8,
+   "Package_TO_SOT_SMD:SOT-223-3_TabPin2": 1,
+   "Resistor_SMD:R_0805_2012Metric": 3
+  },
+  "outline": true,
+  "path": "pcb/keyboard.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 62,
+  "tracks": 1565
+ },
  "Frooastside/Frooastboard\tFrooastboard Modular/Kicad Project/Frooastboard Modular.kicad_pcb": {
   "bytes": 613605,
   "families": [],
@@ -1234,6 +1482,70 @@
   "path": "TopPlate/Manta60_Top.kicad_pcb",
   "plate_footprints": 0,
   "switches": 0
+ },
+ "Maka8295/lazydragon64\tlazydragon64.kicad_pcb": {
+  "bytes": 6640033,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 153,
+  "kind": "board",
+  "names": {
+   "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder": 2,
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 1,
+   "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm": 12,
+   "LOGO": 4,
+   "parts:C_0805_Reversible": 32,
+   "parts:D_SOD-123_reversible": 32,
+   "parts:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount": 32,
+   "parts:MODULE_RP2040-ZERO_1": 1,
+   "parts:MountingHole_5.0mm_Spacer": 4,
+   "parts:USB_C_Receptacle_reversible": 1,
+   "parts:hotswap_reversible": 31,
+   "parts:hotswap_reversible_1.5U": 1
+  },
+  "outline": true,
+  "path": "lazydragon64.kicad_pcb",
+  "pin_families": {
+   "parts:hotswap_reversible": [
+    "MX"
+   ],
+   "parts:hotswap_reversible_1.5U": [
+    "MX"
+   ]
+  },
+  "plate_footprints": 0,
+  "switches": 32,
+  "tracks": 2308
+ },
+ "Maka8295/lazydragon64\tplate/Lucca58 Stagger Plate.kicad_pcb": {
+  "bytes": 462999,
+  "chips": [],
+  "families": [],
+  "footprints": 0,
+  "kind": "no-switch",
+  "names": {},
+  "outline": true,
+  "path": "plate/Lucca58 Stagger Plate.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
+ },
+ "Maka8295/lazydragon64\tplate/marikaplate.kicad_pcb": {
+  "bytes": 193939,
+  "chips": [],
+  "families": [],
+  "footprints": 0,
+  "kind": "no-switch",
+  "names": {},
+  "outline": true,
+  "path": "plate/marikaplate.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
  },
  "MangoIV/dracuLad\tkicad/split_3x.kicad_pcb": {
   "bytes": 1153959,
@@ -22339,6 +22651,157 @@
   "plate_footprints": 0,
   "switches": 0
  },
+ "monstercameron/OmarKeyboard\thardware/mainboard-rev-b/omar-mainboard.kicad_pcb": {
+  "bytes": 6907221,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 450,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_PTS810": 2,
+   "Capacitor_SMD:C_0603_1608Metric": 110,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 91,
+   "Omar:D_SOD123_Stabilizer_Clearance": 1,
+   "Omar:MX_Hotswap_North": 90,
+   "Omar:NPTH_2p2": 14,
+   "Omar:NPTH_3p0": 12,
+   "Omar:NPTH_3p7": 12,
+   "Omar:PEC11R_4xxxF_S": 2,
+   "Omar:SK6812MINI_E_Rev02": 90,
+   "Omar:Wire_3_P1.5": 1,
+   "Omar:Wire_4_P1.5": 1,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 2,
+   "Package_TO_SOT_SMD:SOT-363_SC-70-6": 1,
+   "Resistor_SMD:R_0603_1608Metric": 11,
+   "TestPoint:TestPoint_Pad_D1.0mm": 7
+  },
+  "outline": true,
+  "path": "hardware/mainboard-rev-b/omar-mainboard.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 90,
+  "tracks": 4744
+ },
+ "monstercameron/OmarKeyboard\thardware/mainboard-rev-b2/omar-mainboard.kicad_pcb": {
+  "bytes": 6935420,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 452,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_PTS810": 2,
+   "Capacitor_SMD:C_0603_1608Metric": 110,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 91,
+   "Omar:D_SOD123_Stabilizer_Clearance": 1,
+   "Omar:MX_Hotswap_North": 90,
+   "Omar:NPTH_2p2": 14,
+   "Omar:NPTH_3p0": 12,
+   "Omar:NPTH_3p7": 12,
+   "Omar:PEC11R_4xxxF_S": 2,
+   "Omar:SK6812MINI_E_Rev02": 90,
+   "Omar:Wire_3_P1.5": 1,
+   "Omar:Wire_4_P1.5": 1,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 2,
+   "Package_TO_SOT_SMD:SOT-363_SC-70-6": 1,
+   "Resistor_SMD:R_0603_1608Metric": 13,
+   "TestPoint:TestPoint_Pad_D1.0mm": 7
+  },
+  "outline": true,
+  "path": "hardware/mainboard-rev-b2/omar-mainboard.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 90,
+  "tracks": 4748
+ },
+ "monstercameron/OmarKeyboard\thardware/mainboard/omar-mainboard.kicad_pcb": {
+  "bytes": 3365780,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 295,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_PTS810": 2,
+   "Capacitor_SMD:C_0603_1608Metric": 34,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 91,
+   "Omar:D_SOD123_Stabilizer_Clearance": 1,
+   "Omar:EN11_HSM": 2,
+   "Omar:MX_Hotswap_North": 90,
+   "Omar:NPTH_2p2": 14,
+   "Omar:NPTH_3p0": 12,
+   "Omar:NPTH_3p7": 12,
+   "Omar:SK6812MINI_E_Rev02": 15,
+   "Omar:Wire_3_P1.5": 1,
+   "Omar:Wire_4_P1.5": 1,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 2,
+   "Resistor_SMD:R_0603_1608Metric": 8,
+   "TestPoint:TestPoint_Pad_D1.0mm": 7
+  },
+  "outline": true,
+  "path": "hardware/mainboard/omar-mainboard.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 90,
+  "tracks": 2277
+ },
+ "monstercameron/OmarKeyboard\thardware/roller-encoder-card/roller-encoder.kicad_pcb": {
+  "bytes": 7891,
+  "chips": [],
+  "families": [],
+  "footprints": 2,
+  "kind": "no-switch",
+  "names": {
+   "OmarRoller:EC11E15204A3": 1,
+   "OmarRoller:Wire_Lap_3": 1
+  },
+  "outline": true,
+  "path": "hardware/roller-encoder-card/roller-encoder.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 5
+ },
+ "monstercameron/OmarKeyboard\thardware/usb-c-carrier/usb-c-carrier.kicad_pcb": {
+  "bytes": 152108,
+  "chips": [],
+  "families": [],
+  "footprints": 8,
+  "kind": "no-switch",
+  "names": {
+   "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal": 1,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "OmarUSB:Harness4": 1,
+   "OmarUSB:Mount_M2": 2,
+   "Package_TO_SOT_SMD:SOT-23-6": 1,
+   "Resistor_SMD:R_0603_1608Metric": 2
+  },
+  "outline": true,
+  "path": "hardware/usb-c-carrier/usb-c-carrier.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 153
+ },
  "mymakercorner/phoenix_project_no1\tkicad_projects/full_plate_ansi/full_plate.kicad_pcb": {
   "families": [],
   "footprints": 0,
@@ -25160,6 +25623,45 @@
   "switches": 22,
   "tracks": 845
  },
+ "rubychill/ruby66\truby66.kicad_pcb": {
+  "bytes": 2217540,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 74,
+  "kind": "board",
+  "names": {
+   "ceoloide:diode_tht_sod123": 33,
+   "ceoloide:mcu_nice_nano": 1,
+   "ceoloide:mounting_hole_plated": 5,
+   "ceoloide:reset_switch_tht_top": 1,
+   "ceoloide:switch_mx": 33,
+   "ceoloide:trrs_pj320a (reversible)": 1
+  },
+  "outline": true,
+  "path": "ruby66.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 33,
+  "tracks": 996
+ },
+ "rubychill/ruby66\truby66_plate.kicad_pcb": {
+  "bytes": 134883,
+  "chips": [],
+  "families": [],
+  "footprints": 5,
+  "kind": "no-switch",
+  "names": {
+   "ceoloide:mounting_hole_plated": 5
+  },
+  "outline": true,
+  "path": "ruby66_plate.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
+ },
  "ryanchomistek/lefty\tlefty.kicad_pcb": {
   "bytes": 3875569,
   "chips": [],
@@ -26490,6 +26992,92 @@
   "path": "plates/craftwalk-top-plate.kicad_pcb",
   "plate_footprints": 0,
   "switches": 0
+ },
+ "soundsewcrazy/Scarab\tgerb/LeftHand_V2/LeftHand_V2.kicad_pcb": {
+  "bytes": 369118,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 63,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical": 1,
+   "ScottoKeebs_Components:Diode_DO-35": 30,
+   "ScottoKeebs_MX:MX_PCB": 30
+  },
+  "outline": true,
+  "path": "gerb/LeftHand_V2/LeftHand_V2.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 30,
+  "tracks": 104
+ },
+ "soundsewcrazy/Scarab\tgerb/LeftThumb_V2/LeftThumb_V2.kicad_pcb": {
+  "bytes": 109162,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 18,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 1,
+   "ScottoKeebs_Components:Diode_DO-35": 8,
+   "ScottoKeebs_MX:MX_PCB": 8
+  },
+  "outline": true,
+  "path": "gerb/LeftThumb_V2/LeftThumb_V2.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 8,
+  "tracks": 43
+ },
+ "soundsewcrazy/Scarab\tgerb/RightHand_V2/RightHand_V2.kicad_pcb": {
+  "bytes": 368815,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 63,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical": 1,
+   "ScottoKeebs_Components:Diode_DO-35": 30,
+   "ScottoKeebs_MX:MX_PCB": 30
+  },
+  "outline": true,
+  "path": "gerb/RightHand_V2/RightHand_V2.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 30,
+  "tracks": 103
+ },
+ "soundsewcrazy/Scarab\tgerb/RightThumb_V2/RightThumb_V2.kicad_pcb": {
+  "bytes": 108936,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 18,
+  "kind": "board",
+  "names": {
+   "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 1,
+   "ScottoKeebs_Components:Diode_DO-35": 8,
+   "ScottoKeebs_MX:MX_PCB": 8
+  },
+  "outline": true,
+  "path": "gerb/RightThumb_V2/RightThumb_V2.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 8,
+  "tracks": 43
  },
  "spaceboards/spaceboardshardware\tKeyboards/2% Milk/kicad/milk.kicad_pcb": {
   "bytes": 70617,

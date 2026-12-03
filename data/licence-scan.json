@@ -103,6 +103,20 @@
   "status": "ok",
   "truncated": false
  },
+ "AdJakub/Tznami-pw1.3": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-2.0",
+    "path": "firmware/LICENSE",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "AdJakub/Tznami-pw1.3",
+  "status": "ok",
+  "truncated": false
+ },
  "Aidan-OS/Mochi40": {
   "files": [
    {
@@ -152,6 +166,18 @@
   "status": "ok",
   "truncated": false
  },
+ "Anisur0012/micropad": {
+  "files": [],
+  "repo": "Anisur0012/micropad",
+  "status": "ok",
+  "truncated": false
+ },
+ "Bananaking23/splittie": {
+  "files": [],
+  "repo": "Bananaking23/splittie",
+  "status": "ok",
+  "truncated": false
+ },
  "Bastardkb/Dilemma": {
   "files": [
    {
@@ -191,6 +217,20 @@
    }
   ],
   "repo": "Biacco42/meishi2",
+  "status": "ok",
+  "truncated": false
+ },
+ "Cbeniaris/MagSplit": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-3.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "Cbeniaris/MagSplit",
   "status": "ok",
   "truncated": false
  },
@@ -285,6 +325,20 @@
   "status": "ok",
   "truncated": false
  },
+ "FishyNavi/keyboard": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-3.0",
+    "path": "firmware/LICENSE",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "FishyNavi/keyboard",
+  "status": "ok",
+  "truncated": false
+ },
  "Frooastside/Frooastboard": {
   "files": [
    {
@@ -338,6 +392,12 @@
    }
   ],
   "repo": "Ladniy/jiran",
+  "status": "ok",
+  "truncated": false
+ },
+ "Maka8295/lazydragon64": {
+  "files": [],
+  "repo": "Maka8295/lazydragon64",
   "status": "ok",
   "truncated": false
  },
@@ -4053,6 +4113,20 @@
   "status": "ok",
   "truncated": false
  },
+ "monstercameron/OmarKeyboard": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "monstercameron/OmarKeyboard",
+  "status": "ok",
+  "truncated": false
+ },
  "mrninhvn/meow65-pcb": {
   "files": [
    {
@@ -4818,6 +4892,20 @@
   "status": "ok",
   "truncated": false
  },
+ "rubychill/ruby66": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "rubychill/ruby66",
+  "status": "ok",
+  "truncated": false
+ },
  "ryanchomistek/lefty": {
   "files": [],
   "repo": "ryanchomistek/lefty",
@@ -5145,6 +5233,12 @@
    }
   ],
   "repo": "sotoba/craftwalk",
+  "status": "ok",
+  "truncated": false
+ },
+ "soundsewcrazy/Scarab": {
+  "files": [],
+  "repo": "soundsewcrazy/Scarab",
   "status": "ok",
   "truncated": false
  },

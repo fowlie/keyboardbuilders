@@ -1279,6 +1279,12 @@
   ],
   "repo": "joelproko/keyboard_layout_jopr"
  },
+ "lazydragon64": {
+  "paths": [
+   "lazydragon64.kicad_pcb"
+  ],
+  "repo": "Maka8295/lazydragon64"
+ },
  "lck75": {
   "paths": [
    "LCK75gerbers&parts/LCK75.kicad_pcb"
@@ -1374,6 +1380,12 @@
   ],
   "repo": "matthewdias/m3n3van"
  },
+ "macro-pad": {
+  "paths": [
+   "modules/MacroPad/MacroPad.kicad_pcb"
+  ],
+  "repo": "Cbeniaris/MagSplit"
+ },
  "macro3": {
   "paths": [
    "macro3/macro3.kicad_pcb"
@@ -1386,11 +1398,24 @@
   ],
   "repo": "catmunch/macrocat"
  },
+ "macropad4x4v2": {
+  "paths": [
+   "kicad/macropad.kicad_pcb"
+  ],
+  "repo": "Anisur0012/micropad"
+ },
  "madjax-macropad": {
   "paths": [
    "kicad/macropad.kicad_pcb"
   ],
   "repo": "guidoism/madjax_macropad"
+ },
+ "magsplit": {
+  "paths": [
+   "main/magSplitMain/MagSplitMain.kicad_pcb",
+   "main/magSplitSecondary/MagSplitSecondary.kicad_pcb"
+  ],
+  "repo": "Cbeniaris/MagSplit"
  },
  "maple-computing-minidox-rev1": {
   "paths": [
@@ -1771,6 +1796,12 @@
   ],
   "repo": "dsanchezseco/punk75"
  },
+ "pw13": {
+  "paths": [
+   "hardware/pw67.kicad_pcb"
+  ],
+  "repo": "AdJakub/Tznami-pw1.3"
+ },
  "qez": {
   "paths": [
    "pcb/qez.kicad_pcb"
@@ -1872,6 +1903,13 @@
    "rosaline-ortho.kicad_pcb"
   ],
   "repo": "peej/rosaline-keyboard"
+ },
+ "ruby66": {
+  "paths": [
+   "ruby66.kicad_pcb",
+   "ruby66_plate.kicad_pcb"
+  ],
+  "repo": "rubychill/ruby66"
  },
  "sango": {
   "paths": [
@@ -2062,6 +2100,12 @@
    "splitreus.kicad_pcb"
   ],
   "repo": "na-cly/splitreus62"
+ },
+ "splittie-qmk": {
+  "paths": [
+   "modular keyboard pcbs/modular keyboard pcbs.kicad_pcb"
+  ],
+  "repo": "Bananaking23/splittie"
  },
  "squiggle-36": {
   "paths": [

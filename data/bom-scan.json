@@ -1,4 +1,221 @@
 {
+ "Anisur0012/micropad\tkicad/macropad.kicad_pcb": {
+  "bom": "macropad_v2_BOM.csv",
+  "column": "part",
+  "parts": [
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "PCB 2-layer 1.6mm"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Controller"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Pin headers"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Hot-swap sockets"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Diodes"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Switches"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Keycaps"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Switch plate"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Case"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Screws"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Heat-set inserts"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Feet"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "USB cable"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Qwiic connector"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Resistors"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Qwiic cables"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "OLED display"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Female header"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Rotary encoder"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Encoder knob"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "TRRS jack"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "TRRS cable"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RGB LEDs"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Capacitors"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Capacitor"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Level shifter"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Resistor"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "TOTAL (parts only, excl. shipping/taxes/import duty)"
+   }
+  ]
+ },
+ "Bananaking23/splittie\tmodular keyboard pcbs/modular keyboard pcbs.kicad_pcb": {
+  "bom": "modular keyboard pcbs/production/bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "D1011, D11, D111, D1111, D1211, D1311, D1411, D1511, D1611, D1711, D1811, D1911, D211, D311, D411, D511, D611, D711, D811, D911",
+    "footprint": "LED_SK6812MINI",
+    "part": "LED_SK6812MINI"
+   },
+   {
+    "designator": "D1012, D1112, D112, D12, D1212, D1312, D1412, D1512, D1612, D1712, D1812, D1912, D212, D312, D412, D512, D612, D712, D812, D912",
+    "footprint": "Diode_SOD-123",
+    "part": "~"
+   },
+   {
+    "designator": "J1051, J1053, J1151, J1153, J1251, J1253, J1351, J1353, J1451, J1453, J151, J153, J1551, J1553, J1651, J1653, J1751, J1753, J1851, J1853, J1951, J1953, J251, J253, J351, J353, J451, J453, J51, J53, J551, J553, J651, J653, J751, J753, J851, J853, J951, J953",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "ROW"
+   },
+   {
+    "designator": "J1052, J1054, J1152, J1154, J1252, J1254, J1352, J1354, J1452, J1454, J152, J154, J1552, J1554, J1652, J1654, J1752, J1754, J1852, J1854, J1952, J1954, J252, J254, J352, J354, J452, J454, J52, J54, J552, J554, J652, J654, J752, J754, J852, J854, J952, J954",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "COL"
+   },
+   {
+    "designator": "J1055, J1155, J1255, J1355, J1455, J155, J1555, J1655, J1755, J1855, J1955, J255, J355, J455, J55, J555, J655, J755, J855, J955",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "DIN"
+   },
+   {
+    "designator": "J1056, J1156, J1256, J1356, J1456, J1556, J156, J1656, J1756, J1856, J1956, J256, J356, J456, J556, J56, J656, J756, J856, J956",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "DOUT"
+   },
+   {
+    "designator": "J1057, J1059, J1157, J1159, J1257, J1259, J1357, J1359, J1457, J1459, J1557, J1559, J157, J159, J1657, J1659, J1757, J1759, J1857, J1859, J1957, J1959, J257, J259, J357, J359, J457, J459, J557, J559, J57, J59, J657, J659, J757, J759, J857, J859, J957, J959",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "GND"
+   },
+   {
+    "designator": "J1058, J1060, J1158, J1160, J1258, J1260, J1358, J1360, J1458, J1460, J1558, J1560, J158, J160, J1658, J1660, J1758, J1760, J1858, J1860, J1958, J1960, J258, J260, J358, J360, J458, J460, J558, J560, J58, J60, J658, J660, J758, J760, J858, J860, J958, J960",
+    "footprint": "TestPoint_Pad_1.0x1.0mm",
+    "part": "VCC"
+   },
+   {
+    "designator": "J201, J202, J203, J204, J205, J206, J207, J208, J209, J210, J211, J212, J213, J214, J215, J216, J217, J218, J219, J220, J221, J222, J223, J224, J225, J226, J227, J228, J229, J230, J231, J232, J234, J235, J236, J237, J238",
+    "footprint": "PinHeader_1x01_P1.00mm_Vertical",
+    "part": "Conn_01x01_Pin"
+   },
+   {
+    "designator": "J233",
+    "footprint": "OLED_128x32",
+    "part": "OLED_128x32"
+   },
+   {
+    "designator": "S1006, S106, S1106, S1206, S1306, S1406, S1506, S1606, S1706, S1806, S1906, S206, S306, S406, S506, S6, S606, S706, S806, S906",
+    "footprint": "Hotswap_MX_1.00u",
+    "part": "~"
+   },
+   {
+    "designator": "SW1",
+    "footprint": "RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+    "part": "RotaryEncoder_Switch"
+   },
+   {
+    "designator": "U1",
+    "footprint": "RP2040_Pro_Micro",
+    "part": "RP2040_Pro_Micro"
+   }
+  ]
+ },
  "Envious-Data/Env-KB60F\tKiCad Files/MainPCB_MX_HS/Env-KB60MXHS.kicad_pcb": {
   "bom": "Gerbers/BOM.csv",
   "column": "value",
@@ -47,6 +264,163 @@
     "designator": "USB1",
     "footprint": "USB_C_TYPE-C-31-M-14",
     "part": "TYPE-C-31-M-14"
+   }
+  ]
+ },
+ "FishyNavi/keyboard\tpcb/keyboard.kicad_pcb": {
+  "bom": "pcb/production/HACKYBOARD_PROD_bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "C1, C11, C12, C13, C14, C15, C16, C17, C18, C2, C3, C4, C5, C8",
+    "footprint": "0805",
+    "part": "0.1uF"
+   },
+   {
+    "designator": "C10, C7, C9",
+    "footprint": "0805",
+    "part": "4.7uF"
+   },
+   {
+    "designator": "C6",
+    "footprint": "0805",
+    "part": "1uF"
+   },
+   {
+    "designator": "J1",
+    "footprint": "SolderWire-1sqmm_1x05_P5.4mm_D1.4mm_OD2.7mm",
+    "part": "Conn_01x05_Socket"
+   },
+   {
+    "designator": "J2",
+    "footprint": "USB_C_Receptacle_G-Switch_GT-USB-7010ASV",
+    "part": "Korean Hroparts Elec TYPE-C-31-M-12"
+   },
+   {
+    "designator": "R1",
+    "footprint": "0805",
+    "part": "10K"
+   },
+   {
+    "designator": "R2, R3",
+    "footprint": "0805",
+    "part": "5K1"
+   },
+   {
+    "designator": "REF1, REF10, REF11, REF12, REF13, REF16, REF17, REF18, REF19, REF2, REF20, REF21, REF22, REF23, REF24, REF25, REF26, REF27, REF3, REF30, REF31, REF32, REF33, REF34, REF35, REF36, REF37, REF38, REF39, REF4, REF40, REF43, REF44, REF45, REF46, REF47, REF48, REF49, REF5, REF50, REF51, REF52, REF6, REF7, REF8, REF9",
+    "footprint": "SW_Cherry_MX_PCB_1.00u_no_pins",
+    "part": "SW_Cherry_MX_PCB_1.00u_no_pins"
+   },
+   {
+    "designator": "REF14",
+    "footprint": "SW_Cherry_MX_PCB_2.00u_no_pins",
+    "part": "SW_Cherry_MX_PCB_2.00u_no_pins"
+   },
+   {
+    "designator": "REF15, REF28",
+    "footprint": "SW_Cherry_MX_PCB_1.50u_no_pins",
+    "part": "SW_Cherry_MX_PCB_1.50u_no_pins"
+   },
+   {
+    "designator": "REF29",
+    "footprint": "SW_Cherry_MX_PCB_1.75u_no_pins",
+    "part": "SW_Cherry_MX_PCB_1.75u_no_pins"
+   },
+   {
+    "designator": "REF41, REF42",
+    "footprint": "SW_Cherry_MX_PCB_2.25u_no_pins",
+    "part": "SW_Cherry_MX_PCB_2.25u_no_pins"
+   },
+   {
+    "designator": "REF53",
+    "footprint": "SW_Cherry_MX_PCB_2.75u_no_pins",
+    "part": "SW_Cherry_MX_PCB_2.75u_no_pins"
+   },
+   {
+    "designator": "REF54, REF55, REF56, REF58, REF59, REF60, REF61",
+    "footprint": "SW_Cherry_MX_PCB_1.25u_no_pins",
+    "part": "SW_Cherry_MX_PCB_1.25u_no_pins"
+   },
+   {
+    "designator": "REF57",
+    "footprint": "SW_Cherry_MX_PCB_6.25u_no_pins",
+    "part": "SW_Cherry_MX_PCB_6.25u_no_pins"
+   },
+   {
+    "designator": "S1, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S2, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S3, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S4, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S5, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S6, S60, S61, S7, S8, S9",
+    "footprint": "SOT-23-3_HE_SENSOR",
+    "part": "SC4702SO"
+   },
+   {
+    "designator": "SW1, SW2",
+    "footprint": "SW_SPST_TL3342",
+    "part": "GT-TZ084B-H015-L1"
+   },
+   {
+    "designator": "U1",
+    "footprint": "SOT-223-3_TabPin2",
+    "part": "AP7361C-33E"
+   },
+   {
+    "designator": "U10, U3, U4, U5, U6, U7, U8, U9",
+    "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+    "part": "74HC4051"
+   },
+   {
+    "designator": "U2",
+    "footprint": "LQFP-48_7x7mm_P0.5mm",
+    "part": "STM32G431CBT6"
+   }
+  ]
+ },
+ "Maka8295/lazydragon64\tlazydragon64.kicad_pcb": {
+  "bom": "production/bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "C1_2, C1",
+    "footprint": "0805",
+    "part": "1u"
+   },
+   {
+    "designator": "C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C30, C31, C4, C42, C43, C44, C5, C6, C7, C8, C9",
+    "footprint": "C_0805_Reversible",
+    "part": "100n"
+   },
+   {
+    "designator": "D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D3, D4, D5, D6, D69, D7, D70, D71, D8, D9",
+    "footprint": "D_SOD-123_reversible",
+    "part": "D"
+   },
+   {
+    "designator": "D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D72, D73, D74",
+    "footprint": "LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount",
+    "part": "SK6812MINI-E"
+   },
+   {
+    "designator": "J1",
+    "footprint": "USB_C_Receptacle_reversible",
+    "part": "USB_C_Receptacle_USB2.0_14P"
+   },
+   {
+    "designator": "J2",
+    "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+    "part": "Conn_01x04_Socket"
+   },
+   {
+    "designator": "SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW19, SW2, SW20, SW21, SW22, SW23, SW25, SW26, SW27, SW28, SW29, SW3, SW30, SW31, SW32, SW4, SW5, SW6, SW7, SW8, SW9",
+    "footprint": "hotswap_reversible",
+    "part": "SW_Push"
+   },
+   {
+    "designator": "SW24",
+    "footprint": "hotswap_reversible_1.5U",
+    "part": "SW_Push"
+   },
+   {
+    "designator": "U1",
+    "footprint": "MODULE_RP2040-ZERO_1",
+    "part": "~"
    }
   ]
  },
@@ -1239,282 +1613,6 @@
     "designator": "SWSPC1",
     "footprint": "Choc-6-25U-LED",
     "part": "SW_LED"
-   }
-  ]
- },
- "bleroy/3d-junkyard\tDecent400/Plate/Decent400-plate.kicad_pcb": {
-  "bom": "Decent400/Plate/production/bom.csv",
-  "column": "value",
-  "parts": [
-   {
-    "designator": "SW0",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "0"
-   },
-   {
-    "designator": "SW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "1"
-   },
-   {
-    "designator": "SW2",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "2"
-   },
-   {
-    "designator": "SW3",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "3"
-   },
-   {
-    "designator": "SW4",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "4"
-   },
-   {
-    "designator": "SW5",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "5"
-   },
-   {
-    "designator": "SW6",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "6"
-   },
-   {
-    "designator": "SW7",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "7"
-   },
-   {
-    "designator": "SW8",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "8"
-   },
-   {
-    "designator": "SW9",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "9"
-   },
-   {
-    "designator": "SWA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "A"
-   },
-   {
-    "designator": "SWB1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "B"
-   },
-   {
-    "designator": "SWBRK1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Break"
-   },
-   {
-    "designator": "SWC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "C"
-   },
-   {
-    "designator": "SWCOMMA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Comma"
-   },
-   {
-    "designator": "SWCPS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Caps"
-   },
-   {
-    "designator": "SWCTL1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Control"
-   },
-   {
-    "designator": "SWD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "D"
-   },
-   {
-    "designator": "SWDASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Dash"
-   },
-   {
-    "designator": "SWDEL1",
-    "footprint": "MX-1-75U-Hole",
-    "part": "Del"
-   },
-   {
-    "designator": "SWE1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "E"
-   },
-   {
-    "designator": "SWEQUAL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Equal"
-   },
-   {
-    "designator": "SWESC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Esc"
-   },
-   {
-    "designator": "SWF1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "F"
-   },
-   {
-    "designator": "SWG1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "G"
-   },
-   {
-    "designator": "SWGT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "GreaterThan"
-   },
-   {
-    "designator": "SWH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "H"
-   },
-   {
-    "designator": "SWI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "I"
-   },
-   {
-    "designator": "SWINV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Atari"
-   },
-   {
-    "designator": "SWJ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "J"
-   },
-   {
-    "designator": "SWK1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "K"
-   },
-   {
-    "designator": "SWL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "L"
-   },
-   {
-    "designator": "SWLT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "LessThan"
-   },
-   {
-    "designator": "SWM1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "M"
-   },
-   {
-    "designator": "SWN1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "N"
-   },
-   {
-    "designator": "SWO1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "O"
-   },
-   {
-    "designator": "SWP1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "P"
-   },
-   {
-    "designator": "SWPERIOD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Period"
-   },
-   {
-    "designator": "SWPLUS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Plus"
-   },
-   {
-    "designator": "SWQ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Q"
-   },
-   {
-    "designator": "SWR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "R"
-   },
-   {
-    "designator": "SWRET1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Return"
-   },
-   {
-    "designator": "SWS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "S"
-   },
-   {
-    "designator": "SWSEMI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Semicolon"
-   },
-   {
-    "designator": "SWSLASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Slash"
-   },
-   {
-    "designator": "SWSTAR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Star"
-   },
-   {
-    "designator": "SWT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "T"
-   },
-   {
-    "designator": "SWTAB1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Tab"
-   },
-   {
-    "designator": "SWU1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "U"
-   },
-   {
-    "designator": "SWV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "V"
-   },
-   {
-    "designator": "SWW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "W"
-   },
-   {
-    "designator": "SWX1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "X"
-   },
-   {
-    "designator": "SWY1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Y"
-   },
-   {
-    "designator": "SWZ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Z"
    }
   ]
  },
@@ -5540,6 +5638,379 @@
    }
   ]
  },
+ "monstercameron/OmarKeyboard\thardware/mainboard-rev-b/omar-mainboard.kicad_pcb": {
+  "bom": "hardware/mainboard-rev-b/quotes/2026-11-18/Omar-Keyboard-Rev-B-JLCPCB-quote-BOM.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "U1",
+    "footprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+    "part": "SC0914(13)"
+   },
+   {
+    "designator": "U2",
+    "footprint": "SOIC-8W_5.3x5.3mm_P1.27mm",
+    "part": "W25Q16JVSSIQ"
+   },
+   {
+    "designator": "U3",
+    "footprint": "SOT-23-5",
+    "part": "AP2112K-3.3TRG1"
+   },
+   {
+    "designator": "U4",
+    "footprint": "SOT-23-5",
+    "part": "SN74AHCT1G125DBVR"
+   },
+   {
+    "designator": "Y1",
+    "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "part": "ABM8-272-T3"
+   },
+   {
+    "designator": "SW93,SW94",
+    "footprint": "SW_SPST_PTS810",
+    "part": "PTS810SJK250SMTRLFS"
+   },
+   {
+    "designator": "SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW20,SW21,SW22,SW23,SW24,SW25,SW26,SW27,SW28,SW29,SW30,SW31,SW32,SW33,SW34,SW35,SW36,SW37,SW38,SW39,SW40,SW41,SW42,SW43,SW44,SW45,SW46,SW47,SW48,SW49,SW50,SW51,SW52,SW53,SW54,SW55,SW56,SW57,SW58,SW59,SW60,SW61,SW62,SW63,SW64,SW65,SW66,SW67,SW68,SW69,SW70,SW71,SW72,SW73,SW74,SW75,SW76,SW77,SW78,SW79,SW80,SW81,SW82,SW83,SW84,SW85,SW86,SW87,SW88,SW89,SW90,SW91,SW92",
+    "footprint": "MX_Hotswap_North",
+    "part": "CPG151101S11-16"
+   },
+   {
+    "designator": "ENC1,ENC2",
+    "footprint": "EN11_HSM",
+    "part": "EN11-HSM1BF20"
+   },
+   {
+    "designator": "D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60,D61,D62,D63,D64,D65,D66,D67,D68,D69,D70,D71,D72,D73,D74,D76,D77,D78,D79,D80,D81,D82,D83,D84,D85,D86,D87,D88,D89,D90,D91,D92",
+    "footprint": "D_SOD-123",
+    "part": "1N4148W-7-F"
+   },
+   {
+    "designator": "D75",
+    "footprint": "D_SOD123_Stabilizer_Clearance",
+    "part": "1N4148W-7-F"
+   },
+   {
+    "designator": "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14,LED15,LED16,LED17,LED18,LED19,LED20,LED21,LED22,LED23,LED24,LED25,LED26,LED27,LED28,LED29,LED30,LED31,LED32,LED33,LED34,LED35,LED36,LED37,LED38,LED39,LED40,LED41,LED42,LED43,LED44,LED45,LED46,LED47,LED48,LED49,LED50,LED51,LED52,LED53,LED54,LED55,LED56,LED57,LED58,LED59,LED60,LED61,LED62,LED63,LED64,LED65,LED66,LED67,LED68,LED69,LED70,LED71,LED72,LED73,LED74,LED75,LED76,LED77,LED78,LED79,LED80,LED81,LED82,LED83,LED84,LED85,LED86,LED87,LED88,LED89,LED90",
+    "footprint": "SK6812MINI_E_Rev02",
+    "part": "SK6812MINI-E"
+   },
+   {
+    "designator": "C1,C2,C3,C4,C17,C20",
+    "footprint": "C_0603_1608Metric",
+    "part": "0603B105K160CT"
+   },
+   {
+    "designator": "C5,C6,C7,C8,C9,C10,C11,C12,C13,C16,C18,C19,C101,C102,C103,C104,C105,C106,C107,C108,C109,C110,C111,C112,C113,C114,C115,C116,C117,C118,C119,C120,C121,C122,C123,C124,C125,C126,C127,C128,C129,C130,C131,C132,C133,C134,C135,C136,C137,C138,C139,C140,C141,C142,C143,C144,C145,C146,C147,C148,C149,C150,C151,C152,C153,C154,C155,C156,C157,C158,C159,C160,C161,C162,C163,C164,C165,C166,C167,C168,C169,C170,C171,C172,C173,C174,C175,C176,C177,C178,C179,C180,C181,C182,C183,C184,C185,C186,C187,C188,C189,C190",
+    "footprint": "C_0603_1608Metric",
+    "part": "CC0603KRX7R9BB104"
+   },
+   {
+    "designator": "C14,C15",
+    "footprint": "C_0603_1608Metric",
+    "part": "CL10C150JB8NNNC"
+   },
+   {
+    "designator": "R1,R2",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-0727RL"
+   },
+   {
+    "designator": "R3,R5",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-071KL"
+   },
+   {
+    "designator": "R4,R6,R9",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-0710KL"
+   },
+   {
+    "designator": "R7",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-07330RL"
+   },
+   {
+    "designator": "R8,R10,R11",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-07100KL"
+   },
+   {
+    "designator": "U5",
+    "footprint": "SOT-363_SC-70-6",
+    "part": "TPS22919DCKR"
+   }
+  ]
+ },
+ "monstercameron/OmarKeyboard\thardware/mainboard-rev-b2/omar-mainboard.kicad_pcb": {
+  "bom": "hardware/mainboard-rev-b2/purchasing-bom.csv",
+  "column": "manufacturer part number",
+  "parts": [
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "SC0914(13)"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "W25Q16JVSSIQ"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "AP2112K-3.3TRG1"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "SN74AHCT1G125DBVR"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "ABM8-272-T3"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "PTS810SJK250SMTRLFS"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "CPG151101S11-16"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "PEC11R-4220F-S0024"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "1N4148W-7-F"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "SK6812MINI-E"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "0603B105K160CT"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "CC0603KRX7R9BB104"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "CL10C150JB8NNNC"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-0727RL"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-071KL"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-0710KL"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-07330RL"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-07100KL"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "Rev B.2 custom PCB"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "T4"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "USB4105-GF-A"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "USBLC6-2SC6"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "1206L050YR"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "RC0603FR-075K1L"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "KU20-SL05WK"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "KS-9E10B055NW-Y51"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "MX1A-21NW"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "EC11E15204A3"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "4474"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "TPS22919DCKR"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "0603WAF2701T5E"
+   },
+   {
+    "designator": null,
+    "footprint": null,
+    "part": "M2 \u00d7 4"
+   }
+  ]
+ },
+ "monstercameron/OmarKeyboard\thardware/mainboard/omar-mainboard.kicad_pcb": {
+  "bom": "hardware/mainboard/quotes/2026-11-18/Omar-Keyboard-Rev-A-JLCPCB-BOM.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "U1",
+    "footprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+    "part": "SC0914(13)"
+   },
+   {
+    "designator": "U2",
+    "footprint": "SOIC-8W_5.3x5.3mm_P1.27mm",
+    "part": "W25Q16JVSSIQ"
+   },
+   {
+    "designator": "U3",
+    "footprint": "SOT-23-5",
+    "part": "AP2112K-3.3TRG1"
+   },
+   {
+    "designator": "U4",
+    "footprint": "SOT-23-5",
+    "part": "SN74AHCT1G125DBVR"
+   },
+   {
+    "designator": "Y1",
+    "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "part": "ABM8-272-T3"
+   },
+   {
+    "designator": "SW93,SW94",
+    "footprint": "SW_SPST_PTS810",
+    "part": "PTS810SJM250SMTRLFS"
+   },
+   {
+    "designator": "SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW20,SW21,SW22,SW23,SW24,SW25,SW26,SW27,SW28,SW29,SW30,SW31,SW32,SW33,SW34,SW35,SW36,SW37,SW38,SW39,SW40,SW41,SW42,SW43,SW44,SW45,SW46,SW47,SW48,SW49,SW50,SW51,SW52,SW53,SW54,SW55,SW56,SW57,SW58,SW59,SW60,SW61,SW62,SW63,SW64,SW65,SW66,SW67,SW68,SW69,SW70,SW71,SW72,SW73,SW74,SW75,SW76,SW77,SW78,SW79,SW80,SW81,SW82,SW83,SW84,SW85,SW86,SW87,SW88,SW89,SW90,SW91,SW92",
+    "footprint": "MX_Hotswap_North",
+    "part": "CPG151101S11-16"
+   },
+   {
+    "designator": "ENC1,ENC2",
+    "footprint": "EN11_HSM",
+    "part": "EN11-HSM1BF20"
+   },
+   {
+    "designator": "D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60,D61,D62,D63,D64,D65,D66,D67,D68,D69,D70,D71,D72,D73,D74,D76,D77,D78,D79,D80,D81,D82,D83,D84,D85,D86,D87,D88,D89,D90,D91,D92",
+    "footprint": "D_SOD-123",
+    "part": "1N4148W-7-F"
+   },
+   {
+    "designator": "D75",
+    "footprint": "D_SOD123_Stabilizer_Clearance",
+    "part": "1N4148W-7-F"
+   },
+   {
+    "designator": "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14,LED15",
+    "footprint": "SK6812MINI_E_Rev02",
+    "part": "SK6812MINI-E"
+   },
+   {
+    "designator": "C1,C2,C3,C4,C17",
+    "footprint": "C_0603_1608Metric",
+    "part": "GRM188R71C105KA12D"
+   },
+   {
+    "designator": "C5,C6,C7,C8,C9,C10,C11,C12,C13,C16,C18,C19,C101,C102,C103,C104,C105,C106,C107,C108,C109,C110,C111,C112,C113,C114,C115",
+    "footprint": "C_0603_1608Metric",
+    "part": "C0603C104K4RECTU"
+   },
+   {
+    "designator": "C14,C15",
+    "footprint": "C_0603_1608Metric",
+    "part": "C0603C150J5GACTU"
+   },
+   {
+    "designator": "R1,R2",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-0727RL"
+   },
+   {
+    "designator": "R3,R5",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-071KL"
+   },
+   {
+    "designator": "R4,R6",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-0710KL"
+   },
+   {
+    "designator": "R7",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-07330RL"
+   },
+   {
+    "designator": "R8",
+    "footprint": "R_0603_1608Metric",
+    "part": "RC0603FR-07100KL"
+   }
+  ]
+ },
  "pablojimenezmateo/classic48\tv0/classic48/classic48.kicad_pcb": {
   "bom": "v0/classic48/production/bom.csv",
   "column": "value",
@@ -5764,39 +6235,117 @@
    }
   ]
  },
- "smores56/clog\tsteel-toe/pcb/steel-toe.kicad_pcb": {
-  "bom": "steel-toe/pcb/production/bom.csv",
+ "soundsewcrazy/Scarab\tgerb/LeftHand_V2/LeftHand_V2.kicad_pcb": {
+  "bom": "gerb/LeftHand_V2/production/bom.csv",
   "column": "value",
   "parts": [
    {
-    "designator": "+1, -1",
-    "footprint": "single-pin",
-    "part": "MountingHole_Pad"
+    "designator": "D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D3, D30, D4, D5, D6, D7, D8, D9",
+    "footprint": "Diode_DO-35",
+    "part": "Diode"
    },
    {
-    "designator": "J0",
-    "footprint": "trrs",
-    "part": "AudioJack4dpb"
+    "designator": "J1",
+    "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+    "part": "Conn_01x06_Pin"
    },
    {
-    "designator": "SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9",
-    "footprint": "choc-switch-socket-only",
-    "part": "SW_Push"
+    "designator": "J2",
+    "footprint": "PinHeader_1x05_P2.54mm_Vertical",
+    "part": "Conn_01x05_Pin"
    },
    {
-    "designator": "SW18, SW21",
-    "footprint": "smd_rst_sw",
-    "part": "SW_Push"
+    "designator": "J3",
+    "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+    "part": "Conn_01x04_Pin"
    },
    {
-    "designator": "SW19, SW20",
-    "footprint": "power-switch",
-    "part": "SW_SPDT"
+    "designator": "S1, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S2, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S3, S30, S4, S5, S6, S7, S8, S9",
+    "footprint": "MX_PCB",
+    "part": "Keyswitch"
+   }
+  ]
+ },
+ "soundsewcrazy/Scarab\tgerb/LeftThumb_V2/LeftThumb_V2.kicad_pcb": {
+  "bom": "gerb/LeftThumb_V2/production/bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "D1, D10, D2, D3, D4, D7, D8, D9",
+    "footprint": "Diode_DO-35",
+    "part": "Diode"
    },
    {
-    "designator": "U1",
-    "footprint": "ProMicro_facedown_new_dual",
-    "part": "ProMicro_r"
+    "designator": "J1",
+    "footprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "part": "Conn_01x02_Pin"
+   },
+   {
+    "designator": "J3",
+    "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+    "part": "Conn_01x04_Pin"
+   },
+   {
+    "designator": "S1, S10, S2, S3, S4, S7, S8, S9",
+    "footprint": "MX_PCB",
+    "part": "Keyswitch"
+   }
+  ]
+ },
+ "soundsewcrazy/Scarab\tgerb/RightHand_V2/RightHand_V2.kicad_pcb": {
+  "bom": "gerb/RightHand_V2/production/bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D3, D30, D4, D5, D6, D7, D8, D9",
+    "footprint": "Diode_DO-35",
+    "part": "Diode"
+   },
+   {
+    "designator": "J1",
+    "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+    "part": "Conn_01x06_Pin"
+   },
+   {
+    "designator": "J2",
+    "footprint": "PinHeader_1x05_P2.54mm_Vertical",
+    "part": "Conn_01x05_Pin"
+   },
+   {
+    "designator": "J3",
+    "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+    "part": "Conn_01x04_Pin"
+   },
+   {
+    "designator": "S1, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S2, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S3, S30, S4, S5, S6, S7, S8, S9",
+    "footprint": "MX_PCB",
+    "part": "Keyswitch"
+   }
+  ]
+ },
+ "soundsewcrazy/Scarab\tgerb/RightThumb_V2/RightThumb_V2.kicad_pcb": {
+  "bom": "gerb/RightThumb_V2/production/bom.csv",
+  "column": "value",
+  "parts": [
+   {
+    "designator": "D1, D10, D2, D3, D4, D7, D8, D9",
+    "footprint": "Diode_DO-35",
+    "part": "Diode"
+   },
+   {
+    "designator": "J1",
+    "footprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "part": "Conn_01x02_Pin"
+   },
+   {
+    "designator": "J3",
+    "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+    "part": "Conn_01x04_Pin"
+   },
+   {
+    "designator": "S1, S10, S2, S3, S4, S7, S8, S9",
+    "footprint": "MX_PCB",
+    "part": "Keyswitch"
    }
   ]
  },

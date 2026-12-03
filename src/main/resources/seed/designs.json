@@ -17549,6 +17549,79 @@
   }
  },
  {
+  "name": "lazydragon64",
+  "slug": "lazydragon64",
+  "sources": [
+   "https://github.com/Maka8295/lazydragon64"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "lazydragon64/left",
+    "shield": null,
+    "targetMcu": "rp2040"
+   },
+   {
+    "family": "qmk",
+    "path": "lazydragon64/right",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 64
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rp2040_zero"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": null,
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 7,
+   "diodes": "row_to_col"
+  },
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "powerSwitch": false,
+  "numberRow": true,
+  "thumbKeys": 3
+ },
+ {
   "name": "LCK75",
   "slug": "lck75",
   "sources": [
@@ -18771,6 +18844,83 @@
   }
  },
  {
+  "name": "Macro Pad",
+  "slug": "macro-pad",
+  "sources": [
+   "https://github.com/Cbeniaris/MagSplit"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "magsplit_numpad",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 12
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 4,
+   "cols": 3,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "ortho",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "arrowKeys": false
+ },
+ {
   "name": "macro3",
   "slug": "macro3",
   "sources": [
@@ -18922,6 +19072,69 @@
   }
  },
  {
+  "name": "Macropad 4x4 v2",
+  "slug": "macropad4x4v2",
+  "sources": [
+   "https://github.com/Anisur0012/micropad"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "macropad4x4v2",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 16
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "led"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "extensions": [
+   "display",
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "ortho",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "arrowKeys": false
+ },
+ {
   "name": "MadJax Macropad",
   "slug": "madjax-macropad",
   "sources": [
@@ -18992,6 +19205,87 @@
    "heightMm": 99.01,
    "copperLayers": 2
   }
+ },
+ {
+  "name": "MagSplit",
+  "slug": "magsplit",
+  "sources": [
+   "https://github.com/Cbeniaris/MagSplit"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "magsplit",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3
  },
  {
   "name": "MiniDox",
@@ -24147,6 +24441,80 @@
   "arrowKeys": true
  },
  {
+  "name": "PW1.3 (61-key PCB)",
+  "slug": "pw13",
+  "sources": [
+   "https://github.com/AdJakub/Tznami-pw1.3"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "pw13",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 61
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-2.0"
+   ],
+   "firmware": [
+    "GPL-2.0"
+   ],
+   "documentation": [
+    "GPL-2.0"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 7,
+   "cols": 9,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "millmax",
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "layoutSize": "60"
+ },
+ {
   "name": "qez",
   "slug": "qez",
   "sources": [
@@ -25511,6 +25879,82 @@
    "copperLayers": 2
   },
   "family": "Rosaline"
+ },
+ {
+  "name": "ruby66",
+  "slug": "ruby66",
+  "sources": [
+   "https://github.com/rubychill/ruby66"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "ruby66",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 66
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "connector"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 7,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": true
  },
  {
   "name": "Sango",
@@ -28266,6 +28710,77 @@
    "heightMm": 101.0,
    "copperLayers": 2
   }
+ },
+ {
+  "name": "splittie",
+  "slug": "splittie-qmk",
+  "sources": [
+   "https://github.com/Bananaking23/splittie"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splittie-qmk",
+    "shield": null
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 58
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "display",
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false
  },
  {
   "name": "Squiggle 36",

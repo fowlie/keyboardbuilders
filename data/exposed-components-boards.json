@@ -1638,6 +1638,13 @@
    "keys": 106
   }
  },
+ "lazydragon64": {
+  "lazydragon64.kicad_pcb": {
+   "diodes": 32,
+   "exposed": 32,
+   "keys": 0
+  }
+ },
  "lck75": {
   "LCK75gerbers&parts/LCK75.kicad_pcb": {
    "diodes": 82,
@@ -1821,6 +1828,13 @@
    "keys": 44
   }
  },
+ "macro-pad": {
+  "modules/MacroPad/MacroPad.kicad_pcb": {
+   "diodes": 12,
+   "exposed": 0,
+   "keys": 12
+  }
+ },
  "macro3": {
   "macro3/macro3.kicad_pcb": {
    "diodes": 0,
@@ -1835,11 +1849,44 @@
    "keys": 16
   }
  },
+ "macropad4x4v2": {
+  "kicad/macropad.kicad_pcb": {
+   "diodes": 16,
+   "exposed": 0,
+   "keys": 16
+  }
+ },
  "madjax-macropad": {
   "kicad/macropad.kicad_pcb": {
    "diodes": 17,
    "exposed": 1,
    "keys": 16
+  }
+ },
+ "mag-split": {
+  "main/magSplitMain/MagSplitMain.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "mag-split-secondary": {
+  "main/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "magsplit": {
+  "main/magSplitMain/MagSplitMain.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  },
+  "main/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
   }
  },
  "maple-computing-minidox-rev1": {
@@ -2367,6 +2414,13 @@
    "keys": 0
   }
  },
+ "pw13": {
+  "hardware/pw67.kicad_pcb": {
+   "diodes": 61,
+   "exposed": 0,
+   "keys": 61
+  }
+ },
  "qez": {
   "pcb/qez.kicad_pcb": {
    "diodes": 19,
@@ -2514,6 +2568,18 @@
    "diodes": 71,
    "exposed": 0,
    "keys": 76
+  }
+ },
+ "ruby66": {
+  "ruby66.kicad_pcb": {
+   "diodes": 33,
+   "exposed": 0,
+   "keys": 33
+  },
+  "ruby66_plate.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 0
   }
  },
  "sango": {
@@ -2751,6 +2817,13 @@
    "diodes": 31,
    "exposed": 0,
    "keys": 31
+  }
+ },
+ "splittie-qmk": {
+  "modular keyboard pcbs/modular keyboard pcbs.kicad_pcb": {
+   "diodes": 20,
+   "exposed": 0,
+   "keys": 20
   }
  },
  "squiggle-36": {

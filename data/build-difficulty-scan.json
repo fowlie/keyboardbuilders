@@ -2360,6 +2360,16 @@
   ]
  },
  {
+  "slug": "lazydragon64",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_receptacle_reversible"
+  ]
+ },
+ {
   "slug": "lck75",
   "hardest": "smd_fine",
   "driven_by": [
@@ -2515,6 +2525,16 @@
   ]
  },
  {
+  "slug": "macro-pad",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic"
+  ],
+  "footprints": [
+   "sot-23-6"
+  ]
+ },
+ {
   "slug": "macro3",
   "hardest": "through_hole",
   "driven_by": [
@@ -2535,8 +2555,31 @@
   ]
  },
  {
+  "slug": "macropad4x4v2",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "ic",
+   "led"
+  ],
+  "footprints": [
+   "sot-23-5",
+   "led_sk6812mini-e_reverse"
+  ]
+ },
+ {
   "slug": "madjax-macropad",
   "hardest": null
+ },
+ {
+  "slug": "magsplit",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic"
+  ],
+  "footprints": [
+   "sot-23-6",
+   "sot-23-6_handsoldering"
+  ]
  },
  {
   "slug": "maple-computing-minidox-rev1",
@@ -3215,6 +3258,16 @@
   ]
  },
  {
+  "slug": "pw13",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_do-35_sod27_p7.62mm_horizontal"
+  ]
+ },
+ {
   "slug": "qez",
   "hardest": "smd_fine",
   "driven_by": [
@@ -3414,6 +3467,16 @@
    "dip-28_w7.62mm",
    "r_axial_din0204_l3.6mm_d1.6mm_p7.62mm_horizontal",
    "usb_hybrid_tht"
+  ]
+ },
+ {
+  "slug": "ruby66",
+  "hardest": "through_hole",
+  "driven_by": [
+   "connector"
+  ],
+  "footprints": [
+   "trrs_pj320a (reversible)"
   ]
  },
  {
@@ -3762,6 +3825,18 @@
   "footprints": [
    "mj-4pp-9",
    "diode-hybrid-back"
+  ]
+ },
+ {
+  "slug": "splittie-qmk",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode",
+   "led"
+  ],
+  "footprints": [
+   "diode_sod-123",
+   "led_sk6812mini"
   ]
  },
  {

@@ -7347,3 +7347,179 @@ stated   = "https://github.com/heyitscassio/tenax"
 signal   = "dev-seed"
 verdict  = "confirmed"
 note     = "Added on the owner's request. The record is keyboards/tenax on heyitscassio/qmk_firmware master: 36 keys on LAYOUT_split_3x5_3, BlackPill. Its info.json says manufacturer \"Cassio Avila\", maintainer \"toniz4\"; the hardware repo's LICENSE is \"(c) 2022 Cássio Ribeiro Alves de Ávila\", so it is the source."
+
+[[entry]]
+tree     = "adjakub-tznami-pw1.3"
+id       = "pw13"
+name     = "PW1.3 (61-key PCB)"
+source   = "AdJakub/Tznami-pw1.3"
+path     = false
+stated   = "https://github.com/AdJakub/Tznami-pw1.3"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled AdJakub/Tznami-pw1.3 a design (seed/discoveries.toml); the record `firmware/keyboards/pw13` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "anisur0012-micropad"
+id       = "macropad4x4v2"
+name     = "Macropad 4x4 v2"
+source   = "Anisur0012/micropad"
+path     = false
+stated   = "https://github.com/Anisur0012/micropad"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Anisur0012/micropad a design (seed/discoveries.toml); the record `macropad_v2_firmware/firmware_source/handwired/macropad4x4v2` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "bananaking23-splittie"
+id       = "splittie-qmk"
+name     = "splittie"
+source   = "Bananaking23/splittie"
+path     = false
+stated   = "https://github.com/Bananaking23/splittie"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Bananaking23/splittie a design (seed/discoveries.toml); the record `./splittie-qmk` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "cbeniaris-magsplit"
+id       = "magsplit"
+name     = "MagSplit"
+source   = "Cbeniaris/MagSplit"
+path     = false
+stated   = "https://github.com/Cbeniaris/MagSplit"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Cbeniaris/MagSplit a design (seed/discoveries.toml); the record `firmware/magsplit` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "cbeniaris-magsplit"
+id       = "magsplit_dial"
+name     = "magsplit_dial"
+source   = "Cbeniaris/MagSplit"
+path     = false
+stated   = "https://github.com/Cbeniaris/MagSplit"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Cbeniaris/MagSplit a design (seed/discoveries.toml); the record `firmware/magsplit_dial` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "cbeniaris-magsplit"
+id       = "magsplit_numpad"
+name     = "magsplit_numpad"
+source   = "Cbeniaris/MagSplit"
+path     = false
+stated   = "https://github.com/Cbeniaris/MagSplit"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Cbeniaris/MagSplit a design (seed/discoveries.toml); the record `firmware/magsplit_numpad` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "fishynavi-keyboard"
+id       = "he16"
+name     = "he16"
+source   = "FishyNavi/keyboard"
+path     = false
+stated   = "https://github.com/FishyNavi/keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled FishyNavi/keyboard a design (seed/discoveries.toml); the record `firmware/keyboards/he16` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "fishynavi-keyboard"
+id       = "he60"
+name     = "he60"
+source   = "FishyNavi/keyboard"
+path     = false
+stated   = "https://github.com/FishyNavi/keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled FishyNavi/keyboard a design (seed/discoveries.toml); the record `firmware/keyboards/he60` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "fishynavi-keyboard"
+id       = "he60-v2"
+name     = "he60-v2"
+source   = "FishyNavi/keyboard"
+path     = false
+stated   = "https://github.com/FishyNavi/keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled FishyNavi/keyboard a design (seed/discoveries.toml); the record `firmware/keyboards/he60-v2` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "fishynavi-keyboard"
+id       = "m256-whe"
+name     = "m256-whe"
+source   = "FishyNavi/keyboard"
+path     = false
+stated   = "https://github.com/FishyNavi/keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled FishyNavi/keyboard a design (seed/discoveries.toml); the record `firmware/keyboards/m256-whe` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "maka8295-lazydragon64"
+id       = "lazydragon64/left"
+name     = "Lazy Dragon 64"
+source   = "Maka8295/lazydragon64"
+path     = false
+stated   = "https://github.com/Maka8295/lazydragon64"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Maka8295/lazydragon64 a design (seed/discoveries.toml); the record `firmware/qmk/lazydragon64/left` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "maka8295-lazydragon64"
+id       = "lazydragon64/right"
+name     = "Lazy Dragon 64"
+source   = "Maka8295/lazydragon64"
+path     = false
+stated   = "https://github.com/Maka8295/lazydragon64"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled Maka8295/lazydragon64 a design (seed/discoveries.toml); the record `firmware/qmk/lazydragon64/right` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "monstercameron-omarkeyboard"
+id       = "omar_keyboard/rev_a"
+name     = "Omar-Keyboard Rev A"
+source   = "monstercameron/OmarKeyboard"
+path     = false
+stated   = "https://github.com/monstercameron/OmarKeyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled monstercameron/OmarKeyboard a design (seed/discoveries.toml); the record `firmware/qmk/omar_keyboard/rev_a` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "monstercameron-omarkeyboard"
+id       = "omar_keyboard/rev_b"
+name     = "Omar-Keyboard Rev B"
+source   = "monstercameron/OmarKeyboard"
+path     = false
+stated   = "https://github.com/monstercameron/OmarKeyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled monstercameron/OmarKeyboard a design (seed/discoveries.toml); the record `firmware/qmk/omar_keyboard/rev_b` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "rubychill-ruby66"
+id       = "ruby66"
+name     = "ruby66"
+source   = "rubychill/ruby66"
+path     = false
+stated   = "https://github.com/rubychill/ruby66"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled rubychill/ruby66 a design (seed/discoveries.toml); the record `vial-qmk/keyboards/ruby66` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "soundsewcrazy-scarab"
+id       = "dynastinae/promicro"
+name     = "promicro"
+source   = "soundsewcrazy/Scarab"
+path     = false
+stated   = "https://github.com/soundsewcrazy/Scarab"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-03: the owner ruled soundsewcrazy/Scarab a design (seed/discoveries.toml); the record `qmk_files/omnidross_scarab/dynastinae/promicro` sits in that repo, so it is its own source."

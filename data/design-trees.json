@@ -635,6 +635,10 @@
  "layout-jopr": [
   "qmk"
  ],
+ "lazydragon64": [
+  "maka8295-lazydragon64",
+  "maka8295-lazydragon64"
+ ],
  "lck75": [
   "qmk"
  ],
@@ -672,14 +676,23 @@
  "m3n3van-rev2": [
   "qmk"
  ],
+ "macro-pad": [
+  "cbeniaris-magsplit"
+ ],
  "macro3": [
   "qmk"
  ],
  "macrocat": [
   "qmk"
  ],
+ "macropad4x4v2": [
+  "anisur0012-micropad"
+ ],
  "madjax-macropad": [
   "qmk"
+ ],
+ "magsplit": [
+  "cbeniaris-magsplit"
  ],
  "maple-computing-minidox-rev1": [
   "qmk"
@@ -865,6 +878,9 @@
  "punk75": [
   "qmk"
  ],
+ "pw13": [
+  "adjakub-tznami-pw1.3"
+ ],
  "qez": [
   "qmk"
  ],
@@ -912,6 +928,9 @@
  ],
  "rosaline-ortho": [
   "qmk"
+ ],
+ "ruby66": [
+  "rubychill-ruby66"
  ],
  "sango": [
   "qmk"
@@ -1010,6 +1029,9 @@
  ],
  "splitreus": [
   "zmk"
+ ],
+ "splittie-qmk": [
+  "bananaking23-splittie"
  ],
  "squiggle-36": [
   "qmk"

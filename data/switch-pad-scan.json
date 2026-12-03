@@ -74,6 +74,41 @@
   },
   "unnamed": {}
  },
+ "AdJakub/Tznami-pw1.3\thardware/pw67.kicad_pcb": {
+  "accepts": {
+   "PCM_marbastlib-mx:STAB_MX_2.25u\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_2.75u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_2u\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_6.25u\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_1.25u\tmillmax+solder": 7,
+   "PCM_marbastlib-mx:SW_MX_1.5u\tmillmax+solder": 2,
+   "PCM_marbastlib-mx:SW_MX_1u\tmillmax+solder": 52
+  },
+  "drills": {
+   "MX 1.52": 122
+  },
+  "kinds": {
+   "neither": 5,
+   "solder": 61
+  },
+  "names": {
+   "PCM_marbastlib-mx:STAB_MX_2.25u\tneither\t\t-": 2,
+   "PCM_marbastlib-mx:STAB_MX_2.75u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_2u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:STAB_MX_6.25u\tneither\t\t-": 1,
+   "PCM_marbastlib-mx:SW_MX_1.25u\tsolder\tthru_hole\t-": 7,
+   "PCM_marbastlib-mx:SW_MX_1.5u\tsolder\tthru_hole\t-": 2,
+   "PCM_marbastlib-mx:SW_MX_1u\tsolder\tthru_hole\t-": 52
+  },
+  "positions": {
+   "-": 5,
+   "millmax+solder": 61
+  },
+  "sockets": {
+   "-": 66
+  },
+  "unnamed": {}
+ },
  "Aidan-OS/Mochi40\tPCB/PCB.kicad_pcb": {
   "accepts": {
    "mx footprints:MXOnly-1.25U-NoLED\tmillmax+solder": 8,
@@ -142,6 +177,44 @@
   "sockets": {
    "-": 34,
    "mx": 34
+  },
+  "unnamed": {}
+ },
+ "Anisur0012/micropad\tkicad/macropad.kicad_pcb": {
+  "accepts": {
+   "macropad:SW_MX_Hotswap_Kailh_1u\tmx": 16
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 16
+  },
+  "names": {
+   "macropad:SW_MX_Hotswap_Kailh_1u\tsocket\tsmd\tmx": 16
+  },
+  "positions": {
+   "mx": 16
+  },
+  "sockets": {
+   "mx": 16
+  },
+  "unnamed": {}
+ },
+ "Bananaking23/splittie\tmodular keyboard pcbs/modular keyboard pcbs.kicad_pcb": {
+  "accepts": {
+   "ScottoKeebs_Hotswap:Hotswap_MX_1.00u\tmx": 20
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 20
+  },
+  "names": {
+   "ScottoKeebs_Hotswap:Hotswap_MX_1.00u\tsocket\tsmd\tmx": 20
+  },
+  "positions": {
+   "mx": 20
+  },
+  "sockets": {
+   "mx": 20
   },
   "unnamed": {}
  },
@@ -248,6 +321,69 @@
   "unnamed": {
    "library:key_switch\t-": 28
   }
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
+  "accepts": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tmillmax+solder": 27
+  },
+  "drills": {
+   "MX 1.5": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "millmax+solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {}
+ },
+ "Cbeniaris/MagSplit\tmain/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
+  "accepts": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tmillmax+solder": 27
+  },
+  "drills": {
+   "MX 1.5": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "millmax+solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {}
+ },
+ "Cbeniaris/MagSplit\tmodules/MacroPad/MacroPad.kicad_pcb": {
+  "accepts": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tmillmax+solder": 12
+  },
+  "drills": {
+   "MX 1.5": 24
+  },
+  "kinds": {
+   "solder": 12
+  },
+  "names": {
+   "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tsolder\tthru_hole\t-": 12
+  },
+  "positions": {
+   "millmax+solder": 12
+  },
+  "sockets": {
+   "-": 12
+  },
+  "unnamed": {}
  },
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
   "accepts": {
@@ -516,6 +652,23 @@
    "choc": 38
   },
   "unnamed": {}
+ },
+ "Maka8295/lazydragon64\tlazydragon64.kicad_pcb": {
+  "accepts": {
+   "parts:hotswap_reversible\tmx": 31,
+   "parts:hotswap_reversible_1.5U\tmx": 1
+  },
+  "drills": {},
+  "kinds": {},
+  "names": {},
+  "positions": {
+   "mx": 32
+  },
+  "sockets": {},
+  "unnamed": {
+   "parts:hotswap_reversible\tmx": 31,
+   "parts:hotswap_reversible_1.5U\tmx": 1
+  }
  },
  "MangoIV/dracuLad\tkicad/split_3x.kicad_pcb": {
   "accepts": {
@@ -8874,6 +9027,34 @@
   "sockets": {
    "mx": 22
   },
+  "unnamed": {}
+ },
+ "rubychill/ruby66\truby66.kicad_pcb": {
+  "accepts": {
+   "ceoloide:switch_mx\tmx": 33
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 33
+  },
+  "names": {
+   "ceoloide:switch_mx\tsocket\tsmd\tmx": 33
+  },
+  "positions": {
+   "mx": 33
+  },
+  "sockets": {
+   "mx": 33
+  },
+  "unnamed": {}
+ },
+ "rubychill/ruby66\truby66_plate.kicad_pcb": {
+  "accepts": {},
+  "drills": {},
+  "kinds": {},
+  "names": {},
+  "positions": {},
+  "sockets": {},
   "unnamed": {}
  },
  "ryanchomistek/lefty\tlefty.kicad_pcb": {
