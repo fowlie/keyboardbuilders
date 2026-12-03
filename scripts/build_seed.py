@@ -885,6 +885,35 @@ def apply_extension_rulings(designs, path):
     return applied
 
 
+SELLS = {"pcb", "kit"}
+
+
+def shop_links(path, published):
+    """`{slug: [{shop, sells, url}]}` from seed/shops.toml (#118 step 3, owner 2026-12-03).
+
+    Where a design's PCB, or a kit holding it, is sold. Any design may have links, open or
+    not: a shop selling a kit of an open design is still a kit. A row naming a design the
+    site does not publish, or a shop not registered, stops the build rather than vanish.
+    No row is Unknown, never "not sold"."""
+    p = pathlib.Path(path)
+    if not p.exists():
+        return {}
+    doc = tomllib.loads(p.read_text())
+    shops = {s["slug"]: s for s in doc.get("shop", [])}
+    out = {}
+    for r in doc.get("sells", []):
+        where = f"seed/shops.toml: {r.get('design')!r} at {r.get('shop')!r}"
+        if r["design"] not in published:
+            raise SystemExit(f"{where}: no published design has that slug")
+        if r["shop"] not in shops:
+            raise SystemExit(f"{where}: no [[shop]] has that slug")
+        if r["sells"] not in SELLS:
+            raise SystemExit(f"{where}: sells must be one of {sorted(SELLS)}, not {r['sells']!r}")
+        out.setdefault(r["design"], []).append(
+            {"shop": shops[r["shop"]]["name"], "sells": r["sells"], "url": r["url"]})
+    return out
+
+
 def mark_pcb_files(designs):
     """`pcbFiles = "source"` on every design that does not say otherwise (#118, owner
     2026-12-03). Total, not a guess: a design here was read from a published board file or
@@ -2505,6 +2534,11 @@ def main():
     designs.extend(kits)
     print(f"{len(kits)} designs from seed/kits.toml (PCB sold, no board file)")
     mark_pcb_files(designs)
+    links = shop_links(REPO/"seed/shops.toml", {d["slug"] for d in designs})
+    for d in designs:
+        if d["slug"] in links:
+            d["shops"] = links[d["slug"]]
+    print(f"{sum(map(len, links.values()))} shop links on {len(links)} designs (seed/shops.toml)")
 
     # After every rename, so a row is keyed by the slug the site actually publishes.
     families = family_rulings(REPO/"seed/families.toml", {d["slug"] for d in designs})

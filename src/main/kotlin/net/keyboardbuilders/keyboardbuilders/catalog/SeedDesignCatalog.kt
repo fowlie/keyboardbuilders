@@ -32,6 +32,8 @@ import net.keyboardbuilders.keyboardbuilders.domain.LicenseState
 import net.keyboardbuilders.keyboardbuilders.domain.Licensing
 import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
+import net.keyboardbuilders.keyboardbuilders.domain.Sells
+import net.keyboardbuilders.keyboardbuilders.domain.ShopLink
 import net.keyboardbuilders.keyboardbuilders.domain.Slug
 import net.keyboardbuilders.keyboardbuilders.domain.SolderingDifficulty
 import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
@@ -138,8 +140,10 @@ internal data class SeedDesign(
     val summary: String? = null,
     /** The page [summary] was quoted from, or absent for the design's own README. */
     val summarySource: String? = null,
-    /** `"not_published"` for a kit whose PCB is sold but whose files are not open. */
+    /** `"source"` for a design read from a board file, `"not_published"` for a kit (#118). */
     val pcbFiles: String? = null,
+    /** Where its PCB or a kit is sold, from seed/shops.toml (#118 step 3). */
+    val shops: List<SeedShopLink> = emptyList(),
     /**
      * How a keypress reaches the MCU, read from the design's own QMK metadata by
      * `qmk_metadata.wiring` (backlog #58, Door B's SWITCHES section). Null is
@@ -389,6 +393,7 @@ internal fun SeedDesign.toDomain() = Design(
             "not_published" -> Recorded.Known(PcbFiles.NotPublished)
             else -> throw IllegalArgumentException("unknown pcbFiles '$pcbFiles'")
         },
+        shopLinks = shops.map { it.toDomain() },
         basedOn = basedOn.toBasedOn(),
         family = family?.let { Recorded.Known(FamilyName(it)) } ?: Recorded.Unknown,
         wiring = wiring.toWiring(),
@@ -650,4 +655,12 @@ private fun String.toLicense(): License = when (this) {
     // The tail is a VALUE, not a failure. AGPL-3.0, CC-BY-NC-SA-4.0, Zlib, Beerware
     // and ODbL all land here, and the model says that is what `Other` is for.
     else -> License.Other(this)
+}
+
+data class SeedShopLink(val shop: String, val sells: String, val url: String) {
+    fun toDomain() = ShopLink(shop, when (sells) {
+        "pcb" -> Sells.Pcb
+        "kit" -> Sells.Kit
+        else -> throw IllegalArgumentException("unknown sells '$sells'")
+    }, SourceRef(url))
 }

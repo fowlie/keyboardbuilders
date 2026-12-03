@@ -848,6 +848,19 @@
     <%-- ONE way in to correcting, not a link per line (owner, 2026-11-27). --%>
     <p class="spec-fix"><a href="/designs/${design.slug}/correct" rel="nofollow">Something wrong here? Correct it</a></p>
 
+    <%-- WHERE TO BUY, backlog #118 (owner, 2026-12-03): each shop a person checked sells
+         this design's PCB or a kit holding it. No section when nobody has checked one,
+         which says nothing about whether it is sold. Off-site, so styled as Sources. --%>
+    @if(!design.buy.isEmpty())
+        <h2>Where to buy</h2>
+        <ul class="sources">
+            @for(link in design.buy)
+                <li><a class="external" href="${link.url}" target="_blank" rel="nofollow noopener"
+                      title="Opens in a new tab">${link.text}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+            @endfor
+        </ul>
+    @endif
+
     <h2>Licensing</h2>
     <dl class="spec">
         @for(line in design.licenses)

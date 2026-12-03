@@ -3,6 +3,8 @@ package net.keyboardbuilders.keyboardbuilders.catalog
 import net.keyboardbuilders.keyboardbuilders.domain.Extension
 import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
+import net.keyboardbuilders.keyboardbuilders.domain.Sells
+import net.keyboardbuilders.keyboardbuilders.domain.ShopLink
 import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
 import net.keyboardbuilders.keyboardbuilders.domain.HostPort
 import net.keyboardbuilders.keyboardbuilders.domain.UsbPort
@@ -107,6 +109,15 @@ class SeedExtensionsTest {
         assertEquals(Recorded.Known(PcbFiles.NotPublished),
             parseDesign(""", "pcbFiles": "not_published"""").extras.pcbFiles)
         assertEquals(Recorded.Unknown, parseDesign("").extras.pcbFiles)
+    }
+
+    /** #118 step 3: where its PCB or a kit is sold, from seed/shops.toml. */
+    @Test
+    fun `shop links come through, and none is an empty list`() {
+        assertEquals(listOf(ShopLink("42. Keebs", Sells.Kit, SourceRef("https://42keebs.eu/k"))),
+            parseDesign(""", "shops": [{"shop": "42. Keebs", "sells": "kit", "url": "https://42keebs.eu/k"}]""")
+                .extras.shopLinks)
+        assertEquals(emptyList(), parseDesign("").extras.shopLinks)
     }
 
     /** Owner, 2026-12-02, on Tenax ("No rgb, No oled, No buzzer"): a PERSON may rule room

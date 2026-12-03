@@ -16748,7 +16748,14 @@
   "powerSwitch": false,
   "hostPort": "kit_dev_board_usb_c",
   "summary": "The Killer Whale, a split keyboard with versatile thumb cluster options by Taro Hayashi, is making its rounds in the Japanese community.",
-  "summarySource": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+  "summarySource": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html",
+  "shops": [
+   {
+    "shop": "Yushakobo",
+    "sells": "kit",
+    "url": "https://shop.yushakobo.jp/products/7948"
+   }
+  ]
  },
  {
   "name": "kintsugi",
@@ -18263,6 +18270,13 @@
    "copperLayers": 2
   },
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/lily58-pro-hotswap-split-ergo-50-kit/"
+   }
+  ],
   "family": "Lily58"
  },
  {
@@ -25405,6 +25419,13 @@
    "copperLayers": 2
   },
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/reviung41-hotswap-ergo-40-kit/"
+   }
+  ],
   "family": "Reviung"
  },
  {
@@ -25580,6 +25601,13 @@
    "copperLayers": 2
   },
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/reviung5-plus-ergo-5-key-macropad-kit/"
+   }
+  ],
   "family": "Reviung"
  },
  {
@@ -26871,7 +26899,14 @@
     "copperLayers": 2
    }
   ],
-  "pcbFiles": "source"
+  "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/with-discrete-mcu/sesame-ergo-60-kit/"
+   }
+  ]
  },
  {
   "name": "Setta21",
@@ -30427,6 +30462,13 @@
    }
   ],
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/sweep-30-low-profile-split-ergo-kit/"
+   }
+  ],
   "family": "Sweep"
  },
  {
@@ -30512,6 +30554,13 @@
    }
   ],
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/sweep-bling-lp-30-hotswap-low-profile-split-ergo-kit/"
+   }
+  ],
   "family": "Sweep"
  },
  {
@@ -30599,6 +30648,13 @@
    }
   ],
   "pcbFiles": "source",
+  "shops": [
+   {
+    "shop": "42. Keebs",
+    "sells": "kit",
+    "url": "https://42keebs.eu/shop/kits/pro-micro-based/sweep-bling-mx-30-hotswap-split-ergo-kit/"
+   }
+  ],
   "family": "Sweep"
  },
  {

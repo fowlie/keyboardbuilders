@@ -39,6 +39,8 @@ import net.keyboardbuilders.keyboardbuilders.domain.Licensing
 import net.keyboardbuilders.keyboardbuilders.domain.Mcu
 import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
+import net.keyboardbuilders.keyboardbuilders.domain.Sells
+import net.keyboardbuilders.keyboardbuilders.domain.ShopLink
 import net.keyboardbuilders.keyboardbuilders.domain.Shorthand
 import net.keyboardbuilders.keyboardbuilders.domain.Slug
 import net.keyboardbuilders.keyboardbuilders.domain.SolderingDifficulty
@@ -1120,7 +1122,19 @@ class DesignPresentationTest {
     fun `a design whose PCB is only sold says its PCB files are not published`() {
         val line = spec(design(extras = DesignExtras(pcbFiles = Recorded.Known(PcbFiles.NotPublished))).toPage(silhouettes), "PCB files")
 
-        assertEquals("not published, the PCB is sold as a kit", line.value)
+        assertEquals("not published", line.value)
+    }
+
+    /** #118 step 3 (owner, 2026-12-03): where to buy its PCB or a kit, shop by shop. */
+    @Test
+    fun `shop links read as what is sold and where`() {
+        val page = design(extras = DesignExtras(shopLinks = listOf(
+            ShopLink("42. Keebs", Sells.Kit, SourceRef("https://42keebs.eu/k")),
+            ShopLink("splitkb.com", Sells.Pcb, SourceRef("https://splitkb.com/p")),
+        ))).toPage(silhouettes)
+
+        assertEquals(listOf(BuyLink("Kit at 42. Keebs", "https://42keebs.eu/k"),
+                            BuyLink("PCB at splitkb.com", "https://splitkb.com/p")), page.buy)
     }
 
     @Test

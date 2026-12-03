@@ -1147,6 +1147,12 @@ value class FamilyName(val value: String) {
  */
 enum class PcbFiles { EditableSource, NotPublished }
 
+/** What a shop sells of a design: its bare PCB, or a kit holding it (#118). */
+enum class Sells { Pcb, Kit }
+
+/** One place a design's PCB or kit is sold, checked by a person (seed/shops.toml). */
+data class ShopLink(val shop: String, val sells: Sells, val url: SourceRef)
+
 data class DesignExtras(
     val summary: Recorded<String> = Recorded.Unknown,
     /** Where [summary] was quoted from when it is NOT the design's own README -- null is
@@ -1156,6 +1162,9 @@ data class DesignExtras(
      *  states it for every design: read from a board file is [PcbFiles.EditableSource], a kit
      *  sold under the buyable-PCB rule (2026-12-02) is [PcbFiles.NotPublished]. */
     val pcbFiles: Recorded<PcbFiles> = Recorded.Unknown,
+    /** Where its PCB or a kit is sold (#118 step 3). Any design may have links, open or not.
+     *  Empty is "nobody has checked a shop", never "not sold". */
+    val shopLinks: List<ShopLink> = emptyList(),
     val basedOn: Recorded<Set<Ancestor>> = Recorded.Unknown,
     /** Unknown until a person rules: most of the corpus has no family row yet, and that is
      *  a gap in the ruling, not a claim that the board is a keyboard of its own. */

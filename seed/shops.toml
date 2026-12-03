@@ -1,0 +1,96 @@
+# seed/shops.toml -- where a design's PCB, or a kit holding it, is sold (backlog #118).
+#
+# Owner, 2026-12-03: any design may have shop links, open or not; a shop selling a kit of
+# an open design is still a kit. A vendor design (no PCB files published) is listed only
+# with a row here. Read by scripts/build_seed.py's `shop_links`.
+#
+#   [[shop]]   slug, name (as the page shows it), url
+#   [[sells]]  design   the published slug
+#              shop     a [[shop]] slug
+#              sells    "pcb" or "kit"
+#              url      the product page
+#              checked  when a person last saw the page sell THIS design's PCB or kit
+#              by       who checked it
+#
+# A README linking a shop is not evidence: Hillside links shops for its parts. A kit of a
+# shop's own redesign (42keebs' "Pro" boards, splitkb's Aurora) is a different design, not
+# a link on the original's page. No row is Unknown, never "not sold".
+
+[[shop]]
+slug = "42keebs"
+name = "42. Keebs"
+url  = "https://42keebs.eu"
+
+[[shop]]
+slug = "yushakobo"
+name = "Yushakobo"
+url  = "https://shop.yushakobo.jp"
+
+# -- 42. Keebs, read 2026-12-03 from its store's product listing, in stock that day. Each
+#    product page credits the original designer and links the design's own repo. --------
+
+[[sells]]
+design  = "lily58-pro"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/lily58-pro-hotswap-split-ergo-50-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "reviung41"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/reviung41-hotswap-ergo-40-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "reviung5"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/reviung5-plus-ergo-5-key-macropad-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "sesame"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/with-discrete-mcu/sesame-ergo-60-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "sweep-bling-mx"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/sweep-bling-mx-30-hotswap-split-ergo-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "sweep-bling-lp"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/sweep-bling-lp-30-hotswap-low-profile-split-ergo-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "sweep-2"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/pro-micro-based/sweep-30-low-profile-split-ergo-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+# -- Yushakobo ----------------------------------------------------------------------
+
+[[sells]]
+design  = "killer-whale"
+shop    = "yushakobo"
+sells   = "kit"
+url     = "https://shop.yushakobo.jp/products/7948"
+checked = "2026-12-02"
+by      = "fowlie"

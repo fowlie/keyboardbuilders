@@ -332,6 +332,51 @@ class PcbFiles(unittest.TestCase):
         self.assertEqual([d["pcbFiles"] for d in designs], ["source", "not_published"])
 
 
+class ShopLinks(unittest.TestCase):
+    """#118 step 3: where a design's PCB or kit is sold, from seed/shops.toml. Any design
+    may have one, open or not; a kit of an open design is still a kit (owner, 2026-12-03)."""
+
+    SHOPS = """
+[[shop]]
+slug = "42keebs"
+name = "42. Keebs"
+url  = "https://42keebs.eu"
+
+[[sells]]
+design  = "lily58-pro"
+shop    = "42keebs"
+sells   = "kit"
+url     = "https://42keebs.eu/shop/kits/lily58/"
+checked = "2026-12-03"
+"""
+
+    def write(self, text):
+        import tempfile, pathlib
+        p = pathlib.Path(tempfile.mkdtemp())/"shops.toml"
+        p.write_text(text)
+        return p
+
+    def test_a_design_gets_its_links_with_the_shops_name(self):
+        links = build_seed.shop_links(self.write(self.SHOPS), {"lily58-pro"})
+        self.assertEqual(links, {"lily58-pro": [
+            {"shop": "42. Keebs", "sells": "kit", "url": "https://42keebs.eu/shop/kits/lily58/"}]})
+
+    def test_a_link_to_a_design_the_site_does_not_publish_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            build_seed.shop_links(self.write(self.SHOPS), {"corne"})
+
+    def test_a_shop_nobody_registered_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            build_seed.shop_links(self.write(self.SHOPS.replace('shop    = "42keebs"',
+                                                                'shop    = "nobody"')),
+                                  {"lily58-pro"})
+
+    def test_it_sells_a_pcb_or_a_kit_and_nothing_else(self):
+        with self.assertRaises(SystemExit):
+            build_seed.shop_links(self.write(self.SHOPS.replace('"kit"', '"case"')),
+                                  {"lily58-pro"})
+
+
 class KitDesigns(unittest.TestCase):
     """Owner, 2026-12-02: a design whose PCB can be BOUGHT is listable, even with no board
     file published. Such a design has nothing for the board-first or firmware-first pass to

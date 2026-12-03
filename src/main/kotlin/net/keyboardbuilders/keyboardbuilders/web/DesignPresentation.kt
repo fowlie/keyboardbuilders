@@ -32,6 +32,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.LicenseState
 import net.keyboardbuilders.keyboardbuilders.domain.Mcu
 import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
+import net.keyboardbuilders.keyboardbuilders.domain.Sells
 import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
 import net.keyboardbuilders.keyboardbuilders.domain.ComponentKind
 import net.keyboardbuilders.keyboardbuilders.domain.SolderingDifficulty
@@ -323,6 +324,8 @@ data class DesignPage(
     /** The line under the summary: the README's, or the page it was quoted from. Plain
      *  text: the link lives under Sources (owner, 2026-12-02). */
     val summaryCredit: String = "From the project\u2019s README",
+    /** Where to buy its PCB or a kit (#118 step 3); empty renders no section. */
+    val buy: List<BuyLink> = emptyList(),
     val layouts: List<LayoutView>,
     /** What the page title calls the design -- "42-key split keyboard". See [headline]. */
     val headline: String = "",
@@ -706,6 +709,9 @@ fun Design.toPage(
         facts = factSentence(connectivity),
         electronics = electronicsChips(),
         summary = extras.summary.knownOrNull(),
+        buy = extras.shopLinks.map {
+            BuyLink("${if (it.sells == Sells.Kit) "Kit" else "PCB"} at ${it.shop}", it.url.url)
+        },
         summaryCredit = extras.summarySource
             ?.let { "From " + (java.net.URI(it.url).host?.removePrefix("www.") ?: it.url) }
             ?: "From the project\u2019s README",
@@ -740,7 +746,7 @@ fun Design.toPage(
             SpecLine("Build method", core.buildMethod.describe()),
             // Only where it is known NOT to be: every other design was read from a published
             // board file, and a line saying so on 400 pages would say nothing.
-            if (extras.pcbFiles == Recorded.Known(PcbFiles.NotPublished)) SpecLine("PCB files", "not published, the PCB is sold as a kit") else null,
+            if (extras.pcbFiles == Recorded.Known(PcbFiles.NotPublished)) SpecLine("PCB files", "not published") else null,
             core.buildMethod.solderingLine(),
             core.buildMethod.smdRequired.let { smd ->
                 SpecLine(
@@ -1645,3 +1651,6 @@ internal fun List<String>.firmwareRoute(): String = when (size) {
     else -> dropLast(1).joinToString(", ") { it.firmwareLabel() } +
         " or ${last().firmwareLabel()} firmware"
 }
+
+/** One "Where to buy" line: what is sold and where, and the shop's page. */
+data class BuyLink(val text: String, val url: String)
