@@ -885,6 +885,14 @@ def apply_extension_rulings(designs, path):
     return applied
 
 
+def mark_pcb_files(designs):
+    """`pcbFiles = "source"` on every design that does not say otherwise (#118, owner
+    2026-12-03). Total, not a guess: a design here was read from a published board file or
+    an Ergogen config, unless it is a kit, which states `not_published` itself."""
+    for d in designs:
+        d.setdefault("pcbFiles", "source")
+
+
 def kit_designs(path, published):
     """Designs whose PCB is SOLD rather than published, from CONFIRMED rows of seed/kits.toml.
 
@@ -2496,6 +2504,7 @@ def main():
     kits = kit_designs(REPO/"seed/kits.toml", {d["slug"] for d in designs})
     designs.extend(kits)
     print(f"{len(kits)} designs from seed/kits.toml (PCB sold, no board file)")
+    mark_pcb_files(designs)
 
     # After every rename, so a row is keyed by the slug the site actually publishes.
     families = family_rulings(REPO/"seed/families.toml", {d["slug"] for d in designs})

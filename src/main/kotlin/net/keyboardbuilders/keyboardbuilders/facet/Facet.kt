@@ -103,7 +103,8 @@ val FacetKey.section: RailSection get() = when (this) {
     FacetKey.ArrowKeys, FacetKey.Pitch -> RailSection.Shape
     FacetKey.ControllerFootprint, FacetKey.Firmware, FacetKey.Ext, FacetKey.PowerSwitch,
     FacetKey.ExposedComponents -> RailSection.Electronics
-    FacetKey.SmdRequired, FacetKey.BuildMethod, FacetKey.License, FacetKey.Photo -> RailSection.Building
+    FacetKey.SmdRequired, FacetKey.BuildMethod, FacetKey.License, FacetKey.PcbFiles,
+    FacetKey.Photo -> RailSection.Building
 }
 
 val FacetKey.facet: Facet get() = when (this) {
@@ -125,6 +126,7 @@ val FacetKey.facet: Facet get() = when (this) {
     FacetKey.SmdRequired -> SmdRequiredFacet
     FacetKey.Connectivity -> ConnectivityFacet
     FacetKey.License -> LicenseFacet
+    FacetKey.PcbFiles -> PcbFilesFacet
     FacetKey.Photo -> PhotoFacet
     FacetKey.Pitch -> PitchFacet
     FacetKey.Ext -> ExtFacet

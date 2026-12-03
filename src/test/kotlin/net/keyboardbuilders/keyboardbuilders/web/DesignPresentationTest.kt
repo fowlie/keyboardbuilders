@@ -37,6 +37,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.License
 import net.keyboardbuilders.keyboardbuilders.domain.LicenseState
 import net.keyboardbuilders.keyboardbuilders.domain.Licensing
 import net.keyboardbuilders.keyboardbuilders.domain.Mcu
+import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
 import net.keyboardbuilders.keyboardbuilders.domain.Shorthand
 import net.keyboardbuilders.keyboardbuilders.domain.Slug
@@ -1117,7 +1118,7 @@ class DesignPresentationTest {
      *  page must say its PCB files are not open. */
     @Test
     fun `a design whose PCB is only sold says its PCB files are not published`() {
-        val line = spec(design(extras = DesignExtras(pcbFilesPublished = false)).toPage(silhouettes), "PCB files")
+        val line = spec(design(extras = DesignExtras(pcbFiles = Recorded.Known(PcbFiles.NotPublished))).toPage(silhouettes), "PCB files")
 
         assertEquals("not published, the PCB is sold as a kit", line.value)
     }

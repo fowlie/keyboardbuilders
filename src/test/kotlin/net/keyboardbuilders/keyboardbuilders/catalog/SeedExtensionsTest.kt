@@ -1,6 +1,7 @@
 package net.keyboardbuilders.keyboardbuilders.catalog
 
 import net.keyboardbuilders.keyboardbuilders.domain.Extension
+import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
 import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
 import net.keyboardbuilders.keyboardbuilders.domain.HostPort
@@ -100,9 +101,12 @@ class SeedExtensionsTest {
     }
 
     @Test
-    fun `unpublished PCB files come through, and absent stays unknown`() {
-        assertEquals(false, parseDesign(""", "pcbFiles": "not_published"""").extras.pcbFilesPublished)
-        assertEquals(null, parseDesign("").extras.pcbFilesPublished)
+    fun `PCB files come through, and absent stays unknown`() {
+        assertEquals(Recorded.Known(PcbFiles.EditableSource),
+            parseDesign(""", "pcbFiles": "source"""").extras.pcbFiles)
+        assertEquals(Recorded.Known(PcbFiles.NotPublished),
+            parseDesign(""", "pcbFiles": "not_published"""").extras.pcbFiles)
+        assertEquals(Recorded.Unknown, parseDesign("").extras.pcbFiles)
     }
 
     /** Owner, 2026-12-02, on Tenax ("No rgb, No oled, No buzzer"): a PERSON may rule room

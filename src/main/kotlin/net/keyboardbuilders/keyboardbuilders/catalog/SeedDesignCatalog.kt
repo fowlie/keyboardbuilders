@@ -30,6 +30,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.License
 import net.keyboardbuilders.keyboardbuilders.domain.Mcu
 import net.keyboardbuilders.keyboardbuilders.domain.LicenseState
 import net.keyboardbuilders.keyboardbuilders.domain.Licensing
+import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
 import net.keyboardbuilders.keyboardbuilders.domain.Slug
 import net.keyboardbuilders.keyboardbuilders.domain.SolderingDifficulty
@@ -382,9 +383,10 @@ internal fun SeedDesign.toDomain() = Design(
     extras = DesignExtras(
         summary = summary?.let { Recorded.Known(it) } ?: Recorded.Unknown,
         summarySource = summarySource?.let { SourceRef(it) },
-        pcbFilesPublished = when (pcbFiles) {
-            null -> null
-            "not_published" -> false
+        pcbFiles = when (pcbFiles) {
+            null -> Recorded.Unknown
+            "source" -> Recorded.Known(PcbFiles.EditableSource)
+            "not_published" -> Recorded.Known(PcbFiles.NotPublished)
             else -> throw IllegalArgumentException("unknown pcbFiles '$pcbFiles'")
         },
         basedOn = basedOn.toBasedOn(),

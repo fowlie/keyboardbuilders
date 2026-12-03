@@ -152,6 +152,9 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
     Connectivity("connectivity"),
     License("license"),
 
+    /** [DesignExtras.pcbFiles], owner 2026-12-03 (#118): editable source or not published. */
+    PcbFiles("pcb_files"),
+
     /**
      * Has the design a photo of an assembled build (owner, 2026-12-02): the seed's photo
      * from its repo, or a community upload a moderator approved. Every design answers,

@@ -1139,14 +1139,23 @@ value class FamilyName(val value: String) {
     )
 }
 
+/**
+ * "PCB files: Editable source | Not published" -- owner, 2026-12-03 (#118). The question a
+ * builder asks is "can I get this made, and can I change it", and the licence answers
+ * neither: 57 designs publish their KiCad files with no licence. Gerbers alone would be a
+ * third value; no design has only Gerbers, so it waits until one does.
+ */
+enum class PcbFiles { EditableSource, NotPublished }
+
 data class DesignExtras(
     val summary: Recorded<String> = Recorded.Unknown,
     /** Where [summary] was quoted from when it is NOT the design's own README -- null is
      *  the README, the first source. Killer Whale's README describes nothing (2026-12-02). */
     val summarySource: SourceRef? = null,
-    /** False where the PCB is only sold and its design files are not published (a kit,
-     *  listable under the owner's buyable-PCB rule, 2026-12-02). Null is Unknown. */
-    val pcbFilesPublished: Boolean? = null,
+    /** Whether the PCB's design files are published (#118, owner 2026-12-03). The build
+     *  states it for every design: read from a board file is [PcbFiles.EditableSource], a kit
+     *  sold under the buyable-PCB rule (2026-12-02) is [PcbFiles.NotPublished]. */
+    val pcbFiles: Recorded<PcbFiles> = Recorded.Unknown,
     val basedOn: Recorded<Set<Ancestor>> = Recorded.Unknown,
     /** Unknown until a person rules: most of the corpus has no family row yet, and that is
      *  a gap in the ruling, not a claim that the board is a keyboard of its own. */

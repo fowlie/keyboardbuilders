@@ -94,7 +94,8 @@
     "heightMm": 106.0,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "3x3macropad",
@@ -190,7 +191,8 @@
     "heightMm": 68.26,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "41 1350",
@@ -272,7 +274,8 @@
    "widthMm": 238.7,
    "heightMm": 95.33,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "41 1353 r41l2",
@@ -346,7 +349,8 @@
    "widthMm": 251.35,
    "heightMm": 103.73,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "42",
@@ -435,7 +439,8 @@
    "widthMm": 303.0,
    "heightMm": 103.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "45",
@@ -516,7 +521,8 @@
    "widthMm": 285.75,
    "heightMm": 76.99,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "4by3",
@@ -592,7 +598,8 @@
    "widthMm": 80.96,
    "heightMm": 61.91,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "67 E",
@@ -681,7 +688,8 @@
    "widthMm": 303.21,
    "heightMm": 97.63,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "8pack",
@@ -765,7 +773,8 @@
    "widthMm": 73.0,
    "heightMm": 38.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Abacus",
@@ -851,7 +860,8 @@
    "widthMm": 265.11,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Adalyn",
@@ -930,7 +940,8 @@
    "widthMm": 217.72,
    "heightMm": 85.34,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "adelheid",
@@ -1015,7 +1026,8 @@
     "kind": "held",
     "slug": "arisu"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "aek2 usb",
@@ -1101,7 +1113,8 @@
    "widthMm": 439.04,
    "heightMm": 141.61,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "AJisai74",
@@ -1183,7 +1196,8 @@
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Alpha",
@@ -1263,7 +1277,8 @@
    "widthMm": 192.88,
    "heightMm": 59.53,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "anavi arrows",
@@ -1332,7 +1347,8 @@
    "widthMm": 80.01,
    "heightMm": 63.25,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "anavi macro pad 10",
@@ -1410,7 +1426,8 @@
    "widthMm": 73.0,
    "heightMm": 91.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "anavi macro pad 12",
@@ -1485,7 +1502,8 @@
    "widthMm": 73.0,
    "heightMm": 116.76,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "andean condor",
@@ -1576,7 +1594,8 @@
     "heightMm": 84.1,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "AONAMI",
@@ -1658,7 +1677,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "architeuthis dux",
@@ -1747,7 +1767,8 @@
    "widthMm": 129.86,
    "heightMm": 95.57,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "arisu",
@@ -1828,7 +1849,8 @@
    "widthMm": 339.09,
    "heightMm": 118.69,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "atom47 rev5",
@@ -1922,6 +1944,7 @@
    "heightMm": 72.1,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Atom47"
  },
  {
@@ -2016,6 +2039,7 @@
    "heightMm": 73.1,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Atom47"
  },
  {
@@ -2089,7 +2113,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "atreyu",
@@ -2181,6 +2206,7 @@
     "url": "https://github.com/dekonnection/atreis"
    }
   ],
+  "pcbFiles": "source",
   "family": "Atreyu"
  },
  {
@@ -2274,6 +2300,7 @@
     "url": "https://github.com/dekonnection/atreis"
    }
   ],
+  "pcbFiles": "source",
   "family": "Atreyu"
  },
  {
@@ -2391,7 +2418,8 @@
     "heightMm": 122.75,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "axon",
@@ -2477,7 +2505,8 @@
    "widthMm": 227.55,
    "heightMm": 99.17,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "aya",
@@ -2565,7 +2594,8 @@
    "widthMm": 187.29,
    "heightMm": 126.82,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "bad wings bold",
@@ -2651,6 +2681,7 @@
    "heightMm": 106.16,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Bad Wings"
  },
  {
@@ -2735,6 +2766,7 @@
    "heightMm": 96.19,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Bad Wings"
  },
  {
@@ -2814,7 +2846,8 @@
    "widthMm": 39.37,
    "heightMm": 69.85,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "bakeneko 65",
@@ -2911,7 +2944,8 @@
     "heightMm": 95.25,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "banime40",
@@ -2995,7 +3029,8 @@
    "widthMm": 190.5,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "BareDev",
@@ -3067,7 +3102,8 @@
   ],
   "splay": false,
   "stagger": "row",
-  "powerSwitch": false
+  "powerSwitch": false,
+  "pcbFiles": "source"
  },
  {
   "name": "barracuda",
@@ -3146,7 +3182,8 @@
    "widthMm": 268.99,
    "heightMm": 59.69,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "bartlepslit",
@@ -3241,7 +3278,8 @@
     "kind": "held",
     "slug": "cheapino"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "basketweave",
@@ -3334,7 +3372,8 @@
     "heightMm": 119.06,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "bevi",
@@ -3416,7 +3455,8 @@
    "widthMm": 361.31,
    "heightMm": 97.59,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "BFO-9000",
@@ -3505,7 +3545,8 @@
    "widthMm": 171.45,
    "heightMm": 116.98,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Ergo42",
@@ -3583,7 +3624,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "Blue Team Pad",
@@ -3668,7 +3710,8 @@
    "widthMm": 103.19,
    "heightMm": 107.16,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "bm42",
@@ -3749,7 +3792,8 @@
    "widthMm": 228.0,
    "heightMm": 78.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "BTO Layout",
@@ -3836,7 +3880,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Budgy rev1 Chergo",
@@ -3908,7 +3953,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 2
+  "thumbKeys": 2,
+  "pcbFiles": "source"
  },
  {
   "name": "Budgy rev2 Chergo",
@@ -3980,7 +4026,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 2
+  "thumbKeys": 2,
+  "pcbFiles": "source"
  },
  {
   "name": "Buzzard",
@@ -4095,7 +4142,8 @@
     "kind": "held",
     "slug": "architeuthis-dux"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "bw2 v2",
@@ -4181,6 +4229,7 @@
    "heightMm": 102.69,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Bad Wings"
  },
  {
@@ -4265,7 +4314,8 @@
    "widthMm": 138.8,
    "heightMm": 89.91,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Cantor Remix",
@@ -4351,7 +4401,8 @@
     "kind": "held",
     "slug": "cantor"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "ccd60",
@@ -4443,7 +4494,8 @@
   "layoutSize": "60",
   "pcb": {
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Chameleon",
@@ -4543,7 +4595,8 @@
    "widthMm": 226.0,
    "heightMm": 92.05,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Cheapino",
@@ -4651,7 +4704,8 @@
     "heightMm": 95.08,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Choc Ergo Travel",
@@ -4739,6 +4793,7 @@
    "heightMm": 92.66,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ergo Travel"
  },
  {
@@ -4826,6 +4881,7 @@
    "heightMm": 92.66,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ergo Travel"
  },
  {
@@ -4914,6 +4970,7 @@
    "heightMm": 92.66,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ergo Travel"
  },
  {
@@ -5002,7 +5059,8 @@
     "kind": "family",
     "name": "Horizon"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Choc V2 Env KB65",
@@ -5095,7 +5153,8 @@
    "widthMm": 320.8,
    "heightMm": 99.3,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Chocofi",
@@ -5171,7 +5230,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "chocofly",
@@ -5258,7 +5318,8 @@
    "widthMm": 304.0,
    "heightMm": 133.5,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "chocolatebar",
@@ -5344,7 +5405,8 @@
     "heightMm": 106.3,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "chouchou",
@@ -5419,7 +5481,8 @@
    "widthMm": 210.54,
    "heightMm": 114.4,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Cloak XT",
@@ -5491,7 +5554,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
-  "layoutSize": "60"
+  "layoutSize": "60",
+  "pcbFiles": "source"
  },
  {
   "name": "clog v1",
@@ -5576,6 +5640,7 @@
    "heightMm": 78.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -5633,6 +5698,7 @@
   "stagger": "column",
   "exposedComponents": false,
   "powerSwitch": true,
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -5710,6 +5776,7 @@
   "functionRow": false,
   "arrowKeys": false,
   "thumbKeys": 2,
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -5769,6 +5836,7 @@
   "stagger": "column",
   "exposedComponents": false,
   "powerSwitch": false,
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -5850,7 +5918,8 @@
     "heightMm": 130.94,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Contra",
@@ -5927,7 +5996,8 @@
    "widthMm": 230.98,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Corne Cherry v4",
@@ -6043,6 +6113,7 @@
     "slug": "helix"
    }
   ],
+  "pcbFiles": "source",
   "family": "Corne"
  },
  {
@@ -6162,6 +6233,7 @@
     "slug": "helix"
    }
   ],
+  "pcbFiles": "source",
   "family": "Corne"
  },
  {
@@ -6254,7 +6326,8 @@
    "widthMm": 159.27,
    "heightMm": 104.6,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "cradio",
@@ -6330,6 +6403,7 @@
    "drawn": "half",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6401,6 +6475,7 @@
    "heightMm": 84.56,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6479,6 +6554,7 @@
    "heightMm": 84.56,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6557,6 +6633,7 @@
    "heightMm": 85.13,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6635,6 +6712,7 @@
    "heightMm": 84.56,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6713,6 +6791,7 @@
    "heightMm": 82.59,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6791,6 +6870,7 @@
    "heightMm": 82.88,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6869,6 +6949,7 @@
    "heightMm": 83.6,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Cradio"
  },
  {
@@ -6958,7 +7039,8 @@
     "heightMm": 98.9,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Crowboard rev1 choc",
@@ -7039,6 +7121,7 @@
    "heightMm": 118.78,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Crowboard"
  },
  {
@@ -7121,6 +7204,7 @@
    "heightMm": 118.78,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Crowboard"
  },
  {
@@ -7202,6 +7286,7 @@
    "heightMm": 118.78,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Crowboard"
  },
  {
@@ -7289,6 +7374,7 @@
    "heightMm": 118.78,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Crowboard"
  },
  {
@@ -7375,6 +7461,7 @@
    "heightMm": 118.78,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Crowboard"
  },
  {
@@ -7456,7 +7543,8 @@
    "widthMm": 311.36,
    "heightMm": 93.48,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "cypher",
@@ -7526,7 +7614,8 @@
    "widthMm": 370.15,
    "heightMm": 106.02,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "DecenTKL",
@@ -7605,7 +7694,8 @@
   "numberRow": true,
   "functionRow": true,
   "arrowKeys": true,
-  "layoutSize": "tkl"
+  "layoutSize": "tkl",
+  "pcbFiles": "source"
  },
  {
   "name": "DecenTKL NumPad",
@@ -7679,7 +7769,8 @@
   "splay": false,
   "exposedComponents": false,
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "desire65",
@@ -7762,7 +7853,8 @@
    "widthMm": 303.47,
    "heightMm": 93.54,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Dilemma DIY V2",
@@ -7864,6 +7956,7 @@
    "heightMm": 95.12,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Dilemma"
  },
  {
@@ -7958,7 +8051,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 4
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Dilemma V2",
@@ -8053,6 +8147,7 @@
    "drawn": "both halves",
    "copperLayers": 4
   },
+  "pcbFiles": "source",
   "family": "Dilemma"
  },
  {
@@ -8144,6 +8239,7 @@
    "drawn": "both halves",
    "copperLayers": 4
   },
+  "pcbFiles": "source",
   "family": "Dilemma"
  },
  {
@@ -8223,7 +8319,8 @@
    "widthMm": 76.33,
    "heightMm": 122.8,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "discipline",
@@ -8321,7 +8418,8 @@
     "heightMm": 96.2,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "dizzy40",
@@ -8397,7 +8495,8 @@
    "widthMm": 229.0,
    "heightMm": 80.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "DK60",
@@ -8480,7 +8579,8 @@
    "widthMm": 285.1,
    "heightMm": 94.3,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Ergoinu",
@@ -8556,7 +8656,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "dogtag",
@@ -8643,7 +8744,8 @@
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "dolphin",
@@ -8724,7 +8826,8 @@
    "widthMm": 74.2,
    "heightMm": 124.56,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "DracuLad",
@@ -8807,7 +8910,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 4
+  "thumbKeys": 4,
+  "pcbFiles": "source"
  },
  {
   "name": "drink me usb c",
@@ -8869,7 +8973,8 @@
    "mx_socket"
   ],
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "drink me usb micro",
@@ -8932,7 +9037,8 @@
    "mx_socket"
   ],
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "drink me usb mini",
@@ -8996,7 +9102,8 @@
    "mx_socket"
   ],
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "dropout",
@@ -9088,7 +9195,8 @@
     "heightMm": 94.2,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "dynamis",
@@ -9165,7 +9273,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "65"
+  "layoutSize": "65",
+  "pcbFiles": "source"
  },
  {
   "name": "ECO",
@@ -9229,7 +9338,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "40"
+  "layoutSize": "40",
+  "pcbFiles": "source"
  },
  {
   "name": "eek",
@@ -9302,7 +9412,8 @@
    "solder"
   ],
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "egg58v2",
@@ -9389,7 +9500,8 @@
    "widthMm": 141.05,
    "heightMm": 127.08,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "ELCANTORHS",
@@ -9480,7 +9592,8 @@
     "kind": "held",
     "slug": "cantor"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "elephant42",
@@ -9565,7 +9678,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Eliza",
@@ -9640,7 +9754,8 @@
    "widthMm": 259.03,
    "heightMm": 88.26,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "endzone34",
@@ -9726,7 +9841,8 @@
    "widthMm": 227.91,
    "heightMm": 89.8,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Env KB60 MXHS",
@@ -9827,7 +9943,8 @@
     "heightMm": 97.28,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Env KB65",
@@ -9913,7 +10030,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "65"
+  "layoutSize": "65",
+  "pcbFiles": "source"
  },
  {
   "name": "Env MCRO",
@@ -9996,7 +10114,8 @@
    "widthMm": 109.6,
    "heightMm": 69.7,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "ENV RGB",
@@ -10079,7 +10198,8 @@
    "widthMm": 347.0,
    "heightMm": 156.13,
    "copperLayers": 4
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Equanimity",
@@ -10164,7 +10284,8 @@
    "widthMm": 366.9,
    "heightMm": 117.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "ergo33",
@@ -10245,7 +10366,8 @@
    "widthMm": 173.85,
    "heightMm": 117.09,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "ergodash",
@@ -10330,7 +10452,8 @@
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "ergoslab",
@@ -10412,7 +10535,8 @@
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "eternal keypad",
@@ -10519,7 +10643,8 @@
     "heightMm": 95.25,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "EUISOpcb",
@@ -10606,7 +10731,8 @@
    "widthMm": 281.05,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Ferris 0.1 Base",
@@ -10686,6 +10812,7 @@
    "heightMm": 95.15,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -10764,6 +10891,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -10842,6 +10970,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -10922,6 +11051,7 @@
    "heightMm": 95.15,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -11002,6 +11132,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -11081,6 +11212,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -11160,6 +11292,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -11239,6 +11372,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Ferris"
  },
  {
@@ -11312,7 +11446,8 @@
    "widthMm": 328.61,
    "heightMm": 38.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "for science",
@@ -11412,7 +11547,8 @@
     "heightMm": 95.0,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "fourier",
@@ -11497,7 +11633,8 @@
      "heightMm": 80.37
     }
    ]
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "framework rev0",
@@ -11577,7 +11714,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Frankie Macropad",
@@ -11652,7 +11790,8 @@
    "widthMm": 79.6,
    "heightMm": 61.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Friedrich",
@@ -11733,7 +11872,8 @@
    "widthMm": 246.65,
    "heightMm": 94.23,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Frooastboard Nano",
@@ -11803,7 +11943,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Frooastboard Walnut",
@@ -11879,7 +12020,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "fruity60",
@@ -11959,7 +12101,8 @@
   "layoutSize": "60",
   "pcb": {
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "G35",
@@ -12048,7 +12191,8 @@
    "widthMm": 140.33,
    "heightMm": 119.15,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Game Hand",
@@ -12127,7 +12271,8 @@
    "widthMm": 143.69,
    "heightMm": 111.3,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "gh80 1800",
@@ -12212,7 +12357,8 @@
    "widthMm": 381.0,
    "heightMm": 148.23,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "gh80 3700",
@@ -12294,7 +12440,8 @@
    "widthMm": 91.85,
    "heightMm": 149.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Ghoul TKL",
@@ -12380,7 +12527,8 @@
   "numberRow": true,
   "functionRow": true,
   "arrowKeys": true,
-  "layoutSize": "tkl"
+  "layoutSize": "tkl",
+  "pcbFiles": "source"
  },
  {
   "name": "glyphkbd",
@@ -12459,7 +12607,8 @@
    "widthMm": 313.94,
    "heightMm": 94.86,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "grooveboard atmel au",
@@ -12537,6 +12686,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12616,6 +12766,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12687,6 +12838,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12759,6 +12911,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12818,6 +12971,7 @@
    "heightMm": 25.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12889,6 +13043,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -12961,6 +13116,7 @@
    "heightMm": 22.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -13020,6 +13176,7 @@
    "heightMm": 25.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -13086,6 +13243,7 @@
    "heightMm": 25.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Grooveboard"
  },
  {
@@ -13172,7 +13330,8 @@
    "widthMm": 326.2,
    "heightMm": 92.6,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Guide68 Assemble",
@@ -13264,7 +13423,8 @@
      "heightMm": 93.25
     }
    ]
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Gummy Key",
@@ -13344,7 +13504,8 @@
    "widthMm": 142.88,
    "heightMm": 109.57,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "TwentyPad",
@@ -13404,7 +13565,8 @@
   "splay": false,
   "stagger": "ortho",
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "helix",
@@ -13495,7 +13657,8 @@
    "widthMm": 132.0,
    "heightMm": 94.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Hem",
@@ -13571,7 +13734,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "65"
+  "layoutSize": "65",
+  "pcbFiles": "source"
  },
  {
   "name": "Hillside 46",
@@ -13666,6 +13830,7 @@
    "heightMm": 99.87,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Hillside"
  },
  {
@@ -13761,6 +13926,7 @@
    "heightMm": 98.61,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Hillside"
  },
  {
@@ -13857,6 +14023,7 @@
    "heightMm": 99.87,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Hillside"
  },
  {
@@ -13929,7 +14096,8 @@
    "widthMm": 228.6,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "horizon choc",
@@ -14011,6 +14179,7 @@
    "heightMm": 68.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Horizon"
  },
  {
@@ -14094,6 +14263,7 @@
    "heightMm": 76.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Horizon"
  },
  {
@@ -14177,7 +14347,8 @@
    "widthMm": 97.0,
    "heightMm": 78.5,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Hub20",
@@ -14260,7 +14431,8 @@
   "powerSwitch": false,
   "pcb": {
    "drawn": "board"
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "index tab",
@@ -14344,7 +14516,8 @@
    "widthMm": 254.0,
    "heightMm": 140.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "isometria 75 iso",
@@ -14426,7 +14599,8 @@
    "widthMm": 308.25,
    "heightMm": 123.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "janus",
@@ -14513,7 +14687,8 @@
    "widthMm": 95.0,
    "heightMm": 95.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "jiran cherry",
@@ -14609,6 +14784,7 @@
     "url": "https://github.com/KGOH/Jian-Info"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jiran"
  },
  {
@@ -14712,6 +14888,7 @@
     "url": "https://github.com/KGOH/Jian-Info"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jiran"
  },
  {
@@ -14807,6 +14984,7 @@
     "url": "https://github.com/KGOH/Jian-Info"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jiran"
  },
  {
@@ -14904,6 +15082,7 @@
     "name": "Corne"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jorne"
  },
  {
@@ -15008,6 +15187,7 @@
     "name": "Corne"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jorne"
  },
  {
@@ -15117,6 +15297,7 @@
     "name": "Corne"
    }
   ],
+  "pcbFiles": "source",
   "family": "Jorne"
  },
  {
@@ -15193,7 +15374,8 @@
    "widthMm": 285.0,
    "heightMm": 95.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "juliet",
@@ -15289,7 +15471,8 @@
     "kind": "held",
     "slug": "romeo"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Junco",
@@ -15379,7 +15562,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "k34",
@@ -15456,7 +15640,8 @@
    "widthMm": 253.78,
    "heightMm": 118.9,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Kaly",
@@ -15541,7 +15726,8 @@
    "widthMm": 135.58,
    "heightMm": 99.79,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Kapl",
@@ -15636,7 +15822,8 @@
    "widthMm": 141.46,
    "heightMm": 116.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "karina",
@@ -15724,7 +15911,8 @@
     "heightMm": 143.18,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "karn",
@@ -15799,6 +15987,7 @@
    "heightMm": 97.98,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Karn"
  },
  {
@@ -15874,6 +16063,7 @@
    "heightMm": 97.98,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Karn"
  },
  {
@@ -15949,6 +16139,7 @@
    "heightMm": 97.98,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Karn"
  },
  {
@@ -16035,7 +16226,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "kbd template",
@@ -16117,7 +16309,8 @@
    "widthMm": 277.18,
    "heightMm": 95.89,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "kbic65",
@@ -16216,7 +16409,8 @@
     "heightMm": 108.74,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "keaboard rev1",
@@ -16313,7 +16507,8 @@
     "heightMm": 93.72,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "11squares",
@@ -16383,7 +16578,8 @@
   "stagger": "column",
   "exposedComponents": false,
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "Keyboar layout",
@@ -16471,7 +16667,8 @@
    "widthMm": 190.65,
    "heightMm": 152.54,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Killer Whale",
@@ -16634,7 +16831,8 @@
    "widthMm": 307.98,
    "heightMm": 95.25,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "KLOR",
@@ -16747,7 +16945,8 @@
     "kind": "family",
     "name": "Sofle"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Kobold",
@@ -16825,7 +17024,8 @@
    "widthMm": 76.01,
    "heightMm": 75.11,
    "copperLayers": 4
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Koca58",
@@ -16917,7 +17117,8 @@
     "heightMm": 106.33,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "ErgoDone",
@@ -16986,7 +17187,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "kuro65",
@@ -17068,7 +17270,8 @@
    "widthMm": 302.0,
    "heightMm": 93.5,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "la nc",
@@ -17170,7 +17373,8 @@
     "heightMm": 76.2,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "lagom",
@@ -17273,7 +17477,8 @@
     "heightMm": 128.93,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "lancer hotswap",
@@ -17376,7 +17581,8 @@
     "kind": "held",
     "slug": "la-nc"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "largelad",
@@ -17469,7 +17675,8 @@
     "heightMm": 166.88,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "layout jopr",
@@ -17546,7 +17753,8 @@
    "widthMm": 428.62,
    "heightMm": 123.03,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "lazydragon64",
@@ -17619,7 +17827,8 @@
   ],
   "powerSwitch": false,
   "numberRow": true,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "LCK75",
@@ -17723,7 +17932,8 @@
     "heightMm": 125.3,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "LeftPaw",
@@ -17793,7 +18003,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "Lily58",
@@ -17883,6 +18094,7 @@
    "heightMm": 106.33,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Lily58"
  },
  {
@@ -17956,6 +18168,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Lily58"
  },
  {
@@ -18049,6 +18262,7 @@
    "heightMm": 106.33,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Lily58"
  },
  {
@@ -18163,7 +18377,8 @@
     "kind": "family",
     "name": "Sofle"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "litl",
@@ -18272,7 +18487,8 @@
     "heightMm": 83.56,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "lotus58",
@@ -18362,7 +18578,8 @@
    "widthMm": 139.06,
    "heightMm": 107.73,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "lumberjack",
@@ -18497,7 +18714,8 @@
     "heightMm": 104.2,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "lunakey mini",
@@ -18585,7 +18803,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 4
+  "thumbKeys": 4,
+  "pcbFiles": "source"
  },
  {
   "name": "m0110a qmk",
@@ -18668,7 +18887,8 @@
    "widthMm": 379.98,
    "heightMm": 137.92,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "m0116 usb",
@@ -18752,7 +18972,8 @@
    "widthMm": 372.11,
    "heightMm": 113.79,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "m3n3van rev2",
@@ -18841,7 +19062,8 @@
    "widthMm": 242.36,
    "heightMm": 75.67,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Macro Pad",
@@ -18918,7 +19140,8 @@
   "stagger": "ortho",
   "exposedComponents": false,
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "macro3",
@@ -18988,7 +19211,8 @@
    "widthMm": 95.62,
    "heightMm": 40.66,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "macrocat",
@@ -19069,7 +19293,8 @@
    "widthMm": 78.74,
    "heightMm": 97.28,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Macropad 4x4 v2",
@@ -19132,7 +19357,8 @@
   "stagger": "ortho",
   "exposedComponents": false,
   "powerSwitch": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "MadJax Macropad",
@@ -19204,7 +19430,8 @@
    "widthMm": 76.48,
    "heightMm": 99.01,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "MagSplit",
@@ -19285,7 +19512,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "MiniDox",
@@ -19365,7 +19593,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "masonry",
@@ -19446,7 +19675,8 @@
    "widthMm": 228.6,
    "heightMm": 86.52,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "meson",
@@ -19543,7 +19773,8 @@
    "widthMm": 134.62,
    "heightMm": 78.74,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "mikeneko 65",
@@ -19640,7 +19871,8 @@
     "kind": "held",
     "slug": "bakeneko-65"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "milk",
@@ -19711,7 +19943,8 @@
    "widthMm": 20.0,
    "heightMm": 38.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "millipad",
@@ -19792,7 +20025,8 @@
    "widthMm": 131.76,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "mini e Li Xi Vy",
@@ -19879,7 +20113,8 @@
    "widthMm": 302.21,
    "heightMm": 93.47,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "mini ten key plus",
@@ -19965,7 +20200,8 @@
    "widthMm": 95.25,
    "heightMm": 95.25,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "minim",
@@ -20046,7 +20282,8 @@
    "widthMm": 276.23,
    "heightMm": 79.76,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Mithril",
@@ -20119,7 +20356,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "Mochi40",
@@ -20205,7 +20443,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "40"
+  "layoutSize": "40",
+  "pcbFiles": "source"
  },
  {
   "name": "model b",
@@ -20298,7 +20537,8 @@
     "heightMm": 131.0,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "molecule",
@@ -20386,7 +20626,8 @@
    "widthMm": 276.17,
    "heightMm": 126.38,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "morizon choc",
@@ -20473,6 +20714,7 @@
     "name": "Horizon"
    }
   ],
+  "pcbFiles": "source",
   "family": "Morizon"
  },
  {
@@ -20561,6 +20803,7 @@
     "name": "Horizon"
    }
   ],
+  "pcbFiles": "source",
   "family": "Morizon"
  },
  {
@@ -20652,7 +20895,8 @@
    "widthMm": 419.1,
    "heightMm": 137.23,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "mysterium",
@@ -20740,7 +20984,8 @@
    "widthMm": 347.66,
    "heightMm": 146.62,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "nack",
@@ -20822,7 +21067,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Nafuda",
@@ -20899,7 +21145,8 @@
    "widthMm": 55.0,
    "heightMm": 91.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Neopad",
@@ -20978,7 +21225,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "noah",
@@ -21064,7 +21312,8 @@
    "widthMm": 301.52,
    "heightMm": 98.91,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "np12",
@@ -21150,7 +21399,8 @@
    "widthMm": 78.0,
    "heightMm": 81.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "nt210",
@@ -21229,7 +21479,8 @@
    "widthMm": 77.15,
    "heightMm": 123.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "nt750",
@@ -21314,7 +21565,8 @@
    "widthMm": 347.91,
    "heightMm": 123.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Num Discipline",
@@ -21407,7 +21659,8 @@
     "kind": "held",
     "slug": "discipline"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "numpad",
@@ -21500,7 +21753,8 @@
     "heightMm": 115.82,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "omega",
@@ -21582,7 +21836,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "opendeck",
@@ -21661,7 +21916,8 @@
    "widthMm": 161.29,
    "heightMm": 106.68,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "orthocode",
@@ -21748,7 +22004,8 @@
    "widthMm": 365.0,
    "heightMm": 160.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Osprangle",
@@ -21821,6 +22078,7 @@
   "exposedComponents": false,
   "powerSwitch": false,
   "arrowKeys": false,
+  "pcbFiles": "source",
   "family": "Osprette"
  },
  {
@@ -21896,6 +22154,7 @@
   "exposedComponents": false,
   "powerSwitch": true,
   "arrowKeys": false,
+  "pcbFiles": "source",
   "family": "Osprette"
  },
  {
@@ -21977,6 +22236,7 @@
    "heightMm": 103.67,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Osprette"
  },
  {
@@ -22051,6 +22311,7 @@
   "exposedComponents": false,
   "powerSwitch": false,
   "arrowKeys": false,
+  "pcbFiles": "source",
   "family": "Osprette"
  },
  {
@@ -22124,6 +22385,7 @@
   "exposedComponents": false,
   "powerSwitch": false,
   "arrowKeys": false,
+  "pcbFiles": "source",
   "family": "Osprette"
  },
  {
@@ -22195,7 +22457,8 @@
   "powerSwitch": false,
   "numberRow": false,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "Pancake v1",
@@ -22273,6 +22536,7 @@
    "heightMm": 89.15,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Pancake"
  },
  {
@@ -22337,6 +22601,7 @@
    "heightMm": 68.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Pancake"
  },
  {
@@ -22418,7 +22683,8 @@
    "widthMm": 395.29,
    "heightMm": 106.5,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Pando",
@@ -22513,7 +22779,8 @@
     "heightMm": 121.46,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Pando58",
@@ -22611,7 +22878,8 @@
     "heightMm": 121.46,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "paws60",
@@ -22699,7 +22967,8 @@
    "widthMm": 284.7,
    "heightMm": 94.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "phoebe",
@@ -22759,7 +23028,8 @@
   ],
   "powerSwitch": false,
   "numberRow": true,
-  "functionRow": false
+  "functionRow": false,
+  "pcbFiles": "source"
  },
  {
   "name": "phoebe v2",
@@ -22819,7 +23089,8 @@
   ],
   "powerSwitch": false,
   "numberRow": true,
-  "functionRow": false
+  "functionRow": false,
+  "pcbFiles": "source"
  },
  {
   "name": "Phoenix Project No 1",
@@ -22908,7 +23179,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "65"
+  "layoutSize": "65",
+  "pcbFiles": "source"
  },
  {
   "name": "piantor",
@@ -23003,7 +23275,8 @@
     "kind": "held",
     "slug": "cantor"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Pica40",
@@ -23097,7 +23370,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Pill60",
@@ -23187,7 +23461,8 @@
    "widthMm": 292.7,
    "heightMm": 123.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Pinky3",
@@ -23320,7 +23595,8 @@
     "heightMm": 77.89,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Pinky4",
@@ -23428,7 +23704,8 @@
     "heightMm": 96.99,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "pisces",
@@ -23519,6 +23796,7 @@
    "heightMm": 66.04,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Pisces"
  },
  {
@@ -23608,6 +23886,7 @@
    "heightMm": 60.07,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Pisces"
  },
  {
@@ -23685,7 +23964,8 @@
    "widthMm": 108.38,
    "heightMm": 19.41,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "plaid",
@@ -23768,7 +24048,8 @@
    "widthMm": 228.0,
    "heightMm": 98.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "plain60 c",
@@ -23866,7 +24147,8 @@
    "widthMm": 284.7,
    "heightMm": 94.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "pluckey",
@@ -23956,7 +24238,8 @@
    "widthMm": 163.58,
    "heightMm": 116.91,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "pluto12",
@@ -24037,7 +24320,8 @@
    "widthMm": 85.09,
    "heightMm": 66.04,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "potato65",
@@ -24118,7 +24402,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "PRKL30",
@@ -24218,7 +24503,8 @@
    "widthMm": 254.85,
    "heightMm": 62.23,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Pteron56v0",
@@ -24304,7 +24590,8 @@
    "widthMm": 293.74,
    "heightMm": 153.98,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "pulse 4k",
@@ -24366,7 +24653,8 @@
    "mx_socket"
   ],
   "powerSwitch": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "punk75",
@@ -24438,7 +24726,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "PW1.3 (61-key PCB)",
@@ -24512,7 +24801,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
-  "layoutSize": "60"
+  "layoutSize": "60",
+  "pcbFiles": "source"
  },
  {
   "name": "qez",
@@ -24600,7 +24890,8 @@
    "widthMm": 194.27,
    "heightMm": 78.99,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "quefrency rev1",
@@ -24685,7 +24976,8 @@
      "heightMm": 99.42
     }
    ]
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "redherring",
@@ -24769,7 +25061,8 @@
    "widthMm": 364.36,
    "heightMm": 167.25,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "redox rev1",
@@ -24859,7 +25152,8 @@
    "widthMm": 162.18,
    "heightMm": 126.49,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "reviung34",
@@ -24945,6 +25239,7 @@
    "heightMm": 107.07,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25026,6 +25321,7 @@
    "heightMm": 100.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25108,6 +25404,7 @@
    "heightMm": 107.07,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25204,6 +25501,7 @@
    "heightMm": 95.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25281,6 +25579,7 @@
    "heightMm": 50.97,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25359,6 +25658,7 @@
    "heightMm": 114.41,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25442,6 +25742,7 @@
    "heightMm": 95.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Reviung"
  },
  {
@@ -25542,7 +25843,8 @@
     "kind": "held",
     "slug": "helix"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Romac Macropad",
@@ -25614,7 +25916,8 @@
   "arrowKeys": false,
   "pcb": {
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "romeo",
@@ -25703,7 +26006,8 @@
    "widthMm": 247.65,
    "heightMm": 99.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "rosaline",
@@ -25794,6 +26098,7 @@
    "heightMm": 94.91,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Rosaline"
  },
  {
@@ -25878,6 +26183,7 @@
    "heightMm": 94.91,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Rosaline"
  },
  {
@@ -25954,7 +26260,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "Sango",
@@ -26038,7 +26345,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "scatter42",
@@ -26126,7 +26434,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Schwann Rev0.5b",
@@ -26212,7 +26521,8 @@
    "widthMm": 228.6,
    "heightMm": 76.82,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Sdra Kb00",
@@ -26288,7 +26598,8 @@
   "arrowKeys": false,
   "pcb": {
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Sephirette",
@@ -26367,6 +26678,7 @@
   "functionRow": false,
   "arrowKeys": false,
   "thumbKeys": 2,
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -26455,7 +26767,8 @@
    "widthMm": 121.18,
    "heightMm": 104.7,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "sesame",
@@ -26557,7 +26870,8 @@
     "heightMm": 121.28,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Setta21",
@@ -26640,7 +26954,8 @@
    "widthMm": 72.0,
    "heightMm": 127.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "sha choc",
@@ -26722,6 +27037,7 @@
    "heightMm": 68.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Sha"
  },
  {
@@ -26805,6 +27121,7 @@
    "heightMm": 76.0,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Sha"
  },
  {
@@ -26894,7 +27211,8 @@
    "widthMm": 138.11,
    "heightMm": 114.3,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Sith Zhuyin40",
@@ -26985,7 +27303,8 @@
     "heightMm": 100.81,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Skeleton Num Pad",
@@ -27073,7 +27392,8 @@
     "heightMm": 99.06,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Skeleton68rev2",
@@ -27165,7 +27485,8 @@
     "heightMm": 113.22,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "SL40",
@@ -27244,7 +27565,8 @@
    "widthMm": 266.7,
    "heightMm": 76.2,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "SlimDash",
@@ -27324,7 +27646,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "slime88",
@@ -27406,7 +27729,8 @@
    "widthMm": 344.66,
    "heightMm": 123.56,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Slimorta",
@@ -27496,7 +27820,8 @@
     "heightMm": 95.25,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Sofle Choc",
@@ -27601,6 +27926,7 @@
     "slug": "helix"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sofle"
  },
  {
@@ -27700,7 +28026,8 @@
     "kind": "held",
     "slug": "sofle-choc"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Sofle v1",
@@ -27810,6 +28137,7 @@
     "slug": "helix"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sofle"
  },
  {
@@ -27901,7 +28229,8 @@
    "widthMm": 322.96,
    "heightMm": 94.06,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Somei70",
@@ -27981,7 +28310,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": true,
-  "layoutSize": "65"
+  "layoutSize": "65",
+  "pcbFiles": "source"
  },
  {
   "name": "southpawpcb",
@@ -28064,7 +28394,8 @@
    "widthMm": 362.9,
    "heightMm": 103.55,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Soyuz",
@@ -28146,7 +28477,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "spacetime",
@@ -28241,7 +28573,8 @@
     "kind": "held",
     "slug": "helix"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "span",
@@ -28343,7 +28676,8 @@
     "heightMm": 95.25,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "speedo",
@@ -28433,7 +28767,8 @@
    "widthMm": 307.63,
    "heightMm": 118.81,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "spleeb",
@@ -28533,7 +28868,8 @@
     "heightMm": 120.83,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Split65",
@@ -28618,7 +28954,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": true
+  "arrowKeys": true,
+  "pcbFiles": "source"
  },
  {
   "name": "splitreus",
@@ -28709,7 +29046,8 @@
    "widthMm": 132.5,
    "heightMm": 101.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "splittie",
@@ -28780,7 +29118,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "Squiggle 36",
@@ -28871,6 +29210,7 @@
    "heightMm": 115.29,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Squiggle"
  },
  {
@@ -28959,6 +29299,7 @@
    "heightMm": 115.29,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Squiggle"
  },
  {
@@ -29046,6 +29387,7 @@
    "heightMm": 108.21,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Squiggle"
  },
  {
@@ -29119,6 +29461,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Squiggle"
  },
  {
@@ -29210,6 +29553,7 @@
    "heightMm": 115.29,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Squiggle"
  },
  {
@@ -29295,7 +29639,8 @@
    "widthMm": 108.0,
    "heightMm": 74.38,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Steel Toe",
@@ -29372,6 +29717,7 @@
   "functionRow": false,
   "arrowKeys": false,
   "thumbKeys": 2,
+  "pcbFiles": "source",
   "family": "Clog"
  },
  {
@@ -29459,7 +29805,8 @@
    "widthMm": 304.89,
    "heightMm": 122.81,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "stoutgatv2",
@@ -29552,7 +29899,8 @@
    "widthMm": 345.72,
    "heightMm": 99.47,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Stront Choc",
@@ -29644,6 +29992,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Stront"
  },
  {
@@ -29735,6 +30084,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Stront"
  },
  {
@@ -29826,6 +30176,7 @@
    "drawn": "both halves",
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Stront"
  },
  {
@@ -29903,7 +30254,8 @@
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "supersplit",
@@ -29988,7 +30340,8 @@
    "widthMm": 183.64,
    "heightMm": 137.95,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Sweep 2",
@@ -30073,6 +30426,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30157,6 +30511,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30243,6 +30598,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30330,6 +30686,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30420,6 +30777,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30507,6 +30865,7 @@
     "name": "Ferris"
    }
   ],
+  "pcbFiles": "source",
   "family": "Sweep"
  },
  {
@@ -30595,6 +30954,7 @@
    "heightMm": 86.86,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Sweeq"
  },
  {
@@ -30682,6 +31042,7 @@
    "heightMm": 95.15,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Sweeq"
  },
  {
@@ -30752,7 +31113,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "Swept Corne 3x6",
@@ -30822,7 +31184,8 @@
   "numberRow": false,
   "functionRow": false,
   "arrowKeys": false,
-  "thumbKeys": 3
+  "thumbKeys": 3,
+  "pcbFiles": "source"
  },
  {
   "name": "swoop mx",
@@ -30944,7 +31307,8 @@
     "kind": "family",
     "name": "Sweep"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "tanuki pcb3",
@@ -31029,7 +31393,8 @@
    "widthMm": 224.0,
    "heightMm": 72.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "tartan",
@@ -31111,7 +31476,8 @@
    "widthMm": 285.0,
    "heightMm": 117.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "teaqueen",
@@ -31196,7 +31562,8 @@
   "pcb": {
    "drawn": "both halves",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Temper",
@@ -31275,7 +31642,8 @@
     "kind": "held",
     "slug": "chocofi"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Tenax",
@@ -31365,7 +31733,8 @@
     "kind": "held",
     "slug": "cantor"
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "tenkey plusplus",
@@ -31434,7 +31803,8 @@
    "widthMm": 77.47,
    "heightMm": 118.11,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "TG4x",
@@ -31514,7 +31884,8 @@
    "widthMm": 242.95,
    "heightMm": 72.69,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "TH75",
@@ -31596,7 +31967,8 @@
    "widthMm": 314.32,
    "heightMm": 143.27,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "torn",
@@ -31693,7 +32065,8 @@
     "heightMm": 102.46,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "TOTEM",
@@ -31768,7 +32141,8 @@
   "splay": true,
   "stagger": "column",
   "powerSwitch": true,
-  "arrowKeys": false
+  "arrowKeys": false,
+  "pcbFiles": "source"
  },
  {
   "name": "touhoupad v2",
@@ -31840,7 +32214,8 @@
    "widthMm": 157.11,
    "heightMm": 72.23,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Treadstone32",
@@ -31926,7 +32301,8 @@
    "widthMm": 198.84,
    "heightMm": 75.75,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "tripel",
@@ -32013,7 +32389,8 @@
    "widthMm": 95.0,
    "heightMm": 95.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "twelvekey",
@@ -32093,7 +32470,8 @@
    "widthMm": 75.18,
    "heightMm": 62.64,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "UA62",
@@ -32182,7 +32560,8 @@
    "widthMm": 269.96,
    "heightMm": 113.03,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Un Split",
@@ -32263,7 +32642,8 @@
    "widthMm": 323.85,
    "heightMm": 95.12,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "unicorn f072",
@@ -32333,7 +32713,8 @@
    "widthMm": 268.21,
    "heightMm": 110.46,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Unicorne",
@@ -32419,7 +32800,8 @@
    "widthMm": 268.21,
    "heightMm": 110.46,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Unison",
@@ -32524,7 +32906,8 @@
     "heightMm": 28.5,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "unix60pcb",
@@ -32622,7 +33005,8 @@
     "heightMm": 114.3,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "Urchin",
@@ -32696,7 +33080,8 @@
   "splay": false,
   "stagger": "column",
   "exposedComponents": false,
-  "powerSwitch": true
+  "powerSwitch": true,
+  "pcbFiles": "source"
  },
  {
   "name": "vagrant",
@@ -32775,7 +33160,8 @@
   "pcb": {
    "drawn": "board",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Varanidae",
@@ -32868,7 +33254,8 @@
    "widthMm": 385.76,
    "heightMm": 119.06,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Voyager60",
@@ -32949,7 +33336,8 @@
    "widthMm": 285.0,
    "heightMm": 95.1,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Wave",
@@ -33028,7 +33416,8 @@
    "widthMm": 115.5,
    "heightMm": 95.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "wired pierce",
@@ -33114,7 +33503,8 @@
    "widthMm": 114.65,
    "heightMm": 91.32,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "wren",
@@ -33204,7 +33594,8 @@
   "pcb": {
    "drawn": "half",
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "xenon e",
@@ -33323,7 +33714,8 @@
     "heightMm": 133.71,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "XR63 GL",
@@ -33405,7 +33797,8 @@
    "widthMm": 304.35,
    "heightMm": 98.8,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Gingham",
@@ -33476,7 +33869,8 @@
   "numberRow": true,
   "functionRow": false,
   "arrowKeys": false,
-  "layoutSize": "60"
+  "layoutSize": "60",
+  "pcbFiles": "source"
  },
  {
   "name": "yosino58",
@@ -33566,6 +33960,7 @@
    "heightMm": 134.98,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Yosino58"
  },
  {
@@ -33647,6 +34042,7 @@
    "heightMm": 135.26,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Yosino58"
  },
  {
@@ -33728,6 +34124,7 @@
    "heightMm": 135.26,
    "copperLayers": 2
   },
+  "pcbFiles": "source",
   "family": "Yosino58"
  },
  {
@@ -33808,7 +34205,8 @@
    "widthMm": 266.0,
    "heightMm": 76.0,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  },
  {
   "name": "Zodiark",
@@ -33908,7 +34306,8 @@
     "heightMm": 129.16,
     "copperLayers": 2
    }
-  ]
+  ],
+  "pcbFiles": "source"
  },
  {
   "name": "zwerg",
@@ -33995,6 +34394,7 @@
    "widthMm": 144.2,
    "heightMm": 106.74,
    "copperLayers": 2
-  }
+  },
+  "pcbFiles": "source"
  }
 ]

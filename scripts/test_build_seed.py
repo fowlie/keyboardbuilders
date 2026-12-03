@@ -321,6 +321,17 @@ class ContradictsBoard(unittest.TestCase):
         self.assertFalse(build_seed.contradicts_board(BuiltFor(None, "atmega32u4", False), None))
 
 
+class PcbFiles(unittest.TestCase):
+    """Owner, 2026-12-03 (#118): "PCB files: Editable source | Not published". A design the
+    build read from a board file has its source published by construction; a kit says
+    not_published itself."""
+
+    def test_a_design_read_from_a_board_file_has_editable_source(self):
+        designs = [{"slug": "a"}, {"slug": "kw", "pcbFiles": "not_published"}]
+        build_seed.mark_pcb_files(designs)
+        self.assertEqual([d["pcbFiles"] for d in designs], ["source", "not_published"])
+
+
 class KitDesigns(unittest.TestCase):
     """Owner, 2026-12-02: a design whose PCB can be BOUGHT is listable, even with no board
     file published. Such a design has nothing for the board-first or firmware-first pass to

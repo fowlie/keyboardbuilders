@@ -349,6 +349,20 @@ class FacetRailTest {
         assertTrue(after in 1..<before, "power_switch=yes did not narrow the corpus: $after of $before")
     }
 
+    // -- PCB files: editable source or not published (owner, 2026-12-03, #118) ---------
+
+    @Test
+    fun `PCB files offers editable source and not published, and not published narrows to the kits`() {
+        val group = group(page(), "PCB files")
+
+        assertTrue("Editable source" in group, group)
+        assertTrue("Not published" in group, group)
+        val kits = Regex("""href="/designs/([a-z0-9-]+)"""").findAll(page("?pcb_files=not_published"))
+            .map { it.groupValues[1] }.toSet()
+        assertTrue("killer-whale" in kits, "Killer Whale is missing from not_published: $kits")
+        assertTrue("corne-cherry-v4" !in kits, "a board-read design counted as not published")
+    }
+
     // -- common filters on top, the rest under "More filters" (owner, 2026-12-02) ------
 
     private fun headings(html: String) =
@@ -369,7 +383,7 @@ class FacetRailTest {
         assertEquals(5, Regex("""<details class="rail-acc" id="[^"]+" open>""").findAll(top).count(), top)
         assertEquals(listOf("Shape", "Electronics", "Building it"),
             Regex("""<h3 class="rail-section">([^<]+)</h3>""").findAll(more).map { it.groupValues[1] }.toList())
-        assertEquals(22 - 5, headings(more).size, headings(more).toString())
+        assertEquals(23 - 5, headings(more).size, headings(more).toString())
     }
 
     @Test

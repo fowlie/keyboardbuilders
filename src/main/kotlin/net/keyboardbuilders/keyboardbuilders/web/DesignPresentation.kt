@@ -30,6 +30,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.Layout
 import net.keyboardbuilders.keyboardbuilders.domain.License
 import net.keyboardbuilders.keyboardbuilders.domain.LicenseState
 import net.keyboardbuilders.keyboardbuilders.domain.Mcu
+import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
 import net.keyboardbuilders.keyboardbuilders.domain.SourceRef
 import net.keyboardbuilders.keyboardbuilders.domain.ComponentKind
@@ -739,7 +740,7 @@ fun Design.toPage(
             SpecLine("Build method", core.buildMethod.describe()),
             // Only where it is known NOT to be: every other design was read from a published
             // board file, and a line saying so on 400 pages would say nothing.
-            if (extras.pcbFilesPublished == false) SpecLine("PCB files", "not published, the PCB is sold as a kit") else null,
+            if (extras.pcbFiles == Recorded.Known(PcbFiles.NotPublished)) SpecLine("PCB files", "not published, the PCB is sold as a kit") else null,
             core.buildMethod.solderingLine(),
             core.buildMethod.smdRequired.let { smd ->
                 SpecLine(
