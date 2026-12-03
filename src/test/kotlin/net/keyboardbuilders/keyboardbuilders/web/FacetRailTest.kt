@@ -363,6 +363,22 @@ class FacetRailTest {
         assertTrue("corne-cherry-v4" !in kits, "a board-read design counted as not published")
     }
 
+    // -- For sale: a shop row in seed/shops.toml says a kit or PCB is sold (owner, 2026-12-03) --
+
+    @Test
+    fun `For sale narrows to the designs a shop sells a kit or a PCB of`() {
+        val group = group(page(), "For sale")
+        assertTrue("Kit" in group, group)
+        assertTrue("PCB" in group, group)
+
+        fun slugs(query: String) = Regex("""href="/designs/([a-z0-9-]+)"""").findAll(page(query))
+            .map { it.groupValues[1] }.toSet()
+        val kits = slugs("?for_sale=kit")
+        assertTrue("aurora-corne" in kits && "lily58-pro" in kits, "kits: $kits")
+        assertTrue("halcyon-corne" !in kits, "a PCB counted as a kit")
+        assertTrue("halcyon-corne" in slugs("?for_sale=pcb"))
+    }
+
     // -- common filters on top, the rest under "More filters" (owner, 2026-12-02) ------
 
     private fun headings(html: String) =
@@ -383,7 +399,7 @@ class FacetRailTest {
         assertEquals(5, Regex("""<details class="rail-acc" id="[^"]+" open>""").findAll(top).count(), top)
         assertEquals(listOf("Shape", "Electronics", "Building it"),
             Regex("""<h3 class="rail-section">([^<]+)</h3>""").findAll(more).map { it.groupValues[1] }.toList())
-        assertEquals(23 - 5, headings(more).size, headings(more).toString())
+        assertEquals(24 - 5, headings(more).size, headings(more).toString())
     }
 
     @Test

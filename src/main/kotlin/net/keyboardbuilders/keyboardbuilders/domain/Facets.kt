@@ -155,6 +155,9 @@ enum class FacetKey(val param: String, val numeric: Boolean = false) {
     /** [DesignExtras.pcbFiles], owner 2026-12-03 (#118): editable source or not published. */
     PcbFiles("pcb_files"),
 
+    /** [DesignExtras.shopLinks], owner 2026-12-03: a shop sells its kit or its PCB. */
+    ForSale("for_sale"),
+
     /**
      * Has the design a photo of an assembled build (owner, 2026-12-02): the seed's photo
      * from its repo, or a community upload a moderator approved. Every design answers,
