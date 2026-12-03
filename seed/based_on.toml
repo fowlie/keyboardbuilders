@@ -379,3 +379,76 @@ ancestors = [{kind = "held", slug = "lumberjack"}]
 verdict   = "confirmed"
 signal    = "human"
 note      = "2026-12-03, from the design's own README or 42. Keebs' product page, which name it a fork or redesign of this one (#118)."
+
+
+[[entry]]
+slug      = "aurora-corne"
+name      = "Aurora Corne"
+ancestors = [{kind = "family", name = "Corne"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "aurora-helix"
+name      = "Aurora Helix"
+ancestors = [{kind = "held", slug = "helix"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "aurora-lily58"
+name      = "Aurora Lily58"
+ancestors = [{kind = "family", name = "Lily58"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "aurora-sofle-v2"
+name      = "Aurora Sofle v2"
+ancestors = [{kind = "family", name = "Sofle"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "aurora-sweep"
+name      = "Aurora Sweep"
+ancestors = [{kind = "family", name = "Sweep"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "halcyon-corne"
+name      = "Halcyon Corne"
+ancestors = [{kind = "family", name = "Corne"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "halcyon-ferris"
+name      = "Halcyon Ferris"
+ancestors = [{kind = "family", name = "Ferris"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "halcyon-kyria"
+name      = "Halcyon Kyria"
+ancestors = [{kind = "held", slug = "kyria-rev3"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."
+
+[[entry]]
+slug      = "halcyon-lily58"
+name      = "Halcyon Lily58"
+ancestors = [{kind = "family", name = "Lily58"}]
+verdict   = "confirmed"
+signal    = "human"
+note      = "2026-12-03 (#118): splitkb.com's own redesign; the product page names the original (\"a redesign by splitkb\")."

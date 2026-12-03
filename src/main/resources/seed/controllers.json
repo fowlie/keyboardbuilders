@@ -515,5 +515,33 @@
    "qmk"
   ],
   "url": "https://www.adafruit.com/product/2829"
+ },
+ {
+  "name": "Wired Halcyon Controller",
+  "slug": "wired-halcyon-controller",
+  "footprint": "halcyon",
+  "usb": [
+   "usb_c"
+  ],
+  "wireless": false,
+  "mcu_family": "rp2040",
+  "firmware": [
+   "qmk"
+  ],
+  "url": "https://splitkb.com/products/wired-halcyon-controller"
+ },
+ {
+  "name": "Wireless Halcyon Controller",
+  "slug": "wireless-halcyon-controller",
+  "footprint": "halcyon",
+  "usb": [
+   "usb_c"
+  ],
+  "wireless": true,
+  "mcu_family": "nrf52",
+  "firmware": [
+   "zmk"
+  ],
+  "url": "https://splitkb.com/products/wireless-halcyon-controller"
  }
 ]

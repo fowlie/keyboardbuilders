@@ -2503,6 +2503,12 @@ def main():
                 named += 1
     print(f"{named} layouts given the name their own shield or a person states")
 
+    # -- designs whose PCB is sold, not published (issue #44) ----------------------------
+    # BEFORE based_on, so a kit's ruled credit applies (the Aurora series, #118).
+    kits = kit_designs(REPO/"seed/kits.toml", {d["slug"] for d in designs})
+    designs.extend(kits)
+    print(f"{len(kits)} designs from seed/kits.toml (PCB sold, no board file)")
+
     # -- based_on, backlog #24 ---------------------------------------------------------
     #
     # AUTOMATIC FIRST, HUMAN SECOND, AND THE HUMAN WINS A CONFLICT. The fork-flag join
@@ -2529,10 +2535,6 @@ def main():
 
     # -- families, backlog #107 ---------------------------------------------------------
     #
-    # -- designs whose PCB is sold, not published (issue #44) ----------------------------
-    kits = kit_designs(REPO/"seed/kits.toml", {d["slug"] for d in designs})
-    designs.extend(kits)
-    print(f"{len(kits)} designs from seed/kits.toml (PCB sold, no board file)")
     mark_pcb_files(designs)
     links = shop_links(REPO/"seed/shops.toml", {d["slug"] for d in designs})
     for d in designs:

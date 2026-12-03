@@ -1,5 +1,7 @@
 package net.keyboardbuilders.keyboardbuilders.catalog
 
+import net.keyboardbuilders.keyboardbuilders.domain.Controller
+import net.keyboardbuilders.keyboardbuilders.domain.ControllerFootprint
 import net.keyboardbuilders.keyboardbuilders.domain.Extension
 import net.keyboardbuilders.keyboardbuilders.domain.PcbFiles
 import net.keyboardbuilders.keyboardbuilders.domain.Recorded
@@ -109,6 +111,15 @@ class SeedExtensionsTest {
         assertEquals(Recorded.Known(PcbFiles.NotPublished),
             parseDesign(""", "pcbFiles": "not_published"""").extras.pcbFiles)
         assertEquals(Recorded.Unknown, parseDesign("").extras.pcbFiles)
+    }
+
+    /** splitkb's Halcyon series (#118, 2026-12-03): its keyboards take splitkb's own
+     *  controller module, wired RP2040 or wireless nRF52840, in a socket of their own. */
+    @Test
+    fun `a Halcyon socket comes through as its own footprint`() {
+        val tail = """, "controller": {"kind": "socket", "footprints": ["halcyon"]}"""
+        assertEquals(Controller.Socket(ControllerFootprint.Halcyon),
+            parseDesign(tail).core.controller)
     }
 
     /** #118 step 3: where its PCB or a kit is sold, from seed/shops.toml. */

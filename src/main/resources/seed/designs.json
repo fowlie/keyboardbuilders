@@ -2304,6 +2304,361 @@
   "family": "Atreyu"
  },
  {
+  "name": "Aurora Corne",
+  "slug": "aurora-corne",
+  "sources": [
+   "https://github.com/splitkb/aurora"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/aurora/corne/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 42
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Corne"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/aurora-corne"
+   }
+  ]
+ },
+ {
+  "name": "Aurora Helix",
+  "slug": "aurora-helix",
+  "sources": [
+   "https://github.com/splitkb/aurora"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/aurora/helix/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 64
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "helix"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/aurora-helix"
+   }
+  ]
+ },
+ {
+  "name": "Aurora Lily58",
+  "slug": "aurora-lily58",
+  "sources": [
+   "https://github.com/splitkb/aurora"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/aurora/lily58/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 58
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Lily58"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/aurora-lily58"
+   }
+  ]
+ },
+ {
+  "name": "Aurora Sofle v2",
+  "slug": "aurora-sofle-v2",
+  "sources": [
+   "https://github.com/splitkb/aurora"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/aurora/sofle_v2/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 58
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Sofle"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/aurora-sofle-v2"
+   }
+  ]
+ },
+ {
+  "name": "Aurora Sweep",
+  "slug": "aurora-sweep",
+  "sources": [
+   "https://github.com/splitkb/aurora"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/aurora/sweep/rev1",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 34
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Sweep"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/aurora-sweep"
+   }
+  ]
+ },
+ {
   "name": "avalanche hotswap",
   "slug": "avalanche-hotswap",
   "sources": [
@@ -13771,6 +14126,346 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Halcyon Corne",
+  "slug": "halcyon-corne",
+  "sources": [
+   "https://github.com/splitkb/halcyon"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/halcyon/corne/rev2",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 42
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "halcyon"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Corne"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "pcb",
+    "url": "https://splitkb.com/products/halcyon-corne"
+   }
+  ]
+ },
+ {
+  "name": "Halcyon Elora",
+  "slug": "halcyon-elora",
+  "sources": [
+   "https://github.com/splitkb/halcyon"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/halcyon/elora/rev2",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 62
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "halcyon"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket"
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "pcb",
+    "url": "https://splitkb.com/products/halcyon-elora"
+   }
+  ]
+ },
+ {
+  "name": "Halcyon Ferris",
+  "slug": "halcyon-ferris",
+  "sources": [
+   "https://github.com/splitkb/halcyon"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/halcyon/ferris/rev1",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 34
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "halcyon"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Ferris"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "pcb",
+    "url": "https://splitkb.com/products/halcyon-ferris"
+   }
+  ]
+ },
+ {
+  "name": "Halcyon Kyria",
+  "slug": "halcyon-kyria",
+  "sources": [
+   "https://github.com/splitkb/halcyon"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/halcyon/kyria/rev4",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 50
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "halcyon"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket"
+  ],
+  "basedOn": [
+   {
+    "kind": "held",
+    "slug": "kyria-rev3"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "pcb",
+    "url": "https://splitkb.com/products/halcyon-kyria"
+   }
+  ]
+ },
+ {
+  "name": "Halcyon Lily58",
+  "slug": "halcyon-lily58",
+  "sources": [
+   "https://github.com/splitkb/halcyon"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/halcyon/lily58/rev2",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 58
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "halcyon"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket"
+  ],
+  "basedOn": [
+   {
+    "kind": "family",
+    "name": "Lily58"
+   }
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "pcb",
+    "url": "https://splitkb.com/products/halcyon-lily58"
+   }
+  ]
+ },
+ {
   "name": "TwentyPad",
   "slug": "handwired-twentypad",
   "sources": [
@@ -17542,6 +18237,71 @@
    "copperLayers": 2
   },
   "pcbFiles": "source"
+ },
+ {
+  "name": "Kyria rev3",
+  "slug": "kyria-rev3",
+  "sources": [
+   "https://github.com/splitkb/kyria"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "splitkb/kyria/rev3",
+    "shield": null,
+    "targetMcu": "atmega32u4"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 50
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   },
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "pcbFiles": "not_published",
+  "hardestComponent": null,
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "trrs"
+   ]
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "switchMounts": [
+   "mx_socket",
+   "choc_socket",
+   "solder"
+  ],
+  "shops": [
+   {
+    "shop": "splitkb.com",
+    "sells": "kit",
+    "url": "https://splitkb.com/products/kyria-rev3"
+   }
+  ]
  },
  {
   "name": "la nc",

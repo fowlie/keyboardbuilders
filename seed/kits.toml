@@ -51,3 +51,173 @@ summarySource = "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
 sources    = ["https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"]  # the summary, key count, photo  # the README describes nothing; kbd.news's lede, verbatim (owner's choice, 2026-12-02)
 verdict    = "confirmed"
 note       = "Issue #44, 2026-12-02. A kit sold by Yushakobo; the repo holds the build manual, QMK firmware (qmk_firmware/keyboards/killerwhale/duo, not upstream) and STLs for the 3D-printed add-ons, but no PCB files and no licence. keyboard.json: RP2040, split over serial, one LAYOUT of 68 (34 per hand, side and top units included); the manual says 26 to 30 MX switches per hand and a Raspberry Pi Pico per hand, joined by a TRS/TRRS cable. rules.mk: PMW3360 (trackball), JOYSTICK_ENABLE, OLED. `solo` is the one-handed build of the same kit, left out. Wiring left Unknown: matrix_pins lists the same seven pins as rows and cols, a round-robin matrix the wiring model does not describe."
+
+# -- SPLITKB.COM, 2026-12-03 (#118, owner): first vendor batch. Their own PCBs; no PCB files are
+#    published (splitkb/aurora holds only case DXFs, non-commercial; splitkb/kyria and
+#    splitkb/halcyon no PCB). Facts from upstream QMK's keyboards/splitkb records and the
+#    product pages, read that day in the owner's browser; all in stock.
+
+[[entry]]
+name         = "Aurora Corne"
+slug         = "aurora-corne"
+repo         = "splitkb/aurora"
+firmware     = "splitkb/aurora/corne/rev1"
+mcu          = "atmega32u4"
+keys         = 42
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 42 keys per the product page and the QMK record splitkb/aurora/corne/rev1; halves joined by TRRS."
+
+[[entry]]
+name         = "Aurora Helix"
+slug         = "aurora-helix"
+repo         = "splitkb/aurora"
+firmware     = "splitkb/aurora/helix/rev1"
+mcu          = "atmega32u4"
+keys         = 64
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 64 keys per the product page and the QMK record splitkb/aurora/helix/rev1; halves joined by TRRS."
+
+[[entry]]
+name         = "Aurora Lily58"
+slug         = "aurora-lily58"
+repo         = "splitkb/aurora"
+firmware     = "splitkb/aurora/lily58/rev1"
+mcu          = "atmega32u4"
+keys         = 58
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 58 keys per the product page and the QMK record splitkb/aurora/lily58/rev1; halves joined by TRRS."
+
+[[entry]]
+name         = "Aurora Sofle v2"
+slug         = "aurora-sofle-v2"
+repo         = "splitkb/aurora"
+firmware     = "splitkb/aurora/sofle_v2/rev1"
+mcu          = "atmega32u4"
+keys         = 58
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 58 keys per the product page and the QMK record splitkb/aurora/sofle_v2/rev1; halves joined by TRRS."
+
+[[entry]]
+name         = "Aurora Sweep"
+slug         = "aurora-sweep"
+repo         = "splitkb/aurora"
+firmware     = "splitkb/aurora/sweep/rev1"
+mcu          = "atmega32u4"
+keys         = 34
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 34 keys per the product page and the QMK record splitkb/aurora/sweep/rev1; halves joined by TRRS."
+
+[[entry]]
+name         = "Kyria rev3"
+slug         = "kyria-rev3"
+repo         = "splitkb/kyria"
+firmware     = "splitkb/kyria/rev3"
+mcu          = "atmega32u4"
+keys         = 50
+halves       = 2
+link         = ["trrs"]
+controller   = ["pro_micro"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket", "solder"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as a PCB kit for a Pro Micro-compatible controller (Elite-C, nice!nano ...), MX or Choc, hotswap or hand-solder versions. 50 keys per the product page and the QMK record splitkb/kyria/rev3; halves joined by TRRS."
+
+[[entry]]
+name         = "Halcyon Corne"
+slug         = "halcyon-corne"
+repo         = "splitkb/halcyon"
+firmware     = "splitkb/halcyon/corne/rev2"
+mcu          = "rp2040"
+keys         = 42
+halves       = 2
+link         = ["usb_c"]
+controller   = ["halcyon"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as the pre-soldered, tested PCB assembly; the controller (Halcyon module, wired RP2040 / QMK or wireless nRF52840 / ZMK) is sold separately. 42 keys per the product page and the QMK record splitkb/halcyon/corne/rev2; halves joined by a USB-C cable."
+
+[[entry]]
+name         = "Halcyon Elora"
+slug         = "halcyon-elora"
+repo         = "splitkb/halcyon"
+firmware     = "splitkb/halcyon/elora/rev2"
+mcu          = "rp2040"
+keys         = 62
+halves       = 2
+link         = ["usb_c"]
+controller   = ["halcyon"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as the pre-soldered, tested PCB assembly; the controller (Halcyon module, wired RP2040 / QMK or wireless nRF52840 / ZMK) is sold separately. 62 keys per the product page and the QMK record splitkb/halcyon/elora/rev2; halves joined by a USB-C cable."
+
+[[entry]]
+name         = "Halcyon Ferris"
+slug         = "halcyon-ferris"
+repo         = "splitkb/halcyon"
+firmware     = "splitkb/halcyon/ferris/rev1"
+mcu          = "rp2040"
+keys         = 34
+halves       = 2
+link         = ["usb_c"]
+controller   = ["halcyon"]
+switches     = ["choc_v1"]
+switchMounts = ["choc_socket"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as the pre-soldered, tested PCB assembly; the controller (Halcyon module, wired RP2040 / QMK or wireless nRF52840 / ZMK) is sold separately. 34 keys per the product page and the QMK record splitkb/halcyon/ferris/rev1; halves joined by a USB-C cable."
+
+[[entry]]
+name         = "Halcyon Kyria"
+slug         = "halcyon-kyria"
+repo         = "splitkb/halcyon"
+firmware     = "splitkb/halcyon/kyria/rev4"
+mcu          = "rp2040"
+keys         = 50
+halves       = 2
+link         = ["usb_c"]
+controller   = ["halcyon"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as the pre-soldered, tested PCB assembly; the controller (Halcyon module, wired RP2040 / QMK or wireless nRF52840 / ZMK) is sold separately. 50 keys per the product page and the QMK record splitkb/halcyon/kyria/rev4; halves joined by a USB-C cable."
+
+[[entry]]
+name         = "Halcyon Lily58"
+slug         = "halcyon-lily58"
+repo         = "splitkb/halcyon"
+firmware     = "splitkb/halcyon/lily58/rev2"
+mcu          = "rp2040"
+keys         = 58
+halves       = 2
+link         = ["usb_c"]
+controller   = ["halcyon"]
+switches     = ["mx", "choc_v1"]
+switchMounts = ["mx_socket", "choc_socket"]
+verdict      = "confirmed"
+note         = "2026-12-03. splitkb.com's own PCB, sold as the pre-soldered, tested PCB assembly; the controller (Halcyon module, wired RP2040 / QMK or wireless nRF52840 / ZMK) is sold separately. 58 keys per the product page and the QMK record splitkb/halcyon/lily58/rev2; halves joined by a USB-C cable."

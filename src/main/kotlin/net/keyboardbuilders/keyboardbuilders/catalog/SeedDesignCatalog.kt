@@ -575,6 +575,7 @@ internal fun String.toFootprint() = when (this) {
     "seeed_xiao" -> ControllerFootprint.SeeedXiao
     "rp2040_zero" -> ControllerFootprint.Rp2040Zero
     "rpi_pico" -> ControllerFootprint.RpiPico
+    "halcyon" -> ControllerFootprint.Halcyon
     "black_pill" -> ControllerFootprint.BlackPill
     "blue_pill" -> ControllerFootprint.BluePill
     "feather" -> ControllerFootprint.Feather

@@ -1354,6 +1354,7 @@ fun ControllerFootprint.describe(): String = when (this) {
     ControllerFootprint.BlackPill -> "BlackPill"
     ControllerFootprint.BluePill -> "BluePill"
     ControllerFootprint.Feather -> "Feather"
+    ControllerFootprint.Halcyon -> "Halcyon module"
 }
 
 /**
@@ -1382,7 +1383,7 @@ private fun Controller.namesake(): String? = when (this) {
             ControllerFootprint.Rp2040Zero -> "rp2040-zero"
             ControllerFootprint.BluePill -> "bluepill"
             ControllerFootprint.BlackPill -> "weact-blackpill"
-            ControllerFootprint.SeeedXiao, ControllerFootprint.Feather -> null
+            ControllerFootprint.SeeedXiao, ControllerFootprint.Feather, ControllerFootprint.Halcyon -> null
         }
     }
     is Controller.Soldered -> null

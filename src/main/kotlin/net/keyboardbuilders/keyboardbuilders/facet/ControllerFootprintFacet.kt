@@ -31,6 +31,7 @@ object ControllerFootprintFacet : Facet(FacetKey.ControllerFootprint) {
         ControllerFootprint.BlackPill -> "black_pill"
         ControllerFootprint.BluePill -> "blue_pill"
         ControllerFootprint.Feather -> "feather"
+        ControllerFootprint.Halcyon -> "halcyon"
     }
 
     /*
@@ -58,5 +59,6 @@ object ControllerFootprintFacet : Facet(FacetKey.ControllerFootprint) {
         "black_pill" to "BlackPill",
         "blue_pill" to "BluePill",
         "feather" to "Feather",
+        "halcyon" to "Halcyon module",
     )
 }

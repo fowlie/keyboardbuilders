@@ -772,7 +772,9 @@ data class DesignCore(
  * beside a Pro Micro footprint (`prkl30`, `dropin-v1`), and it is how QMK's Bluetooth
  * arrives: the Feather 32u4 Bluefruit LE.
  */
-enum class ControllerFootprint { ProMicro, SeeedXiao, Rp2040Zero, RpiPico, BlackPill, BluePill, Feather }
+enum class ControllerFootprint { ProMicro, SeeedXiao, Rp2040Zero, RpiPico, BlackPill, BluePill, Feather,
+    /** splitkb's Halcyon module: wired RP2040 or wireless nRF52840 (#118, 2026-12-03). */
+    Halcyon }
 
 // ---------------------------------------------------------------------------
 // Key wiring — an EXTRA, on the owner's ruling: "it can be published without

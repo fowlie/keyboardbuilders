@@ -22,6 +22,11 @@ name = "42. Keebs"
 url  = "https://42keebs.eu"
 
 [[shop]]
+slug = "splitkb"
+name = "splitkb.com"
+url  = "https://splitkb.com"
+
+[[shop]]
 slug = "yushakobo"
 name = "Yushakobo"
 url  = "https://shop.yushakobo.jp"
@@ -145,5 +150,95 @@ design  = "lumberjack-pro"
 shop    = "42keebs"
 sells   = "kit"
 url     = "https://42keebs.eu/shop/kits/pro-micro-based/lumberjack-pro-hotswap-50-ortho-kit/"
+checked = "2026-12-03"
+by      = "agent"
+
+# -- splitkb.com, read 2026-12-03 by the agent in the owner's browser: all in stock that day. ------------
+
+[[sells]]
+design  = "aurora-corne"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/aurora-corne"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "aurora-helix"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/aurora-helix"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "aurora-lily58"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/aurora-lily58"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "aurora-sofle-v2"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/aurora-sofle-v2"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "aurora-sweep"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/aurora-sweep"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "kyria-rev3"
+shop    = "splitkb"
+sells   = "kit"
+url     = "https://splitkb.com/products/kyria-rev3"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "halcyon-corne"
+shop    = "splitkb"
+sells   = "pcb"
+url     = "https://splitkb.com/products/halcyon-corne"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "halcyon-elora"
+shop    = "splitkb"
+sells   = "pcb"
+url     = "https://splitkb.com/products/halcyon-elora"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "halcyon-ferris"
+shop    = "splitkb"
+sells   = "pcb"
+url     = "https://splitkb.com/products/halcyon-ferris"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "halcyon-kyria"
+shop    = "splitkb"
+sells   = "pcb"
+url     = "https://splitkb.com/products/halcyon-kyria"
+checked = "2026-12-03"
+by      = "agent"
+
+[[sells]]
+design  = "halcyon-lily58"
+shop    = "splitkb"
+sells   = "pcb"
+url     = "https://splitkb.com/products/halcyon-lily58"
 checked = "2026-12-03"
 by      = "agent"
