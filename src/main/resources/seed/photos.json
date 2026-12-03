@@ -66,6 +66,41 @@
     "height": 926,
     "sourceUrl": "https://github.com/climent/atreyu"
   },
+  "aurora-corne": {
+    "jpg": "bca58e6e4eefb3fe580bdfdc68956a9d",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/aurora-corne",
+    "credit": "https://splitkb.com/products/aurora-corne"
+  },
+  "aurora-helix": {
+    "jpg": "944dfcfe1695cbf965a97e1d1b3062f2",
+    "width": 1600,
+    "height": 1066,
+    "sourceUrl": "https://splitkb.com/products/aurora-helix",
+    "credit": "https://splitkb.com/products/aurora-helix"
+  },
+  "aurora-lily58": {
+    "jpg": "0e71a53089c045e3dd069661c959cb1d",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/aurora-lily58",
+    "credit": "https://splitkb.com/products/aurora-lily58"
+  },
+  "aurora-sofle-v2": {
+    "jpg": "da1f507fadabf79b66cb6518938191ab",
+    "width": 1600,
+    "height": 1066,
+    "sourceUrl": "https://splitkb.com/products/aurora-sofle-v2",
+    "credit": "https://splitkb.com/products/aurora-sofle-v2"
+  },
+  "aurora-sweep": {
+    "jpg": "199739cac2195cfd8a9778df14e93dcc",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/aurora-sweep",
+    "credit": "https://splitkb.com/products/aurora-sweep"
+  },
   "avalanche-hotswap": {
     "jpg": "36071b166e92c49dd283a6583e70d1e5",
     "width": 1280,
@@ -102,6 +137,12 @@
     "height": 1200,
     "sourceUrl": "https://github.com/chrischrislolo/banime40"
   },
+  "baredev": {
+    "jpg": "8dbba317eeb1782160022658723e44b7",
+    "width": 1200,
+    "height": 675,
+    "sourceUrl": "https://github.com/manoshu/baredev"
+  },
   "barracuda": {
     "jpg": "bf44236155b834945570da1d4bfbdc31",
     "width": 1600,
@@ -126,6 +167,12 @@
     "height": 944,
     "sourceUrl": "https://github.com/keebio/bfo9000-pcb",
     "credit": "https://redd.it/8wl1b7"
+  },
+  "biacco42-ergo42-rev1": {
+    "jpg": "755a96579a35cdf6495ad9458f7fb693",
+    "width": 1600,
+    "height": 1200,
+    "sourceUrl": "https://github.com/Biacco42/Ergo42"
   },
   "blue-team-pad": {
     "jpg": "57734c974f0e0904544284e49c12a765",
@@ -236,6 +283,12 @@
     "height": 800,
     "sourceUrl": "https://github.com/sotoba/craftwalk"
   },
+  "decentkl": {
+    "jpg": "ac1cd6036f5395d95ba1e5ee126e0a97",
+    "width": 1600,
+    "height": 585,
+    "sourceUrl": "https://github.com/bleroy/3d-junkyard"
+  },
   "dilemma-v2": {
     "jpg": "780bc70378f116b149b4552aa8c75978",
     "width": 1600,
@@ -253,6 +306,13 @@
     "width": 1600,
     "height": 1219,
     "sourceUrl": "https://github.com/coseyfannitutti/discipad"
+  },
+  "discipad-pro": {
+    "jpg": "61738b1e80c3f4a1b70d135d90092cf5",
+    "width": 1600,
+    "height": 1600,
+    "sourceUrl": "https://42keebs.eu/shop/kits/with-discrete-mcu/discipad-pro-hotswap-numpad-kit/",
+    "credit": "https://42keebs.eu/shop/kits/with-discrete-mcu/discipad-pro-hotswap-numpad-kit/"
   },
   "discipline": {
     "jpg": "6c9fc4a6ed2fd0dfdd9fd10d4b826ace",
@@ -283,6 +343,12 @@
     "width": 1600,
     "height": 1200,
     "sourceUrl": "https://github.com/MangoIV/dracuLad"
+  },
+  "dynamis": {
+    "jpg": "d92183f60831e941dc9b048f027de7fd",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://github.com/bbrfkr/dynamis-keyboard"
   },
   "egg58v2": {
     "jpg": "b5d7d02445b69f24d3cba6b9ce110c1b",
@@ -349,6 +415,41 @@
     "width": 1600,
     "height": 1254,
     "sourceUrl": "https://github.com/kaylynb/mechllama-g35"
+  },
+  "halcyon-corne": {
+    "jpg": "d3f1408ee39135d36d9378d5392f50ba",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/halcyon-corne",
+    "credit": "https://splitkb.com/products/halcyon-corne"
+  },
+  "halcyon-elora": {
+    "jpg": "239891ec6649a4463691a49469e097ed",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/halcyon-elora",
+    "credit": "https://splitkb.com/products/halcyon-elora"
+  },
+  "halcyon-ferris": {
+    "jpg": "ea17f5cfc5c8c6c8d06078fe6a131278",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/halcyon-ferris",
+    "credit": "https://splitkb.com/products/halcyon-ferris"
+  },
+  "halcyon-kyria": {
+    "jpg": "4f6048d94776801dd24cfaf7df40c3a7",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/halcyon-kyria",
+    "credit": "https://splitkb.com/products/halcyon-kyria"
+  },
+  "halcyon-lily58": {
+    "jpg": "2f09424b41794d4be38cedc92d601ae7",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/halcyon-lily58",
+    "credit": "https://splitkb.com/products/halcyon-lily58"
   },
   "hillside-46": {
     "jpg": "b7f852e451d24becadf6c9ba4a45ee0d",
@@ -484,6 +585,13 @@
     "height": 1004,
     "sourceUrl": "https://github.com/ncwhale/keyboard_design"
   },
+  "killer-whale": {
+    "jpg": "6f7d69f0159c56856fabc1af327491d2",
+    "width": 1200,
+    "height": 750,
+    "sourceUrl": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html",
+    "credit": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
+  },
   "klor": {
     "jpg": "97aa1a069031c23f47237cfdcb9e71c8",
     "width": 1600,
@@ -495,6 +603,13 @@
     "width": 1600,
     "height": 771,
     "sourceUrl": "https://github.com/0x544D/kuro65"
+  },
+  "kyria-rev3": {
+    "jpg": "64a7ca31d559f15754d8a2954ded9327",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://splitkb.com/products/kyria-rev3",
+    "credit": "https://splitkb.com/products/kyria-rev3"
   },
   "lancer-hotswap": {
     "jpg": "6043edcb5795dd09cc7c4850fd717ba3",
@@ -538,6 +653,13 @@
     "height": 813,
     "sourceUrl": "https://github.com/peej/lumberjack-keyboard"
   },
+  "lumberjack-pro": {
+    "jpg": "c8ed1224a00d92cea2449c19c0647b64",
+    "width": 1600,
+    "height": 1466,
+    "sourceUrl": "https://42keebs.eu/shop/kits/pro-micro-based/lumberjack-pro-hotswap-50-ortho-kit/",
+    "credit": "https://42keebs.eu/shop/kits/pro-micro-based/lumberjack-pro-hotswap-50-ortho-kit/"
+  },
   "mikeneko-65": {
     "jpg": "855a63d19753c293669576f43bdbdf6d",
     "width": 1600,
@@ -561,6 +683,12 @@
     "width": 1600,
     "height": 1200,
     "sourceUrl": "https://github.com/matthewdias/minim"
+  },
+  "mochi40": {
+    "jpg": "1bef76f94be0408fdd07b5e1a0aa7d09",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://github.com/Aidan-OS/Mochi40"
   },
   "morizon-choc": {
     "jpg": "fa280f6601cde9444cf4e3d085f38ca1",
@@ -604,10 +732,41 @@
     "height": 1067,
     "sourceUrl": "https://github.com/jrodna/orthocode"
   },
+  "osprangle": {
+    "jpg": "0fe725fcb0fe1de68f78305967bc0f34",
+    "width": 1600,
+    "height": 1200,
+    "sourceUrl": "https://github.com/smores56/osprette"
+  },
   "osprette": {
     "jpg": "c9c6ea507c2ccaa42345cf9fc68edc80",
     "width": 1600,
     "height": 1200,
+    "sourceUrl": "https://github.com/smores56/osprette"
+  },
+  "osprette-mx": {
+    "jpg": "5fe4a0d562522afa4fa266f9ce16aac8",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://github.com/smores56/osprette"
+  },
+  "osprette-v1": {
+    "jpg": "a861f89cece5c24ecee6d08074ac3830",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://github.com/smores56/osprette/raw/main/v1/images/osprette-1.jpg",
+    "credit": "https://github.com/smores56/osprette/raw/main/v1/images/osprette-1.jpg"
+  },
+  "osprette-v2": {
+    "jpg": "f8fa617fa7e29d55f1d28d39d9171074",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://github.com/smores56/osprette"
+  },
+  "osprette-v3": {
+    "jpg": "12b5a6cabe7454daa3e8b50f19313909",
+    "width": 1600,
+    "height": 900,
     "sourceUrl": "https://github.com/smores56/osprette"
   },
   "pando": {
@@ -694,6 +853,13 @@
     "height": 880,
     "sourceUrl": "https://github.com/mattdibi/redox-keyboard"
   },
+  "rev57lp": {
+    "jpg": "7d4203a80e83f7fc62e29b0ee6f01213",
+    "width": 1600,
+    "height": 1067,
+    "sourceUrl": "https://42keebs.eu/shop/kits/pro-micro-based/rev57lp-50-low-profile-hotswap-ergo-kit/",
+    "credit": "https://42keebs.eu/shop/kits/pro-micro-based/rev57lp-50-low-profile-hotswap-ergo-kit/"
+  },
   "reviung34": {
     "jpg": "ef1ce191825a13d0e4956eeb5bb2b523",
     "width": 1600,
@@ -777,6 +943,12 @@
     "width": 1600,
     "height": 900,
     "sourceUrl": "https://github.com/skeletonkbd/skeletonnumpad"
+  },
+  "slimdash": {
+    "jpg": "177e9e2c114d1586c49704f65e74ad92",
+    "width": 1600,
+    "height": 1200,
+    "sourceUrl": "https://github.com/mizma/slimdash"
   },
   "sofle-choc": {
     "jpg": "bdf44079bf59f2a10106396b6b9fe331",
@@ -869,6 +1041,12 @@
     "height": 893,
     "sourceUrl": "https://github.com/zzeneg/stront"
   },
+  "supercrisp-orbiter": {
+    "jpg": "d1cddcb4c54e3972470c54c32e074280",
+    "width": 1212,
+    "height": 466,
+    "sourceUrl": "https://github.com/kjeller/orbiter_keyboard"
+  },
   "supersplit": {
     "jpg": "d8ac92453aefc69022f04cf2ea4d3d2e",
     "width": 840,
@@ -880,6 +1058,12 @@
     "width": 830,
     "height": 370,
     "sourceUrl": "https://github.com/davidphilipbarr/sweep"
+  },
+  "swept-corne-3x6": {
+    "jpg": "23ae073a8a6887fdaeb5797a4419d4e0",
+    "width": 1600,
+    "height": 1200,
+    "sourceUrl": "https://github.com/AYM1607/swept-crkbd"
   },
   "swoop-mx": {
     "jpg": "ab39b487da9e9937518e9bc7836d2607",
@@ -898,6 +1082,12 @@
     "width": 1600,
     "height": 611,
     "sourceUrl": "https://github.com/raeedcho/temper"
+  },
+  "tenax": {
+    "jpg": "49118f94e07ddc6fb04e0ed2b8759c85",
+    "width": 1280,
+    "height": 720,
+    "sourceUrl": "https://github.com/heyitscassio/tenax"
   },
   "tg4x": {
     "jpg": "81f3f49784ce844d3ceaab50f59bda6b",
@@ -994,97 +1184,5 @@
     "width": 1600,
     "height": 648,
     "sourceUrl": "https://github.com/floookay/zwerg"
-  },
-  "osprette-v2": {
-    "jpg": "f8fa617fa7e29d55f1d28d39d9171074",
-    "width": 1600,
-    "height": 900,
-    "sourceUrl": "https://github.com/smores56/osprette"
-  },
-  "osprette-v3": {
-    "jpg": "12b5a6cabe7454daa3e8b50f19313909",
-    "width": 1600,
-    "height": 900,
-    "sourceUrl": "https://github.com/smores56/osprette"
-  },
-  "osprette-mx": {
-    "jpg": "5fe4a0d562522afa4fa266f9ce16aac8",
-    "width": 1600,
-    "height": 1067,
-    "sourceUrl": "https://github.com/smores56/osprette"
-  },
-  "osprette-v1": {
-    "jpg": "a861f89cece5c24ecee6d08074ac3830",
-    "width": 1600,
-    "height": 1067,
-    "sourceUrl": "https://github.com/smores56/osprette/raw/main/v1/images/osprette-1.jpg",
-    "credit": "https://github.com/smores56/osprette/raw/main/v1/images/osprette-1.jpg"
-  },
-  "swept-corne-3x6": {
-    "jpg": "23ae073a8a6887fdaeb5797a4419d4e0",
-    "width": 1600,
-    "height": 1200,
-    "sourceUrl": "https://github.com/AYM1607/swept-crkbd"
-  },
-  "biacco42-ergo42-rev1": {
-    "jpg": "755a96579a35cdf6495ad9458f7fb693",
-    "width": 1600,
-    "height": 1200,
-    "sourceUrl": "https://github.com/Biacco42/Ergo42"
-  },
-  "osprangle": {
-    "jpg": "0fe725fcb0fe1de68f78305967bc0f34",
-    "width": 1600,
-    "height": 1200,
-    "sourceUrl": "https://github.com/smores56/osprette"
-  },
-  "mochi40": {
-    "jpg": "1bef76f94be0408fdd07b5e1a0aa7d09",
-    "width": 1600,
-    "height": 900,
-    "sourceUrl": "https://github.com/Aidan-OS/Mochi40"
-  },
-  "supercrisp-orbiter": {
-    "jpg": "d1cddcb4c54e3972470c54c32e074280",
-    "width": 1212,
-    "height": 466,
-    "sourceUrl": "https://github.com/kjeller/orbiter_keyboard"
-  },
-  "baredev": {
-    "jpg": "8dbba317eeb1782160022658723e44b7",
-    "width": 1200,
-    "height": 675,
-    "sourceUrl": "https://github.com/manoshu/baredev"
-  },
-  "decentkl": {
-    "jpg": "ac1cd6036f5395d95ba1e5ee126e0a97",
-    "width": 1600,
-    "height": 585,
-    "sourceUrl": "https://github.com/bleroy/3d-junkyard"
-  },
-  "dynamis": {
-    "jpg": "d92183f60831e941dc9b048f027de7fd",
-    "width": 1600,
-    "height": 900,
-    "sourceUrl": "https://github.com/bbrfkr/dynamis-keyboard"
-  },
-  "slimdash": {
-    "jpg": "177e9e2c114d1586c49704f65e74ad92",
-    "width": 1600,
-    "height": 1200,
-    "sourceUrl": "https://github.com/mizma/slimdash"
-  },
-  "killer-whale": {
-    "jpg": "6f7d69f0159c56856fabc1af327491d2",
-    "width": 1200,
-    "height": 750,
-    "sourceUrl": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html",
-    "credit": "https://kbd.news/Taro-Hayashi-s-Killer-Whale-2074.html"
-  },
-  "tenax": {
-    "jpg": "49118f94e07ddc6fb04e0ed2b8759c85",
-    "width": 1280,
-    "height": 720,
-    "sourceUrl": "https://github.com/heyitscassio/tenax"
   }
 }
