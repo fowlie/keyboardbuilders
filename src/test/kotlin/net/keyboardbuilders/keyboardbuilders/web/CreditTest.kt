@@ -75,7 +75,7 @@ class CreditTest {
         val html = mockMvc.get("/designs/chocofi").andReturn().response.contentAsString
         val section = html.substringAfter("derived-head", "").substringBefore("related-head")
 
-        assertTrue("Derived from Chocofi" in section, section.take(300))
+        assertTrue("Designs based on Chocofi" in section, section.take(300))
         assertTrue("href=\"/designs/temper\"" in section, section.take(300))
         assertTrue(html.indexOf("derived-head") < html.indexOf("related-head"), "above Similar designs")
     }
@@ -103,7 +103,7 @@ class CreditTest {
     @Test
     fun `a design credited through the family is not repeated under similar designs`() {
         val html = mockMvc.get("/designs/sofle-choc").andReturn().response.contentAsString
-        val family = html.substringAfter("Derived from the ", "").substringBefore("related-head")
+        val family = html.substringAfter("Designs based on the ", "").substringBefore("related-head")
         val similar = html.substringAfter("related-head", "").substringBefore("</ul>")
 
         assertTrue("href=\"/designs/lime\"" in family, family.take(300))

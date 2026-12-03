@@ -61,7 +61,7 @@
          sources.kte already follows for a link that leaves the site; an internal one is
          a plain link to the page this site actually has for it. --%>
     @if(!design.basedOn.isEmpty())
-        <p class="based-on">derived from
+        <p class="based-on">based on
             @for((i, ancestor) in design.basedOn.withIndex())
                 @if(i > 0), @endif
                 @if(ancestor.external)
@@ -880,11 +880,11 @@
          line is the one thing the shop window does not have, because RelatedDesigns
          is the only place a reason exists to give. --%>
     <%-- DERIVED FROM THIS, backlog #110 step 4: the designs whose own confirmed based_on
-         names this one -- the "derived from" line under their titles, read the other way.
+         names this one -- the "based on" line under their titles, read the other way.
          Same card as "Similar designs" below it, without a reason line: the heading is
          the reason. No section when nothing credits this design. --%>
     @if(!design.derivedFromThis.isEmpty())
-        <h2 class="strip-head derived-head">Derived from ${design.name}</h2>
+        <h2 class="strip-head derived-head">Designs based on ${design.name}</h2>
         <ul class="strip derived-strip">
             @for(card in design.derivedFromThis)
                 <li>@template.designs.card(card = card, cls = "strip-card")</li>
@@ -895,7 +895,7 @@
          on every member's page, headed by the family, so it never claims they started
          from this very board. --%>
     @if(!design.derivedFromFamily.isEmpty() && design.family != null)
-        <h2 class="strip-head derived-head">Derived from the <a href="${design.family?.href}">${design.family?.name}</a> family</h2>
+        <h2 class="strip-head derived-head">Designs based on the <a href="${design.family?.href}">${design.family?.name}</a> family</h2>
         <ul class="strip derived-strip">
             @for(card in design.derivedFromFamily)
                 <li>@template.designs.card(card = card, cls = "strip-card")</li>

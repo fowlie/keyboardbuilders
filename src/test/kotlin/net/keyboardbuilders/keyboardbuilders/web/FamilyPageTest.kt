@@ -220,7 +220,7 @@ class FamilyPageTest {
     @Test
     fun `a family page lists the designs derived from it`() {
         val page = html("/designs/families/sofle")
-        val derived = page.substringAfter("Derived from the Sofle family").substringBefore("</ul>")
+        val derived = page.substringAfter("Designs based on the Sofle family").substringBefore("</ul>")
 
         for (slug in listOf("klor", "lime", "sofle-pico")) {
             assertTrue("href=\"/designs/$slug\"" in derived, "$slug missing: $derived")
