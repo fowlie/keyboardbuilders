@@ -28,7 +28,7 @@
              the index's compact styling. --%>
         <form class="home-find" method="get" action="/designs" role="search">
             <input type="search" name="q"
-                   placeholder="A name like Corne, or a layout like 3x5+3" aria-label="Search designs by name or layout"
+                   placeholder="Corne, 3x5+3 or 65%" aria-label="Search designs by name, layout like 3x5+3, or size like 65%"
                    autocomplete="off" spellcheck="false">
             <button type="submit">Search</button>
         </form>

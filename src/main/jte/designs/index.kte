@@ -32,7 +32,7 @@
          is where a reader goes to begin again, and the rail is where they narrow. --%>
     <form class="find" method="get" action="/designs" role="search">
         <input type="search" id="q" name="q" value="${q}"
-               placeholder="Name, or layout like 3x5+3" aria-label="Search designs by name or layout"
+               placeholder="Corne, 3x5+3 or 65%" aria-label="Search designs by name, layout like 3x5+3, or size like 65%"
                autocomplete="off" spellcheck="false">
         <button type="submit">Search</button>
     </form>
