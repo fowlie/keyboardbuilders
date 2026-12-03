@@ -923,6 +923,10 @@
         "alt": "Cantor Keyboard"
       },
       {
+        "url": "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif",
+        "alt": "paypal"
+      },
+      {
         "url": "https://user-images.githubusercontent.com/25749629/194108923-33d79eb9-c6da-495b-a60e-fd3f4cd073f4.png",
         "alt": ""
       },
@@ -2462,10 +2466,6 @@
     "repo": "https://github.com/duckyb/eternal-keypad",
     "images": [
       {
-        "url": "https://user-images.githubusercontent.com/27895007/167808526-7cf01c83-1738-40c4-bed5-d04d67a561a3.png",
-        "alt": "ek-preview-rounded"
-      },
-      {
         "url": "https://user-images.githubusercontent.com/27895007/144766801-a8390a4f-9810-4c56-9442-b2406a4ed4ce.png",
         "alt": "eternal_keypad"
       },
@@ -3429,15 +3429,6 @@
         "url": "https://raw.githubusercontent.com/keyzog/kapl/main/images/case/pcb/bottom.jpg",
         "alt": "",
         "path": "images/case/pcb/bottom.jpg"
-      }
-    ]
-  },
-  "kb58-pico": {
-    "repo": "https://github.com/beanaccle/kb58_pico",
-    "images": [
-      {
-        "url": "https://user-images.githubusercontent.com/25994266/146207912-b725e22f-92dc-4a40-9157-c2fddff45ce2.jpg",
-        "alt": "kb58"
       }
     ]
   },
@@ -7362,6 +7353,19 @@
         "url": "https://raw.githubusercontent.com/raeedcho/temper/main/images/temper-schematic.png",
         "alt": "",
         "path": "images/temper-schematic.png"
+      }
+    ]
+  },
+  "tenax": {
+    "repo": "https://github.com/heyitscassio/tenax",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/heyitscassio/tenax/master/pics/1.jpg",
+        "alt": "Overview"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/heyitscassio/tenax/master/pics/2.jpg",
+        "alt": "Close view"
       }
     ]
   },
