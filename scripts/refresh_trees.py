@@ -10,7 +10,8 @@ reproducibility hole in the intake #64 opened.
     refresh_trees.py                 clone what is missing, fetch what is present
     refresh_trees.py --check         say what is missing or stale, change nothing
     refresh_trees.py --records       what each fork holds that upstream never did
-    refresh_trees.py --shallow       clone upstream at depth 1 too (the VPS; no --records)
+    refresh_trees.py --shallow       clone upstream at depth 1 too, and a fork only as the
+                                     keyboard folders seed rows name (the VPS; no --records)
 
 WHAT `--records` IS FOR, and it is a correction to the ticket that filed it. #64 asked
 for "a drafter for rows nobody upstreamed", on the reading that a registered fork is a
@@ -40,6 +41,7 @@ are only visible if you ask upstream's history and not just its working tree.
 """
 import argparse
 import pathlib
+import shutil
 import subprocess
 import sys
 
@@ -66,12 +68,68 @@ def is_shallow(local):
     return run(["git", "-C", str(local), "rev-parse", "--is-shallow-repository"])[1] == "true"
 
 
-def refresh(entry, local, check, shallow=False):
-    """Clone [entry]'s tree at its pinned ref, or fetch it if it is already there."""
+# SPARSE FORKS, 2026-12-03. A registered fork is a whole second QMK (see the docstring),
+# ~300 MB at depth 1, and the build reads one or two of its 3,500 keyboard folders. So
+# where the disk is short (`--shallow`, the VPS) a fork holds only the top folders its
+# seed rows name: `keyboards/42keebs` for piit79's ten-odd boards. QMK records inherit
+# `info.json` down from their top folder and never from outside it, so that is enough.
+ROW_FILES = ("seed/sources.toml", "seed/boards.toml", "seed/kits.toml")
+
+
+def rows_naming_trees(repo=pathlib.Path(__file__).resolve().parent.parent):
+    """Every `(tree, record id)` pair a seed row names."""
+    import tomllib
+    pairs = []
+    for name in ROW_FILES:
+        with open(repo/name, "rb") as handle:
+            for row in tomllib.load(handle).get("entry") or []:
+                if row.get("tree") and row.get("id"):
+                    pairs.append((row["tree"], row["id"]))
+    return pairs
+
+
+def sparse_paths(reg, tid, rows):
+    """The folders a sparse clone of [tid] keeps, or None to clone it whole.
+
+    Only a whole-firmware fork narrows: upstream is read entire, and a designer's own
+    repo (`records` or `within`) is small and read by paths nobody listed.
+    """
+    e = reg.entry(tid)
+    if reg.upstream(tid) or "records" in e or "within" in e:
+        return None
+    sub = tree_registry.SUBPATH.get(reg.reader(tid))
+    tops = sorted({rid.split("/")[0] for t, rid in rows if t == tid})
+    if not sub or not tops:
+        return None
+    return [f"{sub}/{top}" for top in tops]
+
+
+def is_sparse(local):
+    return run(["git", "-C", str(local), "config", "core.sparseCheckout"])[1] == "true"
+
+
+def refresh(entry, local, check, shallow=False, sparse=None):
+    """Clone [entry]'s tree at its pinned ref, or fetch it if it is already there.
+
+    [sparse] is [sparse_paths]' answer: the folders to keep, or None for all of it.
+    """
     ref = entry.get("ref") or "HEAD"
+    recloned = False
+    if sparse and not check and local.exists() and not is_sparse(local):
+        # A whole clone's pack holds every blob of the commit; narrowing the working
+        # tree in place frees almost nothing. The clone is derived, so start again.
+        shutil.rmtree(local)
+        recloned = True
     if not local.exists():
         if check:
             return "MISSING", f"no checkout at {local}"
+        if sparse:
+            ok, said = run(["git", "clone", "--depth", "1", "--filter=blob:none",
+                            "--sparse", "--branch", ref, entry["url"], str(local)])
+            if ok:
+                ok, said = run(["git", "-C", str(local), "sparse-checkout", "set", *sparse])
+            state = "recloned" if recloned else "cloned"
+            return (state if ok else "FAILED"), said.splitlines()[-1] if said else ""
         # SHALLOW AND SINGLE-BRANCH. The registry pins one ref and the readers want a
         # working tree, not a history -- except `--records`, which asks UPSTREAM's
         # history and never a fork's, so upstream is the one tree cloned in full --
@@ -87,6 +145,11 @@ def refresh(entry, local, check, shallow=False):
     # A FETCH KEEPS THE CLONE'S DEPTH. `fetch --depth 1` on a full clone cuts its
     # history to one commit, which is exactly what `--records` reads -- so only a clone
     # that is already shallow fetches shallow.
+    if sparse:
+        # A row naming a new top folder widens the set; the blobs come with the fetch.
+        ok, said = run(["git", "-C", str(local), "sparse-checkout", "set", *sparse])
+        if not ok:
+            return "FAILED", said.splitlines()[-1] if said else ""
     depth = ["--depth", "1"] if is_shallow(local) else []
     ok, said = run(["git", "-C", str(local), "fetch", *depth, "origin", ref])
     if not ok:
@@ -157,6 +220,7 @@ def main():
     if args.records:
         return report_records(reg)
 
+    rows = rows_naming_trees()
     failed = 0
     for tid in reg.ids():
         if args.tree and tid != args.tree:
@@ -168,7 +232,8 @@ def main():
             # silently, because "no checkout" and "checkout missing" are different facts.
             print(f"{tid:16} --        no tree to check out (reader={reg.reader(tid)})")
             continue
-        state, said = refresh(entry, local, args.check, args.shallow)
+        sparse = sparse_paths(reg, tid, rows) if args.shallow else None
+        state, said = refresh(entry, local, args.check, args.shallow, sparse)
         failed += state in ("FAILED", "MISSING", "NOT A REPO")
         print(f"{tid:16} {state:9} {local}  {said}")
     return 1 if (failed and not args.check) else 0
