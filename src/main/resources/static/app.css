@@ -928,10 +928,13 @@ a.chip-group:hover, a.chip-group:focus-visible { color: var(--accent); }
 .missing-design-cta { font-weight: 600; }
 .missing-design-alt { color: var(--muted); font-size: 0.9rem; }
 
-/* The filter rail. Two columns above 60rem, stacked below — ux.md §2.8 turns filters
-   into their own page on mobile, which is a later issue; until then they stack. */
+/* The filter rail. Two columns from 37.5rem (600px), stacked below — ux.md §2.8 turns
+   filters into their own page on mobile, which is a later issue; until then they stack.
+   It was 60rem until 2026-12-03 (owner): a tablet had the rail folded away for no gain. */
 .search { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
-@media (min-width: 60rem) { .search { grid-template-columns: 15rem 1fr; } }
+@media (min-width: 37.5rem) { .search { grid-template-columns: 15rem 1fr; } }
+/* One result a row on a phone, where two cards side by side were each too small. */
+@media (max-width: 37.499rem) { .results-col ul.results { grid-template-columns: 1fr; } }
 
 .rail { display: flex; flex-direction: column; gap: 1rem; }
 
@@ -1000,7 +1003,7 @@ hr.divider { border: 0; border-top: 1px dashed var(--rule); margin: 0.5rem 0; }
 
 /* The rail, folded away on a phone.
    ------------------------------------------------------------------------------
-   `.search` is one column below 60rem and `.rail` precedes `.results-col` in the
+   `.search` is one column below 37.5rem and `.rail` precedes `.results-col` in the
    DOM, so on a narrow screen the reader met the whole rail first: measured at
    ~1,540px, which is roughly four screenfuls of filters before the first keyboard.
    Licence alone is 15 options.
@@ -1016,7 +1019,7 @@ hr.divider { border: 0; border-top: 1px dashed var(--rule); margin: 0.5rem 0; }
 .rail-toggle { position: absolute; opacity: 0; pointer-events: none; }
 .rail-open { display: none; }
 
-@media (max-width: 59.999rem) {
+@media (max-width: 37.499rem) {
     .rail-open {
         order: 1;
         display: inline-flex;
