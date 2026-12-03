@@ -3,6 +3,10 @@
 # the end, whatever happened.
 #
 #   1. pull           the checkout is the bot's whole state; the phone's answers are in it
+#   1b. import        repos ruled `design` whose QMK record is in the repo become a tree
+#                     and source rows (import_discoveries.py, backlog #105 step 2); the
+#                     build publishes what passes the gate, no further question (owner,
+#                     2026-12-03)
 #   2. trees          QMK/ZMK and the registered forks, every clone at depth 1
 #   3. refresh        scripts/refresh_corpus.sh: repo scans, then build/measure to a fixpoint
 #   3b. renders       PCB renders for new or changed boards, uploaded (render_boards.py
@@ -12,7 +16,8 @@
 #                     scheduled until 2026-09-29, so every design after 2026-09-10 had none
 #   4c. discover      GitHub repos created lately that hold a KiCad board and are not in
 #                     the corpus (discover_repos.py, backlog #105): tomorrow's questions
-#   5. commit         the derived files, and ONLY derived files, then push
+#   5. commit         the derived files, and ONLY derived files, then push. The rows the
+#                     import writes count as derived: they follow from discoveries.toml
 #   6. ask            queue the day's questions on /moderation (intake_ask.py, capped)
 #
 # THE COMMIT IS DERIVED OUTPUT ONLY. Rulings arrive through intake_answer.py; this run
@@ -73,6 +78,9 @@ main() {
     publish leftover
   fi
   step pull   git merge --ff-only --quiet '@{u}'
+  # BEFORE trees, so tonight's run clones the new trees and builds their designs. Rulings
+  # made after this point (auto-approve, below) are taken in tomorrow night.
+  step import python3 scripts/import_discoveries.py
   step trees  python3 scripts/refresh_trees.py --shallow
   step refresh scripts/refresh_corpus.sh
   # PCB RENDERS, backlog #117 (owner, 2026-11-15): until now only run by hand, so a design
@@ -93,7 +101,7 @@ main() {
   # before the commit so seed/discoveries.toml, allowed below, goes in with the night's files.
   step auto-approve python3 scripts/auto_approve_discoveries.py
 
-  derived='^(data/[^/]+\.json|src/main/resources/seed/[^/]+\.json|seed/discoveries\.toml)$'
+  derived='^(data/[^/]+\.json|src/main/resources/seed/[^/]+\.json|seed/(discoveries|trees|sources)\.toml)$'
   changed=$(git status --porcelain | cut -c4-)
   stray=$(printf '%s\n' "$changed" | grep -vE "$derived" | grep -v '^$' || true)
   if [ -n "$stray" ]; then

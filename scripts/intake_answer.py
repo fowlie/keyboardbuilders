@@ -26,7 +26,7 @@ THE CHOICES:
                `none`  the record's board is not in the repo -> `verdict = "no_board"`
     source     `y`     verdict = confirmed
                `n`     source = false, verdict = confirmed: "I looked, no repo is known"
-    discovery  `y`     seed/discoveries.toml, verdict = design: queued for importing
+    discovery  `y`     seed/discoveries.toml, verdict = design: taken in by import_discoveries.py
                `n`     verdict = not_design: never asked about again
                `later` verdict = unfinished: asked again ASK_AGAIN_DAYS later
 
@@ -112,12 +112,15 @@ def append_discovery(path, repo, verdict, by, today=None):
             "# Written by scripts/intake_answer.py from an answer on /moderation (backlog\n"
             "# #105); read by scripts/intake_ask.py so nothing is asked twice.\n"
             "#\n"
-            "#   design       an open keyboard design: queued for importing\n"
+            "#   design       an open keyboard design: taken in by import_discoveries.py\n"
             "#   not_design   not one (a keymap, a tool, a case only, ...): never asked again\n"
             "#   unfinished   a design, not finished yet: asked again on `ask_again`\n"
             "#\n"
-            "# The build reads nothing here yet. A `design` row publishes nothing by itself;\n"
-            "# it is the queue #105's step 2 (reading firmware inside the repo) works from.\n")
+            "# A `design` row is read by scripts/import_discoveries.py (#105 step 2), nightly:\n"
+            "# if the repo holds its own QMK record, it becomes a seed/trees.toml entry and\n"
+            "# seed/sources.toml rows, and the build publishes whatever passes the gate, with\n"
+            "# no further question (owner, 2026-12-03). A ZMK-only repo, or one with no\n"
+            "# record, waits here.\n")
     with path.open("a") as f:
         f.write(f'\n[[entry]]\nrepo = "{repo}"\nverdict = "{verdict}"\nmoderator = "{by}"\n')
         if verdict == "unfinished":

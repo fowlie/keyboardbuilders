@@ -10,7 +10,7 @@ token.
 
 | unit | what | notifies |
 |---|---|---|
-| `intake-nightly.timer` → `scripts/intake_nightly.sh` | pull, `refresh_trees.py --shallow`, `refresh_corpus.sh`, `draft_photo_candidates.py`, commit derived files, push, `intake_ask.py` | always, high priority on failure |
+| `intake-nightly.timer` → `scripts/intake_nightly.sh` | pull, `import_discoveries.py` (repos ruled `design` with their own QMK record), `refresh_trees.py --shallow`, `refresh_corpus.sh`, `draft_photo_candidates.py`, commit derived files, push, `intake_ask.py` | always, high priority on failure |
 | `intake-answer.timer` → `scripts/intake_poll.sh` | `intake_answer.py --push`: answers from /moderation | only when it commits, or fails |
 
 The two runs share `/var/lib/intake/lock`, so only one of them writes to the checkout at a
