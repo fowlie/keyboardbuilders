@@ -94,6 +94,14 @@ class SearchPresenceTest {
         assertEquals("Open-source keyboard designs · Keyboard Builders", title(html("/designs")))
     }
 
+    /** A filtered list may hold only vendor boards, whose PCB files are not published (#118);
+     *  it is noindex, so dropping "Open-source" from its title costs no search weight. */
+    @Test
+    fun `a filtered list's title does not call its designs open source`() {
+        assertEquals("Keyboard designs — For sale: PCB · Keyboard Builders",
+            title(html("/designs?for_sale=pcb")))
+    }
+
     /** Chrome installs a site as an app, under the manifest's name, only with a 192 and a
      *  512 icon and a display other than `browser`; otherwise it makes a shortcut named
      *  after the page title. */

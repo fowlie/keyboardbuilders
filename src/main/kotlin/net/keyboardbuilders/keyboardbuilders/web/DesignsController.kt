@@ -492,8 +492,10 @@ internal fun indexHead(
     val which = if (page.number > 1) "page ${page.number} of ${page.count}" else null
     return Head(
         // "Open-source keyboard designs", not "Designs": the title is what a search engine
-        // weighs most, and the bare word matched nothing anyone types (2026-10-02).
-        title = (listOf("Open-source keyboard designs") + listOfNotNull(where.ifBlank { null }, which))
+        // weighs most, and the bare word matched nothing anyone types (2026-10-02). A
+        // filtered list is noindex and may hold only vendor boards (#118), so it says less.
+        title = (listOf(if (filtered) "Keyboard designs" else "Open-source keyboard designs") +
+            listOfNotNull(where.ifBlank { null }, which))
             .joinToString(" — "),
         // Sized to fit: at 158 characters the previous wording was elided by `describe`
         // into "controller, firmware and…", which is worse than a shorter sentence.
