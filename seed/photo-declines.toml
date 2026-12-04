@@ -418,3 +418,9 @@ slug = "somei70"
 verdict = "none"
 images = "15f6c039e18c"
 moderator = "fowlie"
+
+[[entry]]
+slug = "juliet"
+verdict = "none"
+images = "e6ea50c5a598"
+issue = 45
