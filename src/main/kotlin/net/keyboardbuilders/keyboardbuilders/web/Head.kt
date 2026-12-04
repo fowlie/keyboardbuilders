@@ -4,6 +4,8 @@ import org.springframework.beans.factory.annotation.Value
 import java.security.MessageDigest
 import tools.jackson.databind.json.JsonMapper
 import org.springframework.stereotype.Component
+import org.springframework.web.context.request.RequestAttributes
+import org.springframework.web.context.request.RequestContextHolder
 
 /**
  * What goes in the `<head>` beyond the title: the snippet a human reads before clicking,
@@ -119,6 +121,11 @@ class SiteUrl(
     fun of(path: String): String = root + path
 
     val hasAnalytics: Boolean get() = analytics.isNotBlank()
+
+    /** Set per request by [ReferrerCheckInterceptor]; analytics counts only these views. */
+    val referrerPlausible: Boolean get() =
+        (RequestContextHolder.getRequestAttributes()
+            ?.getAttribute(ReferrerCheckInterceptor.ATTRIBUTE, RequestAttributes.SCOPE_REQUEST) as? Boolean) ?: true
 
     /** Trailing slash trimmed so the two derived URLs cannot double it. */
     val analyticsOrigin: String get() = analytics.trimEnd('/')
