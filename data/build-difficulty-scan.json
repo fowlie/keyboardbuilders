@@ -275,6 +275,26 @@
   ]
  },
  {
+  "slug": "aurora-corne",
+  "hardest": null
+ },
+ {
+  "slug": "aurora-helix",
+  "hardest": null
+ },
+ {
+  "slug": "aurora-lily58",
+  "hardest": null
+ },
+ {
+  "slug": "aurora-sofle-v2",
+  "hardest": null
+ },
+ {
+  "slug": "aurora-sweep",
+  "hardest": null
+ },
+ {
   "slug": "avalanche-hotswap",
   "hardest": "smd_hand",
   "driven_by": [
@@ -1847,6 +1867,26 @@
   ]
  },
  {
+  "slug": "halcyon-corne",
+  "hardest": null
+ },
+ {
+  "slug": "halcyon-elora",
+  "hardest": null
+ },
+ {
+  "slug": "halcyon-ferris",
+  "hardest": null
+ },
+ {
+  "slug": "halcyon-kyria",
+  "hardest": null
+ },
+ {
+  "slug": "halcyon-lily58",
+  "hardest": null
+ },
+ {
   "slug": "handwired-twentypad",
   "hardest": "smd_fine",
   "driven_by": [
@@ -2325,6 +2365,10 @@
    "qfn-44-1ep_7x7mm_p0.5mm_ep5.2x5.2mm_thermalvias",
    "usb_c_receptacle_hro_type-c-31-m-12"
   ]
+ },
+ {
+  "slug": "kyria-rev3",
+  "hardest": null
  },
  {
   "slug": "la-nc",

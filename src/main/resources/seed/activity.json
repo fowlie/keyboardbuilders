@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T03:07:30Z",
+ "fetchedAt": "2026-12-04T03:20:40Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -9,6 +9,11 @@
   "AYM1607/swept-crkbd": {
    "stars": 164,
    "lastPush": "2024-03-11T19:26:57Z",
+   "archived": false
+  },
+  "AdJakub/Tznami-pw1.3": {
+   "stars": 0,
+   "lastPush": "2026-10-12T00:08:18Z",
    "archived": false
   },
   "Aidan-OS/Mochi40": {
@@ -26,6 +31,16 @@
    "lastPush": "2024-05-26T19:22:07Z",
    "archived": false
   },
+  "Anisur0012/micropad": {
+   "stars": 0,
+   "lastPush": "2026-11-24T07:47:10Z",
+   "archived": false
+  },
+  "Bananaking23/splittie": {
+   "stars": 0,
+   "lastPush": "2026-10-26T10:45:46Z",
+   "archived": false
+  },
   "Bastardkb/Dilemma": {
    "stars": 592,
    "lastPush": "2026-10-27T13:36:06Z",
@@ -34,6 +49,11 @@
   "Biacco42/Ergo42": {
    "stars": 218,
    "lastPush": "2022-12-14T14:25:36Z",
+   "archived": false
+  },
+  "Cbeniaris/MagSplit": {
+   "stars": 0,
+   "lastPush": "2026-12-04T00:58:26Z",
    "archived": false
   },
   "Dbroqua/DK60": {
@@ -69,6 +89,11 @@
   "GEIGEIGEIST/TOTEM": {
    "stars": 2097,
    "lastPush": "2025-05-02T16:37:21Z",
+   "archived": false
+  },
+  "Maka8295/lazydragon64": {
+   "stars": 4,
+   "lastPush": "2026-12-02T16:49:47Z",
    "archived": false
   },
   "MangoIV/dracuLad": {
@@ -210,7 +235,7 @@
    "renamedTo": "beanaccle/kb58"
   },
   "beekeeb/piantor": {
-   "stars": 870,
+   "stars": 871,
    "lastPush": "2023-10-23T06:38:56Z",
    "archived": false
   },
@@ -658,7 +683,7 @@
   },
   "jellytitan/sofle-pico": {
    "stars": 121,
-   "lastPush": "2026-10-12T02:07:27Z",
+   "lastPush": "2026-12-03T14:23:39Z",
    "archived": false
   },
   "jimmerricks/swoop": {
@@ -687,7 +712,7 @@
    "archived": false
   },
   "joshajohnson/hub20": {
-   "stars": 68,
+   "stars": 69,
    "lastPush": "2022-02-04T06:12:01Z",
    "archived": false
   },
@@ -717,7 +742,7 @@
    "archived": false
   },
   "kata0510/lily58": {
-   "stars": 2321,
+   "stars": 2322,
    "lastPush": "2025-12-26T13:21:12Z",
    "archived": false
   },
@@ -1119,6 +1144,41 @@
    "lastPush": "2024-04-07T20:44:18Z",
    "archived": false
   },
+  "piit79/discipad": {
+   "stars": 9,
+   "lastPush": "2023-10-02T09:04:30Z",
+   "archived": false
+  },
+  "piit79/discipline": {
+   "stars": 6,
+   "lastPush": "2023-10-19T13:44:32Z",
+   "archived": false
+  },
+  "piit79/donegal-c": {
+   "stars": 4,
+   "lastPush": "2022-12-07T09:43:33Z",
+   "archived": false
+  },
+  "piit79/lumberjack-pro-keyboard": {
+   "stars": 2,
+   "lastPush": "2026-01-22T09:34:20Z",
+   "archived": false
+  },
+  "piit79/mysteripad": {
+   "stars": 12,
+   "lastPush": "2022-08-27T16:02:52Z",
+   "archived": false
+  },
+  "piit79/plaid-c": {
+   "stars": 31,
+   "lastPush": "2023-05-29T00:11:14Z",
+   "archived": false
+  },
+  "piit79/rev57lp": {
+   "stars": 19,
+   "lastPush": "2024-03-27T15:36:16Z",
+   "archived": false
+  },
   "pimentoso/touhoupad_v2": {
    "stars": 16,
    "lastPush": "2021-08-10T16:29:40Z",
@@ -1135,7 +1195,7 @@
    "archived": true
   },
   "raeedcho/temper": {
-   "stars": 493,
+   "stars": 494,
    "lastPush": "2026-06-25T17:48:45Z",
    "archived": false
   },
@@ -1157,6 +1217,11 @@
   "rtitmuss/torn": {
    "stars": 692,
    "lastPush": "2022-05-31T06:34:37Z",
+   "archived": false
+  },
+  "rubychill/ruby66": {
+   "stars": 0,
+   "lastPush": "2026-11-26T06:31:02Z",
    "archived": false
   },
   "ryanchomistek/lefty": {
@@ -1253,6 +1318,21 @@
   "spaceboards/spaceboardshardware": {
    "stars": 144,
    "lastPush": "2026-04-12T15:29:41Z",
+   "archived": false
+  },
+  "splitkb/aurora": {
+   "stars": 39,
+   "lastPush": "2024-12-12T16:11:42Z",
+   "archived": false
+  },
+  "splitkb/halcyon": {
+   "stars": 27,
+   "lastPush": "2026-09-24T12:46:03Z",
+   "archived": false
+  },
+  "splitkb/kyria": {
+   "stars": 363,
+   "lastPush": "2025-02-05T15:21:11Z",
    "archived": false
   },
   "squalius-cephalus/silakka54": {

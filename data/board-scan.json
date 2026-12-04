@@ -616,7 +616,7 @@
   "tracks": 64
  },
  "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
-  "bytes": 999672,
+  "bytes": 1003640,
   "chips": [],
   "families": [
    "MX"
@@ -642,7 +642,7 @@
   "tracks": 508
  },
  "Cbeniaris/MagSplit\tmain/magSplitSecondary/MagSplitSecondary.kicad_pcb": {
-  "bytes": 977000,
+  "bytes": 977164,
   "chips": [],
   "families": [
    "MX"
@@ -661,7 +661,7 @@
   "pin_families": {},
   "plate_footprints": 0,
   "switches": 27,
-  "tracks": 430
+  "tracks": 431
  },
  "Cbeniaris/MagSplit\tmodules/DialPad/DialPad.kicad_pcb": {
   "bytes": 242269,

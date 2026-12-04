@@ -1497,6 +1497,78 @@
       }
     ]
   },
+  "discipad-pro": {
+    "repo": "https://github.com/piit79/discipad",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad.jpeg",
+        "alt": "discipad"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-kicad.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-top.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-bottom.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/plate/discipad-plate.png",
+        "alt": "",
+        "path": "plate/discipad-plate.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/master/pro/discipad-pro.png",
+        "alt": "",
+        "path": "pro/discipad-pro.png"
+      }
+    ]
+  },
+  "discipline-v1-5": {
+    "repo": "https://github.com/piit79/discipline",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline.jpeg",
+        "alt": "discipline"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-kicad.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-top.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-bottom.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-cases.jpg",
+        "alt": "",
+        "path": "doc/images/discipline-cases.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage-crop.jpeg",
+        "alt": "",
+        "path": "doc/images/discipline-productpage-crop.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage.jpeg",
+        "alt": "",
+        "path": "doc/images/discipline-productpage.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage-crop.png",
+        "alt": "",
+        "path": "doc/images/discipline-productpage-crop.png"
+      }
+    ]
+  },
   "dk60": {
     "repo": "https://github.com/Dbroqua/DK60",
     "images": [
@@ -1771,6 +1843,20 @@
       {
         "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/05.jpg",
         "alt": ""
+      }
+    ]
+  },
+  "donegal-c": {
+    "repo": "https://github.com/piit79/donegal-c",
+    "images": [
+      {
+        "url": "https://github.com/piit79/donegal-c/raw/main/donegal-c-pcb.png",
+        "alt": "Donegal-C PCB Render"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/donegal-c/main/donegal-c-pcb.png",
+        "alt": "",
+        "path": "donegal-c-pcb.png"
       }
     ]
   },
@@ -2465,6 +2551,10 @@
   "eternal-keypad": {
     "repo": "https://github.com/duckyb/eternal-keypad",
     "images": [
+      {
+        "url": "https://user-images.githubusercontent.com/27895007/167808526-7cf01c83-1738-40c4-bed5-d04d67a561a3.png",
+        "alt": "ek-preview-rounded"
+      },
       {
         "url": "https://user-images.githubusercontent.com/27895007/144766801-a8390a4f-9810-4c56-9442-b2406a4ed4ce.png",
         "alt": "eternal_keypad"
@@ -3432,6 +3522,15 @@
       }
     ]
   },
+  "kb58-pico": {
+    "repo": "https://github.com/beanaccle/kb58_pico",
+    "images": [
+      {
+        "url": "https://user-images.githubusercontent.com/25994266/146207912-b725e22f-92dc-4a40-9157-c2fddff45ce2.jpg",
+        "alt": "kb58"
+      }
+    ]
+  },
   "kbd-template": {
     "repo": "https://github.com/takashicompany/radialex",
     "images": [
@@ -4018,6 +4117,70 @@
       }
     ]
   },
+  "lumberjack-pro": {
+    "repo": "https://github.com/piit79/lumberjack-pro-keyboard",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/lumberjack-pro-pcb-render.png",
+        "alt": "PCB render"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/bom.jpg",
+        "alt": "",
+        "path": "images/bom.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/complete.jpg",
+        "alt": "",
+        "path": "images/complete.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/cradles.jpg",
+        "alt": "",
+        "path": "images/cradles.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/pcb-render.jpg",
+        "alt": "",
+        "path": "images/pcb-render.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/pcb.jpg",
+        "alt": "",
+        "path": "images/pcb.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/tofu-kat-spacecadet.jpg",
+        "alt": "",
+        "path": "images/tofu-kat-spacecadet.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/tofu-sa-vilebloom.jpg",
+        "alt": "",
+        "path": "images/tofu-sa-vilebloom.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/bom/c1-2.jpg",
+        "alt": "",
+        "path": "images/bom/c1-2.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/bom/c3.jpg",
+        "alt": "",
+        "path": "images/bom/c3.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/bom/c4-5.jpg",
+        "alt": "",
+        "path": "images/bom/c4-5.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/lumberjack-pro-keyboard/master/images/bom/cover.jpg",
+        "alt": "",
+        "path": "images/bom/cover.jpg"
+      }
+    ]
+  },
   "macrocat": {
     "repo": "https://github.com/catmunch/macrocat",
     "images": [
@@ -4279,6 +4442,20 @@
       {
         "url": "https://raw.githubusercontent.com/skarrmann/morizon/main/images/morizon-mx-bottom.jpg",
         "alt": "Morizon MX bottom photo"
+      }
+    ]
+  },
+  "mysteripad": {
+    "repo": "https://github.com/piit79/mysteripad",
+    "images": [
+      {
+        "url": "https://github.com/piit79/mysteripad/raw/main/mysteripad_pcb.png",
+        "alt": "Mysteripad PCB"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/mysteripad/main/mysteripad_pcb.png",
+        "alt": "",
+        "path": "mysteripad_pcb.png"
       }
     ]
   },
@@ -5089,6 +5266,70 @@
       }
     ]
   },
+  "plaid-c": {
+    "repo": "https://github.com/piit79/plaid-c",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid.jpg",
+        "alt": "plaid"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid_bottom_bottom.jpg",
+        "alt": "",
+        "path": "doc/img/plaid_bottom_bottom.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid_bottom_top.jpg",
+        "alt": "",
+        "path": "doc/img/plaid_bottom_top.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid_pcb_bottom.jpg",
+        "alt": "",
+        "path": "doc/img/plaid_pcb_bottom.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid_pcb_top.jpg",
+        "alt": "",
+        "path": "doc/img/plaid_pcb_top.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/1.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/1.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/10.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/10.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/11.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/11.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/12.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/12.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/13.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/13.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/2.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/2.JPG"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/assembly/3.JPG",
+        "alt": "",
+        "path": "doc/img/assembly/3.JPG"
+      }
+    ]
+  },
   "pluckey": {
     "repo": "https://github.com/floookay/pluckey",
     "images": [
@@ -5350,6 +5591,29 @@
       }
     ]
   },
+  "pw13": {
+    "repo": "https://github.com/AdJakub/Tznami-pw1.3",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/AdJakub/Tznami-pw1.3/main/images/PW67_OLED_assembly.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AdJakub/Tznami-pw1.3/main/images/PW67_OLED_underside.png",
+        "alt": ""
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AdJakub/Tznami-pw1.3/main/images/PW67_Case_Preview.png",
+        "alt": "",
+        "path": "images/PW67_Case_Preview.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AdJakub/Tznami-pw1.3/main/images/PW67_Lower_Shell_cable_channel.png",
+        "alt": "",
+        "path": "images/PW67_Lower_Shell_cable_channel.png"
+      }
+    ]
+  },
   "redherring": {
     "repo": "https://github.com/dcpedit/redherring",
     "images": [
@@ -5439,6 +5703,20 @@
         "url": "https://raw.githubusercontent.com/mattdibi/redox-keyboard/master/img/hs-mod-pre-solder.jpg",
         "alt": "",
         "path": "img/hs-mod-pre-solder.jpg"
+      }
+    ]
+  },
+  "rev57lp": {
+    "repo": "https://github.com/piit79/rev57lp",
+    "images": [
+      {
+        "url": "https://github.com/piit79/rev57lp/raw/main/pcb/rev57lp.png",
+        "alt": "Rev57LP PCB"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/rev57lp/main/pcb/rev57lp.png",
+        "alt": "",
+        "path": "pcb/rev57lp.png"
       }
     ]
   },
@@ -5968,6 +6246,15 @@
       {
         "url": "https://raw.githubusercontent.com/peej/rosaline-keyboard/master/images/layouts-staggered.png",
         "alt": "Supported staggered layouts"
+      }
+    ]
+  },
+  "ruby66": {
+    "repo": "https://github.com/rubychill/ruby66",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/rubychill/ruby66/main/media/ruby66.jpg",
+        "alt": "ruby66 keyboard"
       }
     ]
   },
