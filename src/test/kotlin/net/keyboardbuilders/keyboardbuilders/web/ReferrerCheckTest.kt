@@ -48,6 +48,20 @@ class ReferrerCheckTest {
     }
 
     @Test
+    fun `a flood of fresh addresses inside the window cannot grow the map past its cap`() {
+        val flood = KnownVisitors.MAX_VISITORS * 3
+        for (i in 0 until flood) {
+            visitors.referrerPlausible("10.${i shr 16 and 255}.${i shr 8 and 255}.${i and 255}", null)
+        }
+        // Cleared once on passing the cap, then left alone for the next minute.
+        assertTrue(visitors.size <= flood - KnownVisitors.MAX_VISITORS, "size ${visitors.size}")
+        val started = System.nanoTime()
+        repeat(10_000) { visitors.referrerPlausible("192.0.2.$it", null) }
+        val millis = (System.nanoTime() - started) / 1_000_000
+        assertTrue(millis < 2_000, "10,000 lookups over the cap took $millis ms")
+    }
+
+    @Test
     fun `an IPv6 visitor whose address changes within its network is still known`() {
         assertTrue(counted("/designs", "2001:db8:1:2:aaaa::1"))
         assertTrue(counted("/designs?body=split", "2001:db8:1:2:bbbb::7", "https://keyboardbuilders.net/designs"))
