@@ -151,10 +151,23 @@ keyboardbuilders.net {
   # an hour, Chrome 150-154, Accept-Language set -- and it OOM-killed the app twice. It
   # never loads app.css or the fonts (3 and 6 hits against 35,684 lists), so it runs no
   # scripts. A filtered list without the kb_human cookie gets this page instead: the script
-  # sets the cookie and reloads, once a year per browser, and the app never sees the rest.
+  # sets the cookie and reloads, once a year per browser (since 2026-12-05 on a click), and the app never sees the rest.
   # Never a limit on how many filters a person uses (owner, 2026-11-25). If cookies are
   # blocked, the page says so rather than reloading for ever. The cost: no-JS visitors
   # lose filtered lists; the plain /designs list and every design page are untouched.
+  # A HEADLESS CHROME FARM, 2026-12-05: ~16 filtered lists/s from ~2,000 residential IPs
+  # in 49 s, real Chrome 158 on Linux (the owner's own fingerprint), running c.js and
+  # loading the CSS and fonts. The app sat at its memory cap and timed out. Each page comes
+  # from a fresh browser that never visits any other page, so: any ordinary page grants the
+  # cookie, and on a first filtered list the check below waits for a click instead of
+  # reloading by itself.
+  @grantHuman {
+    not header_regexp Cookie (^|;\s*)kb_human=1(;|$)
+    not path /c.js /photos/* /vendor/* *.js *.css *.svg *.png *.ico *.jpg *.webp *.woff2 *.xml *.txt
+    not expression `{path} == "/designs" && {query} != ""`
+  }
+  header @grantHuman +Set-Cookie "kb_human=1; Max-Age=31536000; Path=/; SameSite=Lax; Secure"
+
   @noJsProof {
     path /designs
     expression {query} != ""
@@ -179,9 +192,13 @@ keyboardbuilders.net {
     header Cache-Control "public, max-age=86400"
     respond 200 {
       body <<ENDJS
-        document.cookie = "kb_human=1; Max-Age=31536000; Path=/; SameSite=Lax; Secure";
-        if (/(^|;\s*)kb_human=1(;|$)/.test(document.cookie)) location.reload();
-        else document.getElementById("m").innerHTML = 'Couldn\'t load these filters. <a href="/designs">See all designs</a>.';
+        var m = document.getElementById("m");
+        m.innerHTML = '<button type="button">Show these designs</button>';
+        m.firstChild.onclick = function () {
+          document.cookie = "kb_human=1; Max-Age=31536000; Path=/; SameSite=Lax; Secure";
+          if (/(^|;\s*)kb_human=1(;|$)/.test(document.cookie)) location.reload();
+          else m.innerHTML = 'Couldn\'t load these filters. <a href="/designs">See all designs</a>.';
+        };
         ENDJS
     }
   }
