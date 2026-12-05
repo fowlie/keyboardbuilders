@@ -75,6 +75,9 @@ services:
       # the file the app still runs, and approved photos stay on local disk only.
       - path: s3.env
         required: false
+      # KB_HUMAN_SECRET signs the "I'm human" pass; without it passes end at every restart.
+      - path: human.env
+        required: false
 
     environment:
       KB_DATABASE: /var/lib/keyboardbuilders/app.db

@@ -1,0 +1,25 @@
+@import net.keyboardbuilders.keyboardbuilders.web.Head
+@import net.keyboardbuilders.keyboardbuilders.web.SiteUrl
+@param head: Head
+@param site: SiteUrl
+@param back: String
+
+<%-- NO BACKTICKS in this file: one closes the raw string below. --%>
+@template.layout(head = head, site = site, content = @`
+    <h1>Just a moment</h1>
+    <p>
+        Scrapers keep flooding the filtered lists, so they sit behind this box.
+        Tick it once and your browser is let through for a year.
+    </p>
+    <form id="human" method="post" action="/human">
+        <input type="hidden" name="back" value="${back}">
+        <altcha-widget challenge="/human/challenge" type="checkbox" auto="off"></altcha-widget>
+        <noscript><p>This check needs JavaScript. <a href="/designs">All designs</a> work without it.</p></noscript>
+    </form>
+    <script type="module" src="/vendor/altcha-3.8.0.min.js"></script>
+    <script>
+        document.querySelector("altcha-widget").addEventListener("verified", function () {
+            document.getElementById("human").submit();
+        });
+    </script>
+`)
