@@ -424,3 +424,21 @@ slug = "juliet"
 verdict = "none"
 images = "e6ea50c5a598"
 issue = 45
+
+[[entry]]
+slug = "donegal-c"
+verdict = "none"
+images = "2b009edbde6b"
+moderator = "fowlie"
+
+[[entry]]
+slug = "mysteripad"
+verdict = "none"
+images = "9165d3c505fa"
+moderator = "fowlie"
+
+[[entry]]
+slug = "pw13"
+verdict = "none"
+images = "5737f5d0e131"
+moderator = "fowlie"

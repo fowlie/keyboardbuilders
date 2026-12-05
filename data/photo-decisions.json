@@ -650,5 +650,17 @@
   "slimdash": {
     "url": "https://raw.githubusercontent.com/mizma/slimdash/main/Assets/SlimDash_Build_Sample.jpg",
     "repo": "https://github.com/mizma/slimdash"
+  },
+  "discipline-v1-5": {
+    "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline.jpeg",
+    "repo": "https://github.com/piit79/discipline"
+  },
+  "plaid-c": {
+    "url": "https://raw.githubusercontent.com/piit79/plaid-c/main/doc/img/plaid.jpg",
+    "repo": "https://github.com/piit79/plaid-c"
+  },
+  "ruby66": {
+    "url": "https://raw.githubusercontent.com/rubychill/ruby66/main/media/ruby66.jpg",
+    "repo": "https://github.com/rubychill/ruby66"
   }
 }

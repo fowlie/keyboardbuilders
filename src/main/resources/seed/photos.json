@@ -1178,5 +1178,23 @@
     "width": 1600,
     "height": 648,
     "sourceUrl": "https://github.com/floookay/zwerg"
+  },
+  "discipline-v1-5": {
+    "jpg": "560229d903c4abd4d7849bec9fd4dc16",
+    "width": 1600,
+    "height": 1200,
+    "sourceUrl": "https://github.com/piit79/discipline"
+  },
+  "plaid-c": {
+    "jpg": "6220ec5d44bdb25714a76d452f9f8422",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://github.com/piit79/plaid-c"
+  },
+  "ruby66": {
+    "jpg": "2ac784c7a093e182f04f83703ee59172",
+    "width": 800,
+    "height": 480,
+    "sourceUrl": "https://github.com/rubychill/ruby66"
   }
 }
