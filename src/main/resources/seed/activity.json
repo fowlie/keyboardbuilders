@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T03:00:32Z",
+ "fetchedAt": "2026-12-06T03:47:13Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -53,7 +53,7 @@
   },
   "Cbeniaris/MagSplit": {
    "stars": 0,
-   "lastPush": "2026-12-04T03:56:19Z",
+   "lastPush": "2026-12-06T00:25:40Z",
    "archived": false
   },
   "Dbroqua/DK60": {
@@ -345,7 +345,7 @@
    "archived": false
   },
   "davidphilipbarr/sweep": {
-   "stars": 2135,
+   "stars": 2134,
    "lastPush": "2025-12-14T10:23:10Z",
    "archived": false
   },
@@ -360,7 +360,7 @@
    "archived": false
   },
   "diepala/cantor": {
-   "stars": 756,
+   "stars": 755,
    "lastPush": "2024-11-24T18:53:28Z",
    "archived": false
   },
@@ -400,7 +400,7 @@
    "archived": false
   },
   "duckyb/eternal-keypad": {
-   "stars": 195,
+   "stars": 196,
    "lastPush": "2025-07-10T09:34:39Z",
    "archived": false
   },
@@ -551,7 +551,7 @@
    "renamedTo": "ixmachine/glyphkbd"
   },
   "geigeigeist/klor": {
-   "stars": 1216,
+   "stars": 1217,
    "lastPush": "2023-06-28T13:22:02Z",
    "archived": false
   },
@@ -657,7 +657,7 @@
    "archived": false
   },
   "idank/spankbd": {
-   "stars": 52,
+   "stars": 53,
    "lastPush": "2024-11-08T17:13:40Z",
    "archived": false
   },
@@ -672,7 +672,7 @@
    "archived": false
   },
   "imchipwood/dumbpad": {
-   "stars": 523,
+   "stars": 524,
    "lastPush": "2026-03-04T01:52:59Z",
    "archived": false
   },
@@ -742,7 +742,7 @@
    "archived": false
   },
   "kata0510/lily58": {
-   "stars": 2322,
+   "stars": 2323,
    "lastPush": "2025-12-26T13:21:12Z",
    "archived": false
   },
@@ -755,67 +755,67 @@
    "stars": 55,
    "lastPush": "2021-11-12T08:19:06Z",
    "archived": false,
-   "renamedTo": "str-dst/aek2_usb"
+   "renamedTo": "0x4C6F75/aek2_usb"
   },
   "kb-elmo/bm42": {
    "stars": 7,
    "lastPush": "2022-03-03T08:56:47Z",
    "archived": false,
-   "renamedTo": "str-dst/BM42"
+   "renamedTo": "0x4C6F75/BM42"
   },
   "kb-elmo/dizzy40": {
    "stars": 12,
    "lastPush": "2023-05-31T15:05:44Z",
    "archived": false,
-   "renamedTo": "str-dst/Dizzy40"
+   "renamedTo": "0x4C6F75/Dizzy40"
   },
   "kb-elmo/eliza": {
    "stars": 9,
    "lastPush": "2024-02-24T12:44:20Z",
    "archived": false,
-   "renamedTo": "str-dst/Eliza"
+   "renamedTo": "0x4C6F75/Eliza"
   },
   "kb-elmo/gamehand": {
    "stars": 20,
    "lastPush": "2021-07-30T13:05:05Z",
    "archived": false,
-   "renamedTo": "str-dst/GameHand"
+   "renamedTo": "0x4C6F75/GameHand"
   },
   "kb-elmo/m0110a_usb": {
    "stars": 36,
    "lastPush": "2021-11-12T08:18:40Z",
    "archived": false,
-   "renamedTo": "str-dst/m0110a_usb"
+   "renamedTo": "0x4C6F75/m0110a_usb"
   },
   "kb-elmo/m0116_usb": {
    "stars": 34,
    "lastPush": "2021-11-12T08:18:30Z",
    "archived": false,
-   "renamedTo": "str-dst/m0116_usb"
+   "renamedTo": "0x4C6F75/m0116_usb"
   },
   "kb-elmo/noah_avr": {
    "stars": 5,
    "lastPush": "2021-11-12T08:18:47Z",
    "archived": false,
-   "renamedTo": "str-dst/noah_avr"
+   "renamedTo": "0x4C6F75/noah_avr"
   },
   "kb-elmo/numpad": {
    "stars": 14,
    "lastPush": "2020-08-05T14:09:36Z",
    "archived": false,
-   "renamedTo": "str-dst/numpad"
+   "renamedTo": "0x4C6F75/numpad"
   },
   "kb-elmo/sesame": {
    "stars": 331,
    "lastPush": "2021-12-09T13:20:59Z",
    "archived": false,
-   "renamedTo": "str-dst/sesame"
+   "renamedTo": "0x4C6F75/sesame"
   },
   "kb-elmo/twelvekey": {
    "stars": 49,
    "lastPush": "2024-02-25T02:13:01Z",
    "archived": false,
-   "renamedTo": "str-dst/twelvekey"
+   "renamedTo": "0x4C6F75/twelvekey"
   },
   "keawade/keaboard": {
    "stars": 7,
@@ -1030,7 +1030,7 @@
    "archived": false
   },
   "mythosmann/tg4x": {
-   "stars": 81,
+   "stars": 82,
    "lastPush": "2019-08-28T14:28:48Z",
    "archived": false
   },
@@ -1110,7 +1110,7 @@
    "archived": false
   },
   "pashutk/chocofi": {
-   "stars": 789,
+   "stars": 788,
    "lastPush": "2023-12-10T21:23:39Z",
    "archived": false
   },
@@ -1140,7 +1140,7 @@
    "archived": false
   },
   "pierrechevalier83/ferris": {
-   "stars": 1274,
+   "stars": 1273,
    "lastPush": "2024-04-07T20:44:18Z",
    "archived": false
   },
@@ -1348,12 +1348,14 @@
   "str-dst/67mk_E": {
    "stars": 29,
    "lastPush": "2021-11-12T08:18:56Z",
-   "archived": false
+   "archived": false,
+   "renamedTo": "0x4C6F75/67mk_E"
   },
   "str-dst/QEZ": {
    "stars": 111,
    "lastPush": "2023-12-10T18:43:21Z",
-   "archived": false
+   "archived": false,
+   "renamedTo": "0x4C6F75/QEZ"
   },
   "subrezon/la_nc": {
    "stars": 20,
@@ -1437,7 +1439,7 @@
    "archived": false
   },
   "tompi/cheapino": {
-   "stars": 1198,
+   "stars": 1200,
    "lastPush": "2026-09-25T21:25:24Z",
    "archived": false
   },
