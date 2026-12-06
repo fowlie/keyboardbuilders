@@ -314,3 +314,27 @@ moderator = "fowlie"
 repo = "Mario76-soldier/Mario_Keypad"
 verdict = "design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "Cafileiro/customSplitedKeyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-05"
+
+[[entry]]
+repo = "CoreDumped-ETSISI/customSplitedKeyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-05"
+
+[[entry]]
+repo = "Gamer201317/split-keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-05"
+
+[[entry]]
+repo = "HarrjyotSingh/wireless-split-keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-05"
