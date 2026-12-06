@@ -47,13 +47,9 @@ services:
     #
     # 172.17.0.1 for the app: Caddy is a container and reaches the host over the bridge
     # gateway, never over host loopback -- the first deploy failed exactly there.
-    # 127.0.0.1 for the actuator: StatLite is a HOST process polling loopback, and
-    # `show-details=always` makes that port a real information leak if it goes wider.
-    # This is the same split application-prod.properties argues for, enforced by docker
-    # instead of by the JVM.
+    # The actuator's 9091 is not published at all since StatLite was retired (2026-12-07).
     ports:
       - "172.17.0.1:8080:8080"
-      - "127.0.0.1:9091:9091"
 
     # A BIND MOUNT, NOT A NAMED VOLUME, so `backup.sh` keeps working untouched: it reads
     # /var/lib/keyboardbuilders/app.db on the host and knows nothing about docker. The

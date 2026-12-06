@@ -82,13 +82,13 @@ place a quoted remote command is pasted from.
 scp deploy/Caddyfile <vps>:/home/fowlie/caddy/Caddyfile
 command ssh <vps> 'sudo docker exec caddy caddy validate --config /etc/caddy/Caddyfile'
 command ssh <vps> 'sudo docker exec caddy caddy reload  --config /etc/caddy/Caddyfile'
-for h in keyboardbuilders.net forgejo.keyboardbuilders.net statlite.keyboardbuilders.net; do
+for h in keyboardbuilders.net dev.keyboardbuilders.net; do
   curl -s -o /dev/null -w "$h %{http_code}\n" "https://$h/"
 done
 ```
 
-`statlite` answers **401** — its basic auth — and `dev` answers **502** unless a local
-instance is up on 8081. Neither is a failed reload, and both look like one at a glance.
+`dev` answers **502** unless a local instance is up on 8081. That is not a failed reload,
+though it looks like one at a glance.
 
 Copy up a whole reviewed file rather than editing in place, and diff before you do: on
 2026-09-08 the live file was confirmed byte-identical to the repo copy first, which is the
@@ -241,7 +241,6 @@ away, and the division is worth being able to state:
 |---|---|
 | the app | the `keyboardbuilders` container, `restart: unless-stopped` |
 | the container across reboots | `docker.service` / `docker.socket`, both `enabled` — that is what makes `unless-stopped` survive a boot |
-| the actuator for StatLite | published to `127.0.0.1:9091` by the compose file, and still answering 200 |
 | the nightly backup | `keyboardbuilders-backup.timer`, untouched — it reads `/var/lib/keyboardbuilders/app.db`, which is the same bind-mounted file |
 
 **`keyboardbuilders.service` is disabled, not deleted, and that is deliberate.** The unit
@@ -298,8 +297,8 @@ documents:
   every `og.png` is a 500 while every page renders fine.
 - **The bind addresses.** In a container `0.0.0.0` is the container's own namespace, so the
   boundary moves from the JVM to the `ports:` block — `172.17.0.1:8080` for the app because
-  Caddy is a container, `127.0.0.1:9091` for the actuator because StatLite is a host
-  process and `show-details=always` makes that port a leak. `management.server.address` had
+  Caddy is a container, `127.0.0.1:9091` for the actuator because StatLite was a host
+  process and `show-details=always` makes that port a leak (unpublished since 2026-12-07). `management.server.address` had
   to become environment-driven for this; it was hard-coded, which made the app
   uncontainerisable without losing monitoring.
 - **The database is a bind mount, not a named volume**, and the container runs as uid 987 —
@@ -422,69 +421,24 @@ Caddyfile turned away instead: those requests go to `blocked.log`, not `access.l
 scraper flood cannot roll a week of real traffic out of the 60 MiB kept.
 GoAccess is a Debian package on the box (`apt install goaccess`) and runs only when asked.
 
-## Monitoring (Forgejo #28)
+## Monitoring: StatLite, retired 2026-12-07
 
-Spring Boot Actuator on a **separate loopback port** (`9091`), polled by **StatLite**, a
-single Go binary storing history in SQLite. Neither is reachable from the internet.
-
-`show-details=always` is only safe because of where the endpoints live:
-
-- `management.server.port=9091`, `management.server.address=127.0.0.1` — the proxy never
-  publishes that port, and unlike the app it is not even on the docker bridge.
-- Caddy refuses `/actuator*` on the public site, so a later properties change cannot
-  quietly expose it.
-
-**StatLite has no dashboard authentication of its own** — its docs say so. Caddy provides
-it instead, at `statlite.keyboardbuilders.net`, with basic auth over a 32-character random
-password hashed at bcrypt cost 14. Generate and hash the password with:
+StatLite polled the actuator and served a dashboard at `statlite.keyboardbuilders.net`.
+Nobody read it any more, so it went:
 
 ```sh
-openssl rand -base64 32                     # keep this in a password manager
-docker exec -it caddy caddy hash-password   # paste it here, put the HASH in the Caddyfile
+sudo systemctl disable --now statlite           # done; /opt/statlite and /etc/statlite remain
+# Caddyfile: the statlite.keyboardbuilders.net vhost removed, caddy reload
+# compose.yml: 127.0.0.1:9091 no longer published
+# deploy/statlite.service, deploy/statlite.yaml: deleted
+sudo ufw delete allow proto tcp from 172.16.0.0/12 to any port 9090
 ```
 
-The dashboard is readable, not writable — it exposes health, metrics and host
-CPU/memory/disk — so one strong credential is proportionate for a single-operator server.
-If something writable ever goes behind it, move to mTLS (`client_auth` in Caddy) or a
-VPN instead; a password with no rate limiting is not the right lock for that.
+The actuator still runs inside the container on 9091, and Caddy still refuses `/actuator*`
+on the public site; the deploy workflow checks that it answers 404.
 
-StatLite binds `172.17.0.1` rather than loopback, because Caddy is a container and cannot
-reach host loopback. It needs
-`ufw allow proto tcp from 172.16.0.0/12 to any port 9090`.
-
-An SSH tunnel still works and needs nothing published, if you prefer it — but the sshd on
-this box hardens `AllowTcpForwarding no`, so it wants narrowing rather than disabling:
-
-```sh
-# in /etc/ssh/sshd_config.d/ssh-hardening.conf
-AllowTcpForwarding local
-PermitOpen 172.17.0.1:9090
-```
-
-Install:
-
-```sh
-# binary
-curl -fsSLO https://github.com/PVRLabs/statlite/releases/download/v0.3.0/statlite_0.3.0_linux_amd64.tar.gz
-tar xzf statlite_0.3.0_linux_amd64.tar.gz
-sudo useradd --system --home /var/lib/statlite --shell /usr/sbin/nologin statlite
-sudo mkdir -p /opt/statlite /etc/statlite /var/lib/statlite
-sudo chown statlite:statlite /var/lib/statlite
-sudo install -m 0755 statlite /opt/statlite/statlite
-
-# config and unit
-sudo install -m 0644 deploy/statlite.yaml /etc/statlite/statlite.yaml
-sudo install -m 0644 deploy/statlite.service /etc/systemd/system/
-sudo systemctl daemon-reload && sudo systemctl enable --now statlite
-```
-
-Verify — the second command is the one that matters, because it proves the actuator is
-*not* reachable from outside:
-
-```sh
-curl -s http://127.0.0.1:9091/actuator/health | head -c 200   # on the box; 9091 IS loopback
-curl -s -o /dev/null -w '%{http_code}\n' https://keyboardbuilders.net/actuator/health   # expect 404
-```
+Still to do by hand: delete the `statlite` DNS record, and remove `/opt/statlite`,
+`/etc/statlite` and `/var/lib/statlite` once you are sure you want the history gone.
 
 ## Not here yet
 

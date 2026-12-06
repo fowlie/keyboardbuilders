@@ -1,7 +1,3 @@
-forgejo.keyboardbuilders.net {
-  reverse_proxy host.docker.internal:3000
-}
-
 dev.keyboardbuilders.net {
   reverse_proxy host.docker.internal:8081
 }
@@ -20,7 +16,7 @@ keyboardbuilders.net {
   header {
     # The site is HTTPS-only through this proxy and never said so. A year, and WITHOUT
     # includeSubDomains: this block is the apex, and that directive would silently bind
-    # every subdomain -- forgejo, statlite -- to HTTPS forever on a decision made here.
+    # every subdomain -- dev among them -- to HTTPS forever on a decision made here.
     Strict-Transport-Security "max-age=31536000"
     # The catalogue serves user-supplied strings inside HTML and an SVG favicon; nosniff
     # stops a browser deciding a response is something more executable than it says.
@@ -150,11 +146,4 @@ keyboardbuilders.net {
   # checkbox and a signed kb_human cookie. The cookie check here before it (2026-11-25) fell
   # to a headless Chrome farm that ran its script; never limit how many filters a person uses.
   reverse_proxy host.docker.internal:8080
-}
-
-statlite.keyboardbuilders.net {
-  basic_auth {
-    fowlie $2a$14$cKp1sUmIhywFyQY7KHKB1ejRDJ1G8lIqBwwH37K7yAMlImAnmXSaK
-  }
-  reverse_proxy host.docker.internal:9090
 }
