@@ -338,3 +338,13 @@ repo = "HarrjyotSingh/wireless-split-keyboard"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-05"
+
+[[entry]]
+repo = "JHPate1/KIES-75-"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "JoniBach/rulecad-archive"
+verdict = "not_design"
+moderator = "fowlie"
