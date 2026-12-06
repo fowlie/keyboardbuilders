@@ -146,8 +146,44 @@ keyboardbuilders.net {
     respond "Filtered lists are closed to this client. The full list is at https://keyboardbuilders.net/designs" 429
   }
 
-  # FILTERED LISTS ARE CHECKED IN THE APP since 2026-12-05 (HumanCheck.kt): an ALTCHA
-  # checkbox and a signed kb_human cookie. The cookie check here before it (2026-11-25) fell
-  # to a headless Chrome farm that ran its script; never limit how many filters a person uses.
+  # FILTERED LISTS ARE CHECKED IN THE APP (HumanCheck.kt): an ALTCHA checkbox and a signed
+  # kb_human cookie. Never limit how many filters a person uses.
+  # A CHEAP GATE IN FRONT OF IT, 2026-12-07: ~15 cookieless filtered lists/s from ~930 IPs
+  # held the app at its memory cap and served 502s, because every one reached the app. A
+  # filtered list with no kb_human cookie at all gets this page from Caddy; its button sets
+  # kb_human=pending and reloads, and the app's check then replaces it with a signed one.
+  @noHumanCookie {
+    path /designs
+    expression {query} != ""
+    not header_regexp Cookie (^|;\s*)kb_human=
+  }
+  handle @noHumanCookie {
+    log_name blocked
+    header Cache-Control "no-store"
+    header Content-Type "text/html; charset=utf-8"
+    respond 200 {
+      body <<PAGE
+        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Keyboard Builders</title>
+        <p id="m">Loading&hellip;</p>
+        <script src="/c.js"></script>
+        PAGE
+    }
+  }
+  handle /c.js {
+    header Content-Type "text/javascript; charset=utf-8"
+    header Cache-Control "public, max-age=86400"
+    respond 200 {
+      body <<ENDJS
+        var m = document.getElementById("m");
+        m.innerHTML = '<button type="button">Show these designs</button>';
+        m.firstChild.onclick = function () {
+          document.cookie = "kb_human=pending; Max-Age=3600; Path=/; SameSite=Lax; Secure";
+          if (/(^|;\s*)kb_human=/.test(document.cookie)) location.reload();
+          else m.innerHTML = 'Couldn\'t load these filters. <a href="/designs">See all designs</a>.';
+        };
+        ENDJS
+    }
+  }
+
   reverse_proxy host.docker.internal:8080
 }
