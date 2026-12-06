@@ -143,8 +143,8 @@ jobs:
           code=$(curl -s -o /dev/null -w '%{http_code}' https://keyboardbuilders.net/actuator/health)
           [ "$code" = "404" ] || { echo "actuator reachable: $code"; exit 1; }
           # The other vhosts share this box and Caddy's config is one file; a change here
-          # has taken forgejo down before.
-          for h in forgejo.keyboardbuilders.net; do
+          # has taken a neighbour down before.
+          for h in stats.keyboardbuilders.net; do
             curl -fsS -o /dev/null "https://$h/" || { echo "$h is down"; exit 1; }
           done
 
