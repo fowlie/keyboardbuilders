@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # The server's own view of traffic: a GoAccess HTML report from Caddy's access logs.
 #
-# GoatCounter counts only visitors whose browser runs its script. This counts every
+# Umami counts only visitors whose browser runs its script. This counts every
 # request Caddy passed on, scripts or not: crawlers, feed readers, scrapers that got
-# through, and the people GoatCounter misses. Run it here; it reads the logs over ssh,
+# through, and the people Umami misses. Run it here; it reads the logs over ssh,
 # so nothing on the server has to stay running.
 #
 # access.log holds what reached the site; blocked.log holds what the Caddyfile turned

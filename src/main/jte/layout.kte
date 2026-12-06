@@ -218,36 +218,16 @@
     </div>
 </footer>
 <%--
-    Page views. Forgejo #27, amended: the counter moved from self-hosted to goatcounter.com
-    on the owner's rule that nothing is self-hosted unless it has to be. The origin is
-    configuration and UNSET LOADS NOTHING, so only the deployed instance counts anything.
-
-    THE SECOND SCRIPT ON THE SITE, and the first that serves the operator rather than the
-    reader -- #27 draws that distinction and it is a fair one. The no-JS alternative is
-    GoatCounter's 1x1 pixel, which was measured and rejected on cost rather than
-    principle: `p` is mandatory (the endpoint 400s without it), so a pixel needs the path
-    threaded through this layout and every call site, plus the incoming Referer read in
-    the controller if referrers are wanted. This tag needs one line and answers both
-    halves of the launch question -- is anyone arriving, and from where.
-
-    Blockers catch both roughly equally: filter lists match hostnames containing
-    `goatcounter` and `/count` paths, so the pixel's only real gain is true `noscript`
-    readers. If the numbers ever look implausibly low against another signal, switch to
-    the pixel then, with this as the baseline to compare against.
-
-    SELF-HOSTED, so first-party: no third-party request, and the same instance that
-    stores the data serves the script.
-
-    `async` so it never blocks render. The index is 85% inline SVG and the parse cost is
-    the page's real expense (ux.md); this must not add to it.
+    Page views, counted by Umami on our own server since 2026-12-07 (before that, hosted
+    GoatCounter). No cookies, and unset configuration loads nothing. `defer` so it never
+    blocks render: the index is 85% inline SVG and parsing it is the page's real cost.
 --%>
 <%-- Every heart button on the page, cards and byline alike (2026-11-27). The login tells it
      whether the list is this browser's or the account's. --%>
 <script src="${site.heartsScript}" defer data-login="${me}"></script>
 <script src="${site.compareScript}" defer></script>
 @if(site.hasAnalytics && site.referrerPlausible)
-    <script data-goatcounter="${site.analyticsOrigin}/count"
-            async src="${site.analyticsScript}"></script>
+    <script defer src="${site.analyticsScript}" data-website-id="${site.analyticsWebsiteId}"></script>
 @endif
 </body>
 </html>

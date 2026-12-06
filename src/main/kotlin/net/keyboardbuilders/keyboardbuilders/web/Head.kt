@@ -90,29 +90,14 @@ class SiteUrl(
     @Value("\${keyboardbuilders.base-url:https://keyboardbuilders.net}")
     private val base: String,
     /**
-     * Origin that RECEIVES the hits, or empty for none. `/count` hangs off it.
-     *
-     * NOT A CONSTANT, so that a page rendered anywhere but the deployed instance loads no
-     * script whatsoever -- tests, local dev, and anyone running this from source.
+     * Umami's origin, or empty for none: unset, a page loads no script at all, so tests,
+     * local dev and anyone running this from source count nothing.
      */
     @Value("\${keyboardbuilders.analytics:}")
     val analytics: String,
-    /**
-     * Where the counting SCRIPT is fetched from, which is a different host from where the
-     * hits go and that is the whole reason this is a separate setting.
-     *
-     * Self-hosted GoatCounter serves `/count.js` from the same instance that receives the
-     * hits, so one origin covered both and the first version of this derived them from
-     * one value. **Hosted GoatCounter does not**: it serves the script from a shared host
-     * and 404s `/count.js` on the per-site subdomain. Deriving it produced a script tag
-     * pointing at a page that does not exist.
-     *
-     * The default is the hosted script host, because hosted is now the normal case. It is
-     * also the third-party request Forgejo #27 was weighing when it chose self-hosting --
-     * making it a named setting rather than a hidden one keeps that visible.
-     */
-    @Value("\${keyboardbuilders.analytics-script:https://gc.zgo.at/count.js}")
-    val analyticsScript: String,
+    /** The site's id in that Umami. */
+    @Value("\${keyboardbuilders.analytics-website-id:}")
+    val analyticsWebsiteId: String,
 ) {
 
     /** `base` with no trailing slash, so callers can always append a rooted path. */
@@ -120,15 +105,14 @@ class SiteUrl(
 
     fun of(path: String): String = root + path
 
-    val hasAnalytics: Boolean get() = analytics.isNotBlank()
+    val hasAnalytics: Boolean get() = analytics.isNotBlank() && analyticsWebsiteId.isNotBlank()
 
     /** Set per request by [ReferrerCheckInterceptor]; analytics counts only these views. */
     val referrerPlausible: Boolean get() =
         (RequestContextHolder.getRequestAttributes()
             ?.getAttribute(ReferrerCheckInterceptor.ATTRIBUTE, RequestAttributes.SCOPE_REQUEST) as? Boolean) ?: true
 
-    /** Trailing slash trimmed so the two derived URLs cannot double it. */
-    val analyticsOrigin: String get() = analytics.trimEnd('/')
+    val analyticsScript: String get() = analytics.trimEnd('/') + "/script.js"
 
     /**
      * The stylesheet's URL with its own content hash, so a deploy that changes it is seen

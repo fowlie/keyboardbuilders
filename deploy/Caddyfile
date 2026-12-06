@@ -1,3 +1,7 @@
+stats.keyboardbuilders.net {
+  reverse_proxy host.docker.internal:3000
+}
+
 dev.keyboardbuilders.net {
   reverse_proxy host.docker.internal:8081
 }

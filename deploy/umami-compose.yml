@@ -1,0 +1,43 @@
+# Umami, the visitor counter since 2026-12-07 (replaced hosted GoatCounter).
+# Lives at /home/fowlie/umami/compose.yml on the VPS; secrets in .env beside it (chmod 600).
+# Dashboard: https://stats.keyboardbuilders.net, through Caddy.
+services:
+  umami:
+    image: ghcr.io/umami-software/umami:3.5.1
+    container_name: umami
+    # Caddy is a container, so it reaches the host over the bridge gateway; needs
+    # `ufw allow proto tcp from 172.16.0.0/12 to any port 3000`.
+    ports:
+      - "172.17.0.1:3000:3000"
+    environment:
+      DATABASE_URL: postgresql://umami:${POSTGRES_PASSWORD}@db:5432/umami
+      APP_SECRET: ${APP_SECRET}
+      DISABLE_TELEMETRY: "1"
+    depends_on:
+      db:
+        condition: service_healthy
+    init: true
+    restart: unless-stopped
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3000/api/heartbeat"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - umami-db:/var/lib/postgresql/data
+    restart: unless-stopped
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U umami -d umami"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+volumes:
+  umami-db:

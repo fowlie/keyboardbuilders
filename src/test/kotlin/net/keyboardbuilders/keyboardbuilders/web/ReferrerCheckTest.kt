@@ -11,7 +11,10 @@ import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 /** Analytics counts a view unless it claims our own page as referrer from an unseen address. */
-@SpringBootTest(properties = ["keyboardbuilders.analytics=https://example.goatcounter.com"])
+@SpringBootTest(properties = [
+    "keyboardbuilders.analytics=https://stats.example.net/",
+    "keyboardbuilders.analytics-website-id=0d1f5e2a-site",
+])
 @AutoConfigureMockMvc
 class ReferrerCheckTest {
 
@@ -21,10 +24,19 @@ class ReferrerCheckTest {
     @BeforeEach fun clear() = visitors.reset()
 
     private fun counted(path: String, ip: String, referer: String? = null): Boolean =
-        "data-goatcounter" in mockMvc.get(path) {
+        "data-website-id" in mockMvc.get(path) {
             with { it.remoteAddr = ip; it }
             if (referer != null) header("Referer", referer)
         }.andReturn().response.contentAsString
+
+    @Test
+    fun `the counter is Umami's script, naming this site`() {
+        val html = mockMvc.get("/designs") { with { it.remoteAddr = "203.0.113.9"; it } }
+            .andReturn().response.contentAsString
+        assertTrue(
+            """<script defer src="https://stats.example.net/script.js" data-website-id="0d1f5e2a-site"></script>""" in html
+        )
+    }
 
     @Test
     fun `a view with no referrer is counted`() {

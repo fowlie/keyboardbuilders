@@ -412,6 +412,16 @@ registrar, and remove `/var/lib/goatcounter` plus the old `goatcounter-*.db.gz` 
 `/var/backups/keyboardbuilders` once you are sure you want the history gone. The ufw rule
 for port 8082 can go too.
 
+### Umami (2026-12-07)
+
+Umami replaced hosted GoatCounter: cookieless page views, funnels and goals, on this box.
+`deploy/umami-compose.yml` is `/home/fowlie/umami/compose.yml`; its `.env` (secrets),
+`admin-password` and `mcp-password` sit beside it, chmod 600. About 140 MB with its
+Postgres. The dashboard is `https://stats.keyboardbuilders.net`, user `admin`.
+
+`claude-mcp` is a view-only user on the `keyboardbuilders` team, for the Claude Code
+connector; it can read the site's stats and change nothing.
+
 ### The server's side: GoAccess (2026-12-02)
 
 GoatCounter sees only browsers that run its script. `deploy/traffic-report.sh` runs

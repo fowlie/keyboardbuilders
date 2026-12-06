@@ -84,7 +84,8 @@ services:
       KB_MANAGEMENT_PORT: "9091"
       KB_MANAGEMENT_ADDRESS: "0.0.0.0"
       SPRING_PROFILES_ACTIVE: prod
-      KEYBOARDBUILDERS_ANALYTICS: https://keyboardbuilders.goatcounter.com
+      KEYBOARDBUILDERS_ANALYTICS: https://stats.keyboardbuilders.net
+      KEYBOARDBUILDERS_ANALYTICS_WEBSITE_ID: d9e78f6a-2fff-4672-8145-45bb4176ec62
 
     # RAISED FROM 768m TO 1280m ON EVIDENCE, 2026-09-07. 768m was picked by eye and it
     # cost 6x on the hot path: the import took **10.5 s** in the container against 1.7 s

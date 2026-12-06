@@ -82,8 +82,8 @@
             No tracking cookies. Designers who sign in with GitHub get a session cookie,
             and if they unpublish a design we keep their GitHub username with it. Your favorites, and your choice on the
             <a href="/settings">Settings</a> page, are kept in your browser. The visitor
-            counter (<a href="https://www.goatcounter.com" rel="noopener" target="_blank">GoatCounter</a>)
-            stores nothing on your device.
+            counter (<a href="https://umami.is" rel="noopener" target="_blank">Umami</a>) runs on
+            this site's own server and stores nothing on your device.
         </p>
 
         <h2>Supporting the site</h2>
