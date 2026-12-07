@@ -296,68 +296,45 @@ class DesignsController(
      * A renamed slug on either side 301s to the current pair, as `show` does; an unknown
      * one is a 404, and no `a` at all is a 400 -- there is nothing to compare from.
      *
-     * `al` and `bl` pick a layout by key count -- KLOR's Konrad is `al=40`, owner-reported
-     * missing on the first version. A count the design does not have is a 400, the same
-     * refusal an unreadable facet gets, and naming the default one 301s to the URL without
-     * it, so each comparison has one URL (`ux.md` §1.1).
+     * One URL per pair (2026-12-07): a crawler walked ~500 layout/swap/diff URLs in a
+     * night, so every view is in the page and picked by the part after `#`.
      */
     @GetMapping("/designs/compare")
     fun compare(
         @RequestParam(required = false) a: String?,
         @RequestParam(required = false) b: String?,
-        @RequestParam(required = false) diff: String?,
         @RequestParam(required = false) q: String?,
-        @RequestParam(required = false) al: Int?,
-        @RequestParam(required = false) bl: Int?,
     ): ModelAndView {
         if (a.isNullOrBlank()) {
             throw ResponseStatusException(HttpStatus.BAD_REQUEST, "compare needs a design: /designs/compare?a=<slug>")
         }
         val secondSlug = b?.takeIf { it.isNotBlank() }
-        val diffOnly = diff == "1"
         val first = catalog.bySlug(a)
         val second = secondSlug?.let(catalog::bySlug)
         if (first == null || (secondSlug != null && second == null)) {
             val currentA = first?.core?.slug?.value ?: current(a)
             val currentB = secondSlug?.let { second?.core?.slug?.value ?: current(it) }
-            return moved(compareHref(currentA, currentB, diffOnly, al, bl))
-        }
-        refuseUnknownLayout(first, al)
-        second?.let { refuseUnknownLayout(it, bl) }
-        // The default layout is spelled by leaving it out; so is a `bl` with no `b`.
-        val canonicalA = al?.takeIf { it != silhouettes.defaultLayout(first.core.slug.value) }
-        val canonicalB = bl?.takeIf { second != null && it != silhouettes.defaultLayout(second.core.slug.value) }
-        if (canonicalA != al || canonicalB != bl) {
-            return moved(compareHref(first.core.slug.value, secondSlug, diffOnly, canonicalA, canonicalB))
+            return moved(compareHref(currentA, currentB))
         }
         if (second == null || second.core.slug == first.core.slug) {
-            return chooser(first, al, q, sameTwice = second != null)
+            return chooser(first, q, sameTwice = second != null)
+        }
+        if (first.core.slug.value > second.core.slug.value) {
+            return moved(compareHref(first.core.slug.value, second.core.slug.value))
         }
 
-        val aSlug = first.core.slug.value
-        val bSlug = second.core.slug.value
-        val aSide = compareSide(first, al, silhouettes.drawnLayouts(aSlug), silhouettes.defaultLayout(aSlug)) {
-            compareHref(aSlug, bSlug, diffOnly, it, bl)
+        val aSide = sideOf(first, null)
+        val bSide = sideOf(second, null)
+        val eitherSplit = first.core.body is Body.Split || second.core.body is Body.Split
+        val views = listOf(false, true).flatMap { swapped ->
+            aSide.layoutKeys().flatMap { al ->
+                bSide.layoutKeys().map { bl ->
+                    if (swapped) view(second, bl, first, al, al, bl, true, eitherSplit)
+                    else view(first, al, second, bl, al, bl, false, eitherSplit)
+                }
+            }
         }
-        val bSide = compareSide(second, bl, silhouettes.drawnLayouts(bSlug), silhouettes.defaultLayout(bSlug)) {
-            compareHref(aSlug, bSlug, diffOnly, al, it)
-        }
-        val page = comparePage(
-            a = pageFor(first),
-            b = pageFor(second),
-            aSide = aSide,
-            bSide = bSide,
-            overlay = silhouettes.overlay(
-                aSlug, bSlug, "${sideLabel(aSide)} filled, ${sideLabel(bSide)} outlined",
-                firstKeys = al, secondKeys = bl,
-            ),
-            aDrawn = silhouettes.isDrawn(aSlug, al),
-            bDrawn = silhouettes.isDrawn(bSlug, bl),
-            aScaled = silhouettes.hasScale(aSlug, al),
-            bScaled = silhouettes.hasScale(bSlug, bl),
-            eitherSplit = first.core.body is Body.Split || second.core.body is Body.Split,
-            diffOnly = diffOnly,
-        )
+        val page = comparePage(pageFor(first), pageFor(second), aSide, bSide, views)
         return ModelAndView(
             "designs/compare",
             mapOf(
@@ -367,18 +344,38 @@ class DesignsController(
         )
     }
 
+    private fun sideOf(design: Design, keys: Int?): CompareSide {
+        val slug = design.core.slug.value
+        return compareSide(design, keys, silhouettes.drawnLayouts(slug), silhouettes.defaultLayout(slug))
+    }
+
+    private fun CompareSide.layoutKeys(): List<Int?> = choices.map { it.keys }.ifEmpty { listOf(null) }
+
+    private fun view(
+        filled: Design, filledKeys: Int?, outlined: Design, outlinedKeys: Int?,
+        al: Int?, bl: Int?, swapped: Boolean, eitherSplit: Boolean,
+    ): CompareView {
+        val f = filled.core.slug.value
+        val o = outlined.core.slug.value
+        val fSide = sideOf(filled, filledKeys)
+        val oSide = sideOf(outlined, outlinedKeys)
+        return compareView(
+            al, bl, swapped, fSide, oSide,
+            overlay = silhouettes.overlay(
+                f, o, "${sideLabel(fSide)} filled, ${sideLabel(oSide)} outlined",
+                firstKeys = filledKeys, secondKeys = outlinedKeys,
+            ),
+            filledDrawn = silhouettes.isDrawn(f, filledKeys),
+            outlinedDrawn = silhouettes.isDrawn(o, outlinedKeys),
+            filledScaled = silhouettes.hasScale(f, filledKeys),
+            outlinedScaled = silhouettes.hasScale(o, outlinedKeys),
+            eitherSplit = eitherSplit,
+        )
+    }
+
     private fun moved(to: String) = ModelAndView(
         RedirectView(to, true).apply { setStatusCode(HttpStatus.MOVED_PERMANENTLY) }
     )
-
-    /** A layout by key count must be one [design] declares; anything else is unreadable. */
-    private fun refuseUnknownLayout(design: Design, keys: Int?) {
-        if (keys != null && design.core.layouts.none { it.keys.value == keys }) {
-            throw ResponseStatusException(
-                HttpStatus.BAD_REQUEST, "${design.core.name.value} has no $keys-key layout",
-            )
-        }
-    }
 
     /** A side as the overlay's aria-label names it: the layout too, where there is a choice. */
     private fun sideLabel(side: CompareSide) = side.layout?.let { "${side.name} ($it)" } ?: side.name
@@ -401,7 +398,7 @@ class DesignsController(
      * need no index. With nothing typed, "boards like this" (`ux.md` §3.6) is the
      * suggestion -- a similar board is the likeliest thing to be weighed against this one.
      */
-    private fun chooser(first: Design, al: Int?, q: String?, sameTwice: Boolean): ModelAndView {
+    private fun chooser(first: Design, q: String?, sameTwice: Boolean): ModelAndView {
         val aSlug = first.core.slug.value
         val text = q?.trim().orEmpty()
         val candidates = if (text.isNotEmpty()) {
@@ -412,19 +409,19 @@ class DesignsController(
                 .take(CHOOSER_LIMIT)
                 .let { found ->
                     val counts = hearts.forDesigns(found)
-                    found.map { CompareCandidate(it.toCard(it.toRow(silhouettes, activity, hearts = counts[it.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.core.slug.value, al = al), null) }
+                    found.map { CompareCandidate(it.toCard(it.toRow(silhouettes, activity, hearts = counts[it.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.core.slug.value), null) }
                 }
         } else {
             val similar = related.similarTo(first, limit = 6)
             val counts = hearts.forDesigns(similar.map { it.design })
             similar.map {
-                CompareCandidate(it.design.toCard(it.design.toRow(silhouettes, activity, hearts = counts[it.design.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.design.core.slug.value, al = al), it.reason)
+                CompareCandidate(it.design.toCard(it.design.toRow(silhouettes, activity, hearts = counts[it.design.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.design.core.slug.value), it.reason)
             }
         }
         return ModelAndView(
             "designs/compareChoose",
             mapOf(
-                "chooser" to CompareChooser(CompareSide(first.core.name.value, aSlug, keys = al), text, candidates, sameTwice),
+                "chooser" to CompareChooser(CompareSide(first.core.name.value, aSlug), text, candidates, sameTwice),
                 "head" to Head(title = "Compare ${first.core.name.value} with…", indexable = false),
             ),
         )

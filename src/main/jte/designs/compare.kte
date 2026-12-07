@@ -8,70 +8,57 @@
 @template.layout(head = head, site = site, content = @`
     <p class="crumb"><a href="/designs/${page.a.slug}">&larr; ${page.a.name}</a></p>
 
-    <h1>${page.a.name} <span class="vs">vs</span> ${page.b.name}</h1>
+    <h1><span class="vs-a">${page.a.name}</span> <span class="vs">vs</span> <span class="vs-b">${page.b.name}</span></h1>
     <p class="compare-actions">
-        <a href="${page.swapHref}">Swap them</a> &middot;
-        <a href="${page.changeB}">Compare ${page.a.name} with another board</a> &middot;
-        <a href="${page.changeA}">Compare ${page.b.name} with another board</a>
+        <a href="${page.changeB}" rel="nofollow">Compare ${page.a.name} with another board</a> &middot;
+        <a href="${page.changeA}" rel="nofollow">Compare ${page.b.name} with another board</a>
     </p>
 
-    <%-- WHICH LAYOUT, per side, owner-reported on KLOR: its four break-offs are one design,
-         and comparing only Polydactyl answers the wrong question for a Konrad builder.
-         Links, not a select, so it works without scripting and every choice is a URL.
-         Only layouts with a drawing are offered; see CompareSide. --%>
-    @for(side in listOf(page.a, page.b))
-        @if(!side.choices.isEmpty())
-            <p class="layout-choice">
-                <span class="layout-choice-label">${side.name}:</span>
-                @for(choice in side.choices)
-                    @if(choice.current)
-                        <strong aria-current="true">${choice.label}</strong>
-                    @else
-                        <a href="${choice.href}" rel="nofollow">${choice.label}</a>
-                    @endif
+    <%-- These change only the part after #, so they need the script below. --%>
+    <p class="compare-controls" hidden><button type="button" class="compare-swap">Swap them</button></p>
+    @for(side in listOf("a" to page.a, "b" to page.b))
+        @if(!side.second.choices.isEmpty())
+            <p class="layout-choice" data-side="${side.first}" hidden>
+                <span class="layout-choice-label">${side.second.name}:</span>
+                @for(choice in side.second.choices)
+                    <button type="button" data-keys="${choice.attr}">${choice.label}</button>
                 @endfor
             </p>
         @endif
     @endfor
 
     <h2>Layouts</h2>
-    @if(page.overlay != null)
-        <%-- The legend is words as well as swatches: ux.md 7.3, colour is never the only
-             carrier, and "filled" / "outlined" is what the picture itself does. The notes
-             are the two decisions Silhouettes.overlay made, stated rather than assumed. --%>
-        <figure class="overlay-figure">
-            $unsafe{page.overlay}
-            <figcaption>
-                <ul class="overlay-legend">
-                    <li><span class="swatch swatch-a" aria-hidden="true"></span><a href="/designs/${page.a.slug}">${page.a.name}</a>@if(page.a.layout != null) (${page.a.layout})@endif, filled</li>
-                    <li><span class="swatch swatch-b" aria-hidden="true"></span><a href="/designs/${page.b.slug}">${page.b.name}</a>@if(page.b.layout != null) (${page.b.layout})@endif, outlined</li>
-                </ul>
-                @for(note in page.notes)
-                    <p class="overlay-note">${note}</p>
-                @endfor
-                <%-- Hidden until the script below runs: without it there is nothing to drag,
-                     and a hint for a control that does not exist is worse than none. --%>
-                <p class="overlay-hint" hidden>
-                    Drag the outline, or focus it and use the arrow keys, to line the boards up another way.
-                    <button type="button" class="overlay-reset" hidden>Put it back</button>
-                </p>
-            </figcaption>
-        </figure>
-    @else
-        @for(note in page.notes)
-            <p class="summary unrecorded">${note}</p>
-        @endfor
-    @endif
+    @for(view in page.views)
+        <div class="compare-view" data-al="${view.alAttr}" data-bl="${view.blAttr}" data-swap="${view.swapAttr}" hidden="${!view.main}">
+        @if(view.overlay != null)
+            <figure class="overlay-figure">
+                $unsafe{view.overlay}
+                <figcaption>
+                    <ul class="overlay-legend">
+                        <li><span class="swatch swatch-a" aria-hidden="true"></span><a href="/designs/${view.filled.slug}">${view.filled.name}</a>@if(view.filled.layout != null) (${view.filled.layout})@endif, filled</li>
+                        <li><span class="swatch swatch-b" aria-hidden="true"></span><a href="/designs/${view.outlined.slug}">${view.outlined.name}</a>@if(view.outlined.layout != null) (${view.outlined.layout})@endif, outlined</li>
+                    </ul>
+                    @for(note in view.notes)
+                        <p class="overlay-note">${note}</p>
+                    @endfor
+                    <p class="overlay-hint" hidden>
+                        Drag the outline, or focus it and use the arrow keys, to line the boards up another way.
+                        <button type="button" class="overlay-reset" hidden>Put it back</button>
+                    </p>
+                </figcaption>
+            </figure>
+        @else
+            @for(note in view.notes)
+                <p class="summary unrecorded">${note}</p>
+            @endfor
+        @endif
+        </div>
+    @endfor
 
     <h2>Side by side</h2>
-    <%-- ux.md:576: "a table with a differences only toggle (a link, &diff=1)". --%>
-    <p class="compare-toggle">
-        @if(page.diffOnly)
-            Differences only, ${page.hidden} shared @if(page.hidden == 1)row@else rows@endif hidden &middot;
-            <a href="${page.href}">Show every row</a>
-        @else
-            <a href="${page.diffHref}">Differences only</a>
-        @endif
+    <p class="compare-toggle" hidden>
+        <button type="button" class="compare-diff">Differences only</button>
+        <span class="compare-hidden" hidden>${page.shared} shared @if(page.shared == 1)row@else rows@endif hidden</span>
     </p>
     <%-- ux.md 7.5: a comparison is genuinely tabular, so it scrolls sideways on a phone
          inside a wrapper a keyboard can focus, with the label column pinned. --%>
@@ -82,7 +69,7 @@
             </thead>
             <tbody>
                 @for(row in page.rows)
-                    <tr class="@if(row.same)same@else differs@endif">
+                    <tr class="${if (row.same) "same" else "differs"}">
                         <th scope="row">${row.label}</th>
                         @if(row.aRecorded)
                             <td>${row.a}</td>
@@ -100,6 +87,76 @@
         </table>
     </div>
 
+    <%-- Plain ES5: a backtick or a dollar-brace would end jte's raw string. --%>
+    <script>
+        (function () {
+            var views = document.querySelectorAll(".compare-view");
+            var table = document.querySelector("table.compare");
+            var heading = document.querySelector("h1");
+            var diffButton = document.querySelector(".compare-diff");
+            var hiddenCount = document.querySelector(".compare-hidden");
+            var state, swappedNow = false;
+
+            function read() {
+                var p = new URLSearchParams(location.hash.slice(1));
+                state = { al: p.get("al") || "", bl: p.get("bl") || "", swap: p.has("swap"), diff: p.has("diff") };
+            }
+            function write() {
+                var parts = [];
+                if (state.al) parts.push("al=" + state.al);
+                if (state.bl) parts.push("bl=" + state.bl);
+                if (state.swap) parts.push("swap");
+                if (state.diff) parts.push("diff");
+                history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname + location.search);
+            }
+            function find() {
+                for (var i = 0; i < views.length; i++) {
+                    var v = views[i];
+                    if (v.dataset.al === state.al && v.dataset.bl === state.bl && v.dataset.swap === (state.swap ? "1" : "")) return v;
+                }
+                return null;
+            }
+            function swapColumns() {
+                table.querySelectorAll("tr").forEach(function (tr) {
+                    tr.insertBefore(tr.children[2], tr.children[1]);
+                });
+                var a = heading.querySelector(".vs-a"), b = heading.querySelector(".vs-b"), t = a.textContent;
+                a.textContent = b.textContent;
+                b.textContent = t;
+            }
+            function show() {
+                var view = find();
+                if (!view) { state.al = ""; state.bl = ""; view = find(); }
+                views.forEach(function (v) { v.hidden = v !== view; });
+                document.querySelectorAll(".layout-choice button").forEach(function (b) {
+                    var side = b.parentNode.dataset.side;
+                    b.setAttribute("aria-pressed", b.dataset.keys === state[side + "l"] ? "true" : "false");
+                });
+                if (swappedNow !== state.swap) { swapColumns(); swappedNow = state.swap; }
+                table.classList.toggle("diff-only", state.diff);
+                diffButton.textContent = state.diff ? "Show every row" : "Differences only";
+                hiddenCount.hidden = !state.diff;
+            }
+            function change(f) { f(); write(); show(); }
+
+            document.querySelectorAll(".layout-choice button").forEach(function (b) {
+                b.addEventListener("click", function () {
+                    change(function () { state[b.parentNode.dataset.side + "l"] = b.dataset.keys; });
+                });
+            });
+            document.querySelector(".compare-swap").addEventListener("click", function () {
+                change(function () { state.swap = !state.swap; });
+            });
+            diffButton.addEventListener("click", function () {
+                change(function () { state.diff = !state.diff; });
+            });
+            window.addEventListener("hashchange", function () { read(); show(); });
+            document.querySelectorAll(".compare-controls, .layout-choice, .compare-toggle").forEach(function (p) { p.hidden = false; });
+            read();
+            show();
+        })();
+    </script>
+
     <%-- DRAG TO REALIGN, the ticket's "possibly interactive". ADDITIVE, the same terms
          index.kte's first script was let in on (Forgejo #25): the page is complete
          without it -- the overlay has a stated default alignment, and that is the picture
@@ -114,11 +171,12 @@
          by jte's raw string. --%>
     <script>
         (function () {
-            var svg = document.querySelector("svg.overlay");
+          document.querySelectorAll(".overlay-figure").forEach(function (figure) {
+            var svg = figure.querySelector("svg.overlay");
             var layer = svg && svg.querySelector(".overlay-b");
             if (!layer || !svg.getScreenCTM || !window.DOMPoint) return;
-            var hint = document.querySelector(".overlay-hint");
-            var reset = document.querySelector(".overlay-reset");
+            var hint = figure.querySelector(".overlay-hint");
+            var reset = figure.querySelector(".overlay-reset");
             var dx = 0, dy = 0, grab = null;
             layer.setAttribute("tabindex", "0");
             layer.setAttribute("aria-label", "The outlined board. Arrow keys move it; hold Shift to move further.");
@@ -168,6 +226,7 @@
                 place();
                 layer.focus();
             });
+          });
         })();
     </script>
 `)

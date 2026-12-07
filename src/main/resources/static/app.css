@@ -1124,7 +1124,13 @@ h1 .vs { color: var(--muted); font-weight: 400; }
 .compare-actions { margin: -0.5rem 0 1.5rem; color: var(--muted); }
 .layout-choice { margin: 0 0 0.5rem; font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
 .layout-choice-label { color: var(--muted); }
-.layout-choice strong { font-weight: 600; }
+.layout-choice[hidden], .compare-controls[hidden], .compare-toggle[hidden] { display: none; }
+.layout-choice button, .compare-controls button, .compare-toggle button {
+  font: inherit; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; text-decoration: underline;
+}
+.layout-choice button[aria-pressed="true"] { color: inherit; font-weight: 600; text-decoration: none; cursor: default; }
+.compare-controls { margin: 0 0 0.5rem; font-size: 13.5px; }
+table.compare.diff-only tr.same { display: none; }
 .overlay-figure { margin: 1rem 0 0; }
 svg.overlay {
     display: block;

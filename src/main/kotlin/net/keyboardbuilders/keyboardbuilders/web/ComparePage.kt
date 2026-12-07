@@ -15,14 +15,7 @@ import net.keyboardbuilders.keyboardbuilders.domain.Design
  * two to drift apart.
  */
 
-/**
- * One side of the comparison, and which of its layouts is drawn.
- *
- * [keys] is the layout named in the URL, null for the design's main picture. [layout] is
- * that layout's description for the legend, null when the design has only one -- there
- * is nothing to disambiguate. [choices] is empty unless more than one layout is DRAWN:
- * a layout with no drawing cannot be overlaid, so offering it would be a dead link.
- */
+/** [keys] null is the main picture. [choices] lists drawn layouts only: an undrawn one cannot be overlaid. */
 data class CompareSide(
     val name: String,
     val slug: String,
@@ -31,8 +24,9 @@ data class CompareSide(
     val choices: List<LayoutChoice> = emptyList(),
 )
 
-/** One layout on offer. `current` is the one drawn now, rendered as text, not a link. */
-data class LayoutChoice(val label: String, val href: String, val current: Boolean)
+data class LayoutChoice(val label: String, val keys: Int?) {
+    val attr: String get() = keys?.toString().orEmpty()
+}
 
 /** One fact, side by side. `recorded = false` renders as `not recorded`, as on the design page. */
 data class CompareRow(
@@ -50,32 +44,35 @@ data class CompareRow(
     val same: Boolean get() = aRecorded && bRecorded && a == b
 }
 
+/** [al] and [bl] belong to the page's `a` and `b`, whichever one is filled. */
+data class CompareView(
+    val al: Int?,
+    val bl: Int?,
+    val swapped: Boolean,
+    val filled: CompareSide,
+    val outlined: CompareSide,
+    val overlay: String?,
+    val notes: List<String>,
+) {
+    val main: Boolean get() = al == null && bl == null && !swapped
+    val alAttr: String get() = al?.toString().orEmpty()
+    val blAttr: String get() = bl?.toString().orEmpty()
+    val swapAttr: String get() = if (swapped) "1" else ""
+}
+
 data class ComparePage(
     val a: CompareSide,
     val b: CompareSide,
-    /** Raw inline SVG, or null when either board has no drawing -- [notes] then says why. */
-    val overlay: String?,
-    /** What the reader needs to read the picture right: its scale and what is shown. */
-    val notes: List<String>,
-    /** Already filtered when [diffOnly]. */
+    val views: List<CompareView>,
     val rows: List<CompareRow>,
-    val diffOnly: Boolean,
-    /** How many rows [diffOnly] hid, so the toggle can say what it is hiding. */
-    val hidden: Int,
+    val shared: Int,
 ) {
-    val href: String get() = compareHref(a.slug, b.slug, al = a.keys, bl = b.keys)
-    val diffHref: String get() = compareHref(a.slug, b.slug, diffOnly = true, al = a.keys, bl = b.keys)
-    /** Each layout travels with its board, so swapping never changes what is drawn. */
-    val swapHref: String get() = compareHref(b.slug, a.slug, diffOnly, al = b.keys, bl = a.keys)
-    /** Keep one board, and its layout, and choose the other again. */
-    val changeB: String get() = compareHref(a.slug, al = a.keys)
-    val changeA: String get() = compareHref(b.slug, al = b.keys)
+    val changeB: String get() = compareHref(a.slug)
+    val changeA: String get() = compareHref(b.slug)
 }
 
 /** The chooser: `/designs/compare?a=…` with no second board yet. */
 data class CompareChooser(
-    /** Carries its [CompareSide.keys], so a layout chosen before choosing the second
-     *  board survives choosing it. */
     val a: CompareSide,
     val q: String,
     /** Search results for [q], or "boards like this" when nothing was typed. */
@@ -87,44 +84,18 @@ data class CompareChooser(
 /** One board on offer: the card it has everywhere else, where it leads, and why it is here. */
 data class CompareCandidate(val card: DesignCard, val href: String, val reason: String?)
 
-/**
- * The one spelling of a compare URL: `a`, `b`, `al`, `bl`, `diff`, always in that order,
- * so one comparison has one URL (`ux.md` §1.1). `al`/`bl` are layouts by key count and are
- * left out for a design's main picture. Slugs are `[a-z0-9-]` by construction, so nothing
- * needs escaping; the template escapes `&` in the attribute.
- */
-internal fun compareHref(
-    a: String,
-    b: String? = null,
-    diffOnly: Boolean = false,
-    al: Int? = null,
-    bl: Int? = null,
-): String =
-    "/designs/compare?a=$a" + (b?.let { "&b=$it" } ?: "") +
-        (al?.let { "&al=$it" } ?: "") + (bl?.let { "&bl=$it" } ?: "") +
-        (if (diffOnly) "&diff=1" else "")
+/** Alphabetical, so a pair has one URL; `#swap` keeps [first] the filled board. */
+internal fun compareHref(first: String, second: String? = null): String = when {
+    second == null -> "/designs/compare?a=$first"
+    first <= second -> "/designs/compare?a=$first&b=$second"
+    else -> "/designs/compare?a=$second&b=$first#swap"
+}
 
-/**
- * [design] as one side, drawing its [keys]-key layout (null: the main picture).
- *
- * [drawn] and [default] are `Silhouettes.drawnLayouts`/`defaultLayout`; [hrefFor] builds
- * the URL with this side's layout swapped for another, which only the caller can do
- * because it holds the other side. The default layout's choice links WITHOUT a key count,
- * so the picker never produces a URL that 301s.
- */
-internal fun compareSide(
-    design: Design,
-    keys: Int?,
-    drawn: List<Int>,
-    default: Int?,
-    hrefFor: (Int?) -> String,
-): CompareSide {
+internal fun compareSide(design: Design, keys: Int?, drawn: List<Int>, default: Int?): CompareSide {
     val layouts = design.core.layouts.sortedByDescending { it.keys.value }
     val shown = keys ?: default
-    val choices = layouts.filter { it.keys.value in drawn }.map {
-        val count = it.keys.value
-        LayoutChoice(it.describe(), hrefFor(count.takeIf { c -> c != default }), current = count == shown)
-    }
+    val choices = layouts.filter { it.keys.value in drawn }
+        .map { LayoutChoice(it.describe(), it.keys.value.takeIf { c -> c != default }) }
     return CompareSide(
         name = design.core.name.value,
         slug = design.core.slug.value,
@@ -134,54 +105,48 @@ internal fun compareSide(
     )
 }
 
-/**
- * The page, from both designs' own pages and the overlay drawn for them.
- *
- * [aDrawn]/[bDrawn] and [aScaled]/[bScaled] are asked separately from [overlay] so the
- * notes can NAME the board that lacks a drawing or a scale, rather than saying
- * "one of them" and leaving a reader to guess which.
- */
-internal fun comparePage(
-    a: DesignPage,
-    b: DesignPage,
-    aSide: CompareSide,
-    bSide: CompareSide,
+internal fun compareView(
+    al: Int?,
+    bl: Int?,
+    swapped: Boolean,
+    filled: CompareSide,
+    outlined: CompareSide,
     overlay: Silhouettes.Overlay?,
-    aDrawn: Boolean,
-    bDrawn: Boolean,
-    aScaled: Boolean,
-    bScaled: Boolean,
+    filledDrawn: Boolean,
+    outlinedDrawn: Boolean,
+    filledScaled: Boolean,
+    outlinedScaled: Boolean,
     eitherSplit: Boolean,
-    diffOnly: Boolean,
-): ComparePage {
-    val all = rows(a, b)
-    val shown = if (diffOnly) all.filterNot { it.same } else all
-    return ComparePage(
-        a = aSide,
-        b = bSide,
-        overlay = overlay?.svg,
-        notes = if (overlay == null) {
-            listOf(aSide to aDrawn, bSide to bDrawn).filterNot { it.second }.map { (side, _) ->
-                if (side.keys == null) "No overlay: ${side.name}’s layout has not been drawn."
-                else "No overlay: ${side.name}’s ${side.layout ?: "${side.keys}-key"} layout has not been drawn."
-            }
-        } else listOf(
-            if (overlay.toScale) "To scale, from each board’s own key spacing."
-            else "Not to scale: no key spacing is measured for " +
-                listOf(aSide to aScaled, bSide to bScaled).filterNot { it.second }
-                    .joinToString(" or ") { it.first.name } +
-                ", so both are drawn with keys the same size.",
-            when {
-                overlay.hands -> "Left halves only, lined up at their top inner corner."
-                eitherSplit -> "Whole boards, lined up at their centers. " +
-                    "The gap between a split’s halves is the drawing’s, not the board’s."
-                else -> "Whole boards, lined up at their centers."
-            },
-        ),
-        rows = shown,
-        diffOnly = diffOnly,
-        hidden = all.size - shown.size,
-    )
+) = CompareView(
+    al = al,
+    bl = bl,
+    swapped = swapped,
+    filled = filled,
+    outlined = outlined,
+    overlay = overlay?.svg,
+    notes = if (overlay == null) {
+        listOf(filled to filledDrawn, outlined to outlinedDrawn).filterNot { it.second }.map { (side, _) ->
+            if (side.keys == null) "No overlay: ${side.name}’s layout has not been drawn."
+            else "No overlay: ${side.name}’s ${side.layout ?: "${side.keys}-key"} layout has not been drawn."
+        }
+    } else listOf(
+        if (overlay.toScale) "To scale, from each board’s own key spacing."
+        else "Not to scale: no key spacing is measured for " +
+            listOf(filled to filledScaled, outlined to outlinedScaled).filterNot { it.second }
+                .joinToString(" or ") { it.first.name } +
+            ", so both are drawn with keys the same size.",
+        when {
+            overlay.hands -> "Left halves only, lined up at their top inner corner."
+            eitherSplit -> "Whole boards, lined up at their centers. " +
+                "The gap between a split’s halves is the drawing’s, not the board’s."
+            else -> "Whole boards, lined up at their centers."
+        },
+    ),
+)
+
+internal fun comparePage(a: DesignPage, b: DesignPage, aSide: CompareSide, bSide: CompareSide, views: List<CompareView>): ComparePage {
+    val rows = rows(a, b)
+    return ComparePage(a = aSide, b = bSide, views = views, rows = rows, shared = rows.count { it.same })
 }
 
 /**

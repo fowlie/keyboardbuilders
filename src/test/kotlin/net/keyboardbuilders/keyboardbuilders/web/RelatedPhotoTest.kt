@@ -49,7 +49,7 @@ class RelatedPhotoTest {
         val strip = strip(mockMvc.get("/designs/compare?a=$page").andReturn().response.contentAsString)
 
         assertTrue(Photos.cardUrl(photos.of(neighbour)!!) in strip, strip)
-        assertTrue("b=$neighbour" in strip, "the card no longer leads to the comparison:\n$strip")
+        assertTrue(compareHref(page, neighbour).replace("&", "&amp;") in strip, "the card no longer leads to the comparison:\n$strip")
     }
 
     @Test

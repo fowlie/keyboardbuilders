@@ -146,7 +146,7 @@ class ComparePageTest {
 
     @Test
     fun `two drawn designs are overlaid, to scale, and the page says so`() {
-        val response = mockMvc.get("/designs/compare?a=mx-split&b=choc-split").andReturn().response
+        val response = mockMvc.get("/designs/compare?a=choc-split&b=mx-split").andReturn().response
         val page = response.contentAsString
 
         assertEquals(200, response.status)
@@ -159,7 +159,7 @@ class ComparePageTest {
     /** Never 19.05 filled in silently: the page names the board it has no scale for. */
     @Test
     fun `not to scale is said out loud, naming the board without one`() {
-        val page = html("a=unibody&b=mx-split")
+        val page = html("a=mx-split&b=unibody")
 
         assertTrue("Not to scale" in page, page)
         assertTrue(Regex("""Not to scale[^<]*Plain Unibody""").containsMatchIn(page), "the unscaled board is not named")
@@ -179,7 +179,7 @@ class ComparePageTest {
 
     @Test
     fun `the table lines the two designs' facts up by label`() {
-        val spacing = row(html("a=mx-split&b=choc-split"), "Key spacing")!!
+        val spacing = row(html("a=choc-split&b=mx-split"), "Key spacing")!!
 
         assertTrue("19.05 mm" in spacing, spacing)
         assertTrue("18 × 17 mm" in spacing, spacing)
@@ -192,7 +192,7 @@ class ComparePageTest {
      */
     @Test
     fun `the firmware row is the firmware and its licence has a row of its own`() {
-        val page = html("a=mx-split&b=choc-split")
+        val page = html("a=choc-split&b=mx-split")
         val firmware = row(page, "Firmware")!!
         val licence = row(page, "Firmware license")
 
@@ -208,98 +208,93 @@ class ComparePageTest {
      * holds for either (`ux.md` §5.3: Unknown is a first-class value, not a blank).
      */
     @Test
-    fun `differences only drops what both share and keeps what either does not know`() {
-        val page = html("a=mx-split&b=choc-split&diff=1")
+    fun `rows both designs share are marked same, and two unknowns are not`() {
+        val page = html("a=choc-split&b=mx-split")
 
-        assertEquals(null, row(page, "Build method"), "a row both designs share survived diff=1")
-        assertTrue(row(page, "Key spacing") != null, "a real difference was hidden")
-        assertTrue(row(page, "Splay") != null, "two unknowns were treated as agreeing")
-    }
-
-    /** `ux.md`:576 -- the toggle is a link, so the diff view is a URL like any other. */
-    @Test
-    fun `the differences toggle is a link both ways`() {
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=choc-split&amp;diff=1"""" in html("a=mx-split&b=choc-split"))
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=choc-split"""" in html("a=mx-split&b=choc-split&diff=1"))
+        assertEquals("same", rowClass(page, "Build method"))
+        assertEquals("differs", rowClass(page, "Key spacing"))
+        assertEquals("differs", rowClass(page, "Splay"), "two unknowns were treated as agreeing")
     }
 
     /** `ux.md` §7.5: a scrollable wrapper nobody can focus is a keyboard trap. */
     @Test
     fun `the table scrolls inside a focusable, labeled wrapper`() {
-        val page = html("a=mx-split&b=choc-split")
+        val page = html("a=choc-split&b=mx-split")
 
         assertTrue(Regex("""<div class="compare-scroll" tabindex="0" aria-label="[^"]+">\s*<table""").containsMatchIn(page), page)
     }
 
-    // -- which layout ---------------------------------------------------------------
+    // -- views: layouts and swap ----------------------------------------------------
+
+    @Test
+    fun `the page holds a drawing for every layout of each side, both ways round`() {
+        assertEquals(2 * 2 * 2, overlays(html("a=mx-split&b=twin-split")))
+        assertEquals(1 * 2 * 2, overlays(html("a=choc-split&b=mx-split")))
+    }
+
+    @Test
+    fun `only the main view is visible before any script runs`() {
+        val views = Regex("""<div class="compare-view"[^>]*>""").findAll(html("a=mx-split&b=twin-split")).map { it.value }.toList()
+        val shown = views.filterNot { " hidden" in it }
+
+        assertEquals(8, views.size)
+        assertEquals(listOf("""<div class="compare-view" data-al="" data-bl="" data-swap="">"""), shown)
+    }
 
     /** Owner-reported 2026-09-25: comparing against KLOR offered no way to pick Konrad. */
     @Test
     fun `a design with several drawn layouts offers each one, by name`() {
-        val page = html("a=mx-split&b=choc-split")
+        val page = html("a=choc-split&b=mx-split")
+        val picker = Regex("""<p class="layout-choice" data-side="b"[^>]*>(.*?)</p>""", RegexOption.DOT_MATCHES_ALL)
+            .find(page)?.groupValues?.get(1)
 
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=choc-split&amp;al=2"""" in page, page)
-        assertTrue("Tiny" in page)
-        assertFalse("bl=" in page, "offered a choice for a design with one layout")
+        assertTrue(picker != null, "no picker for MX Split")
+        assertTrue(Regex("""<button type="button" data-keys="2">[^<]*Tiny""").containsMatchIn(picker), picker)
+        assertTrue("""<button type="button" data-keys="">""" in picker, "no way back to the main layout")
+        assertFalse("""data-side="a"""" in page, "offered a choice for a design with one layout")
     }
 
     @Test
-    fun `the chosen layout is the one drawn and named in the legend`() {
-        val page = html("a=mx-split&b=choc-split&al=2")
+    fun `each view draws and names its own layouts`() {
+        val view = view(html("a=choc-split&b=mx-split"), al = "", bl = "2", swap = "")
 
-        assertTrue("""class="silhouette overlay"""" in page)
-        assertTrue(Regex("""MX Split</a> \([^)]*Tiny[^)]*\), filled""").containsMatchIn(page), page)
-    }
-
-    /** `ux.md` §1.1: one canonical form, everything else 301s. The largest is the default. */
-    @Test
-    fun `naming the default layout redirects to the URL without it`() {
-        val response = mockMvc.get("/designs/compare?a=mx-split&b=choc-split&al=4").andReturn().response
-
-        assertEquals(301, response.status)
-        assertEquals("/designs/compare?a=mx-split&b=choc-split", response.getHeader("Location"))
+        assertTrue("""class="silhouette overlay"""" in view)
+        assertTrue(Regex("""MX Split</a> \([^)]*Tiny[^)]*\), outlined""").containsMatchIn(view), view)
     }
 
     @Test
-    fun `a layout the design does not have is a 400`() {
-        assertEquals(400, mockMvc.get("/designs/compare?a=mx-split&b=choc-split&al=7").andReturn().response.status)
+    fun `a swapped view fills the second board`() {
+        val view = view(html("a=choc-split&b=mx-split"), al = "", bl = "", swap = "1")
+
+        assertTrue(Regex("""MX Split</a>[^<]*, filled""").containsMatchIn(view), view)
+        assertTrue(Regex("""Choc Split</a>[^<]*, outlined""").containsMatchIn(view), view)
     }
 
-    /**
-     * Owner-asked 2026-09-25: two designs that both have several layouts. Each picker
-     * changes only its own side and keeps whatever the other side has chosen.
-     */
+    /** 2026-12-07: a crawler walked ~500 layout/swap/diff URLs from one pair in a night. */
     @Test
-    fun `when both designs have several layouts, each picker keeps the other side's choice`() {
-        val page = html("a=mx-split&b=twin-split&al=2")
+    fun `a comparison links to no other comparison, only to choosing again`() {
+        val page = html("a=mx-split&b=twin-split")
+        val compareLinks = Regex("""href="(/designs/compare[^"]*)"""").findAll(page).map { it.groupValues[1] }.toSet()
 
-        // twin-split's own "Small" choice keeps mx-split on its 2-key layout...
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=twin-split&amp;al=2&amp;bl=2"""" in page, page)
-        // ...and mx-split's link back to its default keeps twin-split where it is.
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=twin-split"""" in page, page)
-        assertEquals(2, Regex("""<p class="layout-choice">""").findAll(page).count(), "one picker per side")
-
-        val both = html("a=mx-split&b=twin-split&al=2&bl=2")
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=twin-split&amp;bl=2"""" in both, "a's default link dropped b's layout")
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=twin-split&amp;al=2"""" in both, "b's default link dropped a's layout")
-        assertTrue("""href="/designs/compare?a=twin-split&amp;b=mx-split&amp;al=2&amp;bl=2"""" in both, "swap lost a layout")
-    }
-
-    @Test
-    fun `swapping carries each layout with its board`() {
-        val page = html("a=mx-split&b=choc-split&al=2")
-
-        assertTrue("""href="/designs/compare?a=choc-split&amp;b=mx-split&amp;bl=2"""" in page, page)
+        assertEquals(setOf("/designs/compare?a=mx-split", "/designs/compare?a=twin-split"), compareLinks)
     }
 
     // -- the URL --------------------------------------------------------------------
 
     @Test
-    fun `a renamed slug redirects permanently to the current comparison`() {
-        val response = mockMvc.get("/designs/compare?a=old-mx&b=choc-split").andReturn().response
+    fun `the pair is always in alphabetical order`() {
+        val response = mockMvc.get("/designs/compare?a=mx-split&b=choc-split").andReturn().response
 
         assertEquals(301, response.status)
-        assertEquals("/designs/compare?a=mx-split&b=choc-split", response.getHeader("Location"))
+        assertEquals("/designs/compare?a=choc-split&b=mx-split#swap", response.getHeader("Location"))
+    }
+
+    @Test
+    fun `a renamed slug redirects permanently to the current comparison`() {
+        val response = mockMvc.get("/designs/compare?a=choc-split&b=old-mx").andReturn().response
+
+        assertEquals(301, response.status)
+        assertEquals("/designs/compare?a=choc-split&b=mx-split", response.getHeader("Location"))
     }
 
     @Test
@@ -311,7 +306,7 @@ class ComparePageTest {
     /** ~54,000 pairs, all near-duplicates of two design pages. Never indexed. */
     @Test
     fun `the comparison and the chooser are both noindex`() {
-        for (query in listOf("a=mx-split&b=choc-split", "a=mx-split")) {
+        for (query in listOf("a=choc-split&b=mx-split", "a=mx-split")) {
             val head = html(query).substringAfter("<head>").substringBefore("</head>")
             assertTrue("""<meta name="robots" content="noindex, follow">""" in head, query)
         }
@@ -337,9 +332,8 @@ class ComparePageTest {
         val page = html("a=mx-split&q=choc")
 
         assertTrue("""name="q"""" in page, "no search box")
-        assertTrue("""href="/designs/compare?a=mx-split&amp;b=choc-split"""" in page, page)
-        assertFalse("b=unibody" in page, "a name that does not match was offered")
-        assertFalse("b=mx-split" in page, "offered to compare the board with itself")
+        assertTrue("""href="/designs/compare?a=choc-split&amp;b=mx-split#swap"""" in page, page)
+        assertFalse("=unibody" in page, "a name that does not match was offered")
     }
 
     @Test
@@ -358,5 +352,17 @@ class ComparePageTest {
         val href = Regex("""href="(/designs/compare\?a=[a-z0-9-]+)"""").find(page)?.groupValues?.get(1)
         assertEquals("/designs/compare?a=mx-split", href, "no compare link on the design page")
         assertEquals(200, mockMvc.get(href!!).andReturn().response.status)
+    }
+
+    private fun overlays(page: String) = Regex("""class="silhouette overlay"""").findAll(page).count()
+
+    private fun rowClass(page: String, label: String): String? =
+        Regex("""<tr class="(\w+)">\s*<th scope="row">$label</th>""").find(page)?.groupValues?.get(1)
+
+    private fun view(page: String, al: String, bl: String, swap: String): String {
+        val open = """<div class="compare-view" data-al="$al" data-bl="$bl" data-swap="$swap""""
+        val rest = page.substringAfter(open, "")
+        assertTrue(rest.isNotEmpty(), "no view $open")
+        return rest.substringBefore("""<div class="compare-view"""").substringBefore("<table")
     }
 }
