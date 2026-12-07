@@ -509,7 +509,7 @@
   "glb_bytes": 0,
   "glb_renderer": "kicad10.0.5-full/export-glb/mask-silk-tracks-opaquecore/3",
   "notes": [
-   "glb absent after exit 2: 02:42:48: Font 'a Another Tag' not found; substituting 'DejaVu Sans Book'."
+   "glb absent after exit 2: 02:44:17: Font 'a Another Tag' not found; substituting 'DejaVu Sans Book'."
   ],
   "path": "slim/source/bad_wings_slim.kicad_pcb",
   "png": "b568018013106c6ddabe0c3a4997cdc3",
@@ -1444,11 +1444,20 @@
   ]
  },
  "decentkl\tDecenTKL/Keyboard/DecentUSB.kicad_pcb": {
+  "board_sha256": "7bbafe6d2afbb2d3291b68a10da176c5e85fccb1ccc9ae4a9782c95f00c15ea7",
+  "glb": null,
+  "glb_bytes": 0,
+  "glb_renderer": "kicad10.0.5-full/export-glb/mask-silk-tracks-opaquecore/3",
   "notes": [
-   "crashed: TimeoutExpired: Command '['podman', 'run', '--rm', '--userns=keep-id', '--user=999:984', '--network=none', '--memory=1g', '--memory-swap=1g', '-v', '/tmp/kbrender-377da98k:/work:z', '-e', 'HOME=/tmp', '-w', '/work', 'docker.io/kicad/kicad:10.0.5-full', 'kicad-cli', 'pcb', 'export', 'glb', '"
+   "glb absent after exit 137: 02:45:52: Font 'Harry Fatt' not found; substituting 'DejaVu Sans Book'."
   ],
   "path": "DecenTKL/Keyboard/DecentUSB.kicad_pcb",
-  "repo": "bleroy/3d-junkyard"
+  "png": "5b5db36645c66ffd4844720e555a1939",
+  "png_renderer": "kicad10.0.5-full/render/high-persp-rot-30,0,25-transparent-1400x900/2",
+  "repo": "bleroy/3d-junkyard",
+  "uploaded": [
+   "png"
+  ]
  },
  "decentkl-numpad\tDecenTKL/NumPad/DecentNumPad.kicad_pcb": {
   "board_sha256": "0a07cf1ee911edf643b599c8f5274e9d66394ef4697dd13b9ea6dbdac2a61abb",
