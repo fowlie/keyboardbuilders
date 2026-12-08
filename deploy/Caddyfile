@@ -150,8 +150,8 @@ keyboardbuilders.net {
   # kb_human cookie. Never limit how many filters a person uses.
   # A CHEAP GATE IN FRONT OF IT, 2026-12-07: ~15 cookieless filtered lists/s from ~930 IPs
   # held the app at its memory cap and served 502s, because every one reached the app. A
-  # filtered list with no kb_human cookie at all gets this page from Caddy; its button sets
-  # kb_human=pending and reloads, and the app's check then replaces it with a signed one.
+  # filtered list with no kb_human cookie gets the app's checkbox page, served from here: the
+  # widget fetches /human/challenge only when ticked, so an untouched page costs the app nothing.
   @noHumanCookie {
     path /designs
     expression {query} != ""
@@ -163,25 +163,24 @@ keyboardbuilders.net {
     header Content-Type "text/html; charset=utf-8"
     respond 200 {
       body <<PAGE
-        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Keyboard Builders</title>
-        <p id="m">Loading&hellip;</p>
-        <script src="/c.js"></script>
+        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Filtered designs</title>
+        <link rel="stylesheet" href="/app.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <main>
+        <h1>Just a moment</h1>
+        <p>Scrapers keep flooding the filtered lists, so they sit behind this box. Tick it once and your browser is let through for a year.</p>
+        <form id="human" method="post" action="/human">
+        <input type="hidden" name="back">
+        <altcha-widget challenge="/human/challenge" type="checkbox" auto="off"></altcha-widget>
+        <noscript><p>This check needs JavaScript. <a href="/designs">All designs</a> work without it.</p></noscript>
+        </form>
+        </main>
+        <script type="module" src="/vendor/altcha-3.8.0.min.js"></script>
+        <script>
+        var f = document.getElementById("human");
+        f.back.value = location.pathname + location.search;
+        f.querySelector("altcha-widget").addEventListener("verified", function () { f.submit(); });
+        </script>
         PAGE
-    }
-  }
-  handle /c.js {
-    header Content-Type "text/javascript; charset=utf-8"
-    header Cache-Control "public, max-age=86400"
-    respond 200 {
-      body <<ENDJS
-        var m = document.getElementById("m");
-        m.innerHTML = '<button type="button">Show these designs</button>';
-        m.firstChild.onclick = function () {
-          document.cookie = "kb_human=pending; Max-Age=3600; Path=/; SameSite=Lax; Secure";
-          if (/(^|;\s*)kb_human=/.test(document.cookie)) location.reload();
-          else m.innerHTML = 'Couldn\'t load these filters. <a href="/designs">See all designs</a>.';
-        };
-        ENDJS
     }
   }
 
