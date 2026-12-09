@@ -96,13 +96,15 @@
         ctx.setTransform(dpr * cam.k, 0, 0, dpr * cam.k, dpr * (width / 2 + cam.x), dpr * (height / 2 + cam.y));
 
         var dim = 1 - 0.88 * fade, i, lk, n;
-        ctx.lineWidth = 1 / Math.max(cam.k, 0.6);
+        var thin = 1 / Math.max(cam.k, 0.6);
         for (i = 0; i < links.length; i++) {
             lk = links[i];
             if (!active(lk.s) || !active(lk.t)) continue;
             var focus = inFocus(lk.s) && inFocus(lk.t) && (!hood || lk.s === hover || lk.t === hover);
-            ctx.globalAlpha = (focus ? 1 : dim) * (lk.kind === "based_on" ? 0.75 : 0.55);
-            ctx.strokeStyle = lk.kind === "based_on" ? colors.accent : colors.muted;
+            // Orange belongs to families, so only membership lines wear it.
+            ctx.globalAlpha = (focus ? 1 : dim) * (lk.kind === "based_on" ? 0.5 : 0.8);
+            ctx.strokeStyle = lk.kind === "based_on" ? colors.fg : colors.accent;
+            ctx.lineWidth = lk.kind === "based_on" ? thin : thin * 1.8;
             if (focus && hood) ctx.globalAlpha = 1;
             ctx.beginPath();
             ctx.moveTo(lk.s.x, lk.s.y);
@@ -159,13 +161,15 @@
 
     function arrow(lk) {
         var dx = lk.t.x - lk.s.x, dy = lk.t.y - lk.s.y, l = Math.sqrt(dx * dx + dy * dy) || 1;
-        var ux = dx / l, uy = dy / l, tipX = lk.t.x - ux * (lk.t.r + 1), tipY = lk.t.y - uy * (lk.t.r + 1), s = 4;
+        // Midway between the two dots: at the target, many arrows into one dot read as a ring.
+        var ux = dx / l, uy = dy / l, s = 4, m = (lk.s.r - lk.t.r + l + s * 1.6) / 2;
+        var tipX = lk.s.x + ux * m, tipY = lk.s.y + uy * m;
         ctx.beginPath();
         ctx.moveTo(tipX, tipY);
         ctx.lineTo(tipX - ux * s * 1.6 - uy * s, tipY - uy * s * 1.6 + ux * s);
         ctx.lineTo(tipX - ux * s * 1.6 + uy * s, tipY - uy * s * 1.6 - ux * s);
         ctx.closePath();
-        ctx.fillStyle = colors.accent;
+        ctx.fillStyle = colors.fg;
         ctx.fill();
     }
 

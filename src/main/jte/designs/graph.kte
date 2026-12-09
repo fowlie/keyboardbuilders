@@ -16,6 +16,7 @@
                 <span><i class="dot design"></i> Design</span>
                 <span><i class="dot family"></i> Family</span>
                 <span><i class="dot external"></i> Not in the catalog</span>
+                <span><i class="line member"></i> In the family</span>
                 <span><i class="line based"></i> Based on</span>
             </span>
         </div>
