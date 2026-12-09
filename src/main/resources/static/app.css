@@ -430,14 +430,12 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
 
 /* The owner's favourite detail: the board's drawing, small, in a frosted chip over its
    own photo. Fit to the chip on purpose -- it labels the photo, it does not compare. */
-.card-badge, .card-stars {
-    position: absolute;
-    right: 0.5rem;
+.card-badge, .card-stars, .card-tally {
     background: color-mix(in srgb, var(--card) 88%, transparent);
     backdrop-filter: blur(4px);
     color: var(--fg);
 }
-.card-badge { bottom: 0.5rem; width: 4.5rem; padding: 0.35rem 0.45rem; border-radius: 8px; }
+.card-badge { position: absolute; right: 0.5rem; bottom: 0.5rem; width: 4.5rem; padding: 0.35rem 0.45rem; border-radius: 8px; }
 .card-badge svg { display: block; width: 100%; height: auto; }
 
 /* CYCLING LAYOUTS (owner, 2026-11-25). A card with several drawn layouts stacks one frame
@@ -529,13 +527,20 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
 @keyframes count-of-4 { 0% { color: var(--fg); text-decoration-line: underline; } 25%, 100% { color: inherit; text-decoration-line: none; } }
 @keyframes count-of-5 { 0% { color: var(--fg); text-decoration-line: underline; } 20%, 100% { color: inherit; text-decoration-line: none; } }
 @keyframes count-of-6 { 0% { color: var(--fg); text-decoration-line: underline; } 16.667%, 100% { color: inherit; text-decoration-line: none; } }
-.card-stars {
-    top: 0.5rem;
+/* Stars and the heart, top right over the photo. The corner lets clicks through to the
+   card's link, except on the heart. */
+.card-corner {
+    position: absolute; top: 0.5rem; right: 0.5rem; z-index: 1;
+    display: flex; gap: 0.35rem; align-items: center; pointer-events: none;
+}
+.card-stars, .card-tally {
+    display: inline-flex; align-items: center; gap: 0.25rem;
     padding: 0.2rem 0.55rem;
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
+    line-height: 1.4;
 }
 
 /* THE CARD'S HEART BUTTON (owner, 2026-11-27), bottom right. It replaced the "♥ 3" in
@@ -545,30 +550,26 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
    press; the button goes with it. */
 .card-wrap { position: relative; height: 100%; }
 .card-wrap .card-text { padding-bottom: 2.9rem; }
-.heart.card-heart {
-    position: absolute;
-    right: 0.9rem;
-    bottom: 0.85rem;
-    z-index: 1;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    padding: 0.2rem 0.65rem;
-    border: 1px solid var(--edge);
-    border-radius: 999px;
-    background: var(--card);
-    box-shadow: 0 2px 0 var(--edge);
-    font-size: 0.85rem;
-    font-weight: 600;
-    font-variant-numeric: tabular-nums;
-    color: var(--fg);
-}
-/* No "0": an empty heart already says nobody has yet (owner, 2026-12-09). */
+.card-tally .heart-icon, .card-heart .heart-icon { color: var(--accent); font-size: 0.95rem; line-height: 1; }
+/* No "0": nobody's heart, and not yours, shows nothing (owner, 2026-12-09). */
 .heart-count:empty { display: none; }
-.card-heart .heart-icon { color: var(--accent); font-size: 1rem; line-height: 1; }
+.card-tally:not(.mine):has(.heart-count:empty) { display: none; }
+.heart.card-heart {
+    position: absolute; right: 0.9rem; bottom: 0.85rem; z-index: 1;
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 2.1rem; height: 1.75rem;
+    border: 1px solid var(--edge); border-radius: 999px;
+    background: var(--card); box-shadow: 0 2px 0 var(--edge);
+}
+.card-heart .heart-icon { font-size: 1.05rem; }
 .heart.card-heart:not(:disabled):hover { border-color: var(--accent); }
 .heart.card-heart:not(:disabled):active { transform: translateY(2px); box-shadow: 0 0 0 var(--edge); }
 .heart.card-heart[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--card)); }
+/* On hover only where there is hover, as Compare is, but your own hearts always (owner, 2026-12-09). */
+@media (hover: hover) {
+    .card-wrap > .card-heart { opacity: 0; transition: opacity .12s; }
+    .card-wrap:hover > .card-heart, .card-wrap > .card-heart:focus-visible, .card-wrap > .card-heart[aria-pressed="true"] { opacity: 1; }
+}
 /* COMPARE, the bottom row's left end (owner, 2026-11-27): the heart's shape, so the row
    reads as two keys. A link, styled as a button, because without static/compare.js it is
    one. "Picked" while it waits for a second design. */
@@ -603,8 +604,8 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
 }
 .card-compare.page-compare:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--edge); }
 .card-compare.page-compare[hidden] { display: none; }
-.card-wrap:has(> .strip-card:hover) > .card-heart, .card-wrap:has(> .strip-card:hover) > .card-compare { transform: translateY(2px); }
-.card-wrap:has(> .strip-card:active) > .card-heart, .card-wrap:has(> .strip-card:active) > .card-compare { transform: translateY(5px); }
+.card-wrap:has(> .strip-card:hover) > :is(.card-corner, .card-heart, .card-compare) { transform: translateY(2px); }
+.card-wrap:has(> .strip-card:active) > :is(.card-corner, .card-heart, .card-compare) { transform: translateY(5px); }
 
 /* The bar a first Compare press shows, until the second (compare.js). */
 .compare-bar {

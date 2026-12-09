@@ -10,8 +10,9 @@
 // "kb-hearts-merged" names the login already merged, and a signed-out page clears it, so
 // hearts pressed while signed out are merged at the next sign-in.
 //
-// A press changes every button for that design on the page, count included, from the
-// total the server answers with -- no reload. A failed request puts it all back.
+// A press changes every button for that design on the page, and every count (a card's
+// count sits apart from its button, in `.card-tally`), from the total the server
+// answers with -- no reload. A failed request puts it all back.
 (function () {
     var KEY = "kb-hearts", MERGED = "kb-hearts-merged";
     var login = document.currentScript.getAttribute("data-login") || "";
@@ -32,9 +33,16 @@
         btn.setAttribute("aria-pressed", on ? "true" : "false");
         btn.querySelector(".heart-icon").textContent = on ? "♥" : "♡";
     }
+    function tallies(slug) {
+        return Array.prototype.slice.call(document.querySelectorAll('.card-tally[data-slug="' + slug + '"]'));
+    }
+    function showTally(t, on) {
+        t.classList.toggle("mine", on);
+        t.querySelector(".heart-icon").textContent = on ? "♥" : "♡";
+    }
     function paint(slug, on, count) {
-        buttons(slug).forEach(function (b) {
-            show(b, on);
+        buttons(slug).concat(tallies(slug)).forEach(function (b) {
+            if (b.classList.contains("card-tally")) showTally(b, on); else show(b, on);
             var c = b.querySelector(".heart-count");
             if (c && count != null) c.textContent = count > 0 ? count : "";
         });
@@ -44,6 +52,9 @@
         buttons().forEach(function (b) {
             show(b, list.indexOf(b.getAttribute("data-slug")) !== -1);
             b.disabled = false;
+        });
+        document.querySelectorAll(".card-tally[data-slug]").forEach(function (t) {
+            showTally(t, list.indexOf(t.getAttribute("data-slug")) !== -1);
         });
     }
 

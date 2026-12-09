@@ -31,12 +31,10 @@
             <%-- The owner's favourite detail: the board's own drawing, small, over its
                  photo. Fit to its chip on purpose -- a label, not a size comparison. --%>
             @if(card.drawn)<span class="card-badge">${picture}</span>@endif
-            @if(card.row.stars != null)<span class="card-stars" title="GitHub stars">&#9733; ${card.row.stars}</span>@endif
         </span>
     @else
         <span class="card-photo no-photo">
             <span class="card-drawn">${picture}</span>
-            @if(card.row.stars != null)<span class="card-stars" title="GitHub stars">&#9733; ${card.row.stars}</span>@endif
         </span>
     @endif
     <span class="card-text">
@@ -61,10 +59,12 @@
      design. Off on the compare chooser's own cards, which already lead to a pair.
      NOFOLLOW for the design page's compare link's reason: 54,000 noindexed pairs. --%>
 @if(compare)<a class="card-compare" href="/designs/compare?a=${card.row.slug}" rel="nofollow" data-slug="${card.row.slug}" data-name="${card.row.name}">Compare</a>@endif
-<%-- THE HEART BUTTON, BOTTOM RIGHT, BESIDE THE LINK AND NOT IN IT (owner, 2026-11-27): a
-     count in the photo's chip "doesn't look clickable", so it is a real button with an
-     edge, and it carries the count the chip used to. A button inside an <a> is invalid
-     HTML, hence `.card-wrap`; app.css places it and leaves the card text room for it.
-     Disabled until static/hearts.js wakes it, so without JS the count still reads. --%>
-<button type="button" class="heart card-heart" data-slug="${card.row.slug}" aria-pressed="false" disabled title="Heart ${card.row.name}"><span class="heart-icon" aria-hidden="true">&#9825;</span>@if(card.row.hearts != null) <span class="heart-count">${if ((card.row.hearts ?: 0) > 0) card.row.hearts.toString() else ""}</span>@endif</button>
+<%-- HEARTS (owner, 2026-12-09): the count top right beside the stars, the button to
+     heart it bottom right. A button inside an <a> is invalid HTML, so both sit outside
+     the link, in `.card-wrap`. Disabled until static/hearts.js wakes it. --%>
+<span class="card-corner">
+@if(card.row.hearts != null)<span class="card-tally" data-slug="${card.row.slug}" title="Hearts"><span class="heart-icon" aria-hidden="true">&#9825;</span> <span class="heart-count">${if ((card.row.hearts ?: 0) > 0) card.row.hearts.toString() else ""}</span></span>@endif
+@if(card.row.stars != null)<span class="card-stars" title="GitHub stars">&#9733; ${card.row.stars}</span>@endif
+</span>
+<button type="button" class="heart card-heart" data-slug="${card.row.slug}" aria-pressed="false" disabled title="Heart ${card.row.name}" aria-label="Heart ${card.row.name}"><span class="heart-icon" aria-hidden="true">&#9825;</span></button>
 </div>
