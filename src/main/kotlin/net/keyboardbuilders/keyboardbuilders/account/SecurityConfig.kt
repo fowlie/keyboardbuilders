@@ -56,7 +56,8 @@ class SecurityConfig {
             // NO `no-store` ON EVERY RESPONSE. Spring Security's default would stop browsers
             // keeping /app.css, which is served without Cache-Control on purpose (Head.kt),
             // and it would override nothing the asset controllers set themselves.
-            .headers { it.cacheControl { c -> c.disable() } }
+            // SAMEORIGIN, not DENY: the design graph shows a design page in an iframe.
+            .headers { it.cacheControl { c -> c.disable() }.frameOptions { f -> f.sameOrigin() } }
             .exceptionHandling { it.accessDeniedHandler(ExpiredSessionsMoveOn(logout)) }
         return http.build()
     }

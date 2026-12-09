@@ -2,8 +2,8 @@
    Cards and buttons are keys: a raised face with a bottom edge that presses on hover.
 
    ux.md §7.3 says one accent, everything else greyscale, and that still holds for every
-   link and control. THE ONE EXCEPTION is the home page's four answers, which each wear a
-   colour from one keycap set (`--k1`..`--k4`) -- owner's pick, and confined to those
+   link and control. THE ONE EXCEPTION is the home page's answer tiles, which each wear a
+   colour from one keycap set (`--k1`..`--k5`) -- owner's pick, and confined to those
    tiles so the accent keeps meaning "you can press this". §7.4: dark mode follows the OS.
 
    The two faces are served from /vendor/fonts under their own OFL licences, not fetched
@@ -45,12 +45,12 @@
     --bar: #1d1d22;
     --display: "Space Grotesk", system-ui, sans-serif;
     /* One keycap set for the home page's answers: a red, a teal, a mustard, a navy. */
-    --k1: #e0492a; --k2: #2a9d8f; --k3: #e2a93b; --k4: #3d5a98;
+    --k1: #e0492a; --k2: #2a9d8f; --k3: #e2a93b; --k4: #3d5a98; --k5: #8a56b0;
 
     /* The narrowest a keyboard card may get, and so the one place deciding how many
        columns every grid of them lands on: three on a laptop, one on a phone. Not used
-       by the home page's `.answers`, which are four answers to a question rather than
-       cards for keyboards, and sit in one row of four on purpose. */
+       by the home page's `.answers`, three answers to a question and the graph's tile rather
+       than cards for keyboards, which sit in one row of four on purpose. */
     --card-min: 15.5rem;}
 
 @media (prefers-color-scheme: dark) {
@@ -65,7 +65,7 @@
         --sunk: #121317;
         --edge: #0a0b0d;
         --bar: #0b0c0f;
-        --k1: #ff6b4a; --k2: #3cc1b1; --k3: #f2bd52; --k4: #6f8fd6;
+        --k1: #ff6b4a; --k2: #3cc1b1; --k3: #f2bd52; --k4: #6f8fd6; --k5: #b48ae0;
     }
 }
 
@@ -563,6 +563,8 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
     font-variant-numeric: tabular-nums;
     color: var(--fg);
 }
+/* No "0": an empty heart already says nobody has yet (owner, 2026-12-09). */
+.heart-count:empty { display: none; }
 .card-heart .heart-icon { color: var(--accent); font-size: 1rem; line-height: 1; }
 .heart.card-heart:not(:disabled):hover { border-color: var(--accent); }
 .heart.card-heart:not(:disabled):active { transform: translateY(2px); box-shadow: 0 0 0 var(--edge); }
@@ -588,6 +590,19 @@ a.card { display: flex; flex-direction: column; align-items: stretch; gap: 0; pa
 .card-compare:hover { border-color: var(--accent); }
 .card-compare:active { transform: translateY(2px); box-shadow: 0 0 0 var(--edge); }
 .card-compare.picked { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--card)); }
+/* ON HOVER ONLY where there is hover (owner, 2026-12-09): fifty Compare keys in a list is
+   noise while scanning. Always there on touch, and on every card once one is picked. */
+@media (hover: hover) {
+    .card-wrap > .card-compare { opacity: 0; transition: opacity .12s; }
+    .card-wrap:hover > .card-compare, .card-wrap > .card-compare:focus-visible, .comparing .card-wrap > .card-compare { opacity: 1; }
+}
+/* The same toggle on a design page and the compare page: a key in the row, not a card's corner. */
+.card-compare.page-compare {
+    position: static; display: inline-block; padding: 0.45rem 0.9rem; border-radius: 10px;
+    font: inherit; cursor: pointer; box-shadow: 0 4px 0 var(--edge); transition: transform .08s, box-shadow .08s;
+}
+.card-compare.page-compare:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--edge); }
+.card-compare.page-compare[hidden] { display: none; }
 .card-wrap:has(> .strip-card:hover) > .card-heart, .card-wrap:has(> .strip-card:hover) > .card-compare { transform: translateY(2px); }
 .card-wrap:has(> .strip-card:active) > .card-heart, .card-wrap:has(> .strip-card:active) > .card-compare { transform: translateY(5px); }
 
@@ -1121,7 +1136,7 @@ form.find button:active { transform: translateY(3px); box-shadow: 0 0 0 var(--en
    SOLID outline (never dashed: that is --unknown's look, ux.md 7.3), so the pair reads in
    greyscale; the accent on the outline is an extra, not the carrier. */
 h1 .vs { color: var(--muted); font-weight: 400; }
-.compare-actions { margin: -0.5rem 0 1.5rem; color: var(--muted); }
+.compare-actions { margin: 0.25rem 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0.6rem 0.5rem; }
 .layout-choice { margin: 0 0 0.5rem; font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
 .layout-choice-label { color: var(--muted); }
 .layout-choice[hidden], .compare-controls[hidden], .compare-toggle[hidden] { display: none; }
@@ -1308,16 +1323,6 @@ table.compare tr.same td { color: var(--muted); }
 
 /* A rule either side of the words, so "or" reads as the fork between the box and
    the tiles rather than as a heading over the tiles alone. */
-.answers-or {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    color: var(--muted);
-    font-size: 0.85rem;
-    margin: 0 0 1rem;
-}
-.answers-or::before, .answers-or::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
-
 .answers {
     list-style: none;
     margin: 0 0 1.25rem;
@@ -1335,6 +1340,7 @@ table.compare tr.same td { color: var(--muted); }
 .answers li:nth-child(4n+2) .answer { --k: var(--k2); }
 .answers li:nth-child(4n+3) .answer { --k: var(--k3); }
 .answers li:nth-child(4n+4) .answer { --k: var(--k4); }
+.answers li .answer.answer-graph { --k: var(--k5); }
 .answer {
     --k-edge: color-mix(in srgb, var(--k) 60%, black);
     display: flex;
@@ -1371,7 +1377,8 @@ table.compare tr.same td { color: var(--muted); }
 .answer-blurb { color: var(--muted); font-size: 0.85rem; }
 .answer-count {
     margin-top: auto;
-    padding: 0.2rem 0.75rem;
+    padding: 0.2rem 0.65rem;
+    white-space: nowrap;
     border: 1px solid color-mix(in srgb, var(--k) 40%, var(--card));
     border-radius: 999px;
     background: var(--card);
@@ -1728,6 +1735,25 @@ table.compare tr.same td { color: var(--muted); }
 .based-on { margin: 0.1rem 0 0; color: var(--muted); font-size: 0.9rem; }
 .based-on a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .based-on a:hover { color: var(--accent); }
+.graph-link { margin: 0.1rem 0 0; font-size: 0.9rem; }
+.graph-link a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.graph-link a:hover { color: var(--accent); }
+.family-source:has(+ .graph-link) { margin-bottom: 0.25rem; }
+.family-source + .graph-link { margin-bottom: 1.5rem; }
+/* Getting the board, under the facts: the files as the page's one filled key, shops beside it. */
+.get-it { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem 0.5rem; }
+.get {
+    display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1rem;
+    border: 1px solid var(--edge); border-radius: 10px; background: var(--card); color: var(--fg);
+    text-decoration: none; font-weight: 600; box-shadow: 0 4px 0 var(--edge);
+    transition: transform .08s, box-shadow .08s;
+}
+.get:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--edge); }
+.get-files { background: var(--accent); border-color: color-mix(in srgb, var(--accent) 70%, #000); color: #fff;
+    box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 60%, #000); }
+.get-files:hover { box-shadow: 0 2px 0 color-mix(in srgb, var(--accent) 60%, #000); }
+.get-host { font-weight: 400; opacity: 0.8; font-size: 0.85em; }
+.get .ext { flex: none; }
 /* #107: same quiet line as based-on, one step below the byline. */
 /* The title and its family on one line, wrapping under it when the name is long. */
 .title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.5rem; }
@@ -2129,3 +2155,79 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
 .picks-tabs [role="tab"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /* `.strip` sets display: grid, which beats the browser's own [hidden] rule. */
 .picks [hidden] { display: none; }
+
+/* DESIGN GRAPH, /designs/graph. The canvas is static/graph.js's. */
+.graph-head .summary { margin-top: 0.25rem; color: var(--muted); }
+.graph-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0.9rem 0; font-size: 0.9rem; }
+.graph-controls input[type="search"] {
+    font: inherit; padding: 0.4rem 0.6rem; min-width: 14rem;
+    border: 1px solid var(--edge); border-radius: 6px; background: var(--card); color: var(--fg);
+}
+.graph-controls label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.graph-legend { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 1rem; color: var(--muted); }
+.graph-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.graph-legend .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+.graph-legend .dot.design { background: var(--muted); }
+.graph-legend .dot.family { background: var(--accent); }
+.graph-legend .dot.external { border: 1.5px dashed var(--muted); width: 0.5rem; height: 0.5rem; }
+.graph-legend .line.based { width: 1.1rem; height: 0; border-top: 2px solid color-mix(in srgb, var(--accent) 55%, var(--muted)); display: inline-block; }
+.graph {
+    position: relative; height: max(30rem, calc(100vh - 16rem));
+    border: 1px solid var(--rule); border-radius: 10px; overflow: hidden;
+    background: var(--sunk); touch-action: none;
+}
+.graph canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+.graph canvas.dragging { cursor: grabbing; }
+.graph canvas.over { cursor: pointer; }
+.graph-panel {
+    position: absolute; top: 0; right: 0; bottom: 0; width: min(46%, 40rem);
+    display: flex; flex-direction: column; background: var(--bg);
+    border-left: 1px solid var(--rule); box-shadow: -8px 0 24px rgb(0 0 0 / 0.08);
+}
+.graph-panel { z-index: 3; }
+.graph-panel[hidden] { display: none; }
+.graph-panel.max { width: 100% !important; }
+.gp-resize { position: absolute; top: 0; bottom: 0; left: -5px; width: 10px; cursor: ew-resize; z-index: 1; touch-action: none; }
+.gp-resize::after { content: ""; position: absolute; top: 50%; left: 3px; width: 4px; height: 2.5rem; margin-top: -1.25rem; border-radius: 2px; background: var(--rule); transition: background .12s; }
+.gp-resize:hover::after, .graph-panel.resizing .gp-resize::after { background: var(--accent); }
+.graph-panel.max .gp-resize { display: none; }
+.gp-buttons { display: inline-flex; align-items: center; gap: 0.15rem; }
+.gp-max { border: 0; background: none; color: var(--muted); padding: 0.35rem 0.45rem; cursor: pointer; border-radius: 6px; display: inline-flex; }
+.gp-max:hover { color: var(--fg); background: var(--sunk); }
+.gp-max .gp-max-off, .graph-panel.max .gp-max .gp-max-on { display: none; }
+.graph-panel.max .gp-max .gp-max-off { display: inline; }
+.graph-panel iframe { flex: 1; width: 100%; border: 0; background: var(--bg); }
+.gp-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.4rem 0.5rem 0.4rem 1rem; border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+.gp-full { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.gp-full:hover { color: var(--accent); }
+.gp-close { border: 0; background: none; color: var(--muted); font-size: 1.5rem; line-height: 1; padding: 0.1rem 0.5rem; cursor: pointer; border-radius: 6px; }
+.gp-close:hover { color: var(--fg); background: var(--sunk); }
+@media (max-width: 44rem) {
+    .graph-panel { position: fixed; inset: 0; width: auto !important; z-index: 50; border: 0; }
+    .gp-resize, .gp-max { display: none; }
+}
+/* A page inside the graph's panel: no header or footer, and no way back to where it already is. */
+.embedded main { padding-top: 1.25rem; }
+.embedded .crumb, .embedded .graph-link, .embedded .graph-sep { display: none; }
+.graph-card {
+    position: absolute; z-index: 2; width: 17rem; pointer-events: none;
+    background: var(--card); color: var(--fg); border: 1px solid var(--edge); border-radius: 10px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); overflow: hidden;
+    opacity: 0; transform: translateY(4px); transition: opacity 0.12s, transform 0.12s;
+}
+.graph-card.shown { opacity: 1; transform: none; pointer-events: auto; cursor: pointer; }
+.graph-card .card-compare.gc-compare { position: static; display: inline-block; margin-top: 0.6rem; font: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+.graph-card .gc-picture { display: block; aspect-ratio: 16 / 10; background: var(--sunk); }
+.graph-card .gc-picture img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.graph-card .gc-picture svg { width: 100%; height: 100%; padding: 0.75rem; box-sizing: border-box; }
+.graph-card .gc-text { display: block; padding: 0.65rem 0.8rem 0.75rem; }
+.graph-card .gc-name { font-family: var(--display); font-weight: 600; font-size: 1.05rem; }
+.graph-card .gc-by { color: var(--muted); font-size: 0.85rem; margin-left: 0.35rem; }
+.graph-card .gc-kind { color: var(--accent); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 0.15rem; }
+.graph-card .gc-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.45rem; }
+.graph-card .gc-chips span { font-size: 0.75rem; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--sunk); color: var(--muted); }
+.graph-card .gc-summary {
+    margin: 0.5rem 0 0; font-size: 0.85rem; line-height: 1.4; color: var(--muted);
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.graph-card .gc-rel { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--muted); }

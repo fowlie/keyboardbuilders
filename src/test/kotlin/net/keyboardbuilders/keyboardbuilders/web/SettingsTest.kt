@@ -129,14 +129,4 @@ class SettingsTest {
     fun `a design with no render keeps its photo whatever the choice`() {
         assertTrue("""data-hero="photo"""" in html("/designs/junco", renderFirst))
     }
-
-    // -- the top bar --------------------------------------------------------------------
-
-    @Test
-    fun `every page links to settings, in the bar and in the small-screen menu`() {
-        val header = html("/designs").substringAfter("<header").substringBefore("</header>")
-
-        assertEquals(2, Regex("""href="/settings"""").findAll(header).count(), header)
-        assertTrue("""<details class="menu">""" in header, header)
-    }
 }

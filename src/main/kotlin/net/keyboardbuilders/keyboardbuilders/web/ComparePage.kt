@@ -66,27 +66,10 @@ data class ComparePage(
     val views: List<CompareView>,
     val rows: List<CompareRow>,
     val shared: Int,
-) {
-    val changeB: String get() = compareHref(a.slug)
-    val changeA: String get() = compareHref(b.slug)
-}
-
-/** The chooser: `/designs/compare?a=…` with no second board yet. */
-data class CompareChooser(
-    val a: CompareSide,
-    val q: String,
-    /** Search results for [q], or "boards like this" when nothing was typed. */
-    val candidates: List<CompareCandidate>,
-    /** True when the reader asked to compare a board with itself. */
-    val sameTwice: Boolean,
 )
 
-/** One board on offer: the card it has everywhere else, where it leads, and why it is here. */
-data class CompareCandidate(val card: DesignCard, val href: String, val reason: String?)
-
 /** Alphabetical, so a pair has one URL; `#swap` keeps [first] the filled board. */
-internal fun compareHref(first: String, second: String? = null): String = when {
-    second == null -> "/designs/compare?a=$first"
+internal fun compareHref(first: String, second: String): String = when {
     first <= second -> "/designs/compare?a=$first&b=$second"
     else -> "/designs/compare?a=$second&b=$first#swap"
 }

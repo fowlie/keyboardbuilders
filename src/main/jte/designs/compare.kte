@@ -9,9 +9,12 @@
     <p class="crumb"><a href="/designs/${page.a.slug}">&larr; ${page.a.name}</a></p>
 
     <h1><span class="vs-a">${page.a.name}</span> <span class="vs">vs</span> <span class="vs-b">${page.b.name}</span></h1>
+    <%-- The Compare toggle (static/compare.js): it picks one board, the reader finds the other. --%>
     <p class="compare-actions">
-        <a href="${page.changeB}" rel="nofollow">Compare ${page.a.name} with another board</a> &middot;
-        <a href="${page.changeA}" rel="nofollow">Compare ${page.b.name} with another board</a>
+        @for(side in listOf(page.a, page.b))
+            <button type="button" class="card-compare page-compare" hidden data-slug="${side.slug}" data-name="${side.name}"
+                    data-label="Compare ${side.name} with another board">Compare ${side.name} with another board</button>
+        @endfor
     </p>
 
     <%-- These change only the part after #, so they need the script below. --%>

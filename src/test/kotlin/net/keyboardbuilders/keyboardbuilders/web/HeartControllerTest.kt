@@ -100,17 +100,15 @@ class HeartControllerTest {
     }
 
     /**
-     * ZERO SHOWS TOO, owner 2026-10-01: *"that will quickly change. since the reddit posting,
-     * I've had 500 visitors in 3 days."* A first version drew nothing below one heart, to
-     * keep "♥ 0" off hundreds of cards; with that many visitors the counts fill in fast,
-     * and a zero says the design can be hearted.
+     * NO ZERO, owner 2026-12-09, reversing 2026-10-01's "zero shows too": a row of "♡ 0"
+     * read as nobody being here. The empty heart still says it can be hearted, and the
+     * span stays so static/hearts.js can fill in the first heart.
      */
     @Test
-    fun `a card for a design nobody has hearted shows zero hearts`() {
+    fun `a card for a design nobody has hearted shows the heart without a count`() {
         val card = card(mockMvc.get("/designs?q=sweep").andReturn().response.contentAsString, "sweep-high")
         assertTrue(card.isNotEmpty())
-        assertTrue(Regex("""class="heart-count">0<""").containsMatchIn(card),
-            "an unhearted card hides its heart count: $card")
+        assertTrue(Regex("""class="heart-count"></span>""").containsMatchIn(card), card)
     }
 
     /**

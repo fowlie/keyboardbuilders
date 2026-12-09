@@ -35,8 +35,8 @@ class KailhXTest {
 
     @Test
     fun `filtering by Kailh X finds the Kailh X board`() {
-        val found = Regex("""href="/designs/([a-z0-9-]+)"""")
-            .findAll(page("/designs?switch_footprint=kailh_x").substringBefore("<footer")) // not /designs/families
+        val found = Regex("""href="/designs/(?!graph")([a-z0-9-]+)"""")
+            .findAll(page("/designs?switch_footprint=kailh_x").substringBefore("<footer")) // not /designs/families or /designs/graph
             .map { it.groupValues[1] }.toSet()
 
         assertEquals(setOf("bad-wings-slim"), found)

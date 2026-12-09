@@ -1,0 +1,42 @@
+@import net.keyboardbuilders.keyboardbuilders.web.Head
+@import net.keyboardbuilders.keyboardbuilders.web.SiteUrl
+@param head: Head
+@param site: SiteUrl
+
+<%-- No backticks in this file: one closes the raw string below. The drawing is
+     static/graph.js, which reads /designs/graph.json. --%>
+@template.layout(head = head, site = site, wide = true, content = @`
+    <div class="graph-head">
+        <h1>Family tree</h1>
+        <p class="summary">Which keyboard was based on which. Hover a dot to see the board, click to read about it.</p>
+        <div class="graph-controls">
+            <input type="search" id="graph-find" placeholder="Find a design" aria-label="Find a design" autocomplete="off">
+            <label><input type="checkbox" id="graph-orphans" checked> Unlinked designs</label>
+            <span class="graph-legend">
+                <span><i class="dot design"></i> Design</span>
+                <span><i class="dot family"></i> Family</span>
+                <span><i class="dot external"></i> Not in the catalog</span>
+                <span><i class="line based"></i> Based on</span>
+            </span>
+        </div>
+    </div>
+    <div class="graph" id="graph" data-src="/designs/graph.json">
+        <canvas aria-label="Graph of keyboard designs and how they relate"></canvas>
+        <div class="graph-card" hidden></div>
+        <aside class="graph-panel" hidden>
+            <div class="gp-resize" title="Drag to resize"></div>
+            <div class="gp-bar">
+                <a class="gp-full" href="/designs">Open the full page</a>
+                <span class="gp-buttons">
+                    <button type="button" class="gp-max" aria-label="Maximize" title="Maximize" aria-pressed="false">
+                        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect class="gp-max-on" x="2.5" y="2.5" width="11" height="11" rx="1.5"/><path class="gp-max-off" d="M5.5 2.5h8v8M2.5 5.5h8v8h-8z"/></svg>
+                    </button>
+                    <button type="button" class="gp-close" aria-label="Close" title="Close">&times;</button>
+                </span>
+            </div>
+            <iframe title="Design"></iframe>
+        </aside>
+        <noscript><p class="summary">The graph needs JavaScript.</p></noscript>
+    </div>
+    <script src="${site.graphScript}" defer></script>
+`)

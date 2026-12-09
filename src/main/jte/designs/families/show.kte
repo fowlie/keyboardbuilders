@@ -25,6 +25,7 @@
     <p class="family-source">${family.sourceIntro}
         <a class="external" href="${family.source}" rel="nofollow noopener" target="_blank" title="Opens in a new tab">${family.sourceLabel}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>.
     </p>
+    <p class="graph-link"><a href="/designs/graph?family=${family.slug}">See it in the family tree &rarr;</a></p>
 
     <%-- THE COMPARE PAGE'S TABLE, one column per variant instead of two: the same
          scroller, the same pinned label column, and a gap rendered the way every other

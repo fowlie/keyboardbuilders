@@ -36,7 +36,7 @@
         buttons(slug).forEach(function (b) {
             show(b, on);
             var c = b.querySelector(".heart-count");
-            if (c && count != null) c.textContent = count;
+            if (c && count != null) c.textContent = count > 0 ? count : "";
         });
     }
     function wake() {

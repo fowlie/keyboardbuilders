@@ -66,5 +66,5 @@
      edge, and it carries the count the chip used to. A button inside an <a> is invalid
      HTML, hence `.card-wrap`; app.css places it and leaves the card text room for it.
      Disabled until static/hearts.js wakes it, so without JS the count still reads. --%>
-<button type="button" class="heart card-heart" data-slug="${card.row.slug}" aria-pressed="false" disabled title="Heart ${card.row.name}"><span class="heart-icon" aria-hidden="true">&#9825;</span>@if(card.row.hearts != null) <span class="heart-count">${card.row.hearts}</span>@endif</button>
+<button type="button" class="heart card-heart" data-slug="${card.row.slug}" aria-pressed="false" disabled title="Heart ${card.row.name}"><span class="heart-icon" aria-hidden="true">&#9825;</span>@if(card.row.hearts != null) <span class="heart-count">${if ((card.row.hearts ?: 0) > 0) card.row.hearts.toString() else ""}</span>@endif</button>
 </div>

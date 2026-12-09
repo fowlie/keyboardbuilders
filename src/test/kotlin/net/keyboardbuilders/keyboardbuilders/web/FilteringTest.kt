@@ -30,7 +30,8 @@ class FilteringTest {
     private fun page(query: String) = mockMvc.get("/designs$query").andReturn().response
     private fun rows(html: String) =
         // Before the footer: its "Keyboard families" link is /designs/families, not a row.
-        Regex("""href="/designs/[a-z0-9-]+"""").findAll(html.substringBefore("<footer")).count()
+        // Nor is the count line's /designs/graph.
+        Regex("""href="/designs/(?!graph")[a-z0-9-]+"""").findAll(html.substringBefore("<footer")).count()
 
     /**
      * The size of the RESULT SET, from the count the page prints — not the number of rows

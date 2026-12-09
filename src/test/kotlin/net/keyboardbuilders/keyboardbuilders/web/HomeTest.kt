@@ -175,12 +175,19 @@ class HomeTest {
         assertTrue(question < html.indexOf("<ul class=\"answers\">"), "the answers came before the question")
     }
 
+    /** Beside the four filter answers, not one of them: it leads to the graph, not a list. */
+    @Test
+    fun `a tile beside the answers opens the design graph`() {
+        val tiles = home().substringAfter("<ul class=\"answers\">").substringBefore("</ul>")
+        assertTrue("""<a class="answer answer-graph" href="/designs/graph">""" in tiles, tiles.takeLast(600))
+    }
+
     /** Both sides of the corpus, so the answers are a way in and not a highlight reel. */
     @Test
     fun `the answers are real links into the facet grammar`() {
         val links = answers(home()).map { it.href }
 
-        assertTrue(links.size >= 4, "expected several answers, got $links")
+        assertTrue(links.size >= 3, "expected several answers, got $links")
         assertTrue(links.all { it.startsWith("/designs?") }, links.toString())
         assertTrue(links.any { "body=split" in it }, links.toString())
     }
@@ -226,13 +233,12 @@ class HomeTest {
         }
     }
 
-    /** The owner's picks (2026-12-02: the Redox for "Split in two"). A pick that stops being
+    /** The owner's picks (2026-12-02; "Split in two" and its Redox went 2026-12-09). A pick that stops being
      *  drawn falls back to the ranked rule without a sound, so this is where it shows. */
     @Test
     fun `an answer draws the board the owner picked for it`() {
         val pictured = answers(home()).associate { it.href to it.pictured }
 
-        assertEquals("redox rev1", pictured["/designs?body=split"])
         assertEquals("Sweep 2", pictured["/designs?body=split&keys=21-36"])
     }
 

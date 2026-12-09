@@ -44,7 +44,8 @@
     <%-- Bound to a local because Kotlin will not smart-cast a nullable public property
          from another module, and the generated template IS another module. --%>
     !{val unrecorded = group.unrecorded}
-    @if(unrecorded != null)
+    <%-- Not at zero unless chosen: "Not recorded 0" told a reader nothing (owner, 2026-12-09). --%>
+    @if(unrecorded != null && (unrecorded.count > 0 || unrecorded.selected))
         <%-- THE DIVIDER IS THE DESIGN. Above it, facts about the keyboard; below it,
              facts about our database. Conflating them is how a catalogue teaches people
              that a gap in its own coverage is a property of the world. --%>

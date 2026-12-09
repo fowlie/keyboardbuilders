@@ -28,7 +28,7 @@ class FooterTest {
     fun `the footer links to every page the top bar does`() {
         for (path in listOf("/", "/designs", "/about")) {
             val footer = footer(path)
-            for (href in listOf("/designs", "/favorites", "/settings")) {
+            for (href in listOf("/designs", "/designs/graph", "/learn", "/favorites", "/settings")) {
                 assertTrue("""href="$href"""" in footer, "$path: no $href in the footer")
             }
         }

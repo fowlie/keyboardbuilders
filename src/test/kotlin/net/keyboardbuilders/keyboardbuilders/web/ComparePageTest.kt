@@ -270,15 +270,6 @@ class ComparePageTest {
         assertTrue(Regex("""Choc Split</a>[^<]*, outlined""").containsMatchIn(view), view)
     }
 
-    /** 2026-12-07: a crawler walked ~500 layout/swap/diff URLs from one pair in a night. */
-    @Test
-    fun `a comparison links to no other comparison, only to choosing again`() {
-        val page = html("a=mx-split&b=twin-split")
-        val compareLinks = Regex("""href="(/designs/compare[^"]*)"""").findAll(page).map { it.groupValues[1] }.toSet()
-
-        assertEquals(setOf("/designs/compare?a=mx-split", "/designs/compare?a=twin-split"), compareLinks)
-    }
-
     // -- the URL --------------------------------------------------------------------
 
     @Test
@@ -305,11 +296,9 @@ class ComparePageTest {
 
     /** ~54,000 pairs, all near-duplicates of two design pages. Never indexed. */
     @Test
-    fun `the comparison and the chooser are both noindex`() {
-        for (query in listOf("a=choc-split&b=mx-split", "a=mx-split")) {
-            val head = html(query).substringAfter("<head>").substringBefore("</head>")
-            assertTrue("""<meta name="robots" content="noindex, follow">""" in head, query)
-        }
+    fun `the comparison is noindex`() {
+        val head = html("a=choc-split&b=mx-split").substringAfter("<head>").substringBefore("</head>")
+        assertTrue("""<meta name="robots" content="noindex, follow">""" in head)
     }
 
     /** And closed to crawlers from the first deploy -- the facet flood (2026-09-08) was
@@ -327,31 +316,23 @@ class ComparePageTest {
 
     // -- choosing the second board --------------------------------------------------
 
+    /** The chooser page went 2026-12-09 (owner): the Compare toggle picks the second board. */
     @Test
-    fun `without a second design, the page lets you find one by name`() {
-        val page = html("a=mx-split&q=choc")
-
-        assertTrue("""name="q"""" in page, "no search box")
-        assertTrue("""href="/designs/compare?a=choc-split&amp;b=mx-split#swap"""" in page, page)
-        assertFalse("=unibody" in page, "a name that does not match was offered")
+    fun `one design, or the same one twice, goes to that design's page`() {
+        for (query in listOf("a=mx-split", "a=mx-split&b=mx-split", "a=old-mx")) {
+            val response = mockMvc.get("/designs/compare?$query").andReturn().response
+            assertEquals(301, response.status, query)
+            assertEquals("/designs/mx-split", response.getHeader("Location"), query)
+        }
     }
 
     @Test
-    fun `the same design twice goes back to choosing`() {
-        val page = html("a=mx-split&b=mx-split")
-
-        assertTrue("""name="q"""" in page)
-        assertFalse("""class="silhouette overlay"""" in page)
-    }
-
-    /** Followed, not matched, so a hand-built href with the wrong slug fails here. */
-    @Test
-    fun `the design page links to the comparison, and the link resolves`() {
+    fun `the design page has the compare toggle the cards have`() {
         val page = mockMvc.get("/designs/mx-split").andReturn().response.contentAsString
 
-        val href = Regex("""href="(/designs/compare\?a=[a-z0-9-]+)"""").find(page)?.groupValues?.get(1)
-        assertEquals("/designs/compare?a=mx-split", href, "no compare link on the design page")
-        assertEquals(200, mockMvc.get(href!!).andReturn().response.status)
+        val toggle = Regex("""<button [^>]*class="card-compare page-compare"[^>]*>""").find(page)?.value
+        assertTrue(toggle != null, "no compare toggle on the design page")
+        assertTrue("""data-slug="mx-split"""" in toggle, toggle)
     }
 
     private fun overlays(page: String) = Regex("""class="silhouette overlay"""").findAll(page).count()

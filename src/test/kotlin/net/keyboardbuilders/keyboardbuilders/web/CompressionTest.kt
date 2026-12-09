@@ -63,6 +63,14 @@ class CompressionTest {
         )
     }
 
+    @Test
+    fun `the design graph's data is gzipped`() {
+        val response = get("/designs/graph.json", acceptGzip = true)
+
+        assertEquals(200, response.statusCode())
+        assertEquals("gzip", response.encoding())
+    }
+
     /**
      * The no-JS path, `curl`, and anything else that does not negotiate must be
      * unaffected. A server that only serves compressed bytes is broken for them.

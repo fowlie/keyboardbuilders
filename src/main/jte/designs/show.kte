@@ -7,6 +7,7 @@
 @param hearts: Int = 0
 @param renderLeads: Boolean = false
 @param slot: net.keyboardbuilders.keyboardbuilders.community.PhotoSlot = net.keyboardbuilders.keyboardbuilders.community.PhotoSlot()
+@param graphHref: String? = null
 
 @template.layout(head = head, site = site, content = @`
     <p class="crumb"><a href="/designs">&larr; All designs</a></p>
@@ -52,7 +53,7 @@
              server's; whether YOU hearted it is this browser's or your account's, filled in
              by static/hearts.js. Disabled until then, so it does nothing without JS. --%>
         &middot; <button type="button" class="heart" data-slug="${design.slug}" aria-pressed="false" disabled
-                title="Heart this design to keep it in your favorites"><span class="heart-icon" aria-hidden="true">&#9825;</span> <span class="heart-count">${hearts}</span></button>
+                title="Heart this design to keep it in your favorites"><span class="heart-icon" aria-hidden="true">&#9825;</span> <span class="heart-count">${if (hearts > 0) hearts.toString() else ""}</span></button>
     </p>
 
     <%-- based_on, Forgejo #24. Absent for the common case (no explicit credit found) --
@@ -60,16 +61,21 @@
          An external ancestor (ticket 22) opens in a new tab and says so, same rule
          sources.kte already follows for a link that leaves the site; an internal one is
          a plain link to the page this site actually has for it. --%>
-    @if(!design.basedOn.isEmpty())
-        <p class="based-on">based on
-            @for((i, ancestor) in design.basedOn.withIndex())
-                @if(i > 0), @endif
-                @if(ancestor.external)
-                    <a class="external" href="${ancestor.href}" rel="nofollow noopener" target="_blank">${ancestor.name}<span class="ext" aria-hidden="true">&#8599;</span></a>
-                @else
-                    <a href="${ancestor.href}">${ancestor.name}</a>
-                @endif
-            @endfor
+    @if(!design.basedOn.isEmpty() || graphHref != null)
+        <p class="based-on">
+            @if(!design.basedOn.isEmpty())
+                based on
+                @for((i, ancestor) in design.basedOn.withIndex())
+                    @if(i > 0), @endif
+                    @if(ancestor.external)
+                        <a class="external" href="${ancestor.href}" rel="nofollow noopener" target="_blank">${ancestor.name}<span class="ext" aria-hidden="true">&#8599;</span></a>
+                    @else
+                        <a href="${ancestor.href}">${ancestor.name}</a>
+                    @endif
+                @endfor
+                @if(graphHref != null)<span class="graph-sep"> &middot; </span>@endif
+            @endif
+            @if(graphHref != null)<a class="graph-link" href="${graphHref}">See it in the family tree</a>@endif
         </p>
     @endif
 
@@ -78,15 +84,24 @@
          chips pushed the design's basic facts out of the first screenful. The chips are
          cheap to read and belong near the name, not after two pictures. --%>
     <p class="facts">
-        @for(chip in design.shape)
+        @for(chip in design.shape + design.electronics)
             <span>${chip}</span>
         @endfor
     </p>
-    <p class="facts">
-        @for(chip in design.electronics)
-            <span>${chip}</span>
-        @endfor
-    </p>
+
+    <%-- GETTING THE BOARD, before the picture (owner, 2026-12-09): the files, and every
+         shop someone checked sells it. Sources below still cites them all. --%>
+    !{val files = design.sources.firstOrNull()}
+    @if(files != null || !design.buy.isEmpty())
+        <p class="get-it">
+            @if(files != null)
+                <a class="get get-files" href="${files}" target="_blank" rel="nofollow noopener" title="Opens in a new tab">Get the files<span class="get-host">${java.net.URI(files).host?.removePrefix("www.") ?: ""}</span><svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+            @endif
+            @for(link in design.buy)
+                <a class="get get-buy" href="${link.url}" target="_blank" rel="nofollow noopener" title="Opens in a new tab">${link.text}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+            @endfor
+        </p>
+    @endif
 
     <%-- ONE BIG PICTURE, THEN A RAIL OF THE OTHERS -- owner's design, 2026-09-17: "I want
          one big photo on the details page, and then other photos could be on a small rail
@@ -187,11 +202,10 @@
     @endif
 
     <p class="what-fits">
-        <%-- Backlog #47. NOFOLLOW: every design linking here is 329 doors into ~54,000
-             noindexed pairs, and robots.txt closes the path anyway. The c key is ux.md 7.6's
-             "compare with..." shortcut, additive over this link as that section requires. --%>
-        <a class="compare-link" href="/designs/compare?a=${design.slug}" rel="nofollow"
-           aria-keyshortcuts="c">Compare with another board &rarr;</a>
+        <%-- The cards' Compare toggle (static/compare.js), which shows it; the c key is ux.md 7.6's
+             "compare with..." shortcut. It replaced a link to a chooser page (owner, 2026-12-09). --%>
+        <button type="button" class="card-compare page-compare" hidden data-slug="${design.slug}" data-name="${design.name}"
+                aria-keyshortcuts="c">Compare</button>
         <%-- SHARE, Forgejo #49, reworked 2026-09-26 to the owner's ask: "a share button like
              youtube has" -- and moved here from the byline the same day, beside the two
              other things a reader does with this page, as YouTube keeps it under the video. A pill that opens a panel with a row of round targets and the
@@ -300,40 +314,12 @@
             var t = e.target;
             if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
             if (document.querySelector(".pswp--open")) return;
-            var link = document.querySelector("a.compare-link");
+            var link = document.querySelector(".page-compare");
             if (!link) return;
             e.preventDefault();
             link.click();
         });
     </script>
-
-    <%-- Backlog #46: "how well is this design represented", as a percentage.
-         ux.md §5.3 -- one stat line, not the per-group "Help fill" breakdown that
-         section also describes, which is a separate, unbuilt contribution flow. The
-         bar is aria-hidden because the sentence beside it already carries the
-         number a screen reader needs. NO BACKTICKS IN THIS FILE.
-
-         OWNER-REQUESTED 2026-09-16, then 2026-09-17: the stat line itself is the
-         <summary>, so the field-by-field accounting it summarises (a field that can
-         never be Unknown still gets a line -- real accounting, not a magic number
-         padded out of sight) is one click away with no separate "Which fields"
-         trigger competing for attention. --%>
-    <details class="completeness">
-        <summary>
-            Record ${design.completeness.percent}% complete &middot;
-            ${design.completeness.known} of ${design.completeness.total} fields
-            <span class="completeness-bar" aria-hidden="true">${design.completeness.bar}</span>
-        </summary>
-        <ul class="completeness-fields">
-            @for(field in design.completeness.fields)
-                @if(field.known)
-                    <li class="fits">&check; ${field.label}</li>
-                @else
-                    <li class="excluded">&cross; ${field.label}</li>
-                @endif
-            @endfor
-        </ul>
-    </details>
 
     <%-- THE SUMMARY IS A QUOTATION AND IT SAYS SO. The sentence is the author's, copied
          verbatim from their README, and printing it unattributed would be this site
@@ -352,8 +338,6 @@
             <p>${design.summary}</p>
             <footer>${design.summaryCredit}</footer>
         </blockquote>
-    @else
-        <p class="summary unrecorded">No summary recorded.</p>
     @endif
 
     <h2>Layouts</h2>
@@ -847,19 +831,6 @@
     @endfor
     <%-- ONE way in to correcting, not a link per line (owner, 2026-11-27). --%>
     <p class="spec-fix"><a href="/designs/${design.slug}/correct" rel="nofollow">Something wrong here? Correct it</a></p>
-
-    <%-- WHERE TO BUY, backlog #118 (owner, 2026-12-03): each shop a person checked sells
-         this design's PCB or a kit holding it. No section when nobody has checked one,
-         which says nothing about whether it is sold. Off-site, so styled as Sources. --%>
-    @if(!design.buy.isEmpty())
-        <h2>Where to buy</h2>
-        <ul class="sources">
-            @for(link in design.buy)
-                <li><a class="external" href="${link.url}" target="_blank" rel="nofollow noopener"
-                      title="Opens in a new tab">${link.text}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
-            @endfor
-        </ul>
-    @endif
 
     <h2>Licensing</h2>
     <dl class="spec">

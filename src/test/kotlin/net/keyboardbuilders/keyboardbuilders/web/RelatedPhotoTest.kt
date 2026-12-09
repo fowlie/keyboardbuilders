@@ -39,19 +39,6 @@ class RelatedPhotoTest {
         assertTrue(url in strip, "/designs/$page shows $neighbour without its photo $url:\n$strip")
     }
 
-    /** The compare chooser's own "Similar designs" is the same card, leading to the pair. */
-    @Test
-    fun `the compare chooser shows the photo too, and still leads to the pair`() {
-        val (page, neighbour) = catalog.all().firstNotNullOf { design ->
-            related.similarTo(design, limit = 6).firstOrNull { photos.of(it.design.core.slug.value) != null }
-                ?.let { design.core.slug.value to it.design.core.slug.value }
-        }
-        val strip = strip(mockMvc.get("/designs/compare?a=$page").andReturn().response.contentAsString)
-
-        assertTrue(Photos.cardUrl(photos.of(neighbour)!!) in strip, strip)
-        assertTrue(compareHref(page, neighbour).replace("&", "&amp;") in strip, "the card no longer leads to the comparison:\n$strip")
-    }
-
     @Test
     fun `the strip still says why each board is there`() {
         val page = catalog.all().first { related.similarTo(it).isNotEmpty() }.core.slug.value

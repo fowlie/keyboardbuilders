@@ -90,10 +90,10 @@ class SeedDesignCatalog(
 
 /**
  * The literal routes beside `/designs/{slug}`: `/designs/families` (the family index, #107)
- * and `/designs/compare`. Spring prefers the literal, so a design with one of these slugs
+ * `/designs/compare` and `/designs/graph`. Spring prefers the literal, so a design with one of these slugs
  * would have a page nobody could reach.
  */
-private val TAKEN_UNDER_DESIGNS = setOf("families", "compare")
+private val TAKEN_UNDER_DESIGNS = setOf("families", "compare", "graph")
 
 // ---------------------------------------------------------------------------
 // The wire format. Nullable where the JSON says "nobody recorded this", which

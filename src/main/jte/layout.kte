@@ -7,6 +7,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+!{val embedded = net.keyboardbuilders.keyboardbuilders.web.Embedded.requested()}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${head.title} · Keyboard Builders</title>
@@ -97,11 +98,15 @@
              its \- in every hyphenated slug is not JSON. --%>
         <script type="application/ld+json">$unsafe{head.webPageLd ?: ""}</script>
     @endif
+    @if(embedded)
+        <base target="_top">
+    @endif
 </head>
-<body>
+<body class="${if (embedded) "embedded" else null}">
 <%-- The signed-in GitHub login, or null: the last top-bar link and the footer read it (2026-11-24).
      Signed out, that link is "Sign in" -- the footer's alone was hard to find (owner, 2026-11-25). --%>
 !{val me = net.keyboardbuilders.keyboardbuilders.web.SignedIn.login()}
+@if(!embedded)
 <header class="site">
     <%-- THE MARK, INLINE AND NOT AN img, so it inherits currentColor and needs no second
          file for the dark theme. Four keys stepped into a column stagger: pinky lowest,
@@ -118,13 +123,13 @@
         </svg>
         <span>keyboardbuilders</span>
     </a>
-    <nav class="bar-links"><a href="/designs">Designs</a> <a href="/favorites">Favorites</a> <a href="/settings">Settings</a>@if(me != null) <a href="/account">@${me}</a>@else <a href="/account">Sign in</a>@endif</nav>
+    <nav class="bar-links"><a href="/designs">Designs</a> <a href="/designs/graph">Family tree</a> <a href="/learn">Learn</a> <a href="/favorites">Favorites</a>@if(me != null) <a href="/account">@${me}</a>@else <a href="/account">Sign in</a>@endif</nav>
     <%-- THE SAME LINKS BEHIND A MENU on a narrow screen, where they wrapped onto a second
          line (owner, 2026-10-02). A details element, so it opens without JavaScript;
          app.css shows exactly one of the two. --%>
     <details class="menu">
         <summary aria-label="Menu">&#9776;</summary>
-        <nav><a href="/designs">Designs</a> <a href="/favorites">Favorites</a> <a href="/settings">Settings</a>@if(me != null) <a href="/account">@${me}</a>@else <a href="/account">Sign in</a>@endif</nav>
+        <nav><a href="/designs">Designs</a> <a href="/designs/graph">Family tree</a> <a href="/learn">Learn</a> <a href="/favorites">Favorites</a>@if(me != null) <a href="/account">@${me}</a>@else <a href="/account">Sign in</a>@endif</nav>
     </details>
     <%-- CLOSED BY A TAP OUTSIDE IT OR BY ESCAPE, as a menu is expected to (reader-reported,
          2026-10-04). `pageshow` closes it too: Back restores a page from the cache with the
@@ -145,6 +150,7 @@
         })();
     </script>
 </header>
+@endif
 <%-- CARDS CYCLE ON FROM THE LAYOUT POINTED AT (owner, 2026-11-25). Pointing at a number in
      "52 / 44 keys" pauses the card's cycle on that layout (app.css); on leave, this moves
      every animation in the card to the moment that layout's frame has just slid in, so the
@@ -173,6 +179,7 @@
 <%-- THE FOOTER, deepened 2026-10-02 (owner): every link the top bar has, plus the site's
      own pages, so a reader at the bottom of a long page need not scroll back up. Column
      labels are plain text, not headings, so they stay out of each page's outline. --%>
+@if(!embedded)
 <footer class="site-foot">
     <div class="foot-grid">
         <div class="foot-brand">
@@ -193,6 +200,7 @@
         <nav class="foot-col" aria-label="Browse">
             <p class="foot-label">Browse</p>
             <a href="/designs">Designs</a>
+            <a href="/designs/graph">Family tree</a>
             <a href="/learn">Learn</a>
             <a href="/favorites">Favorites</a>
             <a href="/settings">Settings</a>
@@ -217,6 +225,7 @@
         </div>
     </div>
 </footer>
+@endif
 <%--
     Page views, counted by Umami on our own server since 2026-12-07 (before that, hosted
     GoatCounter). No cookies, and unset configuration loads nothing. `defer` so it never

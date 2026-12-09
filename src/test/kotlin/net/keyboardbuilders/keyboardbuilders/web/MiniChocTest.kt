@@ -36,8 +36,8 @@ class MiniChocTest {
 
     @Test
     fun `filtering by Mini Choc finds exactly the PG1232 boards`() {
-        val found = Regex("""href="/designs/([a-z0-9-]+)"""")
-            .findAll(page("/designs?switch_footprint=choc_mini").substringBefore("<footer")) // not /designs/families
+        val found = Regex("""href="/designs/(?!graph")([a-z0-9-]+)"""")
+            .findAll(page("/designs?switch_footprint=choc_mini").substringBefore("<footer")) // not /designs/families or /designs/graph
             .map { it.groupValues[1] }.toSet()
 
         assertEquals(pg1232Boards, found)

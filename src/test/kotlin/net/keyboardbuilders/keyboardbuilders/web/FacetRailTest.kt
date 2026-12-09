@@ -103,10 +103,8 @@ class FacetRailTest {
      */
     @Test
     fun `a zero-count option is rendered, disabled, and carries the reason`() {
-        val body = group(page(), "Body")
-        val zero = rows(body).single { "Not recorded" in it }
+        val zero = rows(page("?pitch=choc")).first { "class=\"off\"" in it }
 
-        assertTrue("class=\"off\"" in zero, "a zero-count option was not disabled: $zero")
         assertFalse("<a " in zero, "a disabled option must not be a link")
         assertTrue("title=" in zero, "a disabled option must say why")
     }

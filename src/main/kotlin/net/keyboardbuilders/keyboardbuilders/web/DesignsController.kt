@@ -52,6 +52,7 @@ class DesignsController(
     private val firmwares: FirmwareCatalog,
     private val unpublished: net.keyboardbuilders.keyboardbuilders.persistence.Unpublished,
     private val photoSlots: net.keyboardbuilders.keyboardbuilders.community.PhotoSlots,
+    private val graph: DesignGraph,
 ) {
 
     /**
@@ -252,6 +253,7 @@ class DesignsController(
                     // /settings: the render leads only where there is one to lead with.
                     "renderLeads" to (HeroFirst.of(hero) == HeroFirst.Render && page.render != null),
                     "slot" to photoSlots.of(design, photos.of(design.core.slug.value), user?.getAttribute<String>("login")),
+                    "graphHref" to graph.hrefFor(design.core.slug.value),
                 ),
             )
         }
@@ -283,7 +285,8 @@ class DesignsController(
 
     /**
      * Backlog #47 -- two designs compared: their layouts overlaid, then `ux.md`:576's
-     * table. With no second design (or the same one twice) it is the chooser instead.
+     * table. With no second design (or the same one twice) it 301s to that design's page,
+     * whose Compare toggle picks the second: the chooser page went 2026-12-09 (owner).
      *
      * A LITERAL PATH, so it wins over `/designs/{slug}` -- Spring prefers the more
      * specific pattern, and no design is slugged `compare`.
@@ -303,21 +306,18 @@ class DesignsController(
     fun compare(
         @RequestParam(required = false) a: String?,
         @RequestParam(required = false) b: String?,
-        @RequestParam(required = false) q: String?,
     ): ModelAndView {
         if (a.isNullOrBlank()) {
             throw ResponseStatusException(HttpStatus.BAD_REQUEST, "compare needs a design: /designs/compare?a=<slug>")
         }
-        val secondSlug = b?.takeIf { it.isNotBlank() }
         val first = catalog.bySlug(a)
-        val second = secondSlug?.let(catalog::bySlug)
-        if (first == null || (secondSlug != null && second == null)) {
-            val currentA = first?.core?.slug?.value ?: current(a)
-            val currentB = secondSlug?.let { second?.core?.slug?.value ?: current(it) }
-            return moved(compareHref(currentA, currentB))
-        }
-        if (second == null || second.core.slug == first.core.slug) {
-            return chooser(first, q, sameTwice = second != null)
+        val currentA = first?.core?.slug?.value ?: current(a)
+        val secondSlug = b?.takeIf { it.isNotBlank() && it != a }
+            ?: return moved("/designs/$currentA")
+        val second = catalog.bySlug(secondSlug)
+        if (first == null || second == null) {
+            val currentB = second?.core?.slug?.value ?: current(secondSlug)
+            return moved(if (currentA == currentB) "/designs/$currentA" else compareHref(currentA, currentB))
         }
         if (first.core.slug.value > second.core.slug.value) {
             return moved(compareHref(first.core.slug.value, second.core.slug.value))
@@ -391,48 +391,7 @@ class DesignsController(
         connectivity = design.connectivityFor(controllers.all(), firmwares.rules),
         usbPort = design.usbPortFor(controllers.all()),
     )
-
-    /**
-     * Pick the second board. A name typed into [q] is matched in memory against the
-     * catalogue's names and slugs: this is a name lookup, not a search, and 329 names
-     * need no index. With nothing typed, "boards like this" (`ux.md` §3.6) is the
-     * suggestion -- a similar board is the likeliest thing to be weighed against this one.
-     */
-    private fun chooser(first: Design, q: String?, sameTwice: Boolean): ModelAndView {
-        val aSlug = first.core.slug.value
-        val text = q?.trim().orEmpty()
-        val candidates = if (text.isNotEmpty()) {
-            val wanted = text.folded()
-            catalog.all()
-                .filter { it.core.slug != first.core.slug }
-                .filter { wanted in it.core.name.value.folded() || wanted in it.core.slug.value.folded() }
-                .take(CHOOSER_LIMIT)
-                .let { found ->
-                    val counts = hearts.forDesigns(found)
-                    found.map { CompareCandidate(it.toCard(it.toRow(silhouettes, activity, hearts = counts[it.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.core.slug.value), null) }
-                }
-        } else {
-            val similar = related.similarTo(first, limit = 6)
-            val counts = hearts.forDesigns(similar.map { it.design })
-            similar.map {
-                CompareCandidate(it.design.toCard(it.design.toRow(silhouettes, activity, hearts = counts[it.design.core.slug.value]), photos, silhouettes), compareHref(aSlug, it.design.core.slug.value), it.reason)
-            }
-        }
-        return ModelAndView(
-            "designs/compareChoose",
-            mapOf(
-                "chooser" to CompareChooser(CompareSide(first.core.name.value, aSlug), text, candidates, sameTwice),
-                "head" to Head(title = "Compare ${first.core.name.value} with…", indexable = false),
-            ),
-        )
-    }
 }
-
-/** How many name matches the compare chooser lists: enough to scan, not a second index. */
-private const val CHOOSER_LIMIT = 24
-
-/** Letters and digits only, lowercased, so "reviung 41" finds `Reviung41`. */
-private fun String.folded() = lowercase().filter { it.isLetterOrDigit() }
 
 /**
  * The head for one design: the page this site actually wants ranked.

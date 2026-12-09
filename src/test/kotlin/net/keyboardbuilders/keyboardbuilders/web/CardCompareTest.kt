@@ -11,8 +11,7 @@ import kotlin.test.assertTrue
 
 /**
  * Compare from the card (owner, 2026-11-27): two presses on /designs open the pair,
- * through static/compare.js. Without the script the button is a link to the existing
- * "pick a second design" page, and that link must resolve.
+ * through static/compare.js. Without the script the link lands on the card's design.
  */
 @SpringBootTest
 @AutoConfigureMockMvc
@@ -29,6 +28,6 @@ class CardCompareTest {
 
         val href = Regex("""href="([^"]+)"""").find(link)!!.groupValues[1]
         assertEquals("/designs/compare?a=sweep-2", href)
-        assertEquals(200, mockMvc.get(href).andReturn().response.status)
+        assertEquals("/designs/sweep-2", mockMvc.get(href).andReturn().response.getHeader("Location"))
     }
 }
