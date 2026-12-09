@@ -8,7 +8,7 @@
 @template.layout(head = head, site = site, wide = true, content = @`
     <div class="graph-head">
         <h1>Family tree</h1>
-        <p class="summary">Which keyboard was based on which. Hover a dot to see the board, click to read about it.</p>
+        <p class="summary">Which keyboard was based on which. Hover a dot to see what it connects to, click it to see the board.</p>
         <div class="graph-controls">
             <input type="search" id="graph-find" placeholder="Find a design" aria-label="Find a design" autocomplete="off">
             <label><input type="checkbox" id="graph-orphans" checked> Unlinked designs</label>

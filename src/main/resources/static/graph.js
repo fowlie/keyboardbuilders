@@ -189,7 +189,7 @@
             cam.x += (camTo.x - cam.x) * 0.15; cam.y += (camTo.y - cam.y) * 0.15; cam.k += (camTo.k - cam.k) * 0.15;
             if (Math.abs(camTo.x - cam.x) + Math.abs(camTo.y - cam.y) < 0.5 && Math.abs(camTo.k - cam.k) < 0.005) camTo = null;
             dirty = true;
-            if (hover) placeCard(hover);
+            if (pinned) placeCard(pinned);
         }
         if (dirty) { draw(); dirty = false; }
         requestAnimationFrame(frame);
@@ -229,10 +229,9 @@
         }
         var n = hit(p);
         if (n) {
-            drag = { node: n, start: p, moved: false, touch: e.pointerType !== "mouse" };
+            drag = { node: n, start: p, moved: false };
         } else {
             pan = { start: p, x: cam.x, y: cam.y, moved: false };
-            if (e.pointerType !== "mouse") setHover(null);
         }
     });
 
@@ -253,7 +252,7 @@
             if (drag.moved) {
                 var w = toWorld(p.x, p.y);
                 drag.node.fx = w.x; drag.node.fy = w.y;
-                placeCard(drag.node);
+                if (drag.node === pinned) placeCard(pinned);
             }
             return;
         }
@@ -262,15 +261,14 @@
             cam.x = pan.x + p.x - pan.start.x;
             cam.y = pan.y + p.y - pan.start.y;
             dirty = true;
-            if (hover) placeCard(hover);
+            if (pinned) placeCard(pinned);
             return;
         }
         if (e.pointerType === "mouse") {
             var n = hit(p);
             canvas.classList.toggle("over", !!n);
-            // Off every dot, the design the page was opened on stays lit.
-            if (n) { stayHover(); if (n !== hover) setHover(n); }
-            else leaveHover();
+            if (n) { if (n !== hover) setHover(n); }
+            else unhover();
         }
     });
 
@@ -283,33 +281,25 @@
             n.fx = n.fy = null;
             alphaTarget = 0;
             if (!drag.moved && e.type === "pointerup") {
-                // A touch has no hover: the first tap previews, the second opens.
-                if (drag.touch && hover !== n) setHover(n);
-                else open(n, e);
+                if ((e.ctrlKey || e.metaKey) && n.href) open(n, e);
+                else pin(n);
             }
             drag = null;
         }
-        if (pan && !pan.moved && e.type === "pointerup" && pinned && !panelNode) { pinned = null; setHover(null); }
+        if (pan && !pan.moved && e.type === "pointerup" && pinned) pin(null);
         pan = null;
     }
     canvas.addEventListener("pointerup", release);
     canvas.addEventListener("pointercancel", release);
     canvas.addEventListener("pointerleave", function (e) {
-        if (e.pointerType === "mouse" && !drag && !pan) leaveHover();
+        if (e.pointerType === "mouse" && !drag && !pan) unhover();
     });
 
-    // Off a dot, the card waits a moment, so the mouse can cross the gap and use it.
-    var leaveTimer = null;
-    function stayHover() { clearTimeout(leaveTimer); leaveTimer = null; }
-    function leaveHover() {
-        if (hover === pinned || leaveTimer) return;
-        leaveTimer = setTimeout(function () { leaveTimer = null; setHover(pinned); }, 250);
+    // Off every dot, the pinned design (or the one in the panel) stays lit.
+    function unhover() {
+        var rest = pinned || panelNode;
+        if (hover !== rest) setHover(rest);
     }
-    card.addEventListener("pointerenter", stayHover);
-    card.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") leaveHover(); });
-    card.addEventListener("click", function (e) {
-        if (hover && !e.target.closest(".card-compare")) open(hover, e);
-    });
 
     canvas.addEventListener("wheel", function (e) {
         e.preventDefault();
@@ -324,7 +314,7 @@
         cam.x = p.x - width / 2 - w.x * k;
         cam.y = p.y - height / 2 - w.y * k;
         dirty = true;
-        if (hover) placeCard(hover);
+        if (pinned) placeCard(pinned);
     }
 
     function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
@@ -352,11 +342,11 @@
         // location.replace, not src: a frame's own navigation would add to the tab's history.
         if (!frameEl.getAttribute("src")) frameEl.src = src;
         else if (panelNode !== n) frameEl.contentWindow.location.replace(src);
-        panelNode = n; pinned = n; follow = false;
+        panelNode = n; follow = false;
         fullLink.href = n.href;
         frameEl.title = n.name;
         panel.hidden = false;
-        setHover(n);
+        pin(null);
         keepVisible(n);
     }
 
@@ -367,8 +357,8 @@
             history.replaceState(null, "", graphUrl(null));
         }
         panel.hidden = true;
-        panelNode = null; pinned = null;
-        setHover(null);
+        panelNode = null;
+        setHover(pinned);
     }
 
     // The panel covers the right of the graph: bring the design out from under it.
@@ -421,7 +411,9 @@
     grip.addEventListener("pointerup", endResize);
     grip.addEventListener("pointercancel", endResize);
     document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && panelNode && e.target !== find) closePanel(false);
+        if (e.key !== "Escape" || e.target === find) return;
+        if (panelNode) closePanel(false);
+        else if (pinned) pin(null);
     });
     window.addEventListener("popstate", function () {
         var at = fromUrl();
@@ -452,7 +444,7 @@
         });
     });
 
-    // --- The preview card. ---
+    // --- Highlight on hover; the preview card on click. ---
     function setHover(n) {
         hover = n;
         if (n) {
@@ -460,6 +452,12 @@
             n.neighbors.forEach(function (m) { hood.add(m); });
             fadeTo = 1;
         } else fadeTo = 0;
+        dirty = true;
+    }
+
+    function pin(n) {
+        pinned = n;
+        setHover(n || panelNode);
         // The design open in the panel needs no preview of itself.
         if (n && n !== panelNode) {
             fillCard(n);
@@ -467,7 +465,6 @@
             card.hidden = false;
             requestAnimationFrame(function () { card.classList.add("shown"); });
         } else card.classList.remove("shown");
-        dirty = true;
     }
 
     function el(tag, cls, text) {
@@ -519,23 +516,30 @@
         if (n.credits.length) {
             text.appendChild(el("p", "gc-rel", "Credited by " + names(n.credits, 3)));
         }
-        if (n.kind === "design") {
-            // static/compare.js owns the press, as it does on the cards.
-            var compare = el("button", "card-compare gc-compare", "Compare");
-            compare.type = "button";
-            compare.setAttribute("data-slug", n.id.slice(2));
-            compare.setAttribute("data-name", n.name);
-            text.appendChild(compare);
+        if (n.href) {
+            var details = el("a", "gc-details", n.kind === "external" ? "Open the page" : "Show details");
+            details.href = n.href;
+            if (n.kind === "external") { details.target = "_blank"; details.rel = "noopener"; }
+            else details.addEventListener("click", function (e) {
+                if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+                e.preventDefault();
+                showPanel(n, true);
+            });
+            text.appendChild(details);
         }
+        var close = el("button", "gc-close", "\u00d7");
+        close.type = "button";
+        close.setAttribute("aria-label", "Close");
+        close.addEventListener("click", function () { pin(null); });
+        card.appendChild(close);
         card.appendChild(text);
-        if (window.kbComparePaint) window.kbComparePaint();
     }
 
     function placeCard(n) {
         var sx = width / 2 + cam.x + n.x * cam.k, sy = height / 2 + cam.y + n.y * cam.k;
         var cw = card.offsetWidth || 272, ch = card.offsetHeight || 260, gap = n.r * cam.k + 14;
-        // The opened-on design: beside its whole group, so the card hides none of it.
-        if (n === pinned) n.neighbors.forEach(function (m) {
+        // Beside the whole group, so the card hides none of it.
+        n.neighbors.forEach(function (m) {
             sx = Math.max(sx, width / 2 + cam.x + m.x * cam.k + m.r * cam.k - n.r * cam.k);
         });
         var x = sx + gap;
@@ -558,9 +562,9 @@
             var first = Array.from(matches).sort(function (a, b) { return a.name.length - b.name.length; })[0];
             var k = Math.max(cam.k, 2);
             camTo = { x: -first.x * k, y: -first.y * k, k: k };
-            setHover(first);
+            pin(first);
         } else if (e.key === "Escape") {
-            find.value = ""; matches = null; pinned = null; setHover(null); dirty = true;
+            find.value = ""; matches = null; pin(null); dirty = true;
         }
     });
     orphansBox.addEventListener("change", function () { reheat(0.5); setTimeout(fit, 700); });
@@ -629,8 +633,7 @@
         var at = fromUrl();
         if (!at) return;
         if (at.open) { showPanel(at.node, false); return; }
-        pinned = at.node; follow = true;
-        setHover(at.node);
+        pin(at.node); follow = true;
         frameFocus();
     }
 

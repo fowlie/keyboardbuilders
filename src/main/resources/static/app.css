@@ -2221,8 +2221,17 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
     box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); overflow: hidden;
     opacity: 0; transform: translateY(4px); transition: opacity 0.12s, transform 0.12s;
 }
-.graph-card.shown { opacity: 1; transform: none; pointer-events: auto; cursor: pointer; }
-.graph-card .card-compare.gc-compare { position: static; display: inline-block; margin-top: 0.6rem; font: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+.graph-card.shown { opacity: 1; transform: none; pointer-events: auto; }
+.graph-card .gc-details {
+    display: inline-block; margin-top: 0.7rem; padding: 0.35rem 0.8rem; border-radius: 8px;
+    background: var(--accent); color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none;
+}
+.graph-card .gc-details:hover { background: color-mix(in srgb, var(--accent) 85%, #000); }
+.graph-card .gc-close {
+    position: absolute; top: 0.4rem; right: 0.4rem; width: 1.6rem; height: 1.6rem; padding: 0;
+    border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.45); color: #fff; font-size: 1.1rem; line-height: 1; cursor: pointer;
+}
+.graph-card .gc-close:hover { background: rgb(0 0 0 / 0.65); }
 .graph-card .gc-picture { display: block; aspect-ratio: 16 / 10; background: var(--sunk); }
 .graph-card .gc-picture img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .graph-card .gc-picture svg { width: 100%; height: 100%; padding: 0.75rem; box-sizing: border-box; }
