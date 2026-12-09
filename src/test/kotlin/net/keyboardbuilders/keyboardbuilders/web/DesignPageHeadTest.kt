@@ -28,6 +28,13 @@ class DesignPageHeadTest {
         assertTrue(Regex("""<a class="get get-files" href="https://github\.com/davidphilipbarr/sweep"[^>]*>Get the files""").containsMatchIn(head), head)
     }
 
+    /** Aurora's repo holds firmware and docs; splitkb does not publish the board. */
+    @Test
+    fun `a design whose PCB files are not published links to its project instead`() {
+        val head = head("aurora-corne")
+        assertTrue(Regex("""<a class="get get-project" href="https://github\.com/splitkb/aurora"[^>]*>See the project""").containsMatchIn(head), head)
+    }
+
     @Test
     fun `a kit on sale sits beside the files`() {
         val head = head("sweep-2")

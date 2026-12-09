@@ -95,7 +95,7 @@
     @if(files != null || !design.buy.isEmpty())
         <p class="get-it">
             @if(files != null)
-                <a class="get get-files" href="${files}" target="_blank" rel="nofollow noopener" title="Opens in a new tab">Get the files<span class="get-host">${java.net.URI(files).host?.removePrefix("www.") ?: ""}</span><svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+                <a class="get ${if (design.filesPublished) "get-files" else "get-project"}" href="${files}" target="_blank" rel="nofollow noopener" title="Opens in a new tab">${if (design.filesPublished) "Get the files" else "See the project"}<span class="get-host">${java.net.URI(files).host?.removePrefix("www.") ?: ""}</span><svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
             @endif
             @for(link in design.buy)
                 <a class="get get-buy" href="${link.url}" target="_blank" rel="nofollow noopener" title="Opens in a new tab">${link.text}<svg class="ext" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>

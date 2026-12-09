@@ -326,6 +326,8 @@ data class DesignPage(
     val summaryCredit: String = "From the project\u2019s README",
     /** Where to buy its PCB or a kit (#118 step 3); empty renders no section. */
     val buy: List<BuyLink> = emptyList(),
+    /** Only then does the first source read "Get the files". */
+    val filesPublished: Boolean = false,
     val layouts: List<LayoutView>,
     /** What the page title calls the design -- "42-key split keyboard". See [headline]. */
     val headline: String = "",
@@ -712,6 +714,7 @@ fun Design.toPage(
         buy = extras.shopLinks.map {
             BuyLink("${if (it.sells == Sells.Kit) "Kit" else "PCB"} at ${it.shop}", it.url.url)
         },
+        filesPublished = extras.pcbFiles == Recorded.Known(PcbFiles.EditableSource),
         summaryCredit = extras.summarySource
             ?.let { "From " + (java.net.URI(it.url).host?.removePrefix("www.") ?: it.url) }
             ?: "From the project\u2019s README",
