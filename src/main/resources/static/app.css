@@ -1198,6 +1198,12 @@ svg.overlay {
         linear-gradient(to left, var(--rule), transparent) right / 1.5rem 100% no-repeat scroll;
 }
 .compare-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* A styled scrollbar is never an overlay one, so the family table shows its bar before anyone scrolls. */
+.family-scroll::-webkit-scrollbar { height: 10px; }
+.family-scroll::-webkit-scrollbar-track { background: var(--sunk); border-radius: 5px; }
+.family-scroll::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--muted) 60%, transparent); border-radius: 5px; }
+.family-scroll::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+.family-scroll::-webkit-scrollbar-button { display: none; }
 table.compare { border-collapse: collapse; width: 100%; font-size: 13.5px; line-height: 1.4; }
 table.compare th, table.compare td {
     text-align: left;

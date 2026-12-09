@@ -31,7 +31,7 @@
          scroller, the same pinned label column, and a gap rendered the way every other
          page renders one -- never as "no". --%>
     <h2>The designs, side by side</h2>
-    <div class="compare-scroll" tabindex="0" aria-label="${family.name} designs, fact by fact">
+    <div class="compare-scroll family-scroll" tabindex="0" aria-label="${family.name} designs, fact by fact">
         <table class="compare">
             <thead>
                 <tr><td></td>@for(variant in family.variants)<th scope="col"><a href="${variant.href}">${variant.name}</a></th>@endfor</tr>
