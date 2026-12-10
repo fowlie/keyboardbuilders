@@ -353,3 +353,9 @@ moderator = "fowlie"
 repo = "venc0r/mnhttn44-unibody"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "CoreDumped-ETSISI/custom-splited-keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-09"
