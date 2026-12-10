@@ -13,6 +13,8 @@ services:
       DATABASE_URL: postgresql://umami:${POSTGRES_PASSWORD}@db:5432/umami
       APP_SECRET: ${APP_SECRET}
       DISABLE_TELEMETRY: "1"
+    # Copied from deploy/umami-ignore-ip.env; sets IGNORE_IP.
+    env_file: ignore-ip.env
     depends_on:
       db:
         condition: service_healthy
