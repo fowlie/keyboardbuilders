@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T03:01:36Z",
+ "fetchedAt": "2026-12-10T03:01:46Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -246,7 +246,7 @@
   },
   "bleroy/3d-junkyard": {
    "stars": 70,
-   "lastPush": "2026-11-30T09:32:25Z",
+   "lastPush": "2026-12-09T18:18:35Z",
    "archived": false
   },
   "brickbots/chocv": {
@@ -300,7 +300,7 @@
    "archived": false
   },
   "coseyfannitutti/mysterium": {
-   "stars": 541,
+   "stars": 542,
    "lastPush": "2023-02-22T15:41:03Z",
    "archived": false
   },
@@ -602,7 +602,7 @@
   },
   "hazels-garage/bad-wings": {
    "stars": 108,
-   "lastPush": "2026-03-23T17:41:44Z",
+   "lastPush": "2026-12-09T23:14:32Z",
    "archived": false
   },
   "hellsingcoder/limekeyboard": {
@@ -672,7 +672,7 @@
    "archived": false
   },
   "imchipwood/dumbpad": {
-   "stars": 524,
+   "stars": 525,
    "lastPush": "2026-03-04T01:52:59Z",
    "archived": false
   },
@@ -1326,8 +1326,8 @@
    "archived": false
   },
   "splitkb/halcyon": {
-   "stars": 27,
-   "lastPush": "2026-09-24T12:46:03Z",
+   "stars": 28,
+   "lastPush": "2026-12-09T10:40:55Z",
    "archived": false
   },
   "splitkb/kyria": {
@@ -1336,7 +1336,7 @@
    "archived": false
   },
   "squalius-cephalus/silakka54": {
-   "stars": 653,
+   "stars": 654,
    "lastPush": "2026-05-20T07:55:29Z",
    "archived": false
   },
@@ -1408,7 +1408,7 @@
    "archived": false
   },
   "tapioki/cephalopoda": {
-   "stars": 240,
+   "stars": 239,
    "lastPush": "2023-11-07T05:34:15Z",
    "archived": false
   },

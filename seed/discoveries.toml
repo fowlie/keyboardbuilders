@@ -348,3 +348,8 @@ moderator = "fowlie"
 repo = "JoniBach/rulecad-archive"
 verdict = "not_design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "venc0r/mnhttn44-unibody"
+verdict = "design"
+moderator = "auto"
