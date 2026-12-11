@@ -8,7 +8,7 @@
 @template.layout(head = head, site = site, content = @`
     <h1>Just a moment</h1>
     <p>
-        Scrapers keep flooding the filtered lists, so they sit behind this box.
+        Scrapers keep flooding filtered lists, compare and the family tree, so they sit behind this box.
         Tick it once and your browser is let through for a year.
     </p>
     <form id="human" method="post" action="/human">
@@ -19,7 +19,9 @@
     <script type="module" src="/vendor/altcha-3.8.0.min.js"></script>
     <script>
         document.querySelector("altcha-widget").addEventListener("verified", function () {
-            document.getElementById("human").submit();
+            var form = document.getElementById("human");
+            form.back.value += location.hash;
+            form.submit();
         });
     </script>
 `)

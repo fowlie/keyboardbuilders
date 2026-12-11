@@ -24,8 +24,8 @@ import java.time.Instant
 import java.util.Base64
 
 /**
- * An "I'm human" checkbox (ALTCHA proof of work) in front of filtered lists, the pages
- * scrapers flood. A solved check earns a signed `kb_human` cookie for a year.
+ * An "I'm human" checkbox (ALTCHA proof of work) in front of filtered lists, compare and
+ * the family tree, the pages scrapers flood. A solved check earns a signed `kb_human` cookie for a year.
  */
 @Component
 @ConditionalOnProperty("keyboardbuilders.human-check.enabled", havingValue = "true")
@@ -47,14 +47,17 @@ class HumanCheck(
         const val COOKIE = "kb_human"
         const val ALGORITHM = "PBKDF2/SHA-256"
 
-        /** A list narrowed by anything but its page number. */
-        fun isFiltered(request: HttpServletRequest): Boolean =
-            request.method == "GET" && request.requestURI == "/designs" &&
-                request.parameterMap.keys.any { it != "page" }
+        private val GATED = setOf("/designs/compare", "/designs/graph", "/designs/graph.json")
 
-        /** Only back to a filtered list on this site. */
+        /** A list narrowed by anything but its page number, a compare, or the family tree. */
+        fun isGated(request: HttpServletRequest): Boolean =
+            request.method == "GET" && (request.requestURI in GATED ||
+                request.requestURI == "/designs" && request.parameterMap.keys.any { it != "page" })
+
+        /** Only back to a gated page on this site. */
         fun safeBack(back: String?): String =
-            if (back != null && back.startsWith("/designs?") && back.none { it == '\r' || it == '\n' }) back
+            if (back != null && (back.startsWith("/designs?") || GATED.any { back.startsWith(it) }) &&
+                back.none { it == '\r' || it == '\n' }) back
             else "/designs"
     }
 }
@@ -64,10 +67,10 @@ class HumanCheck(
 class HumanCheckFilter(private val check: HumanCheck) : OncePerRequestFilter() {
 
     override fun shouldNotFilter(request: HttpServletRequest) =
-        !HumanCheck.isFiltered(request) || check.hasPass(request)
+        !HumanCheck.isGated(request) || check.hasPass(request)
 
     override fun doFilterInternal(request: HttpServletRequest, response: HttpServletResponse, chain: FilterChain) {
-        request.setAttribute(BACK, "/designs?" + request.queryString)
+        request.setAttribute(BACK, request.requestURI + (request.queryString?.let { "?$it" } ?: ""))
         request.getRequestDispatcher("/human").forward(request, response)
     }
 
@@ -83,7 +86,7 @@ class HumanCheckController(private val check: HumanCheck, private val site: Site
     @GetMapping("/human")
     fun page(request: HttpServletRequest, response: HttpServletResponse, model: Model): String {
         response.setHeader(HttpHeaders.CACHE_CONTROL, "no-store")
-        model.addAttribute("head", Head(title = "Filtered designs", indexable = false))
+        model.addAttribute("head", Head(title = "Just a moment", indexable = false))
         model.addAttribute("back", HumanCheck.safeBack(request.getAttribute(HumanCheckFilter.BACK) as String?))
         return "human"
     }

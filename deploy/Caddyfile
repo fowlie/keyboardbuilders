@@ -152,9 +152,9 @@ keyboardbuilders.net {
   # held the app at its memory cap and served 502s, because every one reached the app. A
   # filtered list with no kb_human cookie gets the app's checkbox page, served from here: the
   # widget fetches /human/challenge only when ticked, so an untouched page costs the app nothing.
+  # Compare and the family tree too since 2026-12-11: headless browsers on cloud IPs walked them.
   @noHumanCookie {
-    path /designs
-    expression {query} != ""
+    expression `(path('/designs') && {query} != "") || path('/designs/compare', '/designs/graph', '/designs/graph.json')`
     not header_regexp Cookie (^|;\s*)kb_human=
   }
   handle @noHumanCookie {
@@ -163,11 +163,11 @@ keyboardbuilders.net {
     header Content-Type "text/html; charset=utf-8"
     respond 200 {
       body <<PAGE
-        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Filtered designs</title>
+        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Just a moment</title>
         <link rel="stylesheet" href="/app.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
         <main>
         <h1>Just a moment</h1>
-        <p>Scrapers keep flooding the filtered lists, so they sit behind this box. Tick it once and your browser is let through for a year.</p>
+        <p>Scrapers keep flooding filtered lists, compare and the family tree, so they sit behind this box. Tick it once and your browser is let through for a year.</p>
         <form id="human" method="post" action="/human">
         <input type="hidden" name="back">
         <altcha-widget challenge="/human/challenge" type="checkbox" auto="off"></altcha-widget>
@@ -177,7 +177,7 @@ keyboardbuilders.net {
         <script type="module" src="/vendor/altcha-3.8.0.min.js"></script>
         <script>
         var f = document.getElementById("human");
-        f.back.value = location.pathname + location.search;
+        f.back.value = location.pathname + location.search + location.hash;
         f.querySelector("altcha-widget").addEventListener("verified", function () { f.submit(); });
         </script>
         PAGE

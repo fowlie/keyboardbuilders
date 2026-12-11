@@ -79,6 +79,34 @@ class HumanCheckTest {
     }
 
     @Test
+    fun `compare and the family tree without a pass show the check`() {
+        for (path in listOf("/designs/compare?a=klor&b=plain60-c", "/designs/compare?a=klor", "/designs/graph", "/designs/graph.json")) {
+            assertTrue(isCheckPage(get(path).body()), path)
+        }
+    }
+
+    @Test
+    fun `compare and the family tree with a pass are the pages`() {
+        assertTrue("compare-view" in get("/designs/compare?a=klor&b=plain60-c", pass).body())
+        assertTrue("data-src=\"/designs/graph.json\"" in get("/designs/graph", pass).body())
+        assertTrue(get("/designs/graph.json", pass).body().startsWith("{"))
+    }
+
+    @Test
+    fun `the check page sends you back to the compare you asked for`() {
+        val html = get("/designs/compare?a=klor&b=plain60-c").body()
+
+        assertTrue("""value="/designs/compare?a=klor&amp;b=plain60-c"""" in html, html)
+    }
+
+    @Test
+    fun `a solved challenge goes back to a compare or the family tree`() {
+        for (back in listOf("/designs/compare?a=klor&b=plain60-c#swap", "/designs/graph?family=lily58")) {
+            assertEquals(back, post(solvedPayload(), back).header("Location"), back)
+        }
+    }
+
+    @Test
     fun `the full list and its pages need no pass`() {
         for (path in listOf("/designs", "/designs?page=2", "/")) {
             assertFalse(isCheckPage(get(path).body()), path)
