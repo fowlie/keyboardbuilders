@@ -154,7 +154,8 @@ keyboardbuilders.net {
   # widget fetches /human/challenge only when ticked, so an untouched page costs the app nothing.
   # Compare and the family tree too since 2026-12-11: headless browsers on cloud IPs walked them.
   @noHumanCookie {
-    expression `(path('/designs') && {query} != "") || path('/designs/compare', '/designs/graph', '/designs/graph.json')`
+    # A bare ?page=N stays open: robots.txt keeps paging as a discovery path, and the app agrees.
+    expression `(path('/designs') && {query} != "" && !{query}.matches('^page=[0-9]+$')) || path('/designs/compare', '/designs/graph', '/designs/graph.json')`
     not header_regexp Cookie (^|;\s*)kb_human=
   }
   handle @noHumanCookie {
