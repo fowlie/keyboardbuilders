@@ -359,3 +359,8 @@ repo = "CoreDumped-ETSISI/custom-splited-keyboard"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-09"
+
+[[entry]]
+repo = "srirams2204/GoofyLizard83"
+verdict = "design"
+moderator = "auto"
