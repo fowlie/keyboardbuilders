@@ -1541,10 +1541,10 @@
  },
  "macro-pad": {
   "alternates": 0,
-  "glb": "e427c6c8a8c6195721083d819f9e8075",
-  "glbBytes": 3455900,
+  "glb": "3a00f36c920e8dbce7bc2aa9361ae12f",
+  "glbBytes": 3509644,
   "path": "modules/MacroPad/MacroPad.kicad_pcb",
-  "png": "d9d429ebaa32ab07c8f922c352ce5f76"
+  "png": "b62af751506e043ca4edf58af9750470"
  },
  "macro3": {
   "alternates": 0,

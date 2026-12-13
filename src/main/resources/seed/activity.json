@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T02:56:38Z",
+ "fetchedAt": "2026-12-13T03:05:29Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -53,7 +53,7 @@
   },
   "Cbeniaris/MagSplit": {
    "stars": 0,
-   "lastPush": "2026-12-06T00:25:40Z",
+   "lastPush": "2026-12-12T14:44:17Z",
    "archived": false
   },
   "Dbroqua/DK60": {
@@ -87,7 +87,7 @@
    "archived": false
   },
   "GEIGEIGEIST/TOTEM": {
-   "stars": 2102,
+   "stars": 2101,
    "lastPush": "2025-05-02T16:37:21Z",
    "archived": false
   },
@@ -246,7 +246,7 @@
   },
   "bleroy/3d-junkyard": {
    "stars": 70,
-   "lastPush": "2026-12-09T18:18:35Z",
+   "lastPush": "2026-12-12T14:44:33Z",
    "archived": false
   },
   "brickbots/chocv": {
@@ -535,7 +535,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7776,
+   "stars": 7777,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -672,7 +672,7 @@
    "archived": false
   },
   "imchipwood/dumbpad": {
-   "stars": 525,
+   "stars": 527,
    "lastPush": "2026-03-04T01:52:59Z",
    "archived": false
   },
@@ -1465,7 +1465,7 @@
    "archived": false
   },
   "tzarc/keyboards": {
-   "stars": 994,
+   "stars": 995,
    "lastPush": "2025-04-16T06:54:09Z",
    "archived": false
   },

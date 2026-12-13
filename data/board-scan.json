@@ -712,7 +712,7 @@
   "tracks": 86
  },
  "Cbeniaris/MagSplit\tmodules/MacroPad/MacroPad.kicad_pcb": {
-  "bytes": 511268,
+  "bytes": 512003,
   "chips": [],
   "families": [
    "MX"
@@ -733,7 +733,7 @@
   "pin_families": {},
   "plate_footprints": 0,
   "switches": 12,
-  "tracks": 256
+  "tracks": 259
  },
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
   "bytes": 886958,
