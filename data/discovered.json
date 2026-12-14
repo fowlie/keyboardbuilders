@@ -92,6 +92,17 @@
     "rmk"
    ]
   },
+  "BillyLjm/splay-kb": {
+   "description": "[WIP] Ergonomic Split Keyboard",
+   "stars": 0,
+   "licence": null,
+   "created": "2026-12-13",
+   "pcb": [
+    "outputs/pcbs/keyboard.kicad_pcb"
+   ],
+   "switches": 23,
+   "firmware": []
+  },
   "BlaiseRideout/Yoga-Split-Keyboard": {
    "description": "A zmk powered low profile wireless columnar keyboard designed for the yoga book 9i",
    "stars": 0,
@@ -889,6 +900,20 @@
    ],
    "switches": 62,
    "firmware": []
+  },
+  "Wiljapa/wk42": {
+   "description": "42-key wireless Choc split keyboard with a 25 mm trackball, hi-res scroll dial and a ZMK dongle with a 1.14\" screen (v1)",
+   "stars": 0,
+   "licence": "CERN-OHL-P-2.0",
+   "created": "2026-12-13",
+   "pcb": [
+    "pcb/wk42_L.kicad_pcb",
+    "pcb/wk42_R.kicad_pcb"
+   ],
+   "switches": 21,
+   "firmware": [
+    "zmk"
+   ]
   },
   "YehiaNoureldin/keyboard-pcb": {
    "description": "",
@@ -2123,7 +2148,7 @@
    "created": "2026-11-24T07:37:50Z"
   },
   "19medved91-web/Dark-Project-KD87A-NumPad": {
-   "pushed": "2026-12-12T00:30:40Z",
+   "pushed": "2026-12-14T00:04:32Z",
    "created": "2026-11-26T23:49:56Z"
   },
   "1m4n00b6292/ELENA-Mk-1": {
@@ -2155,7 +2180,7 @@
    "created": "2026-12-10T01:28:34Z"
   },
   "4mplelab/keeb-studio": {
-   "pushed": "2026-12-12T17:42:16Z",
+   "pushed": "2026-12-13T16:02:30Z",
    "created": "2026-12-10T01:28:29Z"
   },
   "4mplelab/zmk-feature-runtime-hold-tap": {
@@ -2178,10 +2203,6 @@
    "pushed": "2026-11-17T02:53:50Z",
    "created": "2026-11-15T23:45:28Z"
   },
-  "AJarzab/ClackJoy": {
-   "pushed": "2026-11-17T10:09:07Z",
-   "created": "2026-11-13T21:23:43Z"
-  },
   "AKASpam/3310_PCB_32U4": {
    "pushed": "2026-12-01T22:47:25Z",
    "created": "2026-12-01T22:08:40Z"
@@ -2189,6 +2210,10 @@
   "AL3CX/macropad-ee3051": {
    "pushed": "2026-12-10T06:00:15Z",
    "created": "2026-12-10T05:58:41Z"
+  },
+  "ASpieler/Switch_Keyboard_Hotswap_Kailh.pretty": {
+   "pushed": "2026-12-13T07:05:28Z",
+   "created": "2026-12-13T06:05:44Z"
   },
   "AV4KADA/esp32-macropad": {
    "pushed": "2026-11-26T00:30:57Z",
@@ -2223,12 +2248,16 @@
    "created": "2026-12-02T13:19:28Z"
   },
   "AddeyX/Kronos-Firmware": {
-   "pushed": "2026-12-11T02:32:27Z",
+   "pushed": "2026-12-13T06:02:46Z",
    "created": "2026-12-11T02:32:22Z"
   },
   "AdrianBonpin/tempered": {
    "pushed": "2026-12-11T11:47:52Z",
    "created": "2026-12-01T13:13:39Z"
+  },
+  "Afarco-PnP/docs": {
+   "pushed": "2026-12-13T12:22:53Z",
+   "created": "2026-12-13T11:35:43Z"
   },
   "AfshinKI/Nultra": {
    "pushed": "2026-11-22T16:06:15Z",
@@ -2271,7 +2300,7 @@
    "created": "2026-11-21T21:00:38Z"
   },
   "AkiraMisawa/keyballer-config": {
-   "pushed": "2026-12-13T02:17:47Z",
+   "pushed": "2026-12-13T03:52:43Z",
    "created": "2026-11-21T21:00:54Z"
   },
   "Akito0724/ATELIER-CAD": {
@@ -2293,6 +2322,10 @@
   "Aleh-Zamzhytski/KommOK-HOSAS": {
    "pushed": "2026-11-17T20:45:52Z",
    "created": "2026-11-15T17:38:19Z"
+  },
+  "AlekseyKudrya1973/AutoClicker-ClavdiusPreme": {
+   "pushed": "2026-12-13T07:08:22Z",
+   "created": "2026-12-13T04:09:18Z"
   },
   "Alex-2-Graf/ZX-Spectrum-Keyboard-Led": {
    "pushed": "2026-11-27T21:58:51Z",
@@ -2334,6 +2367,10 @@
    "pushed": "2026-12-06T03:09:45Z",
    "created": "2026-12-05T15:16:51Z"
   },
+  "AndreLuigiB/aula-f108-pro-linux": {
+   "pushed": "2026-12-13T16:37:15Z",
+   "created": "2026-12-12T03:20:43Z"
+  },
   "AndreLuigiB/luzes-rgb": {
    "pushed": "2026-12-12T16:05:09Z",
    "created": "2026-12-12T03:20:43Z"
@@ -2374,6 +2411,10 @@
    "pushed": "2026-11-15T21:59:33Z",
    "created": "2026-11-15T21:57:59Z"
   },
+  "Aouate3-Dev/AouateOS": {
+   "pushed": "2026-12-14T02:33:20Z",
+   "created": "2026-12-11T00:15:36Z"
+  },
   "Apopal1/macropad-studio-rust": {
    "pushed": "2026-11-24T14:25:44Z",
    "created": "2026-11-24T14:09:52Z"
@@ -2394,6 +2435,10 @@
    "pushed": "2026-11-26T07:02:18Z",
    "created": "2026-11-25T17:29:52Z"
   },
+  "ArnoStar/ardor-salem-linux": {
+   "pushed": "2026-12-13T11:46:23Z",
+   "created": "2026-12-13T11:45:39Z"
+  },
   "ArrnB/keybuilder": {
    "pushed": "2026-11-30T09:51:48Z",
    "created": "2026-11-26T05:53:47Z"
@@ -2407,31 +2452,19 @@
    "created": "2026-12-05T10:20:12Z"
   },
   "Atik203/okkhor": {
-   "pushed": "2026-12-09T22:02:13Z",
+   "pushed": "2026-12-13T13:52:34Z",
    "created": "2026-11-22T21:04:04Z"
   },
   "AungPyaeSoneUCS/MyanmarTyping": {
    "pushed": "2026-12-10T15:15:54Z",
    "created": "2026-12-06T23:44:36Z"
   },
-  "Avenger233/dsh-desktop-control": {
-   "pushed": "2026-11-14T07:41:28Z",
-   "created": "2026-11-13T14:33:31Z"
-  },
   "Aylo6061/macropad_soldering_class": {
    "pushed": "2026-11-25T04:13:10Z",
    "created": "2026-11-25T04:07:33Z"
   },
-  "BPDRED/claude-cmd-enter": {
-   "pushed": "2026-11-13T19:59:38Z",
-   "created": "2026-11-13T18:52:30Z"
-  },
-  "BPDRED/sendkey-for-claude": {
-   "pushed": "2026-11-16T19:46:25Z",
-   "created": "2026-11-13T18:52:30Z"
-  },
   "BTLtech1/btl-macropad": {
-   "pushed": "2026-12-13T01:41:36Z",
+   "pushed": "2026-12-13T18:44:33Z",
    "created": "2026-12-06T14:54:39Z"
   },
   "BadRom1/naya-create-web": {
@@ -2445,6 +2478,10 @@
   "Bananenbaas/kb7-commander": {
    "pushed": "2026-11-19T20:09:34Z",
    "created": "2026-11-15T14:15:11Z"
+  },
+  "Befa-Realone/MSC-SplitScreen-Coop": {
+   "pushed": "2026-12-13T18:12:48Z",
+   "created": "2026-12-13T11:50:11Z"
   },
   "BetaISyn5243/cosmos-keyboard": {
    "pushed": "2026-12-12T20:53:07Z",
@@ -2461,6 +2498,10 @@
   "BigFatDeuce/Chud-Input-Recorder": {
    "pushed": "2026-11-24T09:30:46Z",
    "created": "2026-11-21T22:06:53Z"
+  },
+  "BillyLjm/splay-kb": {
+   "pushed": "2026-12-13T14:46:00Z",
+   "created": "2026-12-13T14:43:39Z"
   },
   "BitWise66/Macropad": {
    "pushed": "2026-12-10T22:47:24Z",
@@ -2489,10 +2530,6 @@
   "BochengYao/MCHOSE-Keyboard-Battery": {
    "pushed": "2026-11-26T07:31:52Z",
    "created": "2026-11-23T12:08:05Z"
-  },
-  "Boswer105/AutoClicker-Pro": {
-   "pushed": "2026-11-17T15:11:06Z",
-   "created": "2026-11-13T14:08:18Z"
   },
   "BraedenMarchant/hexpad": {
    "pushed": "2026-12-07T06:07:56Z",
@@ -2543,7 +2580,7 @@
    "created": "2026-12-10T17:28:50Z"
   },
   "CK20000/pcbx": {
-   "pushed": "2026-12-12T19:28:42Z",
+   "pushed": "2026-12-13T06:46:52Z",
    "created": "2026-12-06T03:32:42Z"
   },
   "CLOUDWERX-DEV/Ghosthand": {
@@ -2579,7 +2616,7 @@
    "created": "2026-11-21T04:40:34Z"
   },
   "Cenfugh/dsh-aura": {
-   "pushed": "2026-12-12T16:18:02Z",
+   "pushed": "2026-12-13T08:22:41Z",
    "created": "2026-12-06T15:17:19Z"
   },
   "ChandanShakya/keyount": {
@@ -2626,16 +2663,12 @@
    "pushed": "2026-11-26T19:37:05Z",
    "created": "2026-11-26T19:12:58Z"
   },
-  "ClementV74/capglow": {
-   "pushed": "2026-11-13T19:56:19Z",
-   "created": "2026-11-13T17:05:34Z"
-  },
   "ClobberSoft/Comunimate": {
    "pushed": "2026-11-24T00:07:34Z",
    "created": "2026-11-23T22:14:20Z"
   },
   "Clymer-git/siyuan-plugin-math-keyboard": {
-   "pushed": "2026-11-14T17:58:39Z",
+   "pushed": "2026-12-13T18:09:14Z",
    "created": "2026-11-14T17:58:14Z"
   },
   "Cmoen11/kns": {
@@ -2655,7 +2688,7 @@
    "created": "2026-12-04T19:37:03Z"
   },
   "Computer-access/Sulekhanee-Native-Keyboard": {
-   "pushed": "2026-12-12T04:53:28Z",
+   "pushed": "2026-12-13T17:24:23Z",
    "created": "2026-12-04T01:10:58Z"
   },
   "ConsciousNode/Bare-USB": {
@@ -2675,7 +2708,7 @@
    "created": "2026-11-30T13:16:30Z"
   },
   "CopyDeep/deepkey": {
-   "pushed": "2026-12-10T10:08:23Z",
+   "pushed": "2026-12-13T19:32:48Z",
    "created": "2026-12-08T11:20:11Z"
   },
   "CoreDumped-ETSISI/custom-splited-keyboard": {
@@ -2710,8 +2743,12 @@
    "pushed": "2026-12-11T06:54:43Z",
    "created": "2026-11-16T18:13:09Z"
   },
+  "CustomGPTer/keeboard": {
+   "pushed": "2026-12-13T17:00:08Z",
+   "created": "2026-11-21T23:14:04Z"
+  },
   "Cy3brnetics/Makers-Notebook": {
-   "pushed": "2026-12-10T22:00:36Z",
+   "pushed": "2026-12-13T03:50:56Z",
    "created": "2026-11-19T15:30:52Z"
   },
   "CyberMer/wvkbd-ipad": {
@@ -2742,16 +2779,12 @@
    "pushed": "2026-11-25T23:58:05Z",
    "created": "2026-11-25T20:05:00Z"
   },
-  "DaanMB/MacropadV2": {
-   "pushed": "2026-12-07T09:04:30Z",
-   "created": "2026-11-13T18:22:52Z"
-  },
   "DakshKamble/desk-macropad": {
-   "pushed": "2026-12-10T03:34:09Z",
+   "pushed": "2026-12-13T08:41:08Z",
    "created": "2026-11-14T12:11:15Z"
   },
   "DamMinhChien/Keyboard": {
-   "pushed": "2026-12-12T16:42:32Z",
+   "pushed": "2026-12-13T12:47:13Z",
    "created": "2026-12-10T02:19:39Z"
   },
   "DanFormerly/Genesis-Thor-303-TKL-Linux": {
@@ -2798,12 +2831,8 @@
    "pushed": "2026-11-16T09:09:00Z",
    "created": "2026-11-16T08:31:45Z"
   },
-  "Deskflow-KVM/Deskflow": {
-   "pushed": "2026-11-13T06:36:51Z",
-   "created": "2026-11-13T06:34:00Z"
-  },
   "Dhaanisali/fenn-text-expander": {
-   "pushed": "2026-12-11T18:19:46Z",
+   "pushed": "2026-12-13T19:22:56Z",
    "created": "2026-12-07T15:26:47Z"
   },
   "DhanishAli/fenn-text-expander": {
@@ -2871,7 +2900,7 @@
    "created": "2026-11-22T00:17:03Z"
   },
   "EDToaster/wren": {
-   "pushed": "2026-12-12T06:23:59Z",
+   "pushed": "2026-12-13T23:26:38Z",
    "created": "2026-12-06T23:29:31Z"
   },
   "ELO-I/advantage-studio": {
@@ -2879,11 +2908,11 @@
    "created": "2026-11-18T18:40:01Z"
   },
   "Ed13S/ONYX": {
-   "pushed": "2026-12-13T00:09:33Z",
+   "pushed": "2026-12-13T22:54:37Z",
    "created": "2026-12-09T06:26:56Z"
   },
   "Ed13S/WireFrame": {
-   "pushed": "2026-12-11T13:00:32Z",
+   "pushed": "2026-12-13T22:25:16Z",
    "created": "2026-11-22T22:33:43Z"
   },
   "Elaad-Adar/shift-happens": {
@@ -2991,7 +3020,7 @@
    "created": "2026-11-14T09:00:30Z"
   },
   "Foxsamurai/DanteVera": {
-   "pushed": "2026-12-13T02:39:01Z",
+   "pushed": "2026-12-14T03:13:18Z",
    "created": "2026-12-11T19:41:44Z"
   },
   "FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571": {
@@ -3130,6 +3159,10 @@
    "pushed": "2026-12-12T02:12:18Z",
    "created": "2026-12-11T03:04:36Z"
   },
+  "Hellmark/The_SynthNES": {
+   "pushed": "2026-12-13T06:41:52Z",
+   "created": "2026-12-03T04:33:33Z"
+  },
   "Hemal1k/RaptureFoxtrot": {
    "pushed": "2026-12-10T18:44:43Z",
    "created": "2026-12-08T18:19:54Z"
@@ -3139,7 +3172,7 @@
    "created": "2026-12-07T04:16:34Z"
   },
   "Hermod-Engine/dsh-hermod-canvas": {
-   "pushed": "2026-12-10T12:51:56Z",
+   "pushed": "2026-12-13T08:48:58Z",
    "created": "2026-12-02T22:28:21Z"
   },
   "HiaPaes/BitHero": {
@@ -3202,6 +3235,10 @@
    "pushed": "2026-12-04T00:53:11Z",
    "created": "2026-12-03T03:03:32Z"
   },
+  "Igusaya/zmk-config-bagel": {
+   "pushed": "2026-12-13T03:08:49Z",
+   "created": "2026-12-13T03:08:32Z"
+  },
   "IllyaStack/Typewriter": {
    "pushed": "2026-12-12T11:29:00Z",
    "created": "2026-12-12T11:27:02Z"
@@ -3230,6 +3267,10 @@
    "pushed": "2026-12-02T14:51:11Z",
    "created": "2026-12-02T14:49:32Z"
   },
+  "IronSageDash/Keyboard-Chatter-Debounce-Tester": {
+   "pushed": "2026-12-13T11:56:10Z",
+   "created": "2026-12-13T11:56:03Z"
+  },
   "IronWolf65/zmk-oled-boot-off": {
    "pushed": "2026-12-11T08:43:05Z",
    "created": "2026-12-11T08:41:20Z"
@@ -3243,8 +3284,12 @@
    "created": "2026-11-16T11:21:04Z"
   },
   "IteraCompute/agent-skills-mcp": {
-   "pushed": "2026-12-12T01:43:04Z",
+   "pushed": "2026-12-14T01:56:17Z",
    "created": "2026-12-02T05:45:39Z"
+  },
+  "ItsIsmailRobin/ganss-official": {
+   "pushed": "2026-12-14T02:27:44Z",
+   "created": "2026-12-13T16:49:08Z"
   },
   "IvanGraf/thunderobot-911s-linux-rgb": {
    "pushed": "2026-11-30T17:06:48Z",
@@ -3259,7 +3304,7 @@
    "created": "2026-11-28T05:42:16Z"
   },
   "JRufer/voxctrl-keys": {
-   "pushed": "2026-12-12T08:29:12Z",
+   "pushed": "2026-12-14T02:58:53Z",
    "created": "2026-11-16T09:21:11Z"
   },
   "JSOrganizations/MuktoPhonetic": {
@@ -3271,7 +3316,7 @@
    "created": "2026-11-22T18:30:11Z"
   },
   "JackVermaak/pico-mixpad": {
-   "pushed": "2026-12-07T17:18:08Z",
+   "pushed": "2026-12-14T00:28:22Z",
    "created": "2026-11-19T09:24:43Z"
   },
   "Jacknelson6/keychron-agent-bridge": {
@@ -3279,7 +3324,7 @@
    "created": "2026-11-16T21:49:21Z"
   },
   "JackyLWH/oxide-ime": {
-   "pushed": "2026-12-12T14:25:16Z",
+   "pushed": "2026-12-13T21:46:54Z",
    "created": "2026-11-28T16:47:57Z"
   },
   "Jacobalicious/Jacobalicious": {
@@ -3287,7 +3332,7 @@
    "created": "2026-11-15T15:59:24Z"
   },
   "JanClyde05/Kislap": {
-   "pushed": "2026-12-12T12:39:10Z",
+   "pushed": "2026-12-13T13:05:12Z",
    "created": "2026-12-07T17:10:03Z"
   },
   "JanLunge/jmk": {
@@ -3342,13 +3387,13 @@
    "pushed": "2026-12-12T06:04:18Z",
    "created": "2026-12-05T08:51:24Z"
   },
+  "JokerCatz/tapdeck": {
+   "pushed": "2026-12-13T21:57:27Z",
+   "created": "2026-12-07T23:59:57Z"
+  },
   "JonGanz/keyboard": {
    "pushed": "2026-12-12T18:33:57Z",
    "created": "2026-12-07T21:50:55Z"
-  },
-  "JonahLee1999/TypeCount": {
-   "pushed": "2026-11-13T09:37:48Z",
-   "created": "2026-11-13T06:25:26Z"
   },
   "Josh-Batt/bandform": {
    "pushed": "2026-11-21T12:59:30Z",
@@ -3378,10 +3423,6 @@
    "pushed": "2026-12-03T06:17:28Z",
    "created": "2026-11-25T13:13:37Z"
   },
-  "KC1VCN/waveform-generator": {
-   "pushed": "2026-11-30T05:12:43Z",
-   "created": "2026-11-13T04:47:38Z"
-  },
   "KDJCPM/Bluetooth-Keyboard-Mouse": {
    "pushed": "2026-12-05T04:07:07Z",
    "created": "2026-12-05T01:11:36Z"
@@ -3395,7 +3436,7 @@
    "created": "2026-12-11T23:22:03Z"
   },
   "KRYPT0S2/ScrappyMacro": {
-   "pushed": "2026-12-08T11:44:45Z",
+   "pushed": "2026-12-13T12:55:19Z",
    "created": "2026-11-28T11:18:23Z"
   },
   "Kage-Security-Labs/kurogane-cyberdeck": {
@@ -3438,9 +3479,17 @@
    "pushed": "2026-12-13T02:14:25Z",
    "created": "2026-12-13T02:10:01Z"
   },
+  "Khetaforlife/kheta-tool": {
+   "pushed": "2026-12-13T21:54:54Z",
+   "created": "2026-12-13T19:54:55Z"
+  },
   "Kianuni/Lokey-Audit": {
    "pushed": "2026-12-12T10:06:37Z",
    "created": "2026-11-20T13:57:45Z"
+  },
+  "Klorenn/TeclaAPP": {
+   "pushed": "2026-12-14T02:40:21Z",
+   "created": "2026-12-12T23:20:22Z"
   },
   "KnightChaser/KeyMeter": {
    "pushed": "2026-12-02T12:06:21Z",
@@ -3449,10 +3498,6 @@
   "Krystianpoprostu/gmk67-qmk-via": {
    "pushed": "2026-11-29T00:41:31Z",
    "created": "2026-11-28T21:11:51Z"
-  },
-  "Ksty7879/Paikorea_firmware": {
-   "pushed": "2026-11-18T02:58:33Z",
-   "created": "2026-11-13T16:14:56Z"
   },
   "KubeljK/wow-key-fix": {
    "pushed": "2026-12-03T06:28:35Z",
@@ -3483,11 +3528,11 @@
    "created": "2026-11-25T15:42:42Z"
   },
   "Layfate/DeskFur": {
-   "pushed": "2026-12-05T13:27:31Z",
+   "pushed": "2026-12-13T04:46:50Z",
    "created": "2026-11-25T15:42:42Z"
   },
   "LeanBitLab/LeanType-Language-Packs": {
-   "pushed": "2026-12-12T22:28:24Z",
+   "pushed": "2026-12-13T16:35:42Z",
    "created": "2026-11-22T12:36:50Z"
   },
   "LeanBitLab/LeanType-Swipe-Plugin": {
@@ -3542,10 +3587,6 @@
    "pushed": "2026-11-17T18:46:56Z",
    "created": "2026-11-14T12:55:20Z"
   },
-  "LucasFerreira2D/teclado-60-abnt2": {
-   "pushed": "2026-11-13T12:21:06Z",
-   "created": "2026-11-13T12:18:14Z"
-  },
   "Lucian-Adrian/ajazz-ak820-pro-linux-dongle-fix": {
    "pushed": "2026-11-30T21:38:54Z",
    "created": "2026-11-30T21:07:20Z"
@@ -3559,11 +3600,11 @@
    "created": "2026-12-01T09:07:32Z"
   },
   "MMorokk/FreeBV": {
-   "pushed": "2026-12-13T00:11:49Z",
+   "pushed": "2026-12-13T21:03:13Z",
    "created": "2026-12-01T08:40:33Z"
   },
   "MRDARROT/DBDECK": {
-   "pushed": "2026-12-11T14:58:17Z",
+   "pushed": "2026-12-13T09:30:37Z",
    "created": "2026-12-11T14:08:58Z"
   },
   "MaitrePoulier/ESP32-BLE-bridge-for-Fenix-and-IC4": {
@@ -3590,6 +3631,10 @@
    "pushed": "2026-12-08T01:23:37Z",
    "created": "2026-12-02T11:39:00Z"
   },
+  "MatHo72/G11KeyRevive-macOS": {
+   "pushed": "2026-12-13T22:58:55Z",
+   "created": "2026-12-13T19:56:48Z"
+  },
   "MatMat81/framework-laptop-16-macropad-mod": {
    "pushed": "2026-12-10T18:30:24Z",
    "created": "2026-12-04T16:13:21Z"
@@ -3610,6 +3655,10 @@
    "pushed": "2026-11-22T16:01:02Z",
    "created": "2026-11-22T15:50:42Z"
   },
+  "Me3lony/Pulse": {
+   "pushed": "2026-12-13T21:28:08Z",
+   "created": "2026-12-13T21:23:48Z"
+  },
   "MelikhanKundakci/FluxHID": {
    "pushed": "2026-12-12T11:29:09Z",
    "created": "2026-12-11T16:56:58Z"
@@ -3625,10 +3674,6 @@
   "Memorysinc/numpad": {
    "pushed": "2026-11-26T04:37:45Z",
    "created": "2026-11-26T04:28:22Z"
-  },
-  "Miatoo/pinger": {
-   "pushed": "2026-11-28T20:19:38Z",
-   "created": "2026-11-13T15:52:55Z"
   },
   "Miavu87/ad7606-raspberry-adquisition-signal": {
    "pushed": "2026-12-12T11:16:22Z",
@@ -3654,12 +3699,16 @@
    "pushed": "2026-11-20T09:47:52Z",
    "created": "2026-11-16T03:16:15Z"
   },
+  "Mj00102/keyboard-knob-scroll": {
+   "pushed": "2026-12-13T11:07:26Z",
+   "created": "2026-12-13T08:42:45Z"
+  },
   "Mk4u-Me/mk71-keyboard": {
    "pushed": "2026-12-06T04:28:03Z",
    "created": "2026-11-18T02:33:08Z"
   },
   "Moepchi/OnyxIO": {
-   "pushed": "2026-11-25T20:25:33Z",
+   "pushed": "2026-12-13T18:49:05Z",
    "created": "2026-11-15T10:02:06Z"
   },
   "Moepchi/dark-mount-deck": {
@@ -3686,6 +3735,10 @@
    "pushed": "2026-11-24T20:01:16Z",
    "created": "2026-11-21T07:41:21Z"
   },
+  "Muhammad-Yunus/TraceLens": {
+   "pushed": "2026-12-13T09:16:27Z",
+   "created": "2026-12-06T06:28:49Z"
+  },
   "MunasibApurbo/e68-studio": {
    "pushed": "2026-11-21T09:54:16Z",
    "created": "2026-11-21T09:53:46Z"
@@ -3709,6 +3762,10 @@
   "Nanagokyuu/KeyPrism": {
    "pushed": "2026-12-03T08:49:43Z",
    "created": "2026-12-03T08:49:34Z"
+  },
+  "NeaByteLab/Kevent": {
+   "pushed": "2026-12-13T16:55:23Z",
+   "created": "2026-12-13T13:20:26Z"
   },
   "Nesarf/dgupb": {
    "pushed": "2026-11-25T19:08:19Z",
@@ -3770,10 +3827,6 @@
    "pushed": "2026-12-10T04:26:44Z",
    "created": "2026-12-04T23:49:25Z"
   },
-  "OlexiyOdarchuk/corne-hud": {
-   "pushed": "2026-11-17T23:02:12Z",
-   "created": "2026-11-13T00:10:03Z"
-  },
   "OliverCastleton/macro-numpad": {
    "pushed": "2026-12-09T21:09:57Z",
    "created": "2026-12-09T11:29:58Z"
@@ -3807,7 +3860,7 @@
    "created": "2026-12-07T22:54:35Z"
   },
   "PHLA7/ch552-osu-macropad": {
-   "pushed": "2026-12-11T17:13:53Z",
+   "pushed": "2026-12-14T01:04:08Z",
    "created": "2026-12-11T17:04:17Z"
   },
   "PaINLife-art/device-battery": {
@@ -3874,10 +3927,6 @@
    "pushed": "2026-11-20T08:00:04Z",
    "created": "2026-11-17T19:57:13Z"
   },
-  "PrinceAlii/keyboard-rgb": {
-   "pushed": "2026-12-11T10:54:04Z",
-   "created": "2026-11-13T06:55:08Z"
-  },
   "ProgramHamza/ProgramHamza": {
    "pushed": "2026-12-06T22:50:56Z",
    "created": "2026-12-06T22:32:38Z"
@@ -3907,8 +3956,12 @@
    "created": "2026-12-02T14:36:22Z"
   },
   "Purpose-arch/serenetype": {
-   "pushed": "2026-12-12T21:43:13Z",
+   "pushed": "2026-12-13T21:27:04Z",
    "created": "2026-12-02T20:32:50Z"
+  },
+  "PyroFlareX/kicad-pcb-viewer-tern": {
+   "pushed": "2026-12-13T02:44:45Z",
+   "created": "2026-12-13T02:32:32Z"
   },
   "QuantumVoid1/ShortcutDeck": {
    "pushed": "2026-12-04T19:04:31Z",
@@ -3983,7 +4036,7 @@
    "created": "2026-11-19T04:57:41Z"
   },
   "Real-InfiniteXD/TUF_MUSIC_RGB": {
-   "pushed": "2026-12-12T14:30:04Z",
+   "pushed": "2026-12-13T16:39:35Z",
    "created": "2026-12-11T13:03:11Z"
   },
   "Recapi/aula-s75pro-clock": {
@@ -4027,7 +4080,7 @@
    "created": "2026-11-28T08:36:39Z"
   },
   "Royal-Ibu/FocusDock": {
-   "pushed": "2026-12-13T01:25:33Z",
+   "pushed": "2026-12-13T03:13:44Z",
    "created": "2026-12-08T18:20:57Z"
   },
   "Rudra-bhardwaj/split-keybord": {
@@ -4061,6 +4114,10 @@
   "Sall-lah/sdvx-mini-controller": {
    "pushed": "2026-11-30T14:21:09Z",
    "created": "2026-11-30T00:07:58Z"
+  },
+  "Sallu-k/Kreo-Hive-SignalRGB": {
+   "pushed": "2026-12-14T00:41:28Z",
+   "created": "2026-12-14T00:37:04Z"
   },
   "Samdasoo1076/dasoo_split": {
    "pushed": "2026-11-27T05:49:57Z",
@@ -4122,10 +4179,6 @@
    "pushed": "2026-12-06T23:29:28Z",
    "created": "2026-12-06T23:18:56Z"
   },
-  "Serjik85/ESP32-Keyboard-Bridge": {
-   "pushed": "2026-11-13T16:17:42Z",
-   "created": "2026-11-13T16:06:34Z"
-  },
   "ShahidoS/akko-studio": {
    "pushed": "2026-11-30T13:49:41Z",
    "created": "2026-11-29T14:11:17Z"
@@ -4143,7 +4196,7 @@
    "created": "2026-12-08T15:52:32Z"
   },
   "SharedCopper/sharedcopper": {
-   "pushed": "2026-12-13T00:36:17Z",
+   "pushed": "2026-12-14T02:29:51Z",
    "created": "2026-12-09T09:19:56Z"
   },
   "Shashwat-Gupta57/Kemper": {
@@ -4198,6 +4251,10 @@
    "pushed": "2026-12-12T06:48:01Z",
    "created": "2026-11-16T04:02:27Z"
   },
+  "SneakyCoder0/Splitz-keyboard-": {
+   "pushed": "2026-12-13T14:08:53Z",
+   "created": "2026-12-13T14:08:50Z"
+  },
   "Spider19996/VBESTLIFE-Macropad": {
    "pushed": "2026-12-11T22:15:28Z",
    "created": "2026-11-26T17:58:06Z"
@@ -4227,7 +4284,7 @@
    "created": "2026-12-11T17:53:57Z"
   },
   "Strix9322/Relay": {
-   "pushed": "2026-12-12T18:25:35Z",
+   "pushed": "2026-12-13T20:53:31Z",
    "created": "2026-12-04T19:14:26Z"
   },
   "StudioNovaWorks/LangSwap": {
@@ -4247,7 +4304,7 @@
    "created": "2026-12-04T02:46:58Z"
   },
   "Supermagnum/vhf-uhf-handheld": {
-   "pushed": "2026-12-13T02:51:56Z",
+   "pushed": "2026-12-13T14:19:58Z",
    "created": "2026-12-12T01:56:15Z"
   },
   "SweyyXYT/unusual-soft": {
@@ -4278,6 +4335,18 @@
    "pushed": "2026-11-30T17:01:13Z",
    "created": "2026-11-26T09:44:18Z"
   },
+  "Tecsmith/sr110-keyboard-pcb": {
+   "pushed": "2026-12-13T07:41:39Z",
+   "created": "2026-12-13T07:41:37Z"
+  },
+  "Tecsmith/sr21-keyboard-pcb": {
+   "pushed": "2026-12-13T07:30:45Z",
+   "created": "2026-12-13T07:30:43Z"
+  },
+  "Tecsmith/sr82-keyboard-pcb": {
+   "pushed": "2026-12-13T07:36:52Z",
+   "created": "2026-12-13T07:36:50Z"
+  },
   "Teelakreiste/k636clo_custom": {
    "pushed": "2026-11-29T02:24:05Z",
    "created": "2026-11-29T02:23:30Z"
@@ -4287,7 +4356,7 @@
    "created": "2026-12-07T17:01:28Z"
   },
   "Terback/EIM-Schematic-Lite": {
-   "pushed": "2026-12-13T01:09:46Z",
+   "pushed": "2026-12-14T02:10:59Z",
    "created": "2026-12-12T08:32:35Z"
   },
   "Termix-SSH/Plugin-Terminal-Layout": {
@@ -4338,10 +4407,6 @@
    "pushed": "2026-12-08T00:18:13Z",
    "created": "2026-12-07T22:12:12Z"
   },
-  "TheRealJadenKwek/clamshell": {
-   "pushed": "2026-11-23T07:25:08Z",
-   "created": "2026-11-13T03:04:31Z"
-  },
   "TheShadowNinjaGMD/typing-test": {
    "pushed": "2026-12-02T01:11:07Z",
    "created": "2026-11-30T23:43:41Z"
@@ -4349,10 +4414,6 @@
   "TheWeaklessOne/alt-shift-fix": {
    "pushed": "2026-12-05T05:33:50Z",
    "created": "2026-11-29T23:32:33Z"
-  },
-  "ThibaudP/macbook-fn-lock": {
-   "pushed": "2026-11-13T10:58:39Z",
-   "created": "2026-11-13T10:02:13Z"
   },
   "Thima1290/advanced-macropad-3keys-knob": {
    "pushed": "2026-12-06T21:17:05Z",
@@ -4438,6 +4499,10 @@
    "pushed": "2026-12-07T05:54:44Z",
    "created": "2026-11-27T12:14:08Z"
   },
+  "TristanCircuitScope/circuitscope": {
+   "pushed": "2026-12-13T09:17:10Z",
+   "created": "2026-12-01T14:24:44Z"
+  },
   "Tu2607/Diodeless-nrf52840-corne-v3": {
    "pushed": "2026-11-17T07:59:04Z",
    "created": "2026-11-16T03:52:16Z"
@@ -4459,8 +4524,12 @@
    "created": "2026-12-09T04:23:10Z"
   },
   "Ulmas-uchenik/splitKeyboard": {
-   "pushed": "2026-12-08T20:44:18Z",
+   "pushed": "2026-12-13T16:08:14Z",
    "created": "2026-12-08T15:29:30Z"
+  },
+  "UniSoil/chatter-calibrator": {
+   "pushed": "2026-12-13T15:36:00Z",
+   "created": "2026-12-13T14:10:13Z"
   },
   "UnimeType/unimetype": {
    "pushed": "2026-11-27T15:57:38Z",
@@ -4491,7 +4560,7 @@
    "created": "2026-11-30T22:55:13Z"
   },
   "VexingVertigo/LeanType-ContextLM": {
-   "pushed": "2026-12-12T13:32:26Z",
+   "pushed": "2026-12-13T11:29:35Z",
    "created": "2026-11-15T23:39:42Z"
   },
   "VikThorSkynet/minideck-ptbr": {
@@ -4515,11 +4584,11 @@
    "created": "2026-12-03T03:10:40Z"
   },
   "Voltline/Vime-Android": {
-   "pushed": "2026-12-13T03:05:24Z",
+   "pushed": "2026-12-13T07:27:27Z",
    "created": "2026-12-11T07:30:19Z"
   },
   "Voltline/Vime-Engine": {
-   "pushed": "2026-12-13T02:56:34Z",
+   "pushed": "2026-12-14T02:52:38Z",
    "created": "2026-12-12T10:42:36Z"
   },
   "Vuslat022/Hackpad": {
@@ -4529,6 +4598,10 @@
   "WW-Ares/WizFlow": {
    "pushed": "2026-12-05T14:15:13Z",
    "created": "2026-11-18T19:45:32Z"
+  },
+  "WalissonCF/aula-s75pro-gif": {
+   "pushed": "2026-12-13T21:22:46Z",
+   "created": "2026-12-13T21:22:41Z"
   },
   "WangZi621/dart-zero-carrier": {
    "pushed": "2026-12-10T03:53:34Z",
@@ -4549,6 +4622,10 @@
   "Whypac/custom-60-keyboard": {
    "pushed": "2026-12-11T05:54:23Z",
    "created": "2026-12-04T01:26:30Z"
+  },
+  "Wiljapa/wk42": {
+   "pushed": "2026-12-13T11:51:24Z",
+   "created": "2026-12-13T10:58:44Z"
   },
   "Willgob/clavis": {
    "pushed": "2026-12-03T23:31:06Z",
@@ -4610,9 +4687,9 @@
    "pushed": "2026-12-10T15:12:36Z",
    "created": "2026-12-10T15:12:33Z"
   },
-  "Zabeeh-Ullah-Dev/Chrono-Stopwatch": {
-   "pushed": "2026-11-13T12:48:34Z",
-   "created": "2026-11-13T11:26:16Z"
+  "Zero0x00/mcp-radar": {
+   "pushed": "2026-12-13T16:59:29Z",
+   "created": "2026-12-13T16:52:47Z"
   },
   "Zero20230619/keytone": {
    "pushed": "2026-11-28T15:54:19Z",
@@ -4625,6 +4702,10 @@
   "Zorks00/key-editor": {
    "pushed": "2026-12-05T20:05:16Z",
    "created": "2026-12-02T14:22:53Z"
+  },
+  "Zykrave/Kakushi-board": {
+   "pushed": "2026-12-13T18:15:57Z",
+   "created": "2026-12-06T13:36:19Z"
   },
   "a775828b-dot/OmniKVM-One": {
    "pushed": "2026-12-07T18:18:21Z",
@@ -4650,13 +4731,17 @@
    "pushed": "2026-11-15T17:37:41Z",
    "created": "2026-11-15T17:15:01Z"
   },
+  "abderrazzak123/Aboard": {
+   "pushed": "2026-12-13T23:17:54Z",
+   "created": "2026-12-11T21:39:07Z"
+  },
   "abdrhanif/Keyboard2Phone": {
    "pushed": "2026-11-29T12:48:42Z",
    "created": "2026-11-29T12:48:34Z"
   },
   "abdulhannanahsan0/abdulhannanahsan0": {
-   "pushed": "2026-12-12T19:25:09Z",
-   "created": "2026-12-10T15:23:40Z"
+   "pushed": "2026-12-13T12:10:29Z",
+   "created": "2026-12-13T12:10:24Z"
   },
   "abhinavverma0907/lumikey": {
    "pushed": "2026-11-24T17:56:06Z",
@@ -4679,7 +4764,7 @@
    "created": "2026-11-16T20:24:28Z"
   },
   "abxxnn/stm32-macropad": {
-   "pushed": "2026-12-12T07:47:31Z",
+   "pushed": "2026-12-13T08:16:34Z",
    "created": "2026-12-11T08:17:43Z"
   },
   "adson-souza/MacKeys": {
@@ -4690,6 +4775,14 @@
    "pushed": "2026-11-20T13:47:59Z",
    "created": "2026-11-20T13:47:50Z"
   },
+  "afkiwers/kicad-inventree-uploader": {
+   "pushed": "2026-12-13T09:49:09Z",
+   "created": "2026-12-13T06:57:36Z"
+  },
+  "ag-oktem/KeyGlow": {
+   "pushed": "2026-12-13T21:38:28Z",
+   "created": "2026-12-13T21:23:25Z"
+  },
   "agentkyo/openg69": {
    "pushed": "2026-11-15T21:01:54Z",
    "created": "2026-11-15T16:32:22Z"
@@ -4698,9 +4791,17 @@
    "pushed": "2026-11-25T16:14:46Z",
    "created": "2026-11-24T20:47:48Z"
   },
+  "ahnafnafee/Kotha": {
+   "pushed": "2026-12-14T02:35:48Z",
+   "created": "2026-12-13T19:51:06Z"
+  },
   "ailater/LaterKey": {
    "pushed": "2026-12-04T07:44:41Z",
    "created": "2026-11-23T08:47:19Z"
+  },
+  "airpocket-soundman/momoko-mko-keyboard": {
+   "pushed": "2026-12-14T03:07:33Z",
+   "created": "2026-12-14T00:10:30Z"
   },
   "ajd1776/Touch-Typing-Trainer": {
    "pushed": "2026-11-18T15:29:01Z",
@@ -4823,7 +4924,7 @@
    "created": "2026-11-25T16:39:06Z"
   },
   "angochieuq/keyzoo": {
-   "pushed": "2026-12-10T09:19:39Z",
+   "pushed": "2026-12-14T02:47:36Z",
    "created": "2026-12-01T04:30:02Z"
   },
   "ankitanandchoudhary2006-eng/HACKPAD": {
@@ -4847,7 +4948,7 @@
    "created": "2026-12-03T06:14:36Z"
   },
   "aplikali/neuron": {
-   "pushed": "2026-12-13T00:01:42Z",
+   "pushed": "2026-12-13T05:59:35Z",
    "created": "2026-12-04T08:08:31Z"
   },
   "apotheon369-lang/redline-keyboard": {
@@ -4863,7 +4964,7 @@
    "created": "2026-12-01T03:46:29Z"
   },
   "arch-revan-dev/KeyCraft": {
-   "pushed": "2026-12-12T22:47:16Z",
+   "pushed": "2026-12-13T08:44:26Z",
    "created": "2026-11-25T22:30:17Z"
   },
   "archangel-irk/gem80-keymap": {
@@ -4873,6 +4974,10 @@
   "archfirein/ArchType": {
    "pushed": "2026-11-30T11:58:50Z",
    "created": "2026-11-30T11:52:15Z"
+  },
+  "arco651749/sandboxie-agentpod": {
+   "pushed": "2026-12-13T13:03:52Z",
+   "created": "2026-12-03T03:33:07Z"
   },
   "arekminajj/keystroke-recordings-dataset": {
    "pushed": "2026-12-11T17:27:05Z",
@@ -4889,6 +4994,10 @@
   "armup31/fizz-rgb-windows": {
    "pushed": "2026-12-04T11:47:18Z",
    "created": "2026-11-30T15:30:19Z"
+  },
+  "arnab412/mobkey": {
+   "pushed": "2026-12-13T20:00:22Z",
+   "created": "2026-12-13T15:29:09Z"
   },
   "arounamounchili/smartrover": {
    "pushed": "2026-11-20T17:29:37Z",
@@ -4995,7 +5104,7 @@
    "created": "2026-12-10T03:14:36Z"
   },
   "baykalsarioglu/eeenhub-open-labs": {
-   "pushed": "2026-12-10T18:59:01Z",
+   "pushed": "2026-12-13T17:01:43Z",
    "created": "2026-11-28T18:07:37Z"
   },
   "bbadawee/Roadie": {
@@ -5030,16 +5139,12 @@
    "pushed": "2026-11-23T06:24:16Z",
    "created": "2026-11-23T06:24:10Z"
   },
-  "bflip12/q1-mac-on-windows": {
-   "pushed": "2026-11-17T21:18:11Z",
-   "created": "2026-11-13T00:12:02Z"
-  },
   "bhupi888/claude-skills": {
    "pushed": "2026-12-07T21:24:33Z",
    "created": "2026-12-06T11:39:32Z"
   },
   "bigin-guild/rustkey": {
-   "pushed": "2026-12-13T03:04:46Z",
+   "pushed": "2026-12-13T14:20:06Z",
    "created": "2026-12-04T11:58:33Z"
   },
   "bijanmurmu/scryo": {
@@ -5049,6 +5154,10 @@
   "biolohh/xvx-m87-pro-macos": {
    "pushed": "2026-12-03T06:23:05Z",
    "created": "2026-12-03T06:22:58Z"
+  },
+  "bitbarista/dramscope-cart": {
+   "pushed": "2026-12-13T22:57:04Z",
+   "created": "2026-12-13T16:30:39Z"
   },
   "bitcrushtesting/instaprobeapp": {
    "pushed": "2026-11-30T19:05:11Z",
@@ -5079,11 +5188,11 @@
    "created": "2026-12-02T09:12:35Z"
   },
   "boa-pe/MacroPad3BoaRework": {
-   "pushed": "2026-12-09T06:31:03Z",
+   "pushed": "2026-12-13T20:41:38Z",
    "created": "2026-11-16T17:03:57Z"
   },
   "bobcodeemail/OpenKeyboard": {
-   "pushed": "2026-12-08T14:52:35Z",
+   "pushed": "2026-12-13T20:19:42Z",
    "created": "2026-12-06T17:55:30Z"
   },
   "boboupup0321-ai/battery-tray": {
@@ -5095,7 +5204,7 @@
    "created": "2026-11-21T16:28:58Z"
   },
   "boolgasoft/driss-remote-control-keyboard-mouse": {
-   "pushed": "2026-12-12T17:28:16Z",
+   "pushed": "2026-12-13T18:03:37Z",
    "created": "2026-11-29T09:20:15Z"
   },
   "boolgasoft/funcboard": {
@@ -5109,6 +5218,10 @@
   "bpbwaite/OpenKBL": {
    "pushed": "2026-12-05T21:30:05Z",
    "created": "2026-11-26T00:50:33Z"
+  },
+  "braask/braskknapp": {
+   "pushed": "2026-12-13T10:53:10Z",
+   "created": "2026-12-02T07:50:23Z"
   },
   "braask/ocreeb-12-wireless": {
    "pushed": "2026-12-02T07:50:32Z",
@@ -5138,6 +5251,10 @@
    "pushed": "2026-12-06T14:34:11Z",
    "created": "2026-12-06T14:34:05Z"
   },
+  "bymarkdev/REPO-SplitScreen": {
+   "pushed": "2026-12-13T14:01:35Z",
+   "created": "2026-12-13T13:50:17Z"
+  },
   "byui-cse/byui-ebadge-python": {
    "pushed": "2026-12-08T17:37:22Z",
    "created": "2026-11-20T18:14:50Z"
@@ -5162,17 +5279,9 @@
    "pushed": "2026-12-02T10:46:21Z",
    "created": "2026-11-22T18:30:14Z"
   },
-  "casab/zmk-autoswitch": {
-   "pushed": "2026-11-14T13:59:22Z",
-   "created": "2026-11-13T19:37:11Z"
-  },
   "casab/zmk-rgb-led-overlay": {
    "pushed": "2026-11-18T01:57:20Z",
    "created": "2026-11-17T23:00:10Z"
-  },
-  "catfur22/Custom-Macropad": {
-   "pushed": "2026-11-15T17:00:18Z",
-   "created": "2026-11-13T18:16:01Z"
   },
   "cathycollins-io08/ableton-live-11-desktop": {
    "pushed": "2026-11-16T23:14:00Z",
@@ -5195,7 +5304,7 @@
    "created": "2026-11-21T23:16:33Z"
   },
   "chasebad8/a_macropad": {
-   "pushed": "2026-11-22T22:13:46Z",
+   "pushed": "2026-12-13T14:15:02Z",
    "created": "2026-11-22T17:06:42Z"
   },
   "chasnoyt/open-punto-switcher": {
@@ -5207,7 +5316,7 @@
    "created": "2026-11-30T07:08:34Z"
   },
   "chr-schreiber/rTerm2": {
-   "pushed": "2026-12-12T12:35:01Z",
+   "pushed": "2026-12-13T13:58:29Z",
    "created": "2026-11-26T21:08:51Z"
   },
   "chrisivo/HomeSupermanIIIMainframe": {
@@ -5223,7 +5332,7 @@
    "created": "2026-11-17T08:11:40Z"
   },
   "chuidi-12/1": {
-   "pushed": "2026-12-12T16:25:51Z",
+   "pushed": "2026-12-13T15:27:11Z",
    "created": "2026-11-17T11:49:20Z"
   },
   "ciarancoffey/macropad": {
@@ -5279,7 +5388,7 @@
    "created": "2026-12-05T22:14:10Z"
   },
   "comicchang/doubao-ime-tweaks": {
-   "pushed": "2026-12-12T16:38:42Z",
+   "pushed": "2026-12-14T02:54:13Z",
    "created": "2026-12-11T08:44:58Z"
   },
   "coqfu/velvet-mech": {
@@ -5398,6 +5507,10 @@
    "pushed": "2026-11-26T21:03:21Z",
    "created": "2026-11-26T16:29:31Z"
   },
+  "davronkhamdamov/corne_playground": {
+   "pushed": "2026-12-13T21:20:33Z",
+   "created": "2026-11-26T14:41:54Z"
+  },
   "dcgibbons/c128-memory": {
    "pushed": "2026-11-17T17:19:35Z",
    "created": "2026-11-17T03:48:18Z"
@@ -5463,7 +5576,7 @@
    "created": "2026-12-09T12:59:38Z"
   },
   "dhilanclaude/vibeboard": {
-   "pushed": "2026-12-12T12:04:38Z",
+   "pushed": "2026-12-14T02:40:22Z",
    "created": "2026-11-29T11:00:22Z"
   },
   "dhirajap2026-oss/doompad": {
@@ -5475,7 +5588,7 @@
    "created": "2026-11-15T13:54:48Z"
   },
   "didi2sk/RoboOS": {
-   "pushed": "2026-12-12T22:19:27Z",
+   "pushed": "2026-12-13T21:34:40Z",
    "created": "2026-11-16T19:21:25Z"
   },
   "diditek8-byte/Macropad": {
@@ -5495,7 +5608,7 @@
    "created": "2026-12-08T05:06:10Z"
   },
   "divyamarora595/whichlayer": {
-   "pushed": "2026-12-13T02:00:03Z",
+   "pushed": "2026-12-13T17:10:47Z",
    "created": "2026-12-07T05:34:27Z"
   },
   "djbclark/PalmChord": {
@@ -5530,10 +5643,6 @@
    "pushed": "2026-11-20T15:57:56Z",
    "created": "2026-11-17T17:30:58Z"
   },
-  "dotCipher/hardpoint": {
-   "pushed": "2026-12-08T15:03:42Z",
-   "created": "2026-11-13T18:32:21Z"
-  },
   "dowling-john/zmk-driver-cyw43-bt": {
    "pushed": "2026-12-06T10:28:56Z",
    "created": "2026-12-05T17:03:37Z"
@@ -5558,10 +5667,6 @@
    "pushed": "2026-11-27T15:37:52Z",
    "created": "2026-11-17T11:36:40Z"
   },
-  "dtwinuz/scoop-bucket": {
-   "pushed": "2026-11-17T04:05:11Z",
-   "created": "2026-11-13T19:25:09Z"
-  },
   "ducktordanny/applangswitcher": {
    "pushed": "2026-11-24T19:31:11Z",
    "created": "2026-11-24T19:02:07Z"
@@ -5575,7 +5680,7 @@
    "created": "2026-11-14T19:51:33Z"
   },
   "e-sp9/omnis-keyboard": {
-   "pushed": "2026-12-13T02:14:20Z",
+   "pushed": "2026-12-14T02:06:15Z",
    "created": "2026-11-20T07:26:33Z"
   },
   "e135193/SyncWork": {
@@ -5627,7 +5732,7 @@
    "created": "2026-11-29T20:51:37Z"
   },
   "em4go/erex": {
-   "pushed": "2026-12-12T23:54:28Z",
+   "pushed": "2026-12-13T16:33:23Z",
    "created": "2026-12-09T19:56:14Z"
   },
   "emeraldstar1337/klavia": {
@@ -5654,6 +5759,10 @@
    "pushed": "2026-12-10T17:22:35Z",
    "created": "2026-12-05T21:31:50Z"
   },
+  "ethanslsj/sujian-keyboard": {
+   "pushed": "2026-12-13T19:10:25Z",
+   "created": "2026-12-13T06:01:18Z"
+  },
   "euriconicacio/aula-s75-macos": {
    "pushed": "2026-11-26T13:52:41Z",
    "created": "2026-11-26T13:52:35Z"
@@ -5671,7 +5780,7 @@
    "created": "2026-11-24T14:02:13Z"
   },
   "ezeren76neptune/razer-orbweaver-qmk": {
-   "pushed": "2026-11-21T13:42:01Z",
+   "pushed": "2026-12-13T11:55:05Z",
    "created": "2026-11-21T06:18:36Z"
   },
   "fabPlane/vaio-p-boards": {
@@ -5707,11 +5816,11 @@
    "created": "2026-12-05T19:40:16Z"
   },
   "feed-88/TabPanel": {
-   "pushed": "2026-12-12T19:06:26Z",
+   "pushed": "2026-12-13T21:51:22Z",
    "created": "2026-12-10T08:11:02Z"
   },
   "felicerosella/WipeMode": {
-   "pushed": "2026-12-06T20:48:13Z",
+   "pushed": "2026-12-13T20:03:32Z",
    "created": "2026-12-06T19:54:18Z"
   },
   "ffrafat/macropad-configurator": {
@@ -5723,7 +5832,7 @@
    "created": "2026-11-19T17:13:31Z"
   },
   "foiledgd/Opentility": {
-   "pushed": "2026-12-13T02:46:45Z",
+   "pushed": "2026-12-14T02:20:15Z",
    "created": "2026-12-12T17:36:17Z"
   },
   "fordp2002/VintageMatrix": {
@@ -5830,10 +5939,6 @@
    "pushed": "2026-11-26T02:19:26Z",
    "created": "2026-11-26T01:23:16Z"
   },
-  "garvita4/split": {
-   "pushed": "2026-12-08T15:50:35Z",
-   "created": "2026-11-13T09:57:30Z"
-  },
   "gatheon-labs/HanziInputKit": {
    "pushed": "2026-11-22T04:21:34Z",
    "created": "2026-11-22T04:21:18Z"
@@ -5859,7 +5964,7 @@
    "created": "2026-11-16T02:09:30Z"
   },
   "genbean/DIY-Head-Tracker-Stereo": {
-   "pushed": "2026-12-13T01:56:33Z",
+   "pushed": "2026-12-14T00:43:31Z",
    "created": "2026-12-11T03:33:23Z"
   },
   "ghkjgod/CoTerm-1": {
@@ -5907,7 +6012,7 @@
    "created": "2026-12-09T06:56:30Z"
   },
   "gs1068/zmk-config-aun44": {
-   "pushed": "2026-12-12T09:51:11Z",
+   "pushed": "2026-12-13T06:43:07Z",
    "created": "2026-12-10T06:43:48Z"
   },
   "gtun/nova-kine-light": {
@@ -5921,6 +6026,10 @@
   "guitaripod/moonlander": {
    "pushed": "2026-11-30T15:42:43Z",
    "created": "2026-11-28T10:58:20Z"
+  },
+  "guneskursad/klicker": {
+   "pushed": "2026-12-13T18:55:12Z",
+   "created": "2026-12-13T15:30:20Z"
   },
   "guohuanwen/macpad-mini4": {
    "pushed": "2026-12-11T13:34:59Z",
@@ -5962,6 +6071,10 @@
    "pushed": "2026-12-09T16:09:50Z",
    "created": "2026-12-09T16:06:31Z"
   },
+  "haka5e/popnio-ts2ppm": {
+   "pushed": "2026-12-14T02:30:35Z",
+   "created": "2026-12-14T02:24:44Z"
+  },
   "hakgyoktrosicks/50keyboard": {
    "pushed": "2026-12-04T13:50:41Z",
    "created": "2026-12-01T10:25:59Z"
@@ -5978,8 +6091,12 @@
    "pushed": "2026-12-07T17:36:39Z",
    "created": "2026-11-16T15:28:35Z"
   },
+  "hanifbirgani/vimXmac": {
+   "pushed": "2026-12-13T20:50:56Z",
+   "created": "2026-12-13T20:06:59Z"
+  },
   "harcorpindustries/VibeType": {
-   "pushed": "2026-12-07T03:25:29Z",
+   "pushed": "2026-12-13T20:52:00Z",
    "created": "2026-11-30T09:17:01Z"
   },
   "harishoke/sinhala_typer": {
@@ -5993,6 +6110,10 @@
   "hauntedfail/vmk-toucan2": {
    "pushed": "2026-12-03T12:09:38Z",
    "created": "2026-11-28T16:32:28Z"
+  },
+  "hectoragofi/greeklish-tiny": {
+   "pushed": "2026-12-13T22:36:24Z",
+   "created": "2026-12-13T22:33:52Z"
   },
   "heerelectronics/HEER-S1": {
    "pushed": "2026-11-17T15:10:58Z",
@@ -6130,16 +6251,12 @@
    "pushed": "2026-11-16T20:12:19Z",
    "created": "2026-11-16T19:59:40Z"
   },
-  "individual11/padpal": {
-   "pushed": "2026-12-02T17:04:42Z",
-   "created": "2026-11-13T01:15:52Z"
-  },
   "inn0le/kbd-layout-switcher": {
    "pushed": "2026-12-07T08:17:17Z",
    "created": "2026-12-06T12:00:31Z"
   },
   "instodia/PixelBoard-Pro": {
-   "pushed": "2026-12-10T05:39:45Z",
+   "pushed": "2026-12-13T07:26:21Z",
    "created": "2026-12-08T09:33:48Z"
   },
   "international-squirrel-machines/ism-hardware-build-tools": {
@@ -6163,7 +6280,7 @@
    "created": "2026-11-18T14:52:05Z"
   },
   "irunatbullets/sloppy-gk65": {
-   "pushed": "2026-12-13T01:03:49Z",
+   "pushed": "2026-12-13T15:28:19Z",
    "created": "2026-12-06T13:12:56Z"
   },
   "isaacmtz90/claude-herder": {
@@ -6218,6 +6335,10 @@
    "pushed": "2026-11-30T04:07:02Z",
    "created": "2026-11-14T16:06:57Z"
   },
+  "izhax/f75-studio": {
+   "pushed": "2026-12-13T06:38:08Z",
+   "created": "2026-12-13T06:36:32Z"
+  },
   "j0p3s/AK980-Manager": {
    "pushed": "2026-12-03T11:01:41Z",
    "created": "2026-11-22T03:07:27Z"
@@ -6263,7 +6384,7 @@
    "created": "2026-11-29T01:43:03Z"
   },
   "janiboss/MCPAD": {
-   "pushed": "2026-12-10T14:17:59Z",
+   "pushed": "2026-12-13T19:05:21Z",
    "created": "2026-12-06T22:44:10Z"
   },
   "janiboss/Macropad": {
@@ -6283,7 +6404,7 @@
    "created": "2026-11-17T02:55:04Z"
   },
   "jasonjurotich/zmk-pq-split": {
-   "pushed": "2026-12-06T03:46:54Z",
+   "pushed": "2026-12-13T18:25:11Z",
    "created": "2026-12-04T18:34:41Z"
   },
   "jasonlau971114/JayK-Pro": {
@@ -6295,7 +6416,7 @@
    "created": "2026-11-25T21:12:18Z"
   },
   "jayadevtp1/Split_keyboard": {
-   "pushed": "2026-12-11T09:09:47Z",
+   "pushed": "2026-12-13T14:37:45Z",
    "created": "2026-12-09T10:31:17Z"
   },
   "jaysonnt/stem-deck": {
@@ -6303,23 +6424,27 @@
    "created": "2026-11-18T19:53:40Z"
   },
   "jb-qmk/chat_mode": {
-   "pushed": "2026-12-12T17:18:13Z",
+   "pushed": "2026-12-13T11:23:55Z",
    "created": "2026-12-06T15:45:42Z"
   },
   "jb-qmk/help": {
-   "pushed": "2026-12-11T01:58:30Z",
+   "pushed": "2026-12-13T11:23:56Z",
    "created": "2026-12-06T15:46:19Z"
   },
   "jb-qmk/led_state_machine": {
-   "pushed": "2026-12-11T10:49:50Z",
+   "pushed": "2026-12-13T11:23:58Z",
    "created": "2026-12-06T15:46:51Z"
   },
+  "jb-qmk/pl_tilde": {
+   "pushed": "2026-12-13T11:24:01Z",
+   "created": "2026-12-13T05:22:09Z"
+  },
   "jb-qmk/qmk": {
-   "pushed": "2026-12-12T17:13:03Z",
+   "pushed": "2026-12-13T11:24:32Z",
    "created": "2026-11-30T04:37:44Z"
   },
   "jb-qmk/secrets": {
-   "pushed": "2026-12-06T18:23:45Z",
+   "pushed": "2026-12-13T11:24:03Z",
    "created": "2026-12-06T15:47:13Z"
   },
   "jbusshc/dareu-linux": {
@@ -6347,15 +6472,23 @@
    "created": "2026-11-17T14:49:44Z"
   },
   "jefkoslowski/Qwerky": {
-   "pushed": "2026-12-13T01:38:36Z",
+   "pushed": "2026-12-13T22:02:35Z",
    "created": "2026-12-07T21:06:34Z"
+  },
+  "jgchaduc-rgb/QuietApps": {
+   "pushed": "2026-12-13T23:31:42Z",
+   "created": "2026-12-13T23:31:28Z"
   },
   "jiahongsigma/keybond": {
    "pushed": "2026-11-22T10:41:35Z",
    "created": "2026-11-22T08:01:32Z"
   },
+  "jibi/rmk-banime40": {
+   "pushed": "2026-12-13T20:24:20Z",
+   "created": "2026-12-13T15:53:08Z"
+  },
   "jiekemt/CapsLockLite": {
-   "pushed": "2026-11-27T07:04:11Z",
+   "pushed": "2026-12-13T13:32:08Z",
    "created": "2026-11-16T13:05:49Z"
   },
   "jieyueriluo/KeyDisplay": {
@@ -6418,12 +6551,8 @@
    "pushed": "2026-12-02T12:09:15Z",
    "created": "2026-12-02T12:08:48Z"
   },
-  "josean-dev/macro_monster": {
-   "pushed": "2026-11-13T17:12:54Z",
-   "created": "2026-11-13T16:00:33Z"
-  },
   "jossammil/twiddle": {
-   "pushed": "2026-12-12T07:33:07Z",
+   "pushed": "2026-12-13T23:59:49Z",
    "created": "2026-12-11T19:30:21Z"
   },
   "jp1971/ooe-001-modepad": {
@@ -6463,7 +6592,7 @@
    "created": "2026-11-17T18:34:10Z"
   },
   "kaizensx/form-studio": {
-   "pushed": "2026-12-12T18:31:57Z",
+   "pushed": "2026-12-13T20:15:39Z",
    "created": "2026-11-15T22:25:11Z"
   },
   "kakagawa/klaviatura-ua": {
@@ -6474,10 +6603,6 @@
    "pushed": "2026-11-30T18:04:44Z",
    "created": "2026-11-29T08:35:39Z"
   },
-  "kaleaditya28897-linux/Pico-COMP": {
-   "pushed": "2026-12-03T16:08:45Z",
-   "created": "2026-11-13T12:48:49Z"
-  },
   "kamonsarthak/boardpad": {
    "pushed": "2026-12-10T09:10:58Z",
    "created": "2026-12-03T14:08:52Z"
@@ -6487,7 +6612,7 @@
    "created": "2026-12-04T09:50:17Z"
   },
   "karnadii/flutter_layered_keyboard": {
-   "pushed": "2026-12-12T06:43:48Z",
+   "pushed": "2026-12-14T02:08:16Z",
    "created": "2026-12-07T02:04:04Z"
   },
   "karosc/koolertron-macro-pad": {
@@ -6497,10 +6622,6 @@
   "kartarioofficial-cmd/keyboard-tester": {
    "pushed": "2026-12-12T12:40:32Z",
    "created": "2026-12-12T12:38:13Z"
-  },
-  "karthikmaruprolu-satlabs/keyboard-suspend-fix": {
-   "pushed": "2026-11-18T06:09:26Z",
-   "created": "2026-11-13T06:08:55Z"
   },
   "katafoxi/zmk-keyboard-quark": {
    "pushed": "2026-12-04T18:55:43Z",
@@ -6538,10 +6659,6 @@
    "pushed": "2026-11-29T17:17:21Z",
    "created": "2026-11-27T16:52:10Z"
   },
-  "ker0491/w911-linux-configurator": {
-   "pushed": "2026-11-13T09:05:40Z",
-   "created": "2026-11-13T08:50:31Z"
-  },
   "kesavisafk/KallistiKEY": {
    "pushed": "2026-12-08T15:11:14Z",
    "created": "2026-12-03T18:12:44Z"
@@ -6563,16 +6680,24 @@
    "created": "2026-12-08T05:33:24Z"
   },
   "kiibohd/kiibohd-bootloader": {
-   "pushed": "2026-12-08T06:14:47Z",
+   "pushed": "2026-12-13T07:47:05Z",
    "created": "2026-12-06T06:35:07Z"
   },
   "kirodotdev/kiro-macropad-setup-presets": {
    "pushed": "2026-11-30T06:07:29Z",
    "created": "2026-11-29T22:33:47Z"
   },
+  "kisabellecortez/macropad": {
+   "pushed": "2026-12-13T05:22:23Z",
+   "created": "2026-12-13T05:22:17Z"
+  },
   "kleidos-dev/boards": {
    "pushed": "2026-12-10T13:32:28Z",
    "created": "2026-11-18T08:37:51Z"
+  },
+  "klungklung/macropad_pcb": {
+   "pushed": "2026-12-13T20:58:01Z",
+   "created": "2026-12-13T20:57:59Z"
   },
   "kmachin3/glab": {
    "pushed": "2026-11-29T07:04:28Z",
@@ -6582,10 +6707,6 @@
    "pushed": "2026-11-19T18:12:16Z",
    "created": "2026-11-17T22:30:13Z"
   },
-  "kocakli/Universal-Keyboard": {
-   "pushed": "2026-11-17T20:27:47Z",
-   "created": "2026-11-13T19:17:47Z"
-  },
   "kodenothing/microlab-3d": {
    "pushed": "2026-11-24T02:43:22Z",
    "created": "2026-11-23T02:55:36Z"
@@ -6593,6 +6714,10 @@
   "kokhaie/kokhaie": {
    "pushed": "2026-12-08T19:45:12Z",
    "created": "2026-12-08T19:45:05Z"
+  },
+  "konstantindenerz/kugeltipp": {
+   "pushed": "2026-12-13T20:06:59Z",
+   "created": "2026-12-13T17:10:47Z"
   },
   "konsumer/esp32s3synth": {
    "pushed": "2026-12-12T02:14:39Z",
@@ -6607,7 +6732,7 @@
    "created": "2026-12-01T12:33:14Z"
   },
   "kot149/zmk-feature-fixed-locality": {
-   "pushed": "2026-11-16T11:12:58Z",
+   "pushed": "2026-12-13T07:48:46Z",
    "created": "2026-11-16T11:12:51Z"
   },
   "kotik7092132/ToneKey": {
@@ -6643,7 +6768,7 @@
    "created": "2026-12-09T16:41:13Z"
   },
   "kujochisaki3378/ChisaKey": {
-   "pushed": "2026-12-08T14:46:07Z",
+   "pushed": "2026-12-13T13:47:12Z",
    "created": "2026-12-01T13:23:33Z"
   },
   "kutluhanatasay/split-keyboard": {
@@ -6699,7 +6824,7 @@
    "created": "2026-12-04T02:59:06Z"
   },
   "leverageinventions/GboardTweaks": {
-   "pushed": "2026-12-12T21:10:45Z",
+   "pushed": "2026-12-13T19:33:30Z",
    "created": "2026-12-05T19:21:52Z"
   },
   "levifrsn63/win68he-re": {
@@ -6707,11 +6832,11 @@
    "created": "2026-11-26T17:43:47Z"
   },
   "lie-jiu/nut108-driver": {
-   "pushed": "2026-12-12T16:14:25Z",
+   "pushed": "2026-12-13T14:39:12Z",
    "created": "2026-11-27T17:29:04Z"
   },
   "lie-jiu/nut108-signalrgb": {
-   "pushed": "2026-12-06T12:44:30Z",
+   "pushed": "2026-12-13T13:45:05Z",
    "created": "2026-11-27T17:45:34Z"
   },
   "lie-jiu/nut108-via": {
@@ -6719,8 +6844,12 @@
    "created": "2026-11-23T08:03:31Z"
   },
   "lijianbin2/dsh-keynav": {
-   "pushed": "2026-12-12T03:17:17Z",
+   "pushed": "2026-12-13T14:10:04Z",
    "created": "2026-11-21T07:11:04Z"
+  },
+  "linclip/atoms3-atomirpad": {
+   "pushed": "2026-12-13T10:49:58Z",
+   "created": "2026-12-13T08:39:34Z"
   },
   "lingr7/dsh-session-cycling": {
    "pushed": "2026-11-21T09:17:01Z",
@@ -6733,10 +6862,6 @@
   "ljunker/e-reader": {
    "pushed": "2026-12-06T19:33:08Z",
    "created": "2026-11-18T12:36:22Z"
-  },
-  "lle1ya/vorotex-k13-studio": {
-   "pushed": "2026-11-23T11:59:57Z",
-   "created": "2026-11-13T11:36:12Z"
   },
   "lluchiari/awesome-hw-stack": {
    "pushed": "2026-12-11T16:56:15Z",
@@ -6854,6 +6979,10 @@
    "pushed": "2026-11-24T05:37:09Z",
    "created": "2026-11-20T22:43:11Z"
   },
+  "malzofficially-png/malz-calculator": {
+   "pushed": "2026-12-13T19:33:24Z",
+   "created": "2026-12-13T19:21:10Z"
+  },
   "maningame/defold-textfield": {
    "pushed": "2026-12-09T09:44:16Z",
    "created": "2026-12-09T08:07:27Z"
@@ -6902,6 +7031,10 @@
    "pushed": "2026-12-07T16:46:19Z",
    "created": "2026-12-07T16:15:43Z"
   },
+  "matt0day/Keyshift": {
+   "pushed": "2026-12-13T13:03:52Z",
+   "created": "2026-12-13T12:12:00Z"
+  },
   "matthewwalk/nice-view-eye": {
    "pushed": "2026-12-10T21:26:25Z",
    "created": "2026-12-08T13:47:24Z"
@@ -6915,7 +7048,7 @@
    "created": "2026-11-23T07:57:53Z"
   },
   "matthias-peterlini/matthias-peterlini": {
-   "pushed": "2026-12-12T20:51:07Z",
+   "pushed": "2026-12-13T20:51:03Z",
    "created": "2026-12-05T12:33:52Z"
   },
   "matusdru-ai/huntsman-v3-linux": {
@@ -6925,6 +7058,10 @@
   "maun200/lumiripple": {
    "pushed": "2026-11-25T21:28:16Z",
    "created": "2026-11-23T10:44:28Z"
+  },
+  "maxrodes74-dot/RzerRGB": {
+   "pushed": "2026-12-13T20:20:59Z",
+   "created": "2026-12-13T19:29:13Z"
   },
   "mayals007-ship-it/macropad-studio": {
    "pushed": "2026-12-06T14:39:34Z",
@@ -6978,6 +7115,10 @@
    "pushed": "2026-12-02T15:59:20Z",
    "created": "2026-12-02T15:46:56Z"
   },
+  "minecraftmc22/YD-Y95": {
+   "pushed": "2026-12-13T09:29:45Z",
+   "created": "2026-12-13T09:29:31Z"
+  },
   "minianon/clackboard-releases": {
    "pushed": "2026-12-08T14:17:27Z",
    "created": "2026-12-08T08:50:40Z"
@@ -7003,7 +7144,7 @@
    "created": "2026-12-02T19:11:14Z"
   },
   "misosiru111/morse-keyboard": {
-   "pushed": "2026-12-12T14:57:57Z",
+   "pushed": "2026-12-13T09:33:27Z",
    "created": "2026-11-15T10:52:14Z"
   },
   "mist-8659/windows-mouse-keyboard-sharing-kvm": {
@@ -7023,7 +7164,7 @@
    "created": "2026-12-12T19:22:14Z"
   },
   "moldovangheorghe482-dot/Essential-Knob": {
-   "pushed": "2026-12-12T17:44:22Z",
+   "pushed": "2026-12-13T10:09:42Z",
    "created": "2026-12-04T20:46:07Z"
   },
   "moloyb301-eng/universal-keyboard": {
@@ -7066,10 +7207,6 @@
    "pushed": "2026-12-02T10:25:59Z",
    "created": "2026-11-18T16:28:28Z"
   },
-  "mrpia/arena-maze": {
-   "pushed": "2026-11-19T20:00:08Z",
-   "created": "2026-11-13T11:09:44Z"
-  },
   "ms-jung42/nice-view-layout-editor": {
    "pushed": "2026-12-07T08:20:32Z",
    "created": "2026-12-03T15:37:10Z"
@@ -7099,16 +7236,12 @@
    "created": "2026-12-05T14:21:36Z"
   },
   "nachum-shmilovitz-66/sticker-search": {
-   "pushed": "2026-12-12T22:21:51Z",
+   "pushed": "2026-12-13T20:30:54Z",
    "created": "2026-12-12T21:41:35Z"
   },
   "nadimsheikhofficial67-png/N-Keyboard": {
    "pushed": "2026-12-09T05:18:22Z",
    "created": "2026-12-08T05:30:29Z"
-  },
-  "nakos937/isa-lpc-bridge": {
-   "pushed": "2026-11-26T16:22:02Z",
-   "created": "2026-11-13T10:02:35Z"
   },
   "namtruong244/kobo-esp32": {
    "pushed": "2026-12-09T06:16:27Z",
@@ -7117,6 +7250,10 @@
   "nananek/pico-btkm-selector": {
    "pushed": "2026-11-30T06:40:20Z",
    "created": "2026-11-29T09:17:09Z"
+  },
+  "naolselemon/qutebrowser-config": {
+   "pushed": "2026-12-13T20:11:29Z",
+   "created": "2026-12-03T14:55:30Z"
   },
   "naranyala/awesome-desktop-gui-to-port": {
    "pushed": "2026-11-22T01:41:16Z",
@@ -7139,7 +7276,7 @@
    "created": "2026-12-07T13:10:38Z"
   },
   "natthasath/macropad": {
-   "pushed": "2026-12-11T07:56:35Z",
+   "pushed": "2026-12-14T01:38:51Z",
    "created": "2026-12-05T07:57:34Z"
   },
   "natyavidhan/macropad": {
@@ -7199,7 +7336,7 @@
    "created": "2026-11-30T21:37:20Z"
   },
   "nilesh/duckypad-studio": {
-   "pushed": "2026-12-13T01:59:45Z",
+   "pushed": "2026-12-13T10:18:13Z",
    "created": "2026-12-11T20:50:17Z"
   },
   "nirajkhetre/thockyard": {
@@ -7219,12 +7356,8 @@
    "created": "2026-11-28T15:07:38Z"
   },
   "nmb0725/ganss-gm108-remap": {
-   "pushed": "2026-12-02T05:28:59Z",
+   "pushed": "2026-12-13T15:57:08Z",
    "created": "2026-11-23T13:17:57Z"
-  },
-  "nnamon/paddle-keyer": {
-   "pushed": "2026-11-13T17:15:40Z",
-   "created": "2026-11-13T09:12:06Z"
   },
   "nnoally/rk-r65-trimode-qmk": {
    "pushed": "2026-12-07T21:49:56Z",
@@ -7259,7 +7392,7 @@
    "created": "2026-11-20T14:01:27Z"
   },
   "nozaqk/Bright-OS": {
-   "pushed": "2026-12-11T17:05:53Z",
+   "pushed": "2026-12-13T12:29:23Z",
    "created": "2026-11-20T09:06:07Z"
   },
   "nyaran2910/tachyon": {
@@ -7283,16 +7416,24 @@
    "created": "2026-11-25T12:41:43Z"
   },
   "oiv-an/ivol-keyboard": {
-   "pushed": "2026-12-12T13:23:35Z",
+   "pushed": "2026-12-13T13:18:28Z",
    "created": "2026-11-24T07:00:30Z"
   },
   "okazaki112/KeyDisplay": {
    "pushed": "2026-12-02T16:37:08Z",
    "created": "2026-12-01T04:48:47Z"
   },
+  "okulov/zwitch": {
+   "pushed": "2026-12-13T15:12:34Z",
+   "created": "2026-12-13T14:31:15Z"
+  },
   "olafont/PanelBoss": {
    "pushed": "2026-12-12T11:50:19Z",
    "created": "2026-11-15T00:53:53Z"
+  },
+  "oliverhanka/otterly-amazing-keypad": {
+   "pushed": "2026-12-13T12:27:34Z",
+   "created": "2026-12-13T07:54:19Z"
   },
   "olivezebrabreak/KeySwap-CustomRemapTray": {
    "pushed": "2026-11-23T11:36:57Z",
@@ -7313,6 +7454,10 @@
   "opcck/AKKO-3098N-WebHID": {
    "pushed": "2026-12-01T09:00:20Z",
    "created": "2026-12-01T08:59:24Z"
+  },
+  "open-lists/awesome-windows-to-mac": {
+   "pushed": "2026-12-13T20:55:23Z",
+   "created": "2026-12-13T20:54:54Z"
   },
   "openkannada/nudi-keyboard": {
    "pushed": "2026-11-26T11:09:07Z",
@@ -7371,7 +7516,7 @@
    "created": "2026-12-11T13:21:05Z"
   },
   "paulrlea/advanced-light-ceiling": {
-   "pushed": "2026-12-12T04:41:16Z",
+   "pushed": "2026-12-14T02:01:22Z",
    "created": "2026-12-12T01:07:09Z"
   },
   "pcchbdhwu/multisim-lab-kit": {
@@ -7387,7 +7532,7 @@
    "created": "2026-12-04T17:39:00Z"
   },
   "peerasak-u/Wao": {
-   "pushed": "2026-12-12T14:41:08Z",
+   "pushed": "2026-12-13T09:47:40Z",
    "created": "2026-11-21T10:58:54Z"
   },
   "peerasak-u/thai-wow-keyboard": {
@@ -7446,6 +7591,10 @@
    "pushed": "2026-12-05T00:40:05Z",
    "created": "2026-11-22T02:16:46Z"
   },
+  "pinoycoder2014/codeone-macropad": {
+   "pushed": "2026-12-10T01:09:39Z",
+   "created": "2026-11-28T00:14:17Z"
+  },
   "pipiBRH/hhkb-vim-mode": {
    "pushed": "2026-11-24T09:24:09Z",
    "created": "2026-11-24T04:29:58Z"
@@ -7483,7 +7632,7 @@
    "created": "2026-12-02T18:09:27Z"
   },
   "proxsyi/centerpiece-pro-unlocked": {
-   "pushed": "2026-12-13T02:38:06Z",
+   "pushed": "2026-12-14T02:55:13Z",
    "created": "2026-12-01T19:02:58Z"
   },
   "ptrickyy/OpenNitroSense": {
@@ -7554,14 +7703,6 @@
    "pushed": "2026-11-30T06:45:49Z",
    "created": "2026-11-29T14:29:08Z"
   },
-  "raymdl/K10Tray": {
-   "pushed": "2026-12-01T02:36:29Z",
-   "created": "2026-11-13T14:47:25Z"
-  },
-  "raymdl/Switchboard": {
-   "pushed": "2026-12-10T18:58:04Z",
-   "created": "2026-11-13T14:47:25Z"
-  },
   "rbalage/mkb-global": {
    "pushed": "2026-11-30T20:59:40Z",
    "created": "2026-11-29T03:16:15Z"
@@ -7587,7 +7728,7 @@
    "created": "2026-12-03T16:43:41Z"
   },
   "repl-user-EP/Macropad-V1": {
-   "pushed": "2026-12-06T13:12:24Z",
+   "pushed": "2026-12-14T01:39:35Z",
    "created": "2026-11-17T03:37:09Z"
   },
   "retsyx/RAD": {
@@ -7595,12 +7736,16 @@
    "created": "2026-11-18T03:11:11Z"
   },
   "rever273/typeguru": {
-   "pushed": "2026-12-12T13:36:57Z",
+   "pushed": "2026-12-13T11:11:25Z",
    "created": "2026-11-28T00:13:32Z"
   },
   "rgund26/rgund26.github.io": {
    "pushed": "2026-11-19T23:54:08Z",
    "created": "2026-11-19T06:08:55Z"
+  },
+  "rheadricc/RheadricMacro": {
+   "pushed": "2026-12-13T05:38:39Z",
+   "created": "2026-12-13T05:38:09Z"
   },
   "rhymezip/TapType": {
    "pushed": "2026-12-08T20:48:11Z",
@@ -7619,8 +7764,12 @@
    "created": "2026-11-21T17:49:37Z"
   },
   "rjruet/compilot-release": {
-   "pushed": "2026-12-12T18:21:53Z",
+   "pushed": "2026-12-14T02:36:01Z",
    "created": "2026-11-21T15:51:53Z"
+  },
+  "rjwilson01/AGV_Rover": {
+   "pushed": "2026-12-13T23:56:28Z",
+   "created": "2026-11-14T22:05:04Z"
   },
   "rkota2008-ui/ios": {
    "pushed": "2026-12-10T15:07:54Z",
@@ -7650,6 +7799,10 @@
    "pushed": "2026-11-25T14:05:56Z",
    "created": "2026-11-16T22:32:45Z"
   },
+  "rreewwqq/keyboard-fn-remap": {
+   "pushed": "2026-12-13T10:14:28Z",
+   "created": "2026-12-13T09:47:53Z"
+  },
   "rtazet/sun-type7-keyboard-linux": {
    "pushed": "2026-12-10T21:58:33Z",
    "created": "2026-12-09T21:31:56Z"
@@ -7658,12 +7811,8 @@
    "pushed": "2026-12-04T00:58:26Z",
    "created": "2026-11-24T18:55:45Z"
   },
-  "rubychill/ruby66": {
-   "pushed": "2026-11-26T06:31:02Z",
-   "created": "2026-11-13T03:25:30Z"
-  },
   "ruchira-edirisinghe/sihela-keyboard": {
-   "pushed": "2026-12-11T10:40:52Z",
+   "pushed": "2026-12-13T13:33:11Z",
    "created": "2026-12-10T07:17:43Z"
   },
   "rurikacy/RQuickIME": {
@@ -7689,14 +7838,6 @@
   "sabarishchandrasekaranin-hub/TypeLoop": {
    "pushed": "2026-11-30T12:06:01Z",
    "created": "2026-11-30T11:41:02Z"
-  },
-  "sadaoikebe/tc52": {
-   "pushed": "2026-11-14T05:52:31Z",
-   "created": "2026-11-13T22:32:39Z"
-  },
-  "sadaoikebe/tc52-wireless": {
-   "pushed": "2026-11-13T23:14:00Z",
-   "created": "2026-11-13T22:32:45Z"
   },
   "saditude/Keyflow": {
    "pushed": "2026-12-12T18:59:35Z",
@@ -7737,6 +7878,10 @@
   "sandlbn/x16-sid": {
    "pushed": "2026-11-29T16:50:58Z",
    "created": "2026-11-29T04:22:01Z"
+  },
+  "saneclacibos19/govorun-lite-keyboard": {
+   "pushed": "2026-12-13T20:07:50Z",
+   "created": "2026-12-13T09:31:11Z"
   },
   "sanowarhossen41-hue/Monolith-Keyboard": {
    "pushed": "2026-12-08T19:46:11Z",
@@ -7915,7 +8060,7 @@
    "created": "2026-11-15T23:35:45Z"
   },
   "singhjyotiraditya/Palmpad": {
-   "pushed": "2026-12-12T18:39:59Z",
+   "pushed": "2026-12-13T08:10:02Z",
    "created": "2026-12-11T12:04:21Z"
   },
   "singhlucia/autodesk-eagle": {
@@ -7931,8 +8076,12 @@
    "created": "2026-12-01T15:36:01Z"
   },
   "skyrocketingHong/FuyaoKeyboard": {
-   "pushed": "2026-12-13T00:46:34Z",
+   "pushed": "2026-12-14T02:37:20Z",
    "created": "2026-12-12T14:49:34Z"
+  },
+  "skyyeti/forager-zmk-config": {
+   "pushed": "2026-12-14T01:34:18Z",
+   "created": "2026-12-14T01:34:06Z"
   },
   "slimdizzy/rog-azoth-control": {
    "pushed": "2026-11-29T12:52:28Z",
@@ -7941,10 +8090,6 @@
   "slingblade1170/Split-Fear": {
    "pushed": "2026-12-08T17:02:44Z",
    "created": "2026-12-06T03:07:38Z"
-  },
-  "slinkybuky/sayo-signalrgb": {
-   "pushed": "2026-11-29T22:59:55Z",
-   "created": "2026-11-13T03:55:38Z"
   },
   "slowlane112/Midi-Box": {
    "pushed": "2026-11-30T10:19:22Z",
@@ -7958,17 +8103,9 @@
    "pushed": "2026-12-04T14:24:04Z",
    "created": "2026-11-27T09:42:53Z"
   },
-  "snark013/pc-card-basilea": {
-   "pushed": "2026-11-13T16:26:12Z",
-   "created": "2026-11-13T16:12:07Z"
-  },
   "soaviz/pcb-readme": {
    "pushed": "2026-12-04T05:50:31Z",
    "created": "2026-11-30T14:52:14Z"
-  },
-  "sobh/fullerene": {
-   "pushed": "2026-11-27T23:54:12Z",
-   "created": "2026-11-13T07:59:35Z"
   },
   "sociocyber1/PCBs": {
    "pushed": "2026-11-29T04:04:48Z",
@@ -8015,12 +8152,8 @@
    "created": "2026-12-12T07:29:33Z"
   },
   "spinnyballs/KEY_N_DOCK": {
-   "pushed": "2026-12-13T00:41:24Z",
+   "pushed": "2026-12-14T02:15:01Z",
    "created": "2026-12-02T08:36:41Z"
-  },
-  "sporaktu/Lictor-keyboard-marketing": {
-   "pushed": "2026-11-19T01:33:51Z",
-   "created": "2026-11-13T00:16:57Z"
   },
   "spotypremiun64-alt/magnetic-pad": {
    "pushed": "2026-11-15T21:24:47Z",
@@ -8045,10 +8178,6 @@
   "srishtii26/wifi-range-extender-rpi": {
    "pushed": "2026-11-24T11:55:21Z",
    "created": "2026-11-16T18:17:09Z"
-  },
-  "srwi/gintype": {
-   "pushed": "2026-12-06T13:28:00Z",
-   "created": "2026-11-13T21:18:01Z"
   },
   "sssaiko789/saiko36": {
    "pushed": "2026-12-12T18:02:45Z",
@@ -8090,6 +8219,10 @@
    "pushed": "2026-12-04T18:03:41Z",
    "created": "2026-12-03T21:20:36Z"
   },
+  "steveyang137/steveyang137": {
+   "pushed": "2026-12-13T17:46:07Z",
+   "created": "2026-12-13T17:46:01Z"
+  },
   "sthifen/aleta": {
    "pushed": "2026-11-24T17:09:55Z",
    "created": "2026-11-24T17:09:23Z"
@@ -8119,8 +8252,12 @@
    "created": "2026-11-16T02:17:31Z"
   },
   "superjojo79/nextglyph": {
-   "pushed": "2026-12-12T23:29:47Z",
+   "pushed": "2026-12-13T23:40:08Z",
    "created": "2026-11-18T23:15:42Z"
+  },
+  "suxb201/keychron-he-cli": {
+   "pushed": "2026-12-13T09:24:50Z",
+   "created": "2026-12-13T09:24:42Z"
   },
   "swanmatch/phantasia-case-viewer": {
    "pushed": "2026-12-12T08:12:50Z",
@@ -8159,8 +8296,12 @@
    "created": "2026-11-25T04:52:22Z"
   },
   "t1llo/frog-connect": {
-   "pushed": "2026-12-12T10:28:51Z",
+   "pushed": "2026-12-14T02:33:10Z",
    "created": "2026-12-08T14:29:35Z"
+  },
+  "tabbyyyyyyy/mk853-rgb": {
+   "pushed": "2026-12-13T11:47:32Z",
+   "created": "2026-12-13T11:47:28Z"
   },
   "tabidots/gladkey": {
    "pushed": "2026-12-11T02:45:24Z",
@@ -8203,16 +8344,8 @@
    "created": "2026-11-18T11:08:19Z"
   },
   "team-mirae/bada": {
-   "pushed": "2026-12-12T07:34:18Z",
+   "pushed": "2026-12-14T03:02:42Z",
    "created": "2026-11-23T21:37:14Z"
-  },
-  "techkayacodes/astro-kbd": {
-   "pushed": "2026-11-14T20:48:38Z",
-   "created": "2026-11-13T22:17:47Z"
-  },
-  "techkayacodes/claude-code-mech-hooks": {
-   "pushed": "2026-11-14T20:48:41Z",
-   "created": "2026-11-13T22:17:56Z"
   },
   "techkayacodes/keycast-overlay-macos": {
    "pushed": "2026-11-25T00:49:50Z",
@@ -8222,32 +8355,28 @@
    "pushed": "2026-11-25T00:49:54Z",
    "created": "2026-11-24T23:20:33Z"
   },
-  "techkayacodes/mech-switch-synth": {
-   "pushed": "2026-11-14T20:48:30Z",
-   "created": "2026-11-13T21:28:03Z"
-  },
-  "techkayacodes/qmk-svg-card": {
-   "pushed": "2026-11-14T20:48:46Z",
-   "created": "2026-11-13T22:18:12Z"
-  },
   "techtexoma/star-citizen-telemetry-tools": {
    "pushed": "2026-11-20T17:17:32Z",
    "created": "2026-11-20T16:15:57Z"
   },
   "tekwiz99/HsuKeyboard-iOS": {
-   "pushed": "2026-12-11T08:14:31Z",
+   "pushed": "2026-12-14T01:21:16Z",
    "created": "2026-12-02T07:57:41Z"
   },
   "terws2000-dotcom/kb-autoswitcher": {
    "pushed": "2026-12-05T05:52:19Z",
    "created": "2026-12-05T05:30:54Z"
   },
+  "tessal-hub/lucky65_v2_homemade_firmware": {
+   "pushed": "2026-12-13T10:28:57Z",
+   "created": "2026-12-13T10:01:44Z"
+  },
   "tgergo1/survival-macbook-pro": {
    "pushed": "2026-12-01T18:50:21Z",
    "created": "2026-11-16T16:56:39Z"
   },
   "th3r-dev/clacket": {
-   "pushed": "2026-12-08T16:40:08Z",
+   "pushed": "2026-12-13T18:09:12Z",
    "created": "2026-11-15T10:24:36Z"
   },
   "thamnis/th-kb": {
@@ -8258,12 +8387,8 @@
    "pushed": "2026-12-09T06:17:32Z",
    "created": "2026-11-24T10:40:26Z"
   },
-  "thatsdai00/FUN60-Driver": {
-   "pushed": "2026-11-13T14:23:59Z",
-   "created": "2026-11-13T14:23:45Z"
-  },
   "theNeonTerminal/MacroPad-V2": {
-   "pushed": "2026-12-09T17:31:27Z",
+   "pushed": "2026-12-13T16:57:26Z",
    "created": "2026-11-14T06:36:55Z"
   },
   "thebitanpaul/Edge": {
@@ -8294,13 +8419,13 @@
    "pushed": "2026-12-11T10:16:13Z",
    "created": "2026-12-10T23:49:23Z"
   },
-  "thinhphoenix/better-rawmhub": {
-   "pushed": "2026-11-15T12:51:15Z",
-   "created": "2026-11-13T16:26:15Z"
-  },
   "thisisapurv/glowdeck": {
-   "pushed": "2026-12-09T18:36:43Z",
+   "pushed": "2026-12-13T16:38:28Z",
    "created": "2026-12-09T18:21:49Z"
+  },
+  "tho22/partsbin": {
+   "pushed": "2026-12-13T09:46:50Z",
+   "created": "2026-11-21T21:32:44Z"
   },
   "thor1405/portfolios": {
    "pushed": "2026-12-02T10:10:20Z",
@@ -8358,6 +8483,10 @@
    "pushed": "2026-12-09T18:35:50Z",
    "created": "2026-12-08T07:04:31Z"
   },
+  "trieloff/knob1-layers": {
+   "pushed": "2026-12-13T17:55:49Z",
+   "created": "2026-12-13T17:03:15Z"
+  },
   "triode-the-andrewsarchus/C100GridMidi-V2": {
    "pushed": "2026-11-15T20:42:03Z",
    "created": "2026-11-15T20:36:01Z"
@@ -8373,6 +8502,10 @@
   "ttdua/cornix-ghost": {
    "pushed": "2026-12-12T15:07:22Z",
    "created": "2026-12-10T06:38:02Z"
+  },
+  "tudor-n/appy": {
+   "pushed": "2026-12-13T22:49:33Z",
+   "created": "2026-11-21T13:56:22Z"
   },
   "tulasisai/indic-keys": {
    "pushed": "2026-11-25T18:41:50Z",
@@ -8398,10 +8531,6 @@
    "pushed": "2026-11-16T20:12:55Z",
    "created": "2026-11-16T20:12:49Z"
   },
-  "twelvehouse/gboard-ios-style-jp-en-morphe-patches": {
-   "pushed": "2026-12-02T12:03:26Z",
-   "created": "2026-11-13T12:01:32Z"
-  },
   "twilighty-abhi/cutpad": {
    "pushed": "2026-12-12T12:52:55Z",
    "created": "2026-12-11T11:55:29Z"
@@ -8419,7 +8548,7 @@
    "created": "2026-12-07T02:20:57Z"
   },
   "uchinanchukg/kmk-macropad": {
-   "pushed": "2026-12-03T03:13:30Z",
+   "pushed": "2026-12-13T05:42:35Z",
    "created": "2026-11-28T04:09:54Z"
   },
   "uckix/kuse": {
@@ -8439,7 +8568,7 @@
    "created": "2026-12-10T18:24:50Z"
   },
   "unp1uggedd/VolKnob": {
-   "pushed": "2026-12-13T01:33:48Z",
+   "pushed": "2026-12-13T19:19:07Z",
    "created": "2026-12-12T23:24:26Z"
   },
   "upboi/pusat-k3-pro": {
@@ -8451,8 +8580,12 @@
    "created": "2026-11-30T11:20:10Z"
   },
   "uriva/retype": {
-   "pushed": "2026-12-12T16:19:20Z",
+   "pushed": "2026-12-14T02:32:10Z",
    "created": "2026-11-30T11:20:10Z"
+  },
+  "uuapi/switchboard": {
+   "pushed": "2026-12-06T08:29:49Z",
+   "created": "2026-11-15T18:13:44Z"
   },
   "vagmcs/keys": {
    "pushed": "2026-11-21T19:12:46Z",
@@ -8467,15 +8600,11 @@
    "created": "2026-11-21T16:08:00Z"
   },
   "vamsipujitha-lab/skill-to-income": {
-   "pushed": "2026-12-13T02:12:16Z",
+   "pushed": "2026-12-14T02:15:32Z",
    "created": "2026-11-22T17:49:32Z"
   },
-  "van-unity/zep": {
-   "pushed": "2026-12-06T06:18:04Z",
-   "created": "2026-11-13T14:54:04Z"
-  },
   "vectie/moonwatt": {
-   "pushed": "2026-12-12T18:03:54Z",
+   "pushed": "2026-12-13T11:01:37Z",
    "created": "2026-11-27T13:30:46Z"
   },
   "ved0el/triokey": {
@@ -8498,12 +8627,20 @@
    "pushed": "2026-11-22T22:27:38Z",
    "created": "2026-11-21T18:20:16Z"
   },
+  "vent0s/SuKey": {
+   "pushed": "2026-12-13T07:44:59Z",
+   "created": "2026-12-13T02:42:57Z"
+  },
   "vhPedroGitHub/neocicu": {
    "pushed": "2026-12-12T22:12:38Z",
    "created": "2026-11-28T02:45:36Z"
   },
+  "vhrdtech/vhrd_zensical": {
+   "pushed": "2026-12-13T10:25:21Z",
+   "created": "2026-11-24T11:03:18Z"
+  },
   "vim4all/dotfiles-windows": {
-   "pushed": "2026-12-13T02:53:53Z",
+   "pushed": "2026-12-14T02:14:59Z",
    "created": "2026-11-15T10:55:52Z"
   },
   "vins-vva/macropad": {
@@ -8555,11 +8692,11 @@
    "created": "2026-12-08T17:55:31Z"
   },
   "voidcatcn/BongoCat": {
-   "pushed": "2026-12-13T02:41:03Z",
+   "pushed": "2026-12-13T18:19:04Z",
    "created": "2026-11-29T00:48:16Z"
   },
   "vortexnode/GboardSamsung": {
-   "pushed": "2026-12-11T14:21:56Z",
+   "pushed": "2026-12-13T22:26:39Z",
    "created": "2026-11-19T15:46:28Z"
   },
   "vtanhtbh/UniKeyMac": {
@@ -8571,7 +8708,7 @@
    "created": "2026-11-30T10:22:19Z"
   },
   "vv7r/deck-macropad": {
-   "pushed": "2026-12-06T19:07:58Z",
+   "pushed": "2026-12-13T15:19:32Z",
    "created": "2026-12-02T12:10:47Z"
   },
   "w0rxbend/macropad-obs": {
@@ -8581,10 +8718,6 @@
   "wasdtech/PocketKey": {
    "pushed": "2026-12-10T16:58:52Z",
    "created": "2026-12-05T15:01:35Z"
-  },
-  "washclever/melange": {
-   "pushed": "2026-11-13T11:41:49Z",
-   "created": "2026-11-13T11:15:26Z"
   },
   "waterxu0301/gs3104t-pro-macos": {
    "pushed": "2026-11-24T02:56:26Z",
@@ -8658,14 +8791,6 @@
    "pushed": "2026-11-28T12:57:32Z",
    "created": "2026-11-21T07:46:46Z"
   },
-  "worty76/posthaste": {
-   "pushed": "2026-12-02T15:23:44Z",
-   "created": "2026-11-13T16:30:35Z"
-  },
-  "worxbend/worxpad": {
-   "pushed": "2026-11-26T21:41:08Z",
-   "created": "2026-11-13T22:48:39Z"
-  },
   "wowbroforce/chonk-split": {
    "pushed": "2026-11-15T17:10:00Z",
    "created": "2026-11-15T17:09:59Z"
@@ -8685,6 +8810,10 @@
   "wyxu95/Gamepad2KBM": {
    "pushed": "2026-11-20T21:59:25Z",
    "created": "2026-11-15T21:15:19Z"
+  },
+  "wzh-zzZ/macos-computer-use-double-typing": {
+   "pushed": "2026-12-13T14:54:26Z",
+   "created": "2026-12-13T12:49:56Z"
   },
   "x2taptap/dareu-ek87-linux": {
    "pushed": "2026-12-08T11:31:16Z",
@@ -8735,7 +8864,7 @@
    "created": "2026-12-08T18:42:45Z"
   },
   "yamamo2shun1/STKEY": {
-   "pushed": "2026-12-12T08:45:26Z",
+   "pushed": "2026-12-13T23:48:36Z",
    "created": "2026-11-25T04:53:18Z"
   },
   "yangbooom/md600-alpha-qmk-via": {
@@ -8767,7 +8896,7 @@
    "created": "2026-12-06T22:11:45Z"
   },
   "yokyznt/yokeyz": {
-   "pushed": "2026-12-13T02:21:56Z",
+   "pushed": "2026-12-13T17:37:33Z",
    "created": "2026-11-27T02:19:04Z"
   },
   "yossev/keyclean": {
@@ -8779,7 +8908,7 @@
    "created": "2026-11-18T23:44:01Z"
   },
   "youssefadly237/mauvewyrm": {
-   "pushed": "2026-12-12T13:34:33Z",
+   "pushed": "2026-12-14T01:47:00Z",
    "created": "2026-12-10T15:49:18Z"
   },
   "youssefbeck/macropad": {
@@ -8791,7 +8920,7 @@
    "created": "2026-12-11T21:18:06Z"
   },
   "yudai-nkt/jobo": {
-   "pushed": "2026-12-13T02:47:23Z",
+   "pushed": "2026-12-13T15:37:52Z",
    "created": "2026-11-24T14:56:27Z"
   },
   "yug33n/Voltra": {
@@ -8842,6 +8971,10 @@
    "pushed": "2026-12-08T06:50:51Z",
    "created": "2026-12-08T03:55:17Z"
   },
+  "zenek1963/A500-FastRAM-8MB": {
+   "pushed": "2026-12-13T20:51:46Z",
+   "created": "2026-12-13T19:38:13Z"
+  },
   "zeolot/Periphora": {
    "pushed": "2026-11-20T08:20:42Z",
    "created": "2026-11-20T03:39:44Z"
@@ -8859,11 +8992,11 @@
    "created": "2026-11-16T11:49:14Z"
   },
   "zqpvr/PyMacroRecord": {
-   "pushed": "2026-12-13T01:44:20Z",
+   "pushed": "2026-12-13T04:32:22Z",
    "created": "2026-12-13T00:51:13Z"
   },
   "zrecore/kicad-em-fdtd": {
-   "pushed": "2026-12-13T01:35:19Z",
+   "pushed": "2026-12-14T02:51:27Z",
    "created": "2026-11-19T21:53:49Z"
   },
   "zrong-me/Auto_Typer": {

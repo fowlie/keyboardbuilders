@@ -498,10 +498,10 @@
  },
  "cornia": {
   "alternates": 0,
-  "glb": "fef8f7fefdc084f1cc0c074dde116c62",
-  "glbBytes": 17119564,
+  "glb": "3b89183be598c5cae869c628c66fe1f0",
+  "glbBytes": 17175756,
   "path": "PCB/cornia.kicad_pcb",
-  "png": "0e92862cf9693b6d4776572b861efc94"
+  "png": "88ac5f84bba367fc1bd5d5b82c96574e"
  },
  "cradio": {
   "alternates": 1,
