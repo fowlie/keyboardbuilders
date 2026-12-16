@@ -333,3 +333,37 @@ class UploadedPhotos(unittest.TestCase):
                     mock.patch.object(intake_ask, "DECLINES", d / "none.toml"):
                 asked = intake_ask.photo_questions("https://site", uploaded={"abacus"})
             self.assertEqual(["adalyn"], [q["slug"] for q in asked])
+
+
+class PhotoFilter(unittest.TestCase):
+    """The image model's scores hide what is plainly not a finished build (2026-12-16)."""
+
+    def ask(self, images, scores):
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            (d / "designs.json").write_text(json.dumps([{"slug": "kbd", "name": "Kbd"}]))
+            (d / "photos.json").write_text("{}")
+            (d / "candidates.json").write_text(json.dumps(
+                {"kbd": {"images": [{"url": u} for u in images], "repo": "https://github.com/a/kbd"}}))
+            (d / "scores.json").write_text(json.dumps({"scores": scores}))
+            with mock.patch.object(intake_ask, "DESIGNS", d / "designs.json"), \
+                    mock.patch.object(intake_ask, "PHOTOS", d / "photos.json"), \
+                    mock.patch.object(intake_ask, "CANDIDATES", d / "candidates.json"), \
+                    mock.patch.object(intake_ask, "DECISIONS", d / "none.json"), \
+                    mock.patch.object(intake_ask, "DECLINES", d / "none.toml"), \
+                    mock.patch.object(intake_ask, "SCORES", d / "scores.json"):
+                return intake_ask.photo_questions("https://site")
+
+    def test_an_image_scored_as_no_build_is_not_offered(self):
+        [q] = self.ask(["https://x/render.png", "https://x/build.jpg"],
+                       {"https://x/render.png": 0.03, "https://x/build.jpg": 0.97})
+        self.assertEqual(q["images"], ["https://x/build.jpg"])
+        self.assertIn("1 image", q["body"])
+
+    def test_an_unscored_image_is_offered(self):
+        [q] = self.ask(["https://x/new.jpg"], {})
+        self.assertEqual(q["images"], ["https://x/new.jpg"])
+
+    def test_no_question_when_every_image_is_hidden(self):
+        self.assertEqual([], self.ask(["https://x/pcb.jpg", "https://x/diagram.png"],
+                                      {"https://x/pcb.jpg": 0.1, "https://x/diagram.png": 0.2}))

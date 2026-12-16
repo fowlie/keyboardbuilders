@@ -26,6 +26,10 @@ SHARED REPOS ARE NAMED IN THE QUESTION. Variants of one repo are offered the sam
 images (the Lily58 mistake, `aa9971a`), so a question whose images another design is also
 offered says so, and says to pick a photo of THIS variant or answer none.
 
+NOT A BUILD IS HIDDEN. `score_photos.py` gives each image the image model's chance it is
+a finished build; one at or below HIDE_AT is left out, and a design with nothing left gets
+no question. The model only removes: whether a build is THIS board stays a person's call.
+
 BOARD. A repo with exactly ONE drafted `seed/boards.toml` row and at least one unclaimed
 board-set that could publish -- it places a switch AND names a controller, the two facts
 `build_seed.py` refuses to invent (the same test as `review_boards.py --forecast`) -- gets
@@ -71,6 +75,7 @@ PHOTOS = REPO / "src/main/resources/seed/photos.json"
 CANDIDATES = SCRATCH / "photo-candidates.json"
 DECISIONS = SCRATCH / "photo-decisions.json"
 DECLINES = REPO / "seed/photo-declines.toml"
+SCORES = SCRATCH / "photo-scores.json"
 DISCOVERED = SCRATCH / "discovered.json"
 DISCOVERIES = REPO / "seed/discoveries.toml"
 
@@ -78,6 +83,10 @@ DISCOVERIES = REPO / "seed/discoveries.toml"
 # issue is a long scroll on a phone, and the first dozen is where a README puts its
 # hero shot; the rest are named as a count with a link to the README itself.
 MAX_IMAGES = 12
+
+# score_photos.py's chance that an image is a finished build. At or below this, on the
+# owner's 360 past rulings, it hid 153 of 196 rejected images and none of 164 picked.
+HIDE_AT = 0.20
 
 # Photos first, per the owner (2026-09-27). Later kinds slot in after it.
 KIND_ORDER = ["photo", "board", "source", "discovery"]
@@ -88,6 +97,10 @@ QUEUE = pathlib.Path("/var/lib/keyboardbuilders/moderation/questions.json")
 
 def fingerprint(urls):
     return hashlib.sha1("\n".join(urls).encode()).hexdigest()[:12]
+
+
+def load_scores():
+    return json.loads(SCORES.read_text())["scores"] if SCORES.exists() else {}
 
 
 def load_declines():
@@ -124,6 +137,7 @@ def photo_questions(site, uploaded=frozenset()):
     decisions = json.loads(DECISIONS.read_text()) if DECISIONS.exists() else {}
     declines = load_declines()
     candidates = json.loads(CANDIDATES.read_text())
+    scores = load_scores()
 
     by_images = defaultdict(list)
     for slug, cand in candidates.items():
@@ -143,13 +157,19 @@ def photo_questions(site, uploaded=frozenset()):
             continue
         siblings = [s for s in by_images[fingerprint([i["url"] for i in cand["images"]])]
                     if s != slug]
-        q = photo_question(slug, designs[slug]["name"], cand, siblings, site, used)
+        # An unscored image is Unknown, and is shown.
+        kept = [i for i in cand["images"] if scores.get(i["url"], 1) > HIDE_AT]
+        if not kept:
+            continue
+        hidden = len(cand["images"]) - len(kept)
+        q = photo_question(slug, designs[slug]["name"], dict(cand, images=kept), siblings,
+                           site, used, hidden)
         if declines.get(slug) != q["id"].rsplit(":", 1)[1]:
             questions.append(q)
     return questions
 
 
-def photo_question(slug, name, cand, siblings, site, used):
+def photo_question(slug, name, cand, siblings, site, used, hidden=0):
     shown = cand["images"][:MAX_IMAGES]
     urls = [i["url"] for i in shown]
     lines = [
@@ -172,6 +192,8 @@ def photo_question(slug, name, cand, siblings, site, used):
     rest = len(cand["images"]) - len(shown)
     if rest > 0:
         lines += [f"*{rest} more image(s) in the repo are not shown here.*"]
+    if hidden:
+        lines += [f"*{hidden} image(s) hidden: the image model judged them not a finished build.*"]
     return question("photo", slug, fingerprint(urls), f"Photo: {name} ({slug})", lines,
                     n=len(shown), images=urls, repo=cand["repo"])
 
