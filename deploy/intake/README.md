@@ -57,6 +57,19 @@ login shell: `generate_ergogen.py` built the 4.1.0 image and produced jyap808/pa
 left board byte-identical (bar its date line) to the dev machine's. A failure still lands
 in `generated-boards/manifest.json` as that repo's `error` and the run carries on.
 
+**Image model.** `scripts/score_photos.py` hides README images that are plainly not a
+finished build from photo questions. It needs torch and open_clip, kept out of the system
+python in their own venv (CPU-only torch; about 1 GB of memory at run time, inside the
+nightly's 2G cap). Point `KB_CLIP_PYTHON` at it in `/etc/intake/env`; without it the step
+is skipped and every image is shown.
+
+```sh
+sudo -u intake python3 -m venv /srv/intake/clipenv
+sudo -u intake /srv/intake/clipenv/bin/pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+sudo -u intake /srv/intake/clipenv/bin/pip install open_clip_torch requests pillow
+echo KB_CLIP_PYTHON=/srv/intake/clipenv/bin/python | sudo tee -a /etc/intake/env
+```
+
 `/etc/intake/env`, mode 640, owner `root:intake`. **Never commit it.** It holds the owner's
 token, the object-storage keys, and the ntfy topic, which anyone who knows the name can read.
 

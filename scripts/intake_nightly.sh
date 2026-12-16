@@ -12,6 +12,9 @@
 #   3b. renders       PCB renders for new or changed boards, uploaded (render_boards.py
 #                     --stale-only), then renders.json. A failed board notifies, never stops
 #   4. photos         re-read READMEs for photo candidates, since designs may be new
+#   4a. photo-scores  the image model scores new candidates, so questions can leave out
+#                     what is plainly not a build (score_photos.py; skipped without
+#                     KB_CLIP_PYTHON)
 #   4b. activity      GitHub stars, last push and archived flag (fetch_activity.py). Never
 #                     scheduled until 2026-09-29, so every design after 2026-09-10 had none
 #   4c. discover      GitHub repos created lately that hold a KiCad board and are not in
@@ -95,6 +98,13 @@ main() {
   fi
   step render-seed python3 scripts/build_render_seed.py
   step photos python3 scripts/draft_photo_candidates.py
+  # NOT A step: with no image model, or a failed run, photo questions just show every image.
+  if [ -x "${KB_CLIP_PYTHON:-}" ]; then
+    echo "== photo-scores" >&2
+    if ! "$KB_CLIP_PYTHON" scripts/score_photos.py 2>&1 | grep -v Warning | tee -a "$log" >&2; then
+      notify default "Intake nightly: photo scoring failed" "$(tail -n 3 "$log" | cut -c1-160)"
+    fi
+  fi
   step activity python3 scripts/fetch_activity.py
   step discover python3 scripts/discover_repos.py
   # The safe candidates are ruled `design` without a question (auto_approve_discoveries.py),
