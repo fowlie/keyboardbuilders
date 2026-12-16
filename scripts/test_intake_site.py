@@ -338,9 +338,11 @@ class UploadedPhotos(unittest.TestCase):
 class PhotoFilter(unittest.TestCase):
     """The image model's scores hide what is plainly not a finished build (2026-12-16)."""
 
-    def ask(self, images, scores):
+    def ask(self, images, scores, declined=None):
         with tempfile.TemporaryDirectory() as d:
             d = pathlib.Path(d)
+            (d / "declines.toml").write_text(
+                f'[[entry]]\nslug = "kbd"\nverdict = "none"\nimages = "{declined}"\n' if declined else "")
             (d / "designs.json").write_text(json.dumps([{"slug": "kbd", "name": "Kbd"}]))
             (d / "photos.json").write_text("{}")
             (d / "candidates.json").write_text(json.dumps(
@@ -350,7 +352,7 @@ class PhotoFilter(unittest.TestCase):
                     mock.patch.object(intake_ask, "PHOTOS", d / "photos.json"), \
                     mock.patch.object(intake_ask, "CANDIDATES", d / "candidates.json"), \
                     mock.patch.object(intake_ask, "DECISIONS", d / "none.json"), \
-                    mock.patch.object(intake_ask, "DECLINES", d / "none.toml"), \
+                    mock.patch.object(intake_ask, "DECLINES", d / "declines.toml"), \
                     mock.patch.object(intake_ask, "SCORES", d / "scores.json"):
                 return intake_ask.photo_questions("https://site")
 
@@ -367,3 +369,8 @@ class PhotoFilter(unittest.TestCase):
     def test_no_question_when_every_image_is_hidden(self):
         self.assertEqual([], self.ask(["https://x/pcb.jpg", "https://x/diagram.png"],
                                       {"https://x/pcb.jpg": 0.1, "https://x/diagram.png": 0.2}))
+
+    def test_a_design_declined_before_images_were_hidden_is_not_asked_again(self):
+        images = ["https://x/render.png", "https://x/other-board.jpg"]
+        seen = intake_ask.fingerprint(images)
+        self.assertEqual([], self.ask(images, {"https://x/render.png": 0.03}, declined=seen))

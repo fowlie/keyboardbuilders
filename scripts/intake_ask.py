@@ -164,7 +164,9 @@ def photo_questions(site, uploaded=frozenset()):
         hidden = len(cand["images"]) - len(kept)
         q = photo_question(slug, designs[slug]["name"], dict(cand, images=kept), siblings,
                            site, used, hidden)
-        if declines.get(slug) != q["id"].rsplit(":", 1)[1]:
+        # A decline from before the image model saw the whole list.
+        seen_whole = fingerprint([i["url"] for i in cand["images"][:MAX_IMAGES]])
+        if declines.get(slug) not in (q["id"].rsplit(":", 1)[1], seen_whole):
             questions.append(q)
     return questions
 
