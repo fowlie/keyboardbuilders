@@ -366,9 +366,12 @@ class PhotoFilter(unittest.TestCase):
         [q] = self.ask(["https://x/new.jpg"], {})
         self.assertEqual(q["images"], ["https://x/new.jpg"])
 
-    def test_no_question_when_every_image_is_hidden(self):
-        self.assertEqual([], self.ask(["https://x/pcb.jpg", "https://x/diagram.png"],
-                                      {"https://x/pcb.jpg": 0.1, "https://x/diagram.png": 0.2}))
+    def test_when_every_image_scores_low_all_are_shown(self):
+        # A collage with a real build in it scored 0.02 (keotl-11squares, 2026-12-16).
+        [q] = self.ask(["https://x/pcb.jpg", "https://x/diagram.png"],
+                       {"https://x/pcb.jpg": 0.1, "https://x/diagram.png": 0.2})
+        self.assertEqual(q["images"], ["https://x/pcb.jpg", "https://x/diagram.png"])
+        self.assertNotIn("hidden", q["body"])
 
     def test_a_design_declined_before_images_were_hidden_is_not_asked_again(self):
         images = ["https://x/render.png", "https://x/other-board.jpg"]

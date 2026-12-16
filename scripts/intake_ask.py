@@ -27,8 +27,8 @@ images (the Lily58 mistake, `aa9971a`), so a question whose images another desig
 offered says so, and says to pick a photo of THIS variant or answer none.
 
 NOT A BUILD IS HIDDEN. `score_photos.py` gives each image the image model's chance it is
-a finished build; one at or below HIDE_AT is left out, and a design with nothing left gets
-no question. The model only removes: whether a build is THIS board stays a person's call.
+a finished build; one at or below HIDE_AT is left out, unless that would leave nothing, when
+all are shown. The model only removes: whether a build is THIS board stays a person's call.
 
 BOARD. A repo with exactly ONE drafted `seed/boards.toml` row and at least one unclaimed
 board-set that could publish -- it places a switch AND names a controller, the two facts
@@ -158,9 +158,8 @@ def photo_questions(site, uploaded=frozenset()):
         siblings = [s for s in by_images[fingerprint([i["url"] for i in cand["images"]])]
                     if s != slug]
         # An unscored image is Unknown, and is shown.
-        kept = [i for i in cand["images"] if scores.get(i["url"], 1) > HIDE_AT]
-        if not kept:
-            continue
+        # The model misses collages, so a person always sees something.
+        kept = [i for i in cand["images"] if scores.get(i["url"], 1) > HIDE_AT] or cand["images"]
         hidden = len(cand["images"]) - len(kept)
         q = photo_question(slug, designs[slug]["name"], dict(cand, images=kept), siblings,
                            site, used, hidden)
