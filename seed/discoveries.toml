@@ -369,3 +369,8 @@ moderator = "auto"
 repo = "Wiljapa/wk42"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "Samdasoo1076/dasoo_split"
+verdict = "design"
+moderator = "fowlie"
