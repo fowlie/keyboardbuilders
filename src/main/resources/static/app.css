@@ -2044,9 +2044,6 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
 .moderate-pending { margin: 0.75rem 0 0; padding: 0; list-style: none; }
 .moderate-pending li { margin: 0.4rem 0; }
 .moderate-pending form { display: flex; gap: 0.75rem; align-items: baseline; justify-content: space-between; }
-.moderate-kind {
-    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
-}
 .moderate-url { display: grid; gap: 0.5rem; margin-top: 1rem; max-width: 36rem; }
 .moderate-url label { display: grid; gap: 0.25rem; font-size: 0.85rem; color: var(--muted); }
 .moderate-url input { font: inherit; padding: 0.4rem 0.5rem; }
@@ -2253,3 +2250,11 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
     display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
 .graph-card .gc-rel { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--muted); }
+
+/* The moderation queue's kinds, each with its count. */
+.moderate-kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0 0 1.5rem; }
+.moderate-kinds a.current { font-weight: 600; text-decoration: none; }
+.moderate-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.moderate-group { margin: 0.4rem 0; }
+.moderate-group summary { cursor: pointer; font-weight: 600; }
+.moderate-group .moderate-queue { margin-top: 0.4rem; }

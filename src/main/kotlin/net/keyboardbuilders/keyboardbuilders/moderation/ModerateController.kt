@@ -31,10 +31,24 @@ data class WaitingPhoto(
 /** One row of the queue under the question: every open question links to itself. */
 data class QueueItem(val title: String, val kind: String, val href: String, val current: Boolean)
 
+/** One kind's open questions, folded under its label; [open] when it holds the current question. */
+data class QueueGroup(val label: String, val items: List<QueueItem>, val open: Boolean)
+
+/** A kind's count at the top, linking to that kind alone. */
+data class KindCount(val kind: String, val label: String, val count: Int, val href: String, val current: Boolean)
+
+/** The bot's kinds, in the order it asks them (intake_ask.KIND_ORDER), as the page names them. */
+private val KIND_LABELS = linkedMapOf(
+    "photo" to "Photos", "board" to "Boards", "source" to "Sources", "discovery" to "New repos",
+)
+
+internal fun kindLabel(kind: String) = KIND_LABELS[kind] ?: kind.replaceFirstChar { it.uppercase() }
+
 /** An answer the bot hasn't read yet, so it can still be undone. */
 data class PendingAnswer(val id: String, val title: String, val said: String)
 
-private fun href(id: String) = "/moderation?id=$id"
+private fun href(id: String, kind: String? = null) =
+    if (kind == null) "/moderation?id=$id" else "/moderation?kind=$kind&id=$id"
 
 /** deploy/intake/intake-answer.timer: OnUnitActiveSec=10min. */
 private val CHECK_EVERY: Duration = Duration.ofMinutes(10)
@@ -78,6 +92,7 @@ class ModerateController(
     fun show(
         @AuthenticationPrincipal user: OAuth2User,
         @RequestParam(required = false) id: String?,
+        @RequestParam(required = false) kind: String?,
         csrf: CsrfToken,
         model: Model,
     ): String {
@@ -96,23 +111,37 @@ class ModerateController(
             model.addAttribute("invited", false)
             model.addAttribute("question", null)
             model.addAttribute("prev", null); model.addAttribute("next", null)
-            model.addAttribute("queue", emptyList<QueueItem>())
+            model.addAttribute("groups", emptyList<QueueGroup>())
+            model.addAttribute("kinds", emptyList<KindCount>())
+            model.addAttribute("kind", null)
             model.addAttribute("remaining", 0)
             model.addAttribute("pending", emptyList<PendingAnswer>())
             model.addAttribute("checkNote", null)
             return "moderation"
         }
-        val open = open()
+        val all = open()
+        // ONE KIND AT A TIME: with hundreds open, a moderator works through photos, then
+        // repos, and next and answering stay inside the kind they chose.
+        val shown = if (kind == null) all else all.filter { it.kind == kind }
         // An id that is answered or gone falls back to the first open question.
-        val at = open.indexOfFirst { it.id == id }.takeIf { it >= 0 } ?: 0
-        val current = open.getOrNull(at)
+        val at = shown.indexOfFirst { it.id == id }.takeIf { it >= 0 } ?: 0
+        val current = shown.getOrNull(at)
         model.addAttribute("question", current?.let {
             QuestionView(it.id, it.title, markdown.html(it.body), it.choices, takesUrl = it.kind == "photo")
         })
-        model.addAttribute("prev", open.getOrNull(at - 1)?.let { href(it.id) })
-        model.addAttribute("next", open.getOrNull(at + 1)?.let { href(it.id) })
-        model.addAttribute("queue", open.map { QueueItem(it.title, it.kind, href(it.id), it.id == current?.id) })
-        model.addAttribute("remaining", open.size)
+        model.addAttribute("prev", shown.getOrNull(at - 1)?.let { href(it.id, kind) })
+        model.addAttribute("next", shown.getOrNull(at + 1)?.let { href(it.id, kind) })
+        model.addAttribute("groups", shown.groupBy { it.kind }.map { (k, qs) ->
+            QueueGroup(kindLabel(k), qs.map { QueueItem(it.title, it.kind, href(it.id, kind), it.id == current?.id) },
+                open = kind != null || k == current?.kind)
+        })
+        val counts = all.groupingBy { it.kind }.eachCount()
+        model.addAttribute("kinds", (KIND_LABELS.keys + counts.keys).distinct().filter { (counts[it] ?: 0) > 0 }.map {
+            KindCount(it, kindLabel(it), counts[it]!!, "/moderation?kind=$it", it == kind)
+        })
+        model.addAttribute("kind", kind?.let { kindLabel(it) })
+        model.addAttribute("kindKey", kind)
+        model.addAttribute("remaining", all.size)
         model.addAttribute("pending", pending())
         model.addAttribute("checkNote", checkNote(lastCheck.at(), Instant.now()))
         model.addAttribute("invited", true)
@@ -191,6 +220,7 @@ class ModerateController(
         @RequestParam(required = false) reply: String?,
         @RequestParam(required = false) image: String?,
         @RequestParam(required = false) page: String?,
+        @RequestParam(required = false) kind: String?,
     ): String {
         val login = requireModerator(user)
         val question = questions.all().firstOrNull { it.id == id }
@@ -199,16 +229,17 @@ class ModerateController(
         val answer = if (!image.isNullOrBlank()) photoUrl(question, image, page)
             else reply?.takeIf { r -> question.choices.any { it.reply == r } }
                 ?: throw ResponseStatusException(HttpStatus.BAD_REQUEST, "'$reply' is not an answer to '$id'")
-        val before = open().map { it.id }
+        val inKind = { q: Question -> kind == null || q.kind == kind }
+        val before = open().filter(inKind).map { it.id }
         answers.record(id, answer, by = login)
         // ON TO THE ONE AFTER IT, wrapping to the first still open: a moderator working
         // down the list stays where they were rather than being sent back to the top.
-        val after = open().map { it.id }
+        val after = open().filter(inKind).map { it.id }
         val at = before.indexOf(id)
         // Already answered (a second tab): it wasn't in the open list, so start from the top.
         val next = if (at < 0) after.firstOrNull()
             else (before.drop(at + 1) + before.take(at)).firstOrNull { it in after }
-        return "redirect:" + (next?.let { href(it) } ?: "/moderation")
+        return "redirect:" + (next?.let { href(it, kind) } ?: kind?.let { "/moderation?kind=$it" } ?: "/moderation")
     }
 
     /**

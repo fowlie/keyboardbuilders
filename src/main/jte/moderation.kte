@@ -1,7 +1,8 @@
 @import net.keyboardbuilders.keyboardbuilders.web.Head
 @import net.keyboardbuilders.keyboardbuilders.web.SiteUrl
 @import net.keyboardbuilders.keyboardbuilders.moderation.QuestionView
-@import net.keyboardbuilders.keyboardbuilders.moderation.QueueItem
+@import net.keyboardbuilders.keyboardbuilders.moderation.QueueGroup
+@import net.keyboardbuilders.keyboardbuilders.moderation.KindCount
 @import net.keyboardbuilders.keyboardbuilders.moderation.PendingAnswer
 @import net.keyboardbuilders.keyboardbuilders.moderation.WaitingPhoto
 @import org.springframework.security.web.csrf.CsrfToken
@@ -9,7 +10,10 @@
 @param site: SiteUrl
 @param question: QuestionView?
 @param remaining: Int
-@param queue: List<QueueItem>
+@param groups: List<QueueGroup>
+@param kinds: List<KindCount>
+@param kind: String?
+@param kindKey: String? = null
 @param prev: String?
 @param next: String?
 @param csrf: CsrfToken
@@ -66,49 +70,70 @@
                     <a href="mailto:hello@keyboardbuilders.net?subject=Moderation">hello@keyboardbuilders.net</a>.
                 </p>
             </section>
-        @elseif(question == null)
-            <section class="settings-card">
-                <h2>Nothing to answer</h2>
-                <p class="settings-q">The bot asks again after its next run.</p>
-            </section>
         @else
-            <p class="settings-lede">${remaining} open</p>
-            <section class="settings-card">
-                <h2>${question.title}</h2>
-                <div class="moderate-body">$unsafe{question.bodyHtml}</div>
-                <form method="post" action="/moderation/answer" class="moderate-choices">
-                    <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
-                    <input type="hidden" name="id" value="${question.id}">
-                    @for(choice in question.choices)
-                        <button type="submit" name="reply" value="${choice.reply}" class="settings-save">${choice.label}</button>
+            @if(kinds.isNotEmpty())
+                <nav class="moderate-kinds" aria-label="Kinds of question">
+                    <a href="/moderation" class="${if (kind == null) "current" else ""}">All <span class="moderate-count">${remaining}</span></a>
+                    @for(k in kinds)
+                        <a href="${k.href}" class="${if (k.current) "current" else ""}">${k.label} <span class="moderate-count">${k.count}</span></a>
                     @endfor
-                </form>
-                @if(question.takesUrl)
-                    <form method="post" action="/moderation/answer" class="moderate-url">
+                </nav>
+            @endif
+            @if(question == null && kind != null)
+                <section class="settings-card">
+                    <h2>No ${kind.lowercase()} left</h2>
+                    <p class="settings-q"><a href="/moderation">See every kind</a></p>
+                </section>
+            @elseif(question == null)
+                <section class="settings-card">
+                    <h2>Nothing to answer</h2>
+                    <p class="settings-q">The bot asks again after its next run.</p>
+                </section>
+            @else
+                <section class="settings-card">
+                    <h2>${question.title}</h2>
+                    <div class="moderate-body">$unsafe{question.bodyHtml}</div>
+                    <form method="post" action="/moderation/answer" class="moderate-choices">
                         <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
                         <input type="hidden" name="id" value="${question.id}">
-                        <label>None of these? Photo URL
-                            <input type="url" name="image" required pattern="https://.*" placeholder="https://...">
-                        </label>
-                        <label>Credit page, if it isn't the design's repo (optional)
-                            <input type="url" name="page" pattern="https://.*" placeholder="https://...">
-                        </label>
-                        <button type="submit" class="settings-save">Use this photo</button>
+                        @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
+                        @for(choice in question.choices)
+                            <button type="submit" name="reply" value="${choice.reply}" class="settings-save">${choice.label}</button>
+                        @endfor
                     </form>
-                @endif
-                <nav class="moderate-step">
-                    @if(prev != null)<a rel="prev" href="${prev}">Previous</a>@endif
-                    @if(next != null)<a rel="next" href="${next}">Next</a>@endif
-                </nav>
-            </section>
-            <section class="settings-card">
-                <h2>All open questions</h2>
-                <ol class="moderate-queue">
-                    @for(item in queue)
-                        <li class="${if (item.current) "current" else ""}"><span class="moderate-kind">${item.kind}</span> <a href="${item.href}">${item.title}</a></li>
+                    @if(question.takesUrl)
+                        <form method="post" action="/moderation/answer" class="moderate-url">
+                            <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                            <input type="hidden" name="id" value="${question.id}">
+                            @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
+                            <label>None of these? Photo URL
+                                <input type="url" name="image" required pattern="https://.*" placeholder="https://...">
+                            </label>
+                            <label>Credit page, if it isn't the design's repo (optional)
+                                <input type="url" name="page" pattern="https://.*" placeholder="https://...">
+                            </label>
+                            <button type="submit" class="settings-save">Use this photo</button>
+                        </form>
+                    @endif
+                    <nav class="moderate-step">
+                        @if(prev != null)<a rel="prev" href="${prev}">Previous</a>@endif
+                        @if(next != null)<a rel="next" href="${next}">Next</a>@endif
+                    </nav>
+                </section>
+                <section class="settings-card">
+                    <h2>Open questions</h2>
+                    @for(g in groups)
+                        <details class="moderate-group" open="${g.open}">
+                            <summary>${g.label} (${g.items.size})</summary>
+                            <ol class="moderate-queue">
+                                @for(item in g.items)
+                                    <li class="${if (item.current) "current" else ""}"><a href="${item.href}">${item.title}</a></li>
+                                @endfor
+                            </ol>
+                        </details>
                     @endfor
-                </ol>
-            </section>
+                </section>
+            @endif
         @endif
         @if(invited && (pending.isNotEmpty() || checkNote != null))
             <section class="settings-card">

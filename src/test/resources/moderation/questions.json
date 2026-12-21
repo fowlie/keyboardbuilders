@@ -8,6 +8,11 @@
    "title": "Photo for Temper",
    "body": "Which is an assembled Temper?\n\n![1](https://example.com/1.jpg)",
    "choices": [{"reply": "1", "label": "1"}, {"reply": "none", "label": "None of these"}, {"reply": "skip", "label": "Skip"}],
-   "images": ["https://example.com/1.jpg"], "repo": "https://github.com/example/temper"}
+   "images": ["https://example.com/1.jpg"], "repo": "https://github.com/example/temper"},
+  {"id": "photo:cheapino:aaa111", "kind": "photo", "slug": "cheapino",
+   "title": "Photo for Cheapino",
+   "body": "Which is an assembled Cheapino?\n\n![1](https://example.com/2.jpg)",
+   "choices": [{"reply": "1", "label": "1"}, {"reply": "none", "label": "None of these"}, {"reply": "skip", "label": "Skip"}],
+   "images": ["https://example.com/2.jpg"], "repo": "https://github.com/tompi/cheapino"}
  ]
 }

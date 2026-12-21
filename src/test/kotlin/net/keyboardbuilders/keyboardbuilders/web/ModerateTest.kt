@@ -203,7 +203,7 @@ class ModerateTest {
 
     @Test
     fun `answering the last question goes back to the first one still open`() {
-        answer("photo:temper:def456", "skip").andExpect {
+        answer("photo:cheapino:aaa111", "skip").andExpect {
             redirectedUrl("/moderation?id=discovery:raeedcho/example:abc123")
         }
     }
@@ -212,8 +212,57 @@ class ModerateTest {
     fun `when every question is answered the page says so`() {
         answer("discovery:raeedcho/example:abc123", "y")
         answer("photo:temper:def456", "skip")
+        answer("photo:cheapino:aaa111", "skip")
 
         assertTrue("Nothing to answer" in page())
+    }
+
+    // -- hundreds of questions: one kind at a time ---------------------------------------
+
+    private fun kindPage(kind: String, id: String? = null) = mockMvc.get("/moderation") {
+        with(moderator); param("kind", kind); if (id != null) param("id", id)
+    }.andExpect { status { isOk() } }.andReturn().response.contentAsString
+
+    @Test
+    fun `the page counts the open questions of each kind, each linking to that kind alone`() {
+        val html = page()
+
+        assertTrue("href=\"/moderation?kind=photo\"" in html, html)
+        assertTrue(Regex("""Photos\s*<span class="moderate-count">2</span>""").containsMatchIn(html), html)
+        assertTrue(Regex("""New repos\s*<span class="moderate-count">1</span>""").containsMatchIn(html), html)
+    }
+
+    @Test
+    fun `one kind shows only its own questions and steps within them`() {
+        val html = kindPage("photo")
+
+        assertTrue("<h2>Photo for Temper</h2>" in html, html)
+        assertTrue("rel=\"next\" href=\"/moderation?kind=photo&amp;id=photo:cheapino:aaa111\"" in html, html)
+        assertFalse("raeedcho/example" in html, "no other kind listed")
+    }
+
+    @Test
+    fun `answering within one kind wraps to that kind, not to another`() {
+        mockMvc.post("/moderation/answer") {
+            with(moderator); with(csrf()); param("id", "photo:cheapino:aaa111"); param("reply", "skip"); param("kind", "photo")
+        }.andExpect { redirectedUrl("/moderation?kind=photo&id=photo:temper:def456") }
+    }
+
+    @Test
+    fun `when one kind is done the page says so and offers the rest`() {
+        answer("discovery:raeedcho/example:abc123", "y")
+
+        val html = kindPage("discovery")
+        assertTrue("No new repos left" in html, html)
+        assertTrue("href=\"/moderation\"" in html, html)
+    }
+
+    @Test
+    fun `the full list is folded by kind, with the current question's kind open`() {
+        val html = page("photo:cheapino:aaa111")
+
+        assertTrue(Regex("""<details class="moderate-group" open>\s*<summary>Photos""").containsMatchIn(html), html)
+        assertTrue(Regex("""<details class="moderate-group">\s*<summary>New repos""").containsMatchIn(html), html)
     }
 
     // -- undo, and when the bot next looks ------------------------------------------------
