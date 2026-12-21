@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The intake bot's 10-minute answer check -- backlog #104, piece 6.
 #
-# Runs intake_answer.py --push. Tells the phone only when it committed something, threw
+# Runs intake_answer.py --push, then reads repos added at /designs/add. Tells the phone only when it committed something, threw
 # answers away as stale, or failed: an empty poll every ten minutes would be 144
 # notifications a day about nothing.
 #
@@ -34,16 +34,26 @@ main() {
   # intake_answer.py's own merge to report.
   git fetch --quiet origin && git merge --ff-only --quiet '@{u}' 2>/dev/null
 
-  # Answers from the site's moderator queue (#117).
-  if ! out=$(python3 scripts/intake_answer.py --push 2>&1); then
-    echo "$out" >&2
-    why=$(printf '%s\n' "$out" | grep -v '^[[:space:]]*$' | tail -n 4 | cut -c1-160)
+  fail() {  # fail OUTPUT: notify once per distinct failure, then stop
+    echo "$1" >&2
+    why=$(printf '%s\n' "$1" | grep -v '^[[:space:]]*$' | tail -n 4 | cut -c1-160)
     if [ "$(cat "$state" 2>/dev/null)" != "$why" ]; then
       notify high "Intake answers FAILED" "$why (repeats of this stay quiet)"
       printf '%s' "$why" > "$state" 2>/dev/null || true
     fi
     exit 1
-  fi
+  }
+
+  # Answers from the site's moderator queue (#117).
+  out=$(python3 scripts/intake_answer.py --push 2>&1) || fail "$out"
+  # REPOS PEOPLE ADDED at /designs/add (2026-12-21): each is read once, and the queue is
+  # rebuilt so it is asked within ten minutes rather than after tonight's run.
+  subs=$(python3 scripts/intake_submissions.py 2>&1) || fail "$subs"
+  case "$subs" in
+    *"read 0 new"*) ;;
+    *) asked=$(python3 scripts/intake_ask.py 2>&1) || fail "$asked"
+       echo "$subs; $asked" ;;
+  esac
   if [ -e "$state" ]; then
     rm -f "$state"
     notify default "Intake answers working again" "The last failure is fixed."

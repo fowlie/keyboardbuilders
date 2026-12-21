@@ -1,0 +1,47 @@
+@import net.keyboardbuilders.keyboardbuilders.web.Head
+@import net.keyboardbuilders.keyboardbuilders.web.SiteUrl
+@import org.springframework.security.web.csrf.CsrfToken
+@param head: Head
+@param site: SiteUrl
+@param csrf: CsrfToken
+@param sent: String?
+@param waiting: String?
+@param onSiteSlug: String?
+@param onSiteName: String?
+@param typed: String
+@param error: String?
+
+<%--
+    Add a design by its GitHub address (AddDesignController). NO BACKTICKS anywhere in
+    this file -- one closes the raw string the page is written in.
+--%>
+@template.layout(head = head, site = site, content = @`
+    <article class="settings">
+        <h1>Add a design</h1>
+        @if(sent != null)
+            <section class="settings-card">
+                <p class="settings-q">Thanks. ${sent} is in the queue. The bot reads the repo within ten minutes, and a moderator decides whether it goes on the site.</p>
+            </section>
+        @elseif(waiting != null)
+            <section class="settings-card">
+                <p class="settings-q">${waiting} has already been added and is waiting for a moderator.</p>
+            </section>
+        @elseif(onSiteSlug != null)
+            <section class="settings-card">
+                <p class="settings-q">That one is already here: <a href="/designs/${onSiteSlug}">${onSiteName}</a>.</p>
+            </section>
+        @endif
+        <section class="settings-card">
+            <form method="post" action="/designs/add" class="add-design">
+                <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                <label for="add-url">GitHub address of the keyboard's repo</label>
+                <div class="add-design-row">
+                    <input id="add-url" type="text" name="url" value="${typed}" required autofocus placeholder="https://github.com/owner/name">
+                    <button type="submit" class="settings-save">Add</button>
+                </div>
+                @if(error != null)<p class="form-error">${error}</p>@endif
+            </form>
+            <p class="settings-fine">Open source keyboards with a PCB in the repo. A moderator checks each one before it goes on the site.</p>
+        </section>
+    </article>
+`)

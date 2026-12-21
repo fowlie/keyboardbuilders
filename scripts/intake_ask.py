@@ -48,14 +48,17 @@ question (#105). Yes queues it for importing; no is final. "Not finished yet" (a
 still being worked on, owner 2026-12-02) asks again once its `ask_again` date has come, as
 a new question: the site keeps one answer per question id.
 
-THE CAP IS SHARED OUT BY WEIGHT across the kinds (pick), so a backlog of one kind
-cannot keep another off the queue.
+ADDED ON THE SITE. A repo someone gave at /designs/add (`intake_submissions.py`) is a
+discovery question too, titled with who added it, and asked whatever the scan found.
+
+NO CAP since 2026-12-21: every open question is queued, in KIND_ORDER, and the page
+counts and filters them by kind.
 
 THE WHOLE QUEUE IS REWRITTEN each run: a question ruled since last night is no longer
 generated, so it drops out; an unruled one keeps its id, so an answer already given still
 matches it.
 
-Usage: intake_ask.py [--site-queue FILE] [--cap 30] [--site https://keyboardbuilders.net]
+Usage: intake_ask.py [--site-queue FILE] [--submitted FILE] [--site https://keyboardbuilders.net]
 """
 import argparse
 import hashlib
@@ -93,6 +96,19 @@ KIND_ORDER = ["photo", "board", "source", "discovery"]
 
 # The site's copy of the queue, which it reads on every request (Moderation.kt).
 QUEUE = pathlib.Path("/var/lib/keyboardbuilders/moderation/questions.json")
+SUBMITTED = pathlib.Path("/var/lib/intake/submitted.json")
+
+
+def submitted_candidates(path):
+    """The repos people added on the site, less those the corpus already has: a repo
+    taken in since it was added is answered."""
+    if not pathlib.Path(path).exists():
+        return {}
+    from discover_repos import known_repos
+    known = known_repos()
+    state = json.loads(pathlib.Path(path).read_text())
+    return {"candidates": {r: c for r, c in state.get("candidates", {}).items()
+                           if r.lower() not in known}}
 
 
 def fingerprint(urls):
@@ -380,8 +396,10 @@ def ruled_discoveries(today=None):
     return discovery_rulings(discovery_rows(), today or date.today())[0]
 
 
-def discovery_questions(found=None, ruled=None, rounds=None):
-    """One yes/no per repo `discover_repos.py` found that nobody has ruled on (#105).
+def discovery_questions(found=None, ruled=None, rounds=None, submitted=None):
+    """One yes/no per repo `discover_repos.py` found, or someone added on the site
+    (`intake_submissions.py`), that nobody has ruled on (#105). A repo in both is asked
+    once, as the added one.
 
     The key is the repo itself and the fingerprint is fixed: the question is "is this a
     keyboard design", which a new commit does not change, so a `n` is final. Each "not
@@ -392,13 +410,17 @@ def discovery_questions(found=None, ruled=None, rounds=None):
     if ruled is None:
         ruled, rounds = discovery_rulings(discovery_rows(), date.today())
     rounds = rounds or {}
+    candidates = {r.lower(): (r, c) for r, c in found.get("candidates", {}).items()}
+    for r, c in (submitted or {}).get("candidates", {}).items():
+        candidates[r.lower()] = (c.get("full_name") or r, c)
     questions = []
-    for repo, c in sorted(found.get("candidates", {}).items()):
-        if repo.lower() in ruled:
+    for key, (repo, c) in sorted(candidates.items()):
+        if key in ruled:
             continue
-        n = rounds.get(repo.lower(), 0)
+        n = rounds.get(key, 0)
         fp = fingerprint([repo] + ([f"unfinished {n}"] if n else []))
         pcb = c["pcb"][:5] + ([f"… and {len(c['pcb']) - 5} more"] if len(c["pcb"]) > 5 else [])
+        by = c.get("submitted_by")
         lines = [
             f"**Is [{repo}](https://github.com/{repo}) a keyboard design the site should "
             f"have?**",
@@ -408,15 +430,17 @@ def discovery_questions(found=None, ruled=None, rounds=None):
             f"Created {c['created']} · {c['stars']} stars · licence "
             f"{LICENCE_WORDS.get(c['licence'], c['licence'])}",
             "",
-            "KiCad boards: " + ", ".join(f"`{p}`" for p in pcb)
-            + (f" — the largest places {c['switches']} switches" if c.get("switches") else ""),
+            ("KiCad boards: " + ", ".join(f"`{p}`" for p in pcb)
+             + (f" — the largest places {c['switches']} switches" if c.get("switches") else "")
+             if pcb else "KiCad boards: no KiCad board found (gerbers or another tool, maybe)"),
             "",
             "Firmware signs: " + (", ".join(c["firmware"]) or "none found (that proves "
                                   "nothing either way)"),
         ] + (["", f"Asked before: not finished yet ({n} time{'s' if n > 1 else ''})."]
               if n else [])
-        questions.append(question("discovery", repo, fp,
-                                  f"Found: is {repo} a keyboard design?", lines))
+        title = (f"Added by @{by}: is {repo} a keyboard design?" if by
+                 else f"Found: is {repo} a keyboard design?")
+        questions.append(question("discovery", repo, fp, title, lines))
     return questions
 
 
@@ -437,35 +461,10 @@ def choices_for(kind, n):
     }[kind]
 
 
-# How many of each kind one round hands out. Photos come first and most: a design with
-# no picture is the weakest page on the site, and a photo answer is the quickest to give.
-# Discovery is next, since it is the only way a new design arrives.
-WEIGHTS = {"photo": 3, "discovery": 2, "board": 1, "source": 1}
-
-
-def pick(questions, cap):
-    """At most `cap` questions, shared out by WEIGHTS so that no kind is starved.
-
-    A single cap over a list sorted by kind let the earlier kinds fill the whole queue
-    for as long as they sat unanswered, so discovery questions -- the only way a new
-    design arrives -- were never shown. Each round now takes up to WEIGHTS[kind] of each
-    kind, and what a kind does not have goes to the others in later rounds. Within a
-    kind the order is the order generated. The result is grouped by kind, in KIND_ORDER.
-    """
-    by_kind = {k: [q for q in questions if q["kind"] == k] for k in KIND_ORDER}
-    taken = {k: 0 for k in KIND_ORDER}
-    left = cap
-    while left > 0:
-        progressed = False
-        for k in sorted(KIND_ORDER, key=lambda k: -WEIGHTS[k]):
-            for _ in range(WEIGHTS[k]):
-                if left > 0 and taken[k] < len(by_kind[k]):
-                    taken[k] += 1
-                    left -= 1
-                    progressed = True
-        if not progressed:
-            break
-    return [q for k in KIND_ORDER for q in by_kind[k][:taken[k]]]
+def in_kind_order(questions):
+    """Every question, grouped by kind in KIND_ORDER; within a kind, the order generated.
+    No cap since 2026-12-21: the page counts and filters by kind, so hundreds are fine."""
+    return sorted(questions, key=lambda q: KIND_ORDER.index(q["kind"]))
 
 
 def write_questions_file(path, questions):
@@ -483,19 +482,18 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--site-queue", type=pathlib.Path, metavar="FILE", default=QUEUE,
                     help="where the site reads the questions")
-    ap.add_argument("--cap", type=int, default=30)
+    ap.add_argument("--submitted", type=pathlib.Path, default=SUBMITTED,
+                    help="intake_submissions.py's state: the repos people added on the site")
     ap.add_argument("--site", default="https://keyboardbuilders.net")
     ap.add_argument("--db", type=pathlib.Path, default=pathlib.Path("/var/lib/keyboardbuilders/app.db"),
                     help="the site's database, for the designs people added photos to")
     args = ap.parse_args()
 
     questions = (photo_questions(args.site, uploaded_slugs(args.db)) + board_questions() + source_questions()
-                 + discovery_questions())
-    # The cap keeps a night's work bounded.
-    todo = pick(questions, args.cap)
+                 + discovery_questions(submitted=submitted_candidates(args.submitted)))
+    todo = in_kind_order(questions)
     write_questions_file(args.site_queue, todo)
-    print(f"queued {len(todo)} question(s) on /moderation; "
-          f"{len(questions) - len(todo)} more waiting")
+    print(f"queued {len(todo)} question(s) on /moderation")
     return 0
 
 

@@ -2251,6 +2251,12 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
 }
 .graph-card .gc-rel { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
+/* Add a design by its GitHub address. */
+.add-design { display: grid; gap: 0.4rem; }
+.add-design label { font-size: 0.85rem; color: var(--muted); }
+.add-design-row { display: flex; gap: 0.5rem; }
+.add-design-row input { flex: 1; min-width: 0; font: inherit; padding: 0.4rem 0.5rem; }
+
 /* The moderation queue's kinds, each with its count. */
 .moderate-kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0 0 1.5rem; }
 .moderate-kinds a.current { font-weight: 600; text-decoration: none; }

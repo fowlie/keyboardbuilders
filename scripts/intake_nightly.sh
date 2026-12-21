@@ -21,7 +21,7 @@
 #                     the corpus (discover_repos.py, backlog #105): tomorrow's questions
 #   5. commit         the derived files, and ONLY derived files, then push. The rows the
 #                     import writes count as derived: they follow from discoveries.toml
-#   6. ask            queue the day's questions on /moderation (intake_ask.py, capped)
+#   6. ask            queue every open question on /moderation (intake_ask.py)
 #
 # THE COMMIT IS DERIVED OUTPUT ONLY. Rulings arrive through intake_answer.py; this run
 # regenerates what follows from them. Anything else showing up in `git status` means a

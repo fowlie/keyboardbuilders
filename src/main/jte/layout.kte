@@ -221,6 +221,7 @@
             @if(me == null)
                 <a href="/account">Sign in to add photos</a>
             @endif
+            <a href="/designs/add">Add a design</a>
             <a href="/moderation">Moderation</a>
         </div>
     </div>

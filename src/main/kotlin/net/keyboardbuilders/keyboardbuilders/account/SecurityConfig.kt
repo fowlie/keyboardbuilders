@@ -37,9 +37,11 @@ class SecurityConfig {
         val reviewRights = PathPatternRequestMatcher.withDefaults().matcher("/builders/{login}/review-rights")
         // Correcting a measured fact (2026-11-26).
         val correct = PathPatternRequestMatcher.withDefaults().matcher("/designs/{slug}/correct")
+        // Adding a design by its GitHub address (2026-12-21).
+        val addDesign = PathPatternRequestMatcher.withDefaults().matcher("/designs/add")
         http
             .authorizeHttpRequests {
-                it.requestMatchers(accountRoot, account, moderate, moderateAny, photo, photoAny, reviewRights, correct).authenticated()
+                it.requestMatchers(accountRoot, account, moderate, moderateAny, photo, photoAny, reviewRights, correct, addDesign).authenticated()
                 it.anyRequest().permitAll()
             }
             // Straight to GitHub, not Spring's own "choose a provider" page: there is one.
