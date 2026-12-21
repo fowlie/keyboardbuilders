@@ -6,7 +6,8 @@ import tomllib
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from import_discoveries import Unfit, layout, name_for, qmk_records, rows_for, tree_id  # noqa: E402
+from import_discoveries import (Unfit, layout, name_for, qmk_records, rows_for, tree_id,  # noqa: E402
+                                clashing, zmk_layout, zmk_shield_files)
 
 
 class Records(unittest.TestCase):
@@ -92,6 +93,70 @@ class Rows(unittest.TestCase):
             [("cbeniaris-magsplit", "magsplit", "MagSplit", "Cbeniaris/MagSplit", "discovery"),
              ("cbeniaris-magsplit", "magsplit_dial", "MagSplit Dial", "Cbeniaris/MagSplit",
               "discovery")])
+
+    def test_a_zmk_tree_names_its_reader_and_says_where_the_shields_are(self):
+        tree, sources = rows_for("notquiterightx/AONAMI", "main", "boards/shields",
+                                 ["aonami"], ["AONAMI"], reader="zmk")
+        t = tomllib.loads(tree)["entry"][0]
+        self.assertEqual((t["reader"], t["records"]), ("zmk", "boards/shields"))
+        self.assertIn("ZMK shield", t["note"])
+        self.assertEqual(tomllib.loads(sources)["entry"][0]["id"], "aonami")
+
+
+def shield(id_, name=None, features=("keys",), type_="shield"):
+    return {"type": type_, "id": id_, "name": name or id_, "features": list(features)}
+
+
+class Zmk(unittest.TestCase):
+    """A repo whose ZMK shield sits beside its PCB: the shape Temper, Totem and AONAMI
+    were added in by hand."""
+
+    def test_shield_files_are_the_zmk_yml_ones(self):
+        self.assertEqual(zmk_shield_files(["boards/shields/aonami/aonami.zmk.yml",
+                                           "boards/shields/aonami/aonami.keymap",
+                                           "pcb/aonami.kicad_pcb"]),
+                         ["boards/shields/aonami/aonami.zmk.yml"])
+
+    def test_the_root_is_the_shields_folder_and_the_id_the_shields_own(self):
+        self.assertEqual(
+            zmk_layout([("config/boards/shields/totem/totem.zmk.yml", shield("totem", "TOTEM"))]),
+            ("config/boards/shields", ["totem"], ["TOTEM"]))
+
+    def test_a_shield_outside_a_shields_folder_is_rooted_above_its_own_folder(self):
+        self.assertEqual(zmk_layout([("zmk/kb/kb.zmk.yml", shield("kb"))]),
+                         ("zmk", ["kb"], ["kb"]))
+
+    def test_an_accessory_or_a_board_is_not_a_keyboard(self):
+        metas = [("boards/shields/kb/kb.zmk.yml", shield("kb")),
+                 ("boards/shields/view/view.zmk.yml", shield("view", features=["display"])),
+                 ("boards/arm/mcu/mcu.zmk.yml", shield("mcu", type_="board"))]
+        self.assertEqual(zmk_layout(metas), ("boards/shields", ["kb"], ["kb"]))
+
+    def test_no_keyboard_shield_is_unfit(self):
+        with self.assertRaises(Unfit):
+            zmk_layout([("boards/shields/view/view.zmk.yml", shield("view", features=[]))])
+
+    def test_shields_under_different_roots_are_unfit(self):
+        with self.assertRaises(Unfit):
+            zmk_layout([("a/boards/shields/one/one.zmk.yml", shield("one")),
+                        ("b/boards/shields/two/two.zmk.yml", shield("two"))])
+
+    def test_a_shield_with_no_id_is_unfit(self):
+        with self.assertRaises(Unfit):
+            zmk_layout([("boards/shields/kb/kb.zmk.yml", {"type": "shield", "features": ["keys"]})])
+
+
+class Clash(unittest.TestCase):
+    """A record id is the design's slug. Two repos with one id would publish as one page
+    (venc0r's mnhttn44 copied mnhttn48's shield without renaming it), so neither is taken."""
+
+    def test_two_new_repos_with_one_id_are_both_left(self):
+        self.assertEqual(clashing({"v/a44": ["mnhttn48_unibody"], "v/a48": ["mnhttn48_unibody"],
+                                   "x/ok": ["ok"]}, existing=set()),
+                         {"v/a44", "v/a48"})
+
+    def test_an_id_the_corpus_already_has_is_left_whatever_its_spelling(self):
+        self.assertEqual(clashing({"x/c": ["Corne"]}, existing={"corne"}), {"x/c"})
 
 
 if __name__ == "__main__":

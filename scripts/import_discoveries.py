@@ -16,8 +16,12 @@ file. A record whose id would still be a role and not a name (`firmware/keyboard
 `firmware`), and a repo whose records sit under different roots, are reported as unfit
 and left for a person: guessing a name is the mistake this avoids.
 
-ZMK and RMK repos, and repos with no record, are not taken in here: ZMK needs its shield
-folder found the same way and is the next piece; RMK has no reader.
+A ZMK SHIELD IN THE REPO is taken in the same way, as a `reader = "zmk"` tree whose
+`records` is the folder holding the shields: the shape Temper, Totem and AONAMI were added
+in by hand. The shield's own `id` is the record id. A repo with both kinds is read as QMK.
+
+RMK repos, and repos with no record at all, are not taken in: RMK has no reader, and
+without a record the build has no key count or split to publish from.
 
 Usage: import_discoveries.py [--dry-run]
 `gh` supplies the credential (GH_TOKEN on the VPS), as in discover_repos.py.
@@ -31,6 +35,8 @@ import sys
 import tomllib
 from datetime import date
 from posixpath import dirname, relpath
+
+from extract_zmk_shields import yaml_ish
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 TREES = REPO / "seed/trees.toml"
@@ -101,6 +107,36 @@ def layout(records, paths=None):
     return roots.pop(), ids
 
 
+def zmk_shield_files(paths):
+    return [p for p in paths if p.endswith(".zmk.yml")]
+
+
+def zmk_layout(metas):
+    """`(records root, [shield ids], [names])` from `[(path, parsed .zmk.yml)]`, or raise
+    Unfit. Only keyboard shields count: `features: [keys]`, as extract_zmk_shields reads it."""
+    roots, ids, names = set(), [], []
+    for path, meta in metas:
+        if meta.get("type") != "shield" or "keys" not in (meta.get("features") or []):
+            continue
+        if not meta.get("id"):
+            raise Unfit(f"shield `{path}` states no id")
+        parts = dirname(path).split("/")
+        if "shields" in parts[:-1]:
+            cut = len(parts) - 1 - parts[::-1].index("shields")
+            roots.add("/".join(parts[:cut + 1]))
+        else:
+            roots.add(dirname(dirname(path)) or ".")
+        ids.append(meta["id"])
+        names.append(meta.get("name") or meta["id"])
+    if not ids:
+        raise Unfit("no ZMK keyboard shield")
+    if len(ids) > MAX_RECORDS:
+        raise Unfit(f"{len(ids)} shields: a copy of a firmware tree, not one design")
+    if len(roots) > 1:
+        raise Unfit(f"shields under {len(roots)} different folders: {', '.join(sorted(roots))}")
+    return roots.pop(), ids, names
+
+
 def name_for(rid, docs):
     """The keyboard's name: `keyboard_name` from the record's files, nearest first, else
     its folder name (the one above a revision folder)."""
@@ -130,6 +166,21 @@ def record_docs(repo, branch, root, rid, paths):
         folder = dirname(folder)
 
 
+def _slug(rid):
+    return re.sub(r"[^a-z0-9]+", "-", rid.lower()).strip("-")
+
+
+def clashing(ids_by_repo, existing):
+    """Repos whose record ids would slug the same as the corpus's or another new repo's.
+    The id becomes the slug, and one slug from two repos merges them into one page."""
+    taken = {_slug(i) for i in existing}
+    owners = {}
+    for repo, ids in ids_by_repo.items():
+        for i in ids:
+            owners.setdefault(_slug(i), set()).add(repo)
+    return {r for slug, repos in owners.items() if len(repos) > 1 or slug in taken for r in repos}
+
+
 def tree_id(repo):
     return repo.lower().replace("/", "-")
 
@@ -138,18 +189,19 @@ def _q(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def rows_for(repo, branch, root, ids, names, today=None):
+def rows_for(repo, branch, root, ids, names, today=None, reader="qmk"):
     """`(trees.toml text, sources.toml text)` for one repo."""
     today = (today or date.today()).isoformat()
     tid, url = tree_id(repo), f"https://github.com/{repo}"
-    tree = (f"\n[[entry]]\nid      = {_q(tid)}\nreader  = \"qmk\"\nurl     = {_q(url)}\n"
+    record = "QMK record" if reader == "qmk" else "ZMK shield"
+    tree = (f"\n[[entry]]\nid      = {_q(tid)}\nreader  = {_q(reader)}\nurl     = {_q(url)}\n"
             f"ref     = {_q(branch)}\nlocal   = {_q('~/code/' + tid)}\nrecords = {_q(root)}\n"
-            f"note    = {_q(f'{today}, taken in by import_discoveries.py (backlog #105 step 2): the owner ruled the repo a design, and its QMK record lives in the repo.')}\n")
+            f"note    = {_q(f'{today}, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its {record} lives in the repo.')}\n")
     sources = "".join(
         f"\n[[entry]]\ntree     = {_q(tid)}\nid       = {_q(rid)}\nname     = {_q(name)}\n"
         f"source   = {_q(repo)}\n"
         f"path     = false\nstated   = {_q(url)}\nsignal   = \"discovery\"\n"
-        f"verdict  = \"confirmed\"\nnote     = {_q(f'{today}: the owner ruled {repo} a design (seed/discoveries.toml); the record `{root}/{rid}` sits in that repo, so it is its own source.')}\n"
+        f"verdict  = \"confirmed\"\nnote     = {_q(f'{today}: a moderator ruled {repo} a design (seed/discoveries.toml); the record `{root}/{rid}` sits in that repo, so it is its own source.')}\n"
         for rid, name in zip(ids, names))
     return tree, sources
 
@@ -192,7 +244,8 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     have = known()
-    trees, sources, taken, unfit = "", "", [], []
+    existing = {e["id"] for e in tomllib.loads(SOURCES.read_text())["entry"]}
+    found, unfit = {}, []
     for repo in ruled_designs():
         if repo.lower() in have:
             continue
@@ -200,15 +253,27 @@ def main():
             branch = gh(f"repos/{repo}")["default_branch"]
             paths = [t["path"] for t in
                      gh(f"repos/{repo}/git/trees/{branch}?recursive=1").get("tree", [])]
-            records = qmk_records(paths)
-            if not records:
-                continue  # ZMK, RMK or nothing: not this script's
-            root, ids = layout(records, paths)
+            records, reader = qmk_records(paths), "qmk"
+            if records:
+                root, ids = layout(records, paths)
+                names = [name_for(rid, record_docs(repo, branch, root, rid, paths)) for rid in ids]
+            elif zmk_shield_files(paths):
+                reader = "zmk"
+                root, ids, names = zmk_layout(
+                    [(p, yaml_ish(gh_raw(repo, branch, p))) for p in zmk_shield_files(paths)])
+            else:
+                continue  # RMK or nothing: no reader to publish from
         except (Unfit, RuntimeError) as e:
             unfit.append(f"{repo}: {e}")
             continue
-        names = [name_for(rid, record_docs(repo, branch, root, rid, paths)) for rid in ids]
-        t, s = rows_for(repo, branch, root, ids, names)
+        found[repo] = (branch, root, ids, names, reader)
+    clash = clashing({r: f[2] for r, f in found.items()}, existing)
+    trees, sources, taken = "", "", []
+    for repo, (branch, root, ids, names, reader) in found.items():
+        if repo in clash:
+            unfit.append(f"{repo}: record id {', '.join(ids)} is another design's too")
+            continue
+        t, s = rows_for(repo, branch, root, ids, names, reader=reader)
         trees, sources = trees + t, sources + s
         taken.append(f"{repo}: {', '.join(ids)} (under {root})")
     for line in taken:
