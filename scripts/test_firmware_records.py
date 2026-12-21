@@ -132,6 +132,13 @@ class QmkKeyboard(Fixture):
         self.assertIsNone(why)
         self.assertEqual(kb.key_counts, [])
 
+    def test_a_layout_qmk_would_reject_states_no_count(self):
+        # Samdasoo1076/dasoo_split, 2026-12-18: a bare key list where QMK wants {"layout": [...]}.
+        self.qmk("dasoo/info.json", {"layouts": {"LAYOUT": layout(60)["layout"]}})
+        kb, why = self.records().of("qmk", "dasoo").keyboard()
+        self.assertIsNone(why)
+        self.assertEqual(kb.key_counts, [])
+
     def test_a_record_not_in_the_checkout_says_so(self):
         self.assertEqual(self.records().of("qmk", "nowhere").keyboard(),
                          (None, "not in the local QMK tree"))

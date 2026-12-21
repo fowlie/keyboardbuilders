@@ -99,7 +99,7 @@ def qmk_index(qmk_root):
             data = qmk_metadata.load(path)
         except ValueError:
             continue
-        layouts = {k: v for k, v in (data.get("layouts") or {}).items() if v.get("layout")}
+        layouts = qmk_metadata.layouts(data)
         if not layouts:
             continue
         record = str(path.parent.relative_to(qmk_root))
@@ -132,7 +132,7 @@ def merged_layouts(record, qmk_root):
                 out.update(qmk_metadata.load(path))
             except ValueError:
                 continue
-    return {k: v for k, v in (out.get("layouts") or {}).items() if v.get("layout")}
+    return qmk_metadata.layouts(out)
 
 
 def is_modular(counts):

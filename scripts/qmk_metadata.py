@@ -218,6 +218,12 @@ def wiring(kb_id, qmk_root):
     return None
 
 
+def layouts(data):
+    """A record's layouts that QMK would accept: name -> {"layout": [keys...], ...}."""
+    return {name: v for name, v in (data.get("layouts") or {}).items()
+            if isinstance(v, dict) and v.get("layout")}
+
+
 def facts(kb_id, qmk_root):
     """What QMK DECLARES about a keyboard: its key counts, and whether it is split.
 
@@ -240,9 +246,8 @@ def facts(kb_id, qmk_root):
             except ValueError:
                 continue
             found = True
-            for layout in (data.get("layouts") or {}).values():
-                if layout.get("layout"):
-                    counts.add(len(layout["layout"]))
+            for layout in layouts(data).values():
+                counts.add(len(layout["layout"]))
             if data.get("split", {}).get("enabled"):
                 split = True
     return sorted(counts, reverse=True), split, found
