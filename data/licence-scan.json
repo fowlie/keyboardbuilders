@@ -492,6 +492,20 @@
   "status": "ok",
   "truncated": false
  },
+ "Samdasoo1076/dasoo_split": {
+  "files": [
+   {
+    "first_line": "choc-split-60 - a 65 key low profile row staggered split keyboard",
+    "licence": "CC-BY-SA-4.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "Samdasoo1076/dasoo_split",
+  "status": "ok",
+  "truncated": false
+ },
  "SethSenpai/Tanuki": {
   "files": [
    {

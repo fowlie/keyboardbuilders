@@ -7602,3 +7602,14 @@ stated   = "https://github.com/piit79/lumberjack-pro-keyboard"
 signal   = "dev-seed"
 verdict  = "confirmed"
 note     = "Added on the owner's request. README: a hotswap 5x12 ortho PCB for the Frood or nice!nano, fits standard 60% tray-mount cases; the product page: \"Redesigned by 42. Keebs based on the original design by Paul James a.k.a. peej\". Record: 61 keys, Frood."
+
+[[entry]]
+tree     = "samdasoo1076-dasoo_split"
+id       = "choc_split_60"
+name     = "choc-split-60"
+source   = "Samdasoo1076/dasoo_split"
+path     = false
+stated   = "https://github.com/Samdasoo1076/dasoo_split"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-19: the owner ruled Samdasoo1076/dasoo_split a design (seed/discoveries.toml); the record `firmware/choc_split_60` sits in that repo, so it is its own source."

@@ -3106,6 +3106,22 @@
       {
         "url": "https://raw.githubusercontent.com/ebastler/isometria-75/master/render/isometria-75-pcb-iso_top.png",
         "alt": "pcb_top"
+      },
+      {
+        "url": "https://mpwr.xyz/projects/isometria75/full/proto_v1_nocaps.jpg",
+        "alt": "overview_top"
+      },
+      {
+        "url": "https://mpwr.xyz/projects/isometria75/full/proto_v1_1.JPG",
+        "alt": "detail_top"
+      },
+      {
+        "url": "https://mpwr.xyz/projects/isometria75/full/proto_v1_3.JPG",
+        "alt": "overview_rearside"
+      },
+      {
+        "url": "https://mpwr.xyz/projects/isometria75/full/proto_v1_4.JPG",
+        "alt": "overview_side"
       }
     ]
   },

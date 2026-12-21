@@ -2845,6 +2845,68 @@
   "plate_footprints": 0,
   "switches": 0
  },
+ "Samdasoo1076/dasoo_split\tpcb/choc-split-60-left.kicad_pcb": {
+  "bytes": 343152,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 79,
+  "kind": "board",
+  "names": {
+   "choc60:D_SOD-123": 34,
+   "choc60:MountingHole_M2": 6,
+   "choc60:ProMicro_RP2040": 1,
+   "choc60:RotaryEncoder_EC11": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.00u": 26,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.25u": 3,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.50u": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.75u": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_2.00u": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_2.25u": 1,
+   "choc60:SW_Reset_6mm": 1,
+   "choc60:Stabilizer_Choc_V2_PCBMount_2u": 2,
+   "choc60:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1
+  },
+  "outline": true,
+  "path": "pcb/choc-split-60-left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 69,
+  "tracks": 281
+ },
+ "Samdasoo1076/dasoo_split\tpcb/choc-split-60-right.kicad_pcb": {
+  "bytes": 385693,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 88,
+  "kind": "board",
+  "names": {
+   "choc60:D_SOD-123": 38,
+   "choc60:MountingHole_M2": 6,
+   "choc60:ProMicro_RP2040": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.00u": 32,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.25u": 2,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_1.50u": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_2.00u": 1,
+   "choc60:SW_Hotswap_Kailh_Choc_V2_2.25u": 2,
+   "choc60:SW_Reset_6mm": 1,
+   "choc60:Stabilizer_Choc_V2_PCBMount_2u": 3,
+   "choc60:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1
+  },
+  "outline": true,
+  "path": "pcb/choc-split-60-right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 78,
+  "tracks": 332
+ },
  "SethSenpai/Tanuki\tPcb/Kicad files/tanuki_pcb3.kicad_pcb": {
   "bytes": 996552,
   "chips": [],

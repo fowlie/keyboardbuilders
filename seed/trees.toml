@@ -268,3 +268,12 @@ url    = "https://github.com/piit79/vial-qmk"
 ref    = "vial"
 local  = "~/code/piit79-vial-qmk"
 note   = "2026-12-03. 42. Keebs' Vial fork, branch vial: the newer records (lumberjack_pro, rev57lp, mysteripad, discipad, discipline); lumberjack-pro-keyboard's README links it as the firmware."
+
+[[entry]]
+id      = "samdasoo1076-dasoo_split"
+reader  = "qmk"
+url     = "https://github.com/Samdasoo1076/dasoo_split"
+ref     = "main"
+local   = "~/code/samdasoo1076-dasoo_split"
+records = "firmware"
+note    = "2026-12-19, taken in by import_discoveries.py (backlog #105 step 2): the owner ruled the repo a design, and its QMK record lives in the repo."

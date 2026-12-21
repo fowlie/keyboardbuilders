@@ -374,3 +374,8 @@ moderator = "auto"
 repo = "Samdasoo1076/dasoo_split"
 verdict = "design"
 moderator = "fowlie"
+
+[[entry]]
+repo = "KoriYoshifumi/split-keyboard-jis"
+verdict = "design"
+moderator = "auto"
