@@ -52,13 +52,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "pitch": {
@@ -5885,13 +5885,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "hostPort": "daughterboard",
@@ -8093,13 +8093,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "hostPort": null,
@@ -8172,13 +8172,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "hostPort": "usb_c",
@@ -13253,13 +13253,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "hostPort": null,
@@ -16922,13 +16922,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-P-2.0"
    ]
   },
   "hostPort": null,
@@ -21550,13 +21550,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ]
   },
   "hostPort": null,
@@ -24220,13 +24220,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ]
   },
   "hostPort": null,
@@ -24286,13 +24286,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ]
   },
   "pitch": {
@@ -34225,6 +34225,67 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Transporter",
+  "slug": "transporter",
+  "sources": [
+   "https://github.com/carrefinho/transporter"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "transporter"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 51
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": null
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-P-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-P-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-P-2.0"
+   ]
+  },
+  "hostPort": "usb_c",
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "row",
+  "powerSwitch": false,
+  "arrowKeys": false,
+  "pcbFiles": "source"
+ },
+ {
   "name": "Treadstone32",
   "slug": "treadstone32",
   "sources": [
@@ -36833,13 +36894,13 @@
   },
   "licensing": {
    "hardware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "firmware": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ],
    "documentation": [
-    "CERN-OHL-S-2.0"
+    "CERN-OHL-W-2.0"
    ]
   },
   "hostPort": null,

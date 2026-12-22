@@ -1189,6 +1189,9 @@
  "touhoupad-v2": [
   "qmk"
  ],
+ "transporter": [
+  "carrefinho-transporter-zmk-module"
+ ],
  "treadstone32": [
   "qmk",
   "qmk"

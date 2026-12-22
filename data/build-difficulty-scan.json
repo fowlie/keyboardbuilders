@@ -4406,6 +4406,16 @@
   ]
  },
  {
+  "slug": "transporter",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_receptacle_g-switch_gt-usb-7010asv"
+  ]
+ },
+ {
   "slug": "treadstone32",
   "hardest": "smd_hand",
   "driven_by": [

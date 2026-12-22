@@ -515,6 +515,12 @@
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
+ "carrefinho/transporter\ttransporter-pcb/transporter.kicad_pcb": {
+  "confidence": 0.8,
+  "keys": 51,
+  "mm": 19.0,
+  "pitch": "mx_19.05"
+ },
  "catmunch/macrocat\tpcb/macrocat.kicad_pcb": {
   "confidence": 1.0,
   "keys": 16,

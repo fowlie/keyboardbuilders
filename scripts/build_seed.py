@@ -510,6 +510,14 @@ def contradicts_board(built, chip):
     return bool(chip and built.chip and built.chip != chip)
 
 
+def chip_on_board_by_record(reader, built, footprints):
+    """Does the firmware record put the chip on the keyboard's own PCB, where the board
+    file names no socket? Only a ZMK BOARD does: ZMK's own word for a keyboard with its
+    chip on board. QMK's `processor` does not count here (ticket 27: wrong in both
+    directions), and a socket on the board file still wins."""
+    return reader == "zmk" and not built.needs_separate_controller and not footprints
+
+
 def socket_contradicts(built, footprints):
     """Is this record built for a Pro Micro, on a board with no Pro Micro socket?
 
@@ -1550,9 +1558,11 @@ def main():
             # `development_board` below does not. Measured 2026-11-16: giving ZMK QMK's
             # `not soldered` guard flips `romac` from its Pro Micro socket to a soldered
             # atmega32u4 and drops its shield, and the RoMac is a Pro Micro macropad.
-            socket = records.of(row["tree"], row["id"]).built_for().socket
-            if reader == "zmk" and socket and not footprints:
-                footprints = {socket}
+            built = records.of(row["tree"], row["id"]).built_for()
+            if reader == "zmk" and built.socket and not footprints:
+                footprints = {built.socket}
+            if chip_on_board_by_record(reader, built, footprints):
+                soldered = True
         # THE HUMAN OUTRANKS THE RECORD, backlog #65 and the owner's ruling on the
         # Cheapino. Applied AFTER the record has been read, so the board-falsifier in
         # [stated_keys] has the same `found` to check against that the record was

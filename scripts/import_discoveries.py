@@ -36,7 +36,7 @@ import tomllib
 from datetime import date
 from posixpath import dirname, relpath
 
-from extract_zmk_shields import yaml_ish
+from extract_zmk_shields import is_keyboard, yaml_ish
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 TREES = REPO / "seed/trees.toml"
@@ -111,17 +111,20 @@ def zmk_shield_files(paths):
     return [p for p in paths if p.endswith(".zmk.yml")]
 
 
-def zmk_layout(metas):
-    """`(records root, [shield ids], [names])` from `[(path, parsed .zmk.yml)]`, or raise
-    Unfit. Only keyboard shields count: `features: [keys]`, as extract_zmk_shields reads it."""
+def zmk_layout(metas, dts=lambda path: []):
+    """`(records root, [record ids], [names])` from `[(path, parsed .zmk.yml)]`, or raise
+    Unfit. Only keyboards count, shields and boards, as `extract_zmk_shields.is_keyboard`
+    reads them; `dts(path)` gives the devicetree texts beside a board that does not say
+    `keys`."""
     roots, ids, names = set(), [], []
     for path, meta in metas:
-        if meta.get("type") != "shield" or "keys" not in (meta.get("features") or []):
+        board_unsaid = meta.get("type") == "board" and "keys" not in (meta.get("features") or [])
+        if not is_keyboard(meta, dts(path) if board_unsaid else []):
             continue
         if not meta.get("id"):
-            raise Unfit(f"shield `{path}` states no id")
+            raise Unfit(f"{meta['type']} `{path}` states no id")
         parts = dirname(path).split("/")
-        if "shields" in parts[:-1]:
+        if meta["type"] == "shield" and "shields" in parts[:-1]:
             cut = len(parts) - 1 - parts[::-1].index("shields")
             roots.add("/".join(parts[:cut + 1]))
         else:
@@ -129,7 +132,7 @@ def zmk_layout(metas):
         ids.append(meta["id"])
         names.append(meta.get("name") or meta["id"])
     if not ids:
-        raise Unfit("no ZMK keyboard shield")
+        raise Unfit("no ZMK keyboard shield or board")
     if len(ids) > MAX_RECORDS:
         raise Unfit(f"{len(ids)} shields: a copy of a firmware tree, not one design")
     if len(roots) > 1:
@@ -260,7 +263,9 @@ def main():
             elif zmk_shield_files(paths):
                 reader = "zmk"
                 root, ids, names = zmk_layout(
-                    [(p, yaml_ish(gh_raw(repo, branch, p))) for p in zmk_shield_files(paths)])
+                    [(p, yaml_ish(gh_raw(repo, branch, p))) for p in zmk_shield_files(paths)],
+                    dts=lambda p: [gh_raw(repo, branch, q) for q in paths
+                                   if q.endswith(".dts") and dirname(q) == dirname(p)])
             else:
                 continue  # RMK or nothing: no reader to publish from
         except (Unfit, RuntimeError) as e:

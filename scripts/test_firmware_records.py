@@ -271,6 +271,29 @@ class ZmkBuiltFor(Fixture):
         self.assertTrue(self.records().of("zmk", "nowhere").built_for().needs_separate_controller)
 
 
+class ZmkBoard(Fixture):
+    """A ZMK board is the keyboard's own PCB with its chip on it: Transporter's module."""
+
+    def board(self):
+        self.fork("transporter", "zmk", records="boards/carrefinho")
+        d = self.base/"transporter/boards/carrefinho/transporter"
+        d.mkdir(parents=True)
+        (d/"transporter.zmk.yml").write_text("id: transporter\nname: Transporter\ntype: board\n")
+        (d/"transporter.dts").write_text(
+            "/ { chosen { zmk,kscan = &kscan0; }; };\n" + transform(51))
+        return self.records().of("transporter", "transporter")
+
+    def test_a_board_is_a_keyboard_of_its_own_count(self):
+        self.assertEqual(self.board().keyboard(),
+                         (firmware_records.Keyboard([51], False, None), None))
+
+    def test_a_board_needs_no_separate_controller(self):
+        self.assertEqual(self.board().built_for(), firmware_records.BuiltFor(None, None, False))
+
+    def test_a_board_states_no_wiring_this_reader_can_read(self):
+        self.assertIsNone(self.board().wiring(split=False))
+
+
 class QmkWiring(Fixture):
     """QMK states its wiring as `matrix_pins` and `diode_direction`."""
 

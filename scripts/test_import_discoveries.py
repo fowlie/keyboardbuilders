@@ -129,8 +129,20 @@ class Zmk(unittest.TestCase):
     def test_an_accessory_or_a_board_is_not_a_keyboard(self):
         metas = [("boards/shields/kb/kb.zmk.yml", shield("kb")),
                  ("boards/shields/view/view.zmk.yml", shield("view", features=["display"])),
-                 ("boards/arm/mcu/mcu.zmk.yml", shield("mcu", type_="board"))]
+                 ("boards/arm/mcu/mcu.zmk.yml", shield("mcu", features=[], type_="board"))]
         self.assertEqual(zmk_layout(metas), ("boards/shields", ["kb"], ["kb"]))
+
+    def test_a_board_that_says_keys_is_rooted_above_its_own_folder(self):
+        self.assertEqual(zmk_layout([("boards/acme/kb/kb.zmk.yml", shield("kb", type_="board"))]),
+                         ("boards/acme", ["kb"], ["kb"]))
+
+    def test_a_board_that_sets_its_own_key_scan_is_a_keyboard(self):
+        path = "boards/carrefinho/transporter/transporter.zmk.yml"
+        dts = {path: ["/ { chosen { zmk,kscan = &kscan0; }; };"]}
+        self.assertEqual(
+            zmk_layout([(path, shield("transporter", "Transporter", features=[], type_="board"))],
+                       dts=lambda p: dts.get(p, [])),
+            ("boards/carrefinho", ["transporter"], ["Transporter"]))
 
     def test_no_keyboard_shield_is_unfit(self):
         with self.assertRaises(Unfit):

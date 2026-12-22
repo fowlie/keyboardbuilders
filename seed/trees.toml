@@ -367,3 +367,12 @@ ref     = "main"
 local   = "~/code/nullaroni-flatwell"
 records = "firmware/boards/shields"
 note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "carrefinho-transporter-zmk-module"
+reader  = "zmk"
+url     = "https://github.com/carrefinho/transporter-zmk-module"
+ref     = "main"
+local   = "~/code/carrefinho-transporter-zmk-module"
+records = "boards/carrefinho"
+note    = "2026-12-22, owner's request. Transporter's firmware is a ZMK BOARD, not a shield: its CH32X035 sits on the keyboard's own PCB. It lives in the designer's own module repo, linked from carrefinho/transporter's README, at boards/carrefinho/transporter. Head a7298b0 (2026-10-19)."

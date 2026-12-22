@@ -2197,6 +2197,31 @@
   },
   "unnamed": {}
  },
+ "carrefinho/transporter\ttransporter-pcb/transporter.kicad_pcb": {
+  "accepts": {
+   "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV\tsolder": 1,
+   "Custom:SW_choc_v1v2_HS_19mmSpc\tchoc": 51
+  },
+  "drills": {
+   "ChocV1 1.6": 51,
+   "ChocV1 3.0": 102
+  },
+  "kinds": {
+   "either": 51
+  },
+  "names": {
+   "Custom:SW_choc_v1v2_HS_19mmSpc\teither\tsmd+thru_hole\tchoc": 51
+  },
+  "positions": {
+   "choc": 51
+  },
+  "sockets": {
+   "choc": 51
+  },
+  "unnamed": {
+   "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV\t-": 1
+  }
+ },
  "catmunch/macrocat\tpcb/macrocat.kicad_pcb": {
   "accepts": {
    "macrocat:MXOnly-1U-Hotswap\tmx": 16

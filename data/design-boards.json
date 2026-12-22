@@ -2418,6 +2418,12 @@
   ],
   "repo": "pimentoso/touhoupad_v2"
  },
+ "transporter": {
+  "paths": [
+   "transporter-pcb/transporter.kicad_pcb"
+  ],
+  "repo": "carrefinho/transporter"
+ },
  "treadstone32": {
   "paths": [
    "treadstone32/pcb/rev1.1/Treadstone32.kicad_pcb"

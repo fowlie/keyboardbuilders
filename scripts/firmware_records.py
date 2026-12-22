@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A firmware record, and what it says -- whichever tree it lives in.
 
-A firmware record is one QMK keyboard or one ZMK shield in a firmware tree, named by
+A firmware record is one QMK keyboard or one ZMK shield or board in a firmware tree, named by
 the tree and its id there (`qmk` + `crkbd/rev1`, `zmk` + `corne`). The build asks it
 the same questions whichever reader understands it, so the QMK-or-ZMK branch lives
 here, once, and callers never write it:
@@ -39,7 +39,8 @@ BuiltFor.__doc__ = """What a record is built for, in the site's own words.
 where it names none, or one outside the domain. `chip` is a member of `PROCESSOR`, or
 None. `needs_separate_controller` is True where the record says the chip is NOT on the
 keyboard's own board: any QMK `development_board` at all, inside the domain or not, and
-every ZMK shield, which by ZMK's own definition sits on a separate controller board."""
+every ZMK shield, which by ZMK's own definition sits on a separate controller board. A ZMK
+board is the keyboard's own PCB with its chip on it, so it needs none."""
 
 
 def _zmk_shields(reg):
@@ -114,6 +115,8 @@ class _ZmkRecord:
         return Keyboard(s["key_counts"], s["split"], s["halves"]), None
 
     def built_for(self):
+        if (self._shield or {}).get("type") == "board":
+            return BuiltFor(None, None, False)
         sockets = [r for r in (self._shield or {}).get("requires") or [] if r in FOOTPRINT]
         return BuiltFor(sockets[0] if sockets else None, None, True)
 

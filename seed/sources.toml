@@ -7756,3 +7756,14 @@ stated   = "https://github.com/nullaroni/flatwell"
 signal   = "discovery"
 verdict  = "confirmed"
 note     = "2026-12-22: a moderator ruled nullaroni/flatwell a design (seed/discoveries.toml); the record `firmware/boards/shields/flatwell` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "carrefinho-transporter-zmk-module"
+id       = "transporter"
+name     = "Transporter"
+source   = "carrefinho/transporter"
+path     = false
+stated   = "https://github.com/carrefinho/transporter"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled carrefinho/transporter a design (seed/discoveries.toml). Firmware: the `transporter` ZMK board in carrefinho/transporter-zmk-module (51 keys, unibody), linked from the README. The hardware repo holds the PCB, the README and the LICENSE (CERN-OHL-P-2.0), so it is the source."

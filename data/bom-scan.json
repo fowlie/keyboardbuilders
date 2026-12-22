@@ -1868,282 +1868,6 @@
    }
   ]
  },
- "bleroy/3d-junkyard\tDecent400/Plate/Decent400-plate.kicad_pcb": {
-  "bom": "Decent400/Plate/production/bom.csv",
-  "column": "value",
-  "parts": [
-   {
-    "designator": "SW0",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "0"
-   },
-   {
-    "designator": "SW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "1"
-   },
-   {
-    "designator": "SW2",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "2"
-   },
-   {
-    "designator": "SW3",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "3"
-   },
-   {
-    "designator": "SW4",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "4"
-   },
-   {
-    "designator": "SW5",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "5"
-   },
-   {
-    "designator": "SW6",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "6"
-   },
-   {
-    "designator": "SW7",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "7"
-   },
-   {
-    "designator": "SW8",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "8"
-   },
-   {
-    "designator": "SW9",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "9"
-   },
-   {
-    "designator": "SWA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "A"
-   },
-   {
-    "designator": "SWB1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "B"
-   },
-   {
-    "designator": "SWBRK1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Break"
-   },
-   {
-    "designator": "SWC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "C"
-   },
-   {
-    "designator": "SWCOMMA1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Comma"
-   },
-   {
-    "designator": "SWCPS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Caps"
-   },
-   {
-    "designator": "SWCTL1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Control"
-   },
-   {
-    "designator": "SWD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "D"
-   },
-   {
-    "designator": "SWDASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Dash"
-   },
-   {
-    "designator": "SWDEL1",
-    "footprint": "MX-1-75U-Hole",
-    "part": "Del"
-   },
-   {
-    "designator": "SWE1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "E"
-   },
-   {
-    "designator": "SWEQUAL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Equal"
-   },
-   {
-    "designator": "SWESC1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Esc"
-   },
-   {
-    "designator": "SWF1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "F"
-   },
-   {
-    "designator": "SWG1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "G"
-   },
-   {
-    "designator": "SWGT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "GreaterThan"
-   },
-   {
-    "designator": "SWH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "H"
-   },
-   {
-    "designator": "SWI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "I"
-   },
-   {
-    "designator": "SWINV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Atari"
-   },
-   {
-    "designator": "SWJ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "J"
-   },
-   {
-    "designator": "SWK1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "K"
-   },
-   {
-    "designator": "SWL1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "L"
-   },
-   {
-    "designator": "SWLT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "LessThan"
-   },
-   {
-    "designator": "SWM1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "M"
-   },
-   {
-    "designator": "SWN1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "N"
-   },
-   {
-    "designator": "SWO1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "O"
-   },
-   {
-    "designator": "SWP1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "P"
-   },
-   {
-    "designator": "SWPERIOD1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Period"
-   },
-   {
-    "designator": "SWPLUS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Plus"
-   },
-   {
-    "designator": "SWQ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Q"
-   },
-   {
-    "designator": "SWR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "R"
-   },
-   {
-    "designator": "SWRET1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Return"
-   },
-   {
-    "designator": "SWS1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "S"
-   },
-   {
-    "designator": "SWSEMI1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Semicolon"
-   },
-   {
-    "designator": "SWSLASH1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Slash"
-   },
-   {
-    "designator": "SWSTAR1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Star"
-   },
-   {
-    "designator": "SWT1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "T"
-   },
-   {
-    "designator": "SWTAB1",
-    "footprint": "MX-1-25U-Hole-no-silk",
-    "part": "Tab"
-   },
-   {
-    "designator": "SWU1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "U"
-   },
-   {
-    "designator": "SWV1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "V"
-   },
-   {
-    "designator": "SWW1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "W"
-   },
-   {
-    "designator": "SWX1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "X"
-   },
-   {
-    "designator": "SWY1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Y"
-   },
-   {
-    "designator": "SWZ1",
-    "footprint": "MX-1-00U-Hole-no-silk",
-    "part": "Z"
-   }
-  ]
- },
  "bleroy/3d-junkyard\tDecent60/NavNumPad-plate/NavNumPad-plate.kicad_pcb": {
   "bom": "Decent60/NavNumPad-plate/production/bom.csv",
   "column": "value",
@@ -2662,6 +2386,472 @@
     "designator": "X1",
     "footprint": "Crystal_SMD_Abracon_ABM8AIG-4Pin_3.2x2.5mm",
     "part": "12MHz"
+   }
+  ]
+ },
+ "carrefinho/transporter\ttransporter-pcb/transporter.kicad_pcb": {
+  "bom": "transporter-pcb/jlcpcb/production_files/BOM-transporter.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "U1",
+    "footprint": "QSOP-28_3.9x9.9mm_P0.635mm",
+    "part": "CH32X035G8R6"
+   },
+   {
+    "designator": "R4",
+    "footprint": "R_0603_1608Metric",
+    "part": "1k"
+   },
+   {
+    "designator": "D27",
+    "footprint": "LED_0805_2012Metric",
+    "part": "GREEN"
+   },
+   {
+    "designator": "SW14",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "U"
+   },
+   {
+    "designator": "SW41",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "?"
+   },
+   {
+    "designator": "D6",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "D20",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "TP1",
+    "footprint": "TestPoint_Pad_D2.0mm",
+    "part": "RST"
+   },
+   {
+    "designator": "SW22",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "D"
+   },
+   {
+    "designator": "SW45",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Alt"
+   },
+   {
+    "designator": "SW47",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Ctrl"
+   },
+   {
+    "designator": "TP4",
+    "footprint": "TestPoint_Pad_D2.0mm",
+    "part": "5V"
+   },
+   {
+    "designator": "J1",
+    "footprint": "USB_C_Receptacle_G-Switch_GT-USB-7010ASV",
+    "part": "USB-C 16P"
+   },
+   {
+    "designator": "D26",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "C1",
+    "footprint": "C_0805_2012Metric",
+    "part": "4u7"
+   },
+   {
+    "designator": "D8",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW17",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "P"
+   },
+   {
+    "designator": "SW32",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Z"
+   },
+   {
+    "designator": "TP5",
+    "footprint": "TestPoint_Pad_D2.0mm",
+    "part": "GND"
+   },
+   {
+    "designator": "SW28",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "L"
+   },
+   {
+    "designator": "S1",
+    "footprint": "SW_SPST_TS-1088-xR020",
+    "part": "BOOT"
+   },
+   {
+    "designator": "SW11",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "R"
+   },
+   {
+    "designator": "SW2",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "2"
+   },
+   {
+    "designator": "SW34",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "C"
+   },
+   {
+    "designator": "D1",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW46",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Win"
+   },
+   {
+    "designator": "TP3",
+    "footprint": "TestPoint_Pad_D2.0mm",
+    "part": "SWCLK"
+   },
+   {
+    "designator": "SW51",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Choc"
+   },
+   {
+    "designator": "D16",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW29",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": ":"
+   },
+   {
+    "designator": "D11",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "D13",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW21",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "S"
+   },
+   {
+    "designator": "SW43",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Ctrl"
+   },
+   {
+    "designator": "R3",
+    "footprint": "R_0603_1608Metric",
+    "part": "10k"
+   },
+   {
+    "designator": "D15",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW38",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "M"
+   },
+   {
+    "designator": "SW25",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "H"
+   },
+   {
+    "designator": "SW1",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "1"
+   },
+   {
+    "designator": "D7",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW7",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Esc"
+   },
+   {
+    "designator": "D10",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "D23",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW50",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Choc"
+   },
+   {
+    "designator": "SW23",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "F SCOOP"
+   },
+   {
+    "designator": "D17",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW37",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "N"
+   },
+   {
+    "designator": "SW19",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Tab"
+   },
+   {
+    "designator": "D3",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW26",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "J SCOOP"
+   },
+   {
+    "designator": "SW20",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "A"
+   },
+   {
+    "designator": "D25",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW18",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Backspace"
+   },
+   {
+    "designator": "D5",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW39",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": ","
+   },
+   {
+    "designator": "SW48",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Choc"
+   },
+   {
+    "designator": "SW15",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "I"
+   },
+   {
+    "designator": "SW8",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Q"
+   },
+   {
+    "designator": "SW10",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "E"
+   },
+   {
+    "designator": "SW16",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "O"
+   },
+   {
+    "designator": "D4",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "D22",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW44",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Alt"
+   },
+   {
+    "designator": "SW9",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "W"
+   },
+   {
+    "designator": "SW42",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Shift"
+   },
+   {
+    "designator": "SW12",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "T"
+   },
+   {
+    "designator": "SW33",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "X"
+   },
+   {
+    "designator": "SW27",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "K"
+   },
+   {
+    "designator": "D18",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW4",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "4"
+   },
+   {
+    "designator": "SW35",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "V"
+   },
+   {
+    "designator": "SW49",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Choc"
+   },
+   {
+    "designator": "D2",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "R2",
+    "footprint": "R_0603_1608Metric",
+    "part": "5k1"
+   },
+   {
+    "designator": "D14",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW5",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "5"
+   },
+   {
+    "designator": "SW24",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "G"
+   },
+   {
+    "designator": "SW13",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Y"
+   },
+   {
+    "designator": "D24",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "D21",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "C2",
+    "footprint": "C_0603_1608Metric",
+    "part": "100n"
+   },
+   {
+    "designator": "SW3",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "3"
+   },
+   {
+    "designator": "D9",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "TP2",
+    "footprint": "TestPoint_Pad_D2.0mm",
+    "part": "SWDIO"
+   },
+   {
+    "designator": "SW31",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Shift"
+   },
+   {
+    "designator": "SW36",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "B"
+   },
+   {
+    "designator": "SW30",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "Enter"
+   },
+   {
+    "designator": "R1",
+    "footprint": "R_0603_1608Metric",
+    "part": "5k1"
+   },
+   {
+    "designator": "D12",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW6",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "6"
+   },
+   {
+    "designator": "D19",
+    "footprint": "SOT-23",
+    "part": "BAV70"
+   },
+   {
+    "designator": "SW40",
+    "footprint": "SW_choc_v1v2_HS_19mmSpc",
+    "part": "."
    }
   ]
  },
@@ -7049,42 +7239,6 @@
     "designator": "Y1",
     "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
     "part": "12MHz"
-   }
-  ]
- },
- "smores56/clog\tsteel-toe/pcb/steel-toe.kicad_pcb": {
-  "bom": "steel-toe/pcb/production/bom.csv",
-  "column": "value",
-  "parts": [
-   {
-    "designator": "+1, -1",
-    "footprint": "single-pin",
-    "part": "MountingHole_Pad"
-   },
-   {
-    "designator": "J0",
-    "footprint": "trrs",
-    "part": "AudioJack4dpb"
-   },
-   {
-    "designator": "SW1, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9",
-    "footprint": "choc-switch-socket-only",
-    "part": "SW_Push"
-   },
-   {
-    "designator": "SW18, SW21",
-    "footprint": "smd_rst_sw",
-    "part": "SW_Push"
-   },
-   {
-    "designator": "SW19, SW20",
-    "footprint": "power-switch",
-    "part": "SW_SPDT"
-   },
-   {
-    "designator": "U1",
-    "footprint": "ProMicro_facedown_new_dual",
-    "part": "ProMicro_r"
    }
   ]
  },

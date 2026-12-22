@@ -50,6 +50,10 @@ KEY_ENTRY = re.compile(r"&key_physical_attrs")
 GPIO_LIST = re.compile(r"(col-gpios|row-gpios|input-gpios)\s*=(.*?);", re.S)
 GPIO_ENTRY = re.compile(r"<\s*&")
 
+# A board that picks its own key scan is a keyboard: controller boards (nice_nano,
+# xiao_ble) set none, and every upstream board that says `keys` sets one.
+KSCAN_CHOSEN = re.compile(r"zmk,kscan\s*=")
+
 
 def yaml_ish(text):
     """The `.zmk.yml` files are flat enough that a line scan beats a dependency.
@@ -82,7 +86,8 @@ def yaml_ish(text):
 def key_counts(shield_dir, zmk_root):
     """One count per arrangement the shield declares, largest first."""
     counts = []
-    sources = sorted(shield_dir.rglob("*.dtsi")) + sorted(shield_dir.rglob("*.overlay"))
+    sources = (sorted(shield_dir.rglob("*.dtsi")) + sorted(shield_dir.rglob("*.overlay"))
+               + sorted(shield_dir.rglob("*.dts")))
     included = set()
     for path in sources:
         try:
@@ -132,8 +137,17 @@ def key_counts(shield_dir, zmk_root):
     return sorted(set(counts), reverse=True)
 
 
+def is_keyboard(meta, dts_texts):
+    """Is this `.zmk.yml` a keyboard? `dts_texts` are its folder's devicetree files,
+    read only for a board that does not say `keys`."""
+    if "keys" in (meta.get("features") or []):
+        return meta.get("type") in ("shield", "board")
+    return meta.get("type") == "board" and any(KSCAN_CHOSEN.search(t) for t in dts_texts)
+
+
 def extract(shields_dir, tree_root, zmk_root):
-    """Every shield under `shields_dir`, as dicts.
+    """Every shield, and every ZMK board (a keyboard with its chip on its own PCB),
+    under `shields_dir`, as dicts.
 
     THREE ROOTS, because a shield need not live in upstream ZMK. `shields_dir` is where
     to look; `tree_root` is the checkout it belongs to, which `dir` is relative to (so
@@ -143,12 +157,15 @@ def extract(shields_dir, tree_root, zmk_root):
     out = []
     for meta_path in sorted(shields_dir.rglob("*.zmk.yml")):
         meta = yaml_ish(meta_path.read_text(errors="ignore"))
-        if meta.get("type") != "shield":
+        if meta.get("type") not in ("shield", "board"):
             continue
         shield_dir = meta_path.parent
         siblings = meta.get("siblings") or []
+        dts = ([p.read_text(errors="ignore") for p in sorted(shield_dir.glob("*.dts"))]
+               if meta["type"] == "board" else [])
         out.append({
             "id": meta.get("id"),
+            "type": meta["type"],
             "name": meta.get("name"),
             "url": meta.get("url"),
             "dir": str(shield_dir.relative_to(tree_root)),
@@ -158,7 +175,7 @@ def extract(shields_dir, tree_root, zmk_root):
             # `nice_view` is `[display]` and `nice_view_adapter` states none; both
             # are accessories, and having no key count is the right answer for them
             # rather than a gap in this scan.
-            "keyboard": "keys" in (meta.get("features") or []),
+            "keyboard": is_keyboard(meta, dts),
             "split": bool(siblings),
             "halves": len(siblings) if siblings else None,
             "key_counts": key_counts(shield_dir, zmk_root),

@@ -297,6 +297,24 @@ class SocketContradicts(unittest.TestCase):
         self.assertFalse(build_seed.socket_contradicts(self.NAMES_NO_SOCKET, ["seeed_xiao"]))
 
 
+class ChipOnBoardByRecord(unittest.TestCase):
+    """A ZMK board record says the chip is on the keyboard's own PCB (Transporter's
+    CH32X035, a QSOP-28 the package lexicon cannot call an MCU)."""
+
+    def test_a_zmk_board_on_a_board_naming_no_socket_is_soldered(self):
+        self.assertTrue(build_seed.chip_on_board_by_record("zmk", BuiltFor(None, None, False), set()))
+
+    def test_the_board_file_wins_where_it_places_a_socket(self):
+        self.assertFalse(build_seed.chip_on_board_by_record(
+            "zmk", BuiltFor(None, None, False), {"pro_micro"}))
+
+    def test_a_shield_says_nothing_about_a_chip_on_the_board(self):
+        self.assertFalse(build_seed.chip_on_board_by_record("zmk", BuiltFor(None, None, True), set()))
+
+    def test_qmk_is_unchanged(self):
+        self.assertFalse(build_seed.chip_on_board_by_record("qmk", BuiltFor(None, "rp2040", False), set()))
+
+
 class ContradictsBoard(unittest.TestCase):
     """On a board that solders its chip, a record for some other controller goes."""
 

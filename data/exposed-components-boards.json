@@ -3208,6 +3208,13 @@
    "keys": 10
   }
  },
+ "transporter": {
+  "transporter-pcb/transporter.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 51
+  }
+ },
  "treadstone32": {
   "treadstone32/pcb/rev1.1/Treadstone32.kicad_pcb": {
    "diodes": 32,

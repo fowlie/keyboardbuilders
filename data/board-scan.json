@@ -8820,6 +8820,42 @@
   "switches": 75,
   "tracks": 0
  },
+ "carrefinho/transporter\ttransporter-pcb/transporter.kicad_pcb": {
+  "bytes": 12927061,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 107,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_TS-1088-xR020": 1,
+   "Capacitor_SMD:C_0603_1608Metric": 1,
+   "Capacitor_SMD:C_0805_2012Metric": 1,
+   "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV": 1,
+   "Custom:SW_choc_v1v2_HS_19mmSpc": 51,
+   "LED_SMD:LED_0805_2012Metric": 1,
+   "MountingHole:MountingHole_2.2mm_M2_Pad_TopBottom": 7,
+   "Package_SO:QSOP-28_3.9x9.9mm_P0.635mm": 1,
+   "Package_TO_SOT_SMD:SOT-23": 26,
+   "Resistor_SMD:R_0603_1608Metric": 4,
+   "TestPoint:TestPoint_Pad_D2.0mm": 5,
+   "kibuzzard-6A81B412": 1,
+   "kibuzzard-6A81B43D": 1,
+   "kibuzzard-6A81B44A": 1,
+   "kibuzzard-6A81B455": 1,
+   "kibuzzard-6A81B46A": 1,
+   "kibuzzard-6A81B62F": 1,
+   "kibuzzard-6A81B684": 1,
+   "kibuzzard-6A81B6A9": 1
+  },
+  "outline": true,
+  "path": "transporter-pcb/transporter.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 52,
+  "tracks": 697
+ },
  "catmunch/macrocat\tpcb/macrocat.kicad_pcb": {
   "bytes": 627436,
   "chips": [
