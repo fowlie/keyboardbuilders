@@ -67,6 +67,13 @@ class ModerateTest {
     }
 
     @Test
+    fun `links in a question open in a new tab, so the moderator keeps their place`() {
+        val html = page()
+        val link = Regex("""<a [^>]*href="https://github.com/raeedcho/example"[^>]*>""").find(html)?.value ?: error(html)
+        assertTrue("target=\"_blank\"" in link && "rel=\"noopener\"" in link, link)
+    }
+
+    @Test
     fun `html in a question body is shown as text, never run`() {
         val html = page()
 

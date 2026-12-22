@@ -105,6 +105,16 @@ class Moderators(@Value("\${keyboardbuilders.moderators:fowlie}") logins: List<S
 @Component
 class QuestionMarkdown {
     private val parser = Parser.builder().build()
-    private val renderer = HtmlRenderer.builder().escapeHtml(true).sanitizeUrls(true).build()
+    private val renderer = HtmlRenderer.builder().escapeHtml(true).sanitizeUrls(true)
+        // A new tab for every link: following one must not lose the moderator's place.
+        .attributeProviderFactory {
+            org.commonmark.renderer.html.AttributeProvider { node, _, attributes ->
+                if (node is org.commonmark.node.Link) {
+                    attributes["target"] = "_blank"
+                    attributes["rel"] = "noopener"
+                }
+            }
+        }
+        .build()
     fun html(markdown: String): String = renderer.render(parser.parse(markdown))
 }
