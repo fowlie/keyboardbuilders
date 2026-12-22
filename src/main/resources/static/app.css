@@ -2026,30 +2026,6 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
 /* The source link's GitHub mark (Octicons mark-github, MIT), sitting on the text's line. */
 .site-foot .source-link .gh { margin-right: 0.35em; vertical-align: -0.12em; }
 
-/* Backlog #117: the moderator queue's photos are thumbnails; a click opens PhotoSwipe. */
-.moderate-body img {
-    display: block;
-    max-width: 100%;
-    max-height: 200px;
-    width: auto;
-    border-radius: 8px;
-    border: 1px solid var(--edge);
-    cursor: zoom-in;
-}
-.moderate-step { display: flex; justify-content: space-between; margin-top: 1rem; }
-.moderate-step a[rel="next"] { margin-left: auto; }
-.moderate-queue { margin: 0; padding-left: 1.5rem; }
-.moderate-queue li { margin: 0.25rem 0; }
-.moderate-queue li.current { font-weight: 600; }
-.moderate-pending { margin: 0.75rem 0 0; padding: 0; list-style: none; }
-.moderate-pending li { margin: 0.4rem 0; }
-.moderate-pending form { display: flex; gap: 0.75rem; align-items: baseline; justify-content: space-between; }
-.moderate-url { display: grid; gap: 0.5rem; margin-top: 1rem; max-width: 36rem; }
-.moderate-url label { display: grid; gap: 0.25rem; font-size: 0.85rem; color: var(--muted); }
-.moderate-url input { font: inherit; padding: 0.4rem 0.5rem; }
-.moderate-url button { justify-self: start; }
-
-
 /* Build photos from people (2026-11-24). */
 .photo-offer { margin: 0.6rem 0 1.2rem; color: var(--muted); }
 .upload-preview, .review-shot img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
@@ -2257,10 +2233,148 @@ table.build-grid ul.offers li.excluded { color: var(--muted); }
 .add-design-row { display: flex; gap: 0.5rem; }
 .add-design-row input { flex: 1; min-width: 0; font: inherit; padding: 0.4rem 0.5rem; }
 
-/* The moderation queue's kinds, each with its count. */
-.moderate-kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0 0 1.5rem; }
-.moderate-kinds a.current { font-weight: 600; text-decoration: none; }
-.moderate-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+/* THE MODERATION PAGE (2026-12-22): the question on the left, the queue and what is
+   waiting for the bot beside it, so a moderator never scrolls past 120 links to work. */
+.settings.moderate { max-width: 72rem; }
+.moderate-layout { display: grid; gap: 1.5rem; }
+@media (min-width: 60rem) {
+    .moderate-layout { grid-template-columns: minmax(0, 1fr) 20rem; align-items: start; }
+    .moderate-side {
+        position: sticky;
+        top: 1rem;
+        max-height: calc(100vh - 2rem);
+        overflow-y: auto;
+    }
+    .moderate-side .moderate-queue { max-height: 60vh; overflow-y: auto; overscroll-behavior: contain; }
+}
+
+/* The kinds as tabs, each with its count. */
+.moderate-kinds { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 1.25rem; }
+.moderate-kinds a {
+    padding: 0.3rem 0.75rem;
+    border: 1px solid var(--edge);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--fg);
+    text-decoration: none;
+}
+.moderate-kinds a:hover { border-color: var(--accent); }
+.moderate-kinds a.current { background: var(--fg); border-color: var(--fg); color: var(--bg); font-weight: 600; }
+.moderate-kinds a.current .moderate-count { color: inherit; opacity: 0.75; }
+.moderate-count { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 0.15rem; }
+
+/* The last answer, with its undo, where the eye lands after the page moves on. */
+.moderate-saved {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0 0 1.25rem;
+    padding: 0.55rem 0.6rem 0.55rem 0.9rem;
+    border-left: 3px solid var(--k2);
+    border-radius: 8px;
+    background: var(--card);
+}
+.moderate-saved span { flex: 1; min-width: 0; }
+.moderate-saved .key-quiet { padding: 0.25rem 0.7rem; }
+
+.moderate-bar { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 0.4rem; }
+.moderate-where { color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.moderate-step { display: flex; gap: 1rem; margin-left: auto; }
+.moderate-question h2 {
+    font-family: var(--display);
+    font-size: 1.3rem;
+    text-transform: none;
+    letter-spacing: -0.01em;
+    color: var(--fg);
+    margin: 0 0 0.75rem;
+    overflow-wrap: anywhere;
+}
+.moderate-body { overflow-wrap: anywhere; }
+.moderate-body blockquote { margin: 0 0 1rem; padding-left: 0.9rem; border-left: 3px solid var(--rule); color: var(--muted); }
+
+/* Each candidate is its own card holding its own button: the choice is made at the photo. */
+.moderate-options { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: 1rem; }
+.moderate-options-photo { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+.moderate-options-board { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+.moderate-option {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--edge);
+    border-radius: 12px;
+    background: var(--bg);
+    overflow: hidden;
+}
+.moderate-option-body { flex: 1; padding: 0 0.85rem; font-size: 0.88rem; overflow-wrap: anywhere; }
+.moderate-option-body ul { padding-left: 1.1rem; }
+.moderate-options-photo .moderate-option-body { padding: 0; }
+.moderate-options-photo .moderate-option-body p { margin: 0; }
+.moderate-option-foot { display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 0.7rem 0.7rem; }
+.moderate-option-caption { flex: 1; min-width: 0; color: var(--muted); font-size: 0.82rem; overflow-wrap: anywhere; }
+.moderate-options-board .moderate-option-caption { font-weight: 600; color: var(--fg); font-size: 0.95rem; }
+.moderate-options-board .moderate-option { flex-direction: column-reverse; }
+.moderate-option-foot .settings-save { white-space: nowrap; }
+
+/* The question's photos are thumbnails; a click opens PhotoSwipe. */
+.moderate-body img, .moderate-option img {
+    display: block;
+    max-width: 100%;
+    max-height: 200px;
+    width: auto;
+    border-radius: 8px;
+    border: 1px solid var(--edge);
+    cursor: zoom-in;
+}
+.moderate-option img {
+    width: 100%;
+    max-height: none;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 0;
+    border-radius: 0;
+    background: var(--sunk);
+}
+
+.moderate-choices { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+.moderate-answer kbd, .moderate-step kbd {
+    display: inline-block;
+    min-width: 1.2em;
+    margin-left: 0.3rem;
+    padding: 0 0.3em;
+    border: 1px solid var(--edge);
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    font: 600 0.72rem/1.4 ui-monospace, monospace;
+    color: var(--muted);
+    text-align: center;
+    vertical-align: 0.1em;
+}
+.moderate-keys { color: var(--muted); font-size: 0.8rem; margin: 1rem 0 0; }
+@media (hover: none) { .moderate-answer kbd, .moderate-step kbd, .moderate-keys { display: none; } }
+
+.moderate-url-more { margin-top: 1rem; }
+.moderate-url-more summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
+.moderate-url { display: grid; gap: 0.5rem; margin-top: 0.75rem; max-width: 36rem; }
+.moderate-url label { display: grid; gap: 0.25rem; font-size: 0.85rem; color: var(--muted); }
+.moderate-url input { font: inherit; padding: 0.4rem 0.5rem; }
+.moderate-url button { justify-self: start; }
+
+/* The side column: quiet, compact, the current question marked. */
+.moderate-side .settings-card { padding: 1rem 1rem 0.9rem; margin-bottom: 1rem; }
+.moderate-side-note { margin: 0 0 0.5rem; }
+.moderate-pending { margin: 0; padding: 0; list-style: none; font-size: 0.85rem; }
+.moderate-pending li { padding: 0.4rem 0; border-top: 1px solid var(--rule); }
+.moderate-pending form { display: flex; gap: 0.5rem; align-items: center; justify-content: space-between; }
+.moderate-pending .key-quiet { padding: 0.15rem 0.55rem; font-size: 0.8rem; }
 .moderate-group { margin: 0.4rem 0; }
-.moderate-group summary { cursor: pointer; font-weight: 600; }
-.moderate-group .moderate-queue { margin-top: 0.4rem; }
+.moderate-group summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+.moderate-queue { margin: 0.4rem 0 0; padding: 0; list-style: none; font-size: 0.82rem; }
+.moderate-queue a {
+    display: block;
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    color: var(--fg);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.moderate-queue a:hover { background: var(--bg); }
+.moderate-queue li.current a { background: var(--fg); color: var(--bg); font-weight: 600; }

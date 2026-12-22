@@ -17,10 +17,16 @@ import java.time.Instant
 
 /** The question as the page shows it: the body already rendered, safely. */
 data class QuestionView(
-    val id: String, val title: String, val bodyHtml: String, val choices: List<Choice>,
+    val id: String, val kind: String, val title: String, val introHtml: String,
+    val options: List<OptionView>,
+    /** The buttons no option holds: all of them for a yes-or-no question. */
+    val choices: List<Choice>,
     /** Photo questions also take a URL, for when none of the candidates is right. */
     val takesUrl: Boolean,
 )
+
+/** A numbered candidate, rendered, with the button that picks it. */
+data class OptionView(val choice: Choice, val caption: String, val bodyHtml: String)
 
 /** A build photo waiting for a yes or no (owner, 2026-11-24). [mine]: the reviewer's own, which they can't decide unless they're a moderator. */
 data class WaitingPhoto(
@@ -117,6 +123,7 @@ class ModerateController(
             model.addAttribute("remaining", 0)
             model.addAttribute("pending", emptyList<PendingAnswer>())
             model.addAttribute("checkNote", null)
+            model.addAttribute("position", 0); model.addAttribute("total", 0)
             return "moderation"
         }
         val all = open()
@@ -127,8 +134,15 @@ class ModerateController(
         val at = shown.indexOfFirst { it.id == id }.takeIf { it >= 0 } ?: 0
         val current = shown.getOrNull(at)
         model.addAttribute("question", current?.let {
-            QuestionView(it.id, it.title, markdown.html(it.body), it.choices, takesUrl = it.kind == "photo")
+            val parts = splitOptions(it.body, it.choices)
+            QuestionView(
+                it.id, it.kind, it.title, markdown.html(parts.intro),
+                parts.options.map { o -> OptionView(o.choice, o.caption, markdown.html(o.body)) },
+                parts.others, takesUrl = it.kind == "photo",
+            )
         })
+        model.addAttribute("position", at + 1)
+        model.addAttribute("total", shown.size)
         model.addAttribute("prev", shown.getOrNull(at - 1)?.let { href(it.id, kind) })
         model.addAttribute("next", shown.getOrNull(at + 1)?.let { href(it.id, kind) })
         model.addAttribute("groups", shown.groupBy { it.kind }.map { (k, qs) ->

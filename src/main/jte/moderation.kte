@@ -22,6 +22,8 @@
 @param checkNote: String?
 @param reviewer: Boolean = false
 @param photos: List<WaitingPhoto> = emptyList()
+@param position: Int = 0
+@param total: Int = 0
 
 <%--
     Backlog #117: the intake bot's questions, one at a time (ModerateController). Same
@@ -29,10 +31,104 @@
     escaped, which is why it may go out unescaped here. NO BACKTICKS anywhere in this
     file -- one closes the raw string the page is written in.
 --%>
-@template.layout(head = head, site = site, content = @`
+@template.layout(head = head, site = site, wide = true, content = @`
     <article class="settings moderate">
         <h1>Moderation</h1>
-        @if(reviewer)
+        @if(invited && kinds.isNotEmpty())
+            <nav class="moderate-kinds" aria-label="Kinds of question">
+                <a href="/moderation" class="${if (kind == null) "current" else ""}">All <span class="moderate-count">${remaining}</span></a>
+                @for(k in kinds)
+                    <a href="${k.href}" class="${if (k.current) "current" else ""}">${k.label} <span class="moderate-count">${k.count}</span></a>
+                @endfor
+                @if(photos.isNotEmpty())
+                    <a href="#photos">Build photos <span class="moderate-count">${photos.size}</span></a>
+                @endif
+            </nav>
+        @endif
+        @if(invited && pending.isNotEmpty())
+            <form method="post" action="/moderation/undo" class="moderate-saved" role="status">
+                <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                <input type="hidden" name="id" value="${pending.last().id}">
+                <span>You answered <strong>${pending.last().said}</strong> to &ldquo;${pending.last().title}&rdquo;</span>
+                <button type="submit" class="key-quiet">Undo</button>
+            </form>
+        @endif
+        <div class="${if (invited) "moderate-layout" else ""}">
+        <div class="moderate-main">
+        @if(!invited && !reviewer)
+            <section class="settings-card">
+                <h2>Moderation is invite-only for now</h2>
+                <p class="settings-q">
+                    Moderators check the bot's findings (photos, boards, new designs) before
+                    they go on the site. It's in private testing. If you'd like to help, email
+                    <a href="mailto:hello@keyboardbuilders.net?subject=Moderation">hello@keyboardbuilders.net</a>.
+                </p>
+            </section>
+        @elseif(invited && question == null && kind != null)
+            <section class="settings-card">
+                <h2>No ${kind.lowercase()} left</h2>
+                <p class="settings-q"><a href="/moderation">See every kind</a></p>
+            </section>
+        @elseif(invited && question == null)
+            <section class="settings-card">
+                <h2>Nothing to answer</h2>
+                <p class="settings-q">The bot asks again after its next run.</p>
+            </section>
+        @elseif(question != null)
+            <section class="settings-card moderate-question">
+                <div class="moderate-bar">
+                    <span class="moderate-where">${kind ?: "All questions"} &middot; ${position} of ${total}</span>
+                    <nav class="moderate-step" aria-label="Step through the queue">
+                        @if(prev != null)<a rel="prev" href="${prev}">Previous</a>@endif
+                        @if(next != null)<a rel="next" href="${next}">Next</a>@endif
+                    </nav>
+                </div>
+                <h2>${question.title}</h2>
+                <form method="post" action="/moderation/answer" class="moderate-answer">
+                    <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                    <input type="hidden" name="id" value="${question.id}">
+                    @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
+                    <div class="moderate-body">$unsafe{question.introHtml}</div>
+                    @if(question.options.isNotEmpty())
+                        <ol class="moderate-options moderate-options-${question.kind}">
+                            @for(o in question.options)
+                                <li class="moderate-option" data-caption="${o.choice.label}: ${o.caption}">
+                                    <div class="moderate-option-body">$unsafe{o.bodyHtml}</div>
+                                    <div class="moderate-option-foot">
+                                        <span class="moderate-option-caption">${o.caption}</span>
+                                        <button type="submit" name="reply" value="${o.choice.reply}" class="settings-save" aria-label="Pick ${o.choice.label}: ${o.caption}">Pick ${o.choice.label}</button>
+                                    </div>
+                                </li>
+                            @endfor
+                        </ol>
+                    @endif
+                    <div class="moderate-choices">
+                        @for(choice in question.choices)
+                            <button type="submit" name="reply" value="${choice.reply}" class="settings-save">${choice.label}</button>
+                        @endfor
+                    </div>
+                </form>
+                @if(question.takesUrl)
+                    <details class="moderate-url-more">
+                        <summary>None of these, but you know a better photo?</summary>
+                        <form method="post" action="/moderation/answer" class="moderate-url">
+                            <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                            <input type="hidden" name="id" value="${question.id}">
+                            @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
+                            <label>Photo URL
+                                <input type="url" name="image" required pattern="https://.*" placeholder="https://...">
+                            </label>
+                            <label>Credit page, if it isn't the design's repo (optional)
+                                <input type="url" name="page" pattern="https://.*" placeholder="https://...">
+                            </label>
+                            <button type="submit" class="settings-save">Use this photo</button>
+                        </form>
+                    </details>
+                @endif
+                <p class="moderate-keys" hidden></p>
+            </section>
+        @endif
+        @if(reviewer && (photos.isNotEmpty() || !invited))
             <section class="settings-card" id="photos">
                 <h2>Build photos</h2>
                 @if(photos.isEmpty())
@@ -60,111 +156,57 @@
                 @endif
             </section>
         @endif
-        @if(!invited && reviewer)
-        @elseif(!invited)
-            <section class="settings-card">
-                <h2>Moderation is invite-only for now</h2>
-                <p class="settings-q">
-                    Moderators check the bot's findings (photos, boards, new designs) before
-                    they go on the site. It's in private testing. If you'd like to help, email
-                    <a href="mailto:hello@keyboardbuilders.net?subject=Moderation">hello@keyboardbuilders.net</a>.
-                </p>
-            </section>
-        @else
-            @if(kinds.isNotEmpty())
-                <nav class="moderate-kinds" aria-label="Kinds of question">
-                    <a href="/moderation" class="${if (kind == null) "current" else ""}">All <span class="moderate-count">${remaining}</span></a>
-                    @for(k in kinds)
-                        <a href="${k.href}" class="${if (k.current) "current" else ""}">${k.label} <span class="moderate-count">${k.count}</span></a>
-                    @endfor
-                </nav>
-            @endif
-            @if(question == null && kind != null)
-                <section class="settings-card">
-                    <h2>No ${kind.lowercase()} left</h2>
-                    <p class="settings-q"><a href="/moderation">See every kind</a></p>
-                </section>
-            @elseif(question == null)
-                <section class="settings-card">
-                    <h2>Nothing to answer</h2>
-                    <p class="settings-q">The bot asks again after its next run.</p>
-                </section>
-            @else
-                <section class="settings-card">
-                    <h2>${question.title}</h2>
-                    <div class="moderate-body">$unsafe{question.bodyHtml}</div>
-                    <form method="post" action="/moderation/answer" class="moderate-choices">
-                        <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
-                        <input type="hidden" name="id" value="${question.id}">
-                        @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
-                        @for(choice in question.choices)
-                            <button type="submit" name="reply" value="${choice.reply}" class="settings-save">${choice.label}</button>
-                        @endfor
-                    </form>
-                    @if(question.takesUrl)
-                        <form method="post" action="/moderation/answer" class="moderate-url">
-                            <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
-                            <input type="hidden" name="id" value="${question.id}">
-                            @if(kindKey != null)<input type="hidden" name="kind" value="${kindKey}">@endif
-                            <label>None of these? Photo URL
-                                <input type="url" name="image" required pattern="https://.*" placeholder="https://...">
-                            </label>
-                            <label>Credit page, if it isn't the design's repo (optional)
-                                <input type="url" name="page" pattern="https://.*" placeholder="https://...">
-                            </label>
-                            <button type="submit" class="settings-save">Use this photo</button>
-                        </form>
-                    @endif
-                    <nav class="moderate-step">
-                        @if(prev != null)<a rel="prev" href="${prev}">Previous</a>@endif
-                        @if(next != null)<a rel="next" href="${next}">Next</a>@endif
-                    </nav>
-                </section>
-                <section class="settings-card">
-                    <h2>Open questions</h2>
-                    @for(g in groups)
-                        <details class="moderate-group" open="${g.open}">
-                            <summary>${g.label} (${g.items.size})</summary>
-                            <ol class="moderate-queue">
-                                @for(item in g.items)
-                                    <li class="${if (item.current) "current" else ""}"><a href="${item.href}">${item.title}</a></li>
+        </div>
+        @if(invited)
+            <aside class="moderate-side">
+                @if(pending.isNotEmpty() || checkNote != null)
+                    <section class="settings-card">
+                        <h2>Waiting for the bot</h2>
+                        <p class="settings-fine moderate-side-note">
+                            The bot picks up answers every ten minutes, and they're on the site a few
+                            minutes later. Until it does, you can undo one. ${checkNote}
+                        </p>
+                        @if(pending.isNotEmpty())
+                            <ul class="moderate-pending">
+                                @for(item in pending)
+                                    <li>
+                                        <form method="post" action="/moderation/undo">
+                                            <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
+                                            <input type="hidden" name="id" value="${item.id}">
+                                            <span>${item.title}: <strong>${item.said}</strong></span>
+                                            <button type="submit" class="key-quiet">Undo</button>
+                                        </form>
+                                    </li>
                                 @endfor
-                            </ol>
-                        </details>
-                    @endfor
-                </section>
-            @endif
-        @endif
-        @if(invited && (pending.isNotEmpty() || checkNote != null))
-            <section class="settings-card">
-                <h2>Waiting for the bot</h2>
-                <p class="settings-q">
-                    The bot picks up answers every ten minutes, and they're on the site a few
-                    minutes later. Until it does, you can undo one. ${checkNote}
-                </p>
-                @if(pending.isNotEmpty())
-                    <ul class="moderate-pending">
-                        @for(item in pending)
-                            <li>
-                                <form method="post" action="/moderation/undo">
-                                    <input type="hidden" name="${csrf.parameterName}" value="${csrf.token}">
-                                    <input type="hidden" name="id" value="${item.id}">
-                                    <span>${item.title}: <strong>${item.said}</strong></span>
-                                    <button type="submit">Undo</button>
-                                </form>
-                            </li>
-                        @endfor
-                    </ul>
+                            </ul>
+                        @endif
+                    </section>
                 @endif
-            </section>
+                @if(groups.isNotEmpty())
+                    <section class="settings-card">
+                        <h2>Open questions</h2>
+                        @for(g in groups)
+                            <details class="moderate-group" open="${g.open}">
+                                <summary>${g.label} (${g.items.size})</summary>
+                                <ol class="moderate-queue">
+                                    @for(item in g.items)
+                                        <li class="${if (item.current) "current" else ""}"><a href="${item.href}" aria-current="${if (item.current) "page" else null}">${item.title}</a></li>
+                                    @endfor
+                                </ol>
+                            </details>
+                        @endfor
+                    </section>
+                @endif
+            </aside>
         @endif
+        </div>
     </article>
     <%-- PHOTOS AS THUMBNAILS, opened in the same PhotoSwipe the design pages use: click to
          see one full size, zoom, and step through the question's other photos. Each
          image's real size is read once it has loaded, since PhotoSwipe scales a picture
          to the size it is told. --%>
     <script type="module">
-        const images = Array.from(document.querySelectorAll(".moderate-body img"));
+        const images = Array.from(document.querySelectorAll(".moderate-body img, .moderate-option img"));
         let lightbox = null;
         function stylesheet(href) {
             return new Promise((resolve) => {
@@ -175,9 +217,10 @@
                 document.head.appendChild(link);
             });
         }
-        // A photo's title is the heading just above it in the question
-        // ("1 -- alt text: ..."), so the caption says which number to press.
+        // The caption says which number to press: the option's own, else the heading above.
         function titleOf(img) {
+            const option = img.closest(".moderate-option");
+            if (option) return option.dataset.caption;
             const block = img.closest("p") || img;
             const before = block.previousElementSibling;
             return before && /^H[1-6]$/.test(before.tagName) ? before.textContent.trim() : img.alt;
@@ -216,5 +259,43 @@
             lightbox.loadAndOpen(index);
         }
         images.forEach((img, i) => img.addEventListener("click", () => open(i)));
+
+        // KEYS, for working down a queue of a hundred: a digit picks that option, a
+        // reply's first letter answers it, J and K step. Shown only where script runs.
+        const answer = document.querySelector(".moderate-answer");
+        const keys = new Map();
+        if (answer) {
+            for (const button of answer.querySelectorAll("button[name=reply]")) {
+                const reply = button.value;
+                const key = /^[1-9]$/.test(reply) ? reply : /^[a-z]/.test(reply) ? reply[0] : null;
+                if (!key || keys.has(key)) continue;
+                keys.set(key, button);
+                const cap = document.createElement("kbd");
+                cap.textContent = key.toUpperCase();
+                button.append(" ", cap);
+            }
+            const prev = document.querySelector(".moderate-step [rel=prev]");
+            const next = document.querySelector(".moderate-step [rel=next]");
+            if (prev) { keys.set("k", prev); prev.append(" ", Object.assign(document.createElement("kbd"), { textContent: "K" })); }
+            if (next) { keys.set("j", next); next.append(" ", Object.assign(document.createElement("kbd"), { textContent: "J" })); }
+            const hint = document.querySelector(".moderate-keys");
+            if (hint && keys.size) { hint.textContent = "Keyboard: press the letter or number on a button to answer, J and K for next and previous."; hint.hidden = false; }
+        }
+        document.addEventListener("keydown", (e) => {
+            if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+            if (e.target.closest("input, textarea, select, [contenteditable]")) return;
+            if (document.querySelector(".pswp--open")) return;
+            const target = keys.get(e.key.toLowerCase());
+            if (!target) return;
+            e.preventDefault();
+            if (target.tagName === "A") { location.href = target.href; return; }
+            target.closest("form").requestSubmit(target);
+        });
+        // On wide screens the queue scrolls on its own; bring the current one into it.
+        const current = document.querySelector(".moderate-queue li.current");
+        const queue = current && current.closest(".moderate-queue");
+        if (queue && queue.scrollHeight > queue.clientHeight) {
+            queue.scrollTop = current.offsetTop - queue.offsetTop - queue.clientHeight / 2;
+        }
     </script>
 `)
