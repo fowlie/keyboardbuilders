@@ -28751,7 +28751,7 @@
   ],
   "splay": false,
   "stagger": "row",
-  "exposedComponents": false,
+  "exposedComponents": true,
   "powerSwitch": false,
   "numberRow": true,
   "functionRow": false,

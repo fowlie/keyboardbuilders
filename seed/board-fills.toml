@@ -342,3 +342,231 @@ key = [
   { x = 246.0, y = 58.0, w = 1 },  # 1u-dual
   { x = 246.0, y = 77.0, w = 1 },  # 1u-dual
 ]
+
+# SESAME, 2026-12-22. Owner-reported: the silhouette had lost its split angle. QMK's
+# LAYOUT is flat, and the board's keycap path refused because three of the board's
+# footprint names disagree with QMK's widths. The fill is QMK's LAYOUT_alice_split_bs
+# (66 keys): split backspace, 1.75u caps lock, 1.75u + 1u right shift, 2u + 1.25u left
+# space bar.
+[[fill]]
+slug   = "sesame"
+board  = "sesame.kicad_pcb"
+keys   = 66
+source = "kb-elmo/sesame sesame.kicad_pcb (footprint names and placements); qmk keyboards/kb_elmo/sesame (LAYOUT_alice_split_bs)"
+key = [
+  { x = 61.85, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 84.93, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 103.98, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 122.56, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 283.02, y = 89.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 303.53, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 322.2, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 341.25, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 360.3, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 57.72, y = 106.24, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 85.47, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 109.28, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 129.79, y = 107.82, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 143.07, y = 91.12, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 161.73, y = 95.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 180.34, y = 99.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 199.01, y = 103.0, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 227.14, y = 101.03, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 245.75, y = 97.09, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 264.35, y = 93.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 298.13, y = 107.31, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 316.8, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 335.85, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 359.66, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 53.59, y = 125.29, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 83.82, y = 127.44, w = 1.75 },  # MXOnly-1.75U-NoLED
+  { x = 109.98, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 130.49, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 148.4, y = 111.76, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.07, y = 115.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 185.67, y = 119.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 221.74, y = 121.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 240.41, y = 117.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 259.02, y = 113.73, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 277.62, y = 109.79, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 286.26, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 306.77, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 325.82, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 356.81, y = 127.44, w = 2.25 },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 84.39, y = 146.49, w = 2.25 },  # MXOnly-2.25U-NoLED
+  { x = 115.32, y = 146.43, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 149.1, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.77, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 186.37, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 230.38, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 248.98, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 267.65, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 301.43, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 320.48, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 346.71, y = 146.49, w = 1.75 },  # MXOnly-1.75U-NoLED
+  { x = 372.87, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 77.28, y = 165.48, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 135.83, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 154.43, y = 152.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 173.1, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 191.71, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 225.04, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 243.65, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 262.25, y = 151.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 280.92, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 364.43, y = 165.54, w = 1.5, name_says = 1.0, why = "QMK states 1.5u, and a 1.5u cap needs no stabiliser, so a 1U footprint fits it" },  # MXOnly-1U-NoLED
+  { x = 131.0, y = 168.02, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 164.27, y = 173.55, w = 2.0 },  # MXOnly-2U-ReversedStabilizers-NoLED
+  { x = 194.56, y = 179.96, w = 1.25 },  # MXOnly-1.25U-NoLED
+  { x = 245.3, y = 175.07, w = 2.75, name_says = 2.25, why = "the cap is 2.75u on a 2.25u stabiliser footprint: QMK LAYOUT_alice_split_bs states 2.75u, and at 2.75u its left edge lines up with the key above it (225.04, 159.89), as QMK has both at x 9.5" },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 285.75, y = 168.02, w = 1.5, name_says = 1.0, why = "QMK states 1.5u; its centre sits 41.1 mm from the 2.75u space bar's, which 2.75u + 1.5u gives (40.5 mm) and 2.75u + 1u does not (35.7 mm)" },  # MXOnly-1U-NoLED
+]
+
+# SESAME's 65: a 2u backspace, QMK's LAYOUT_alice.
+[[fill]]
+slug      = "sesame"
+alternate = true
+board     = "sesame.kicad_pcb"
+keys      = 65
+source    = "kb-elmo/sesame sesame.kicad_pcb (footprint names and placements); qmk keyboards/kb_elmo/sesame (LAYOUT_alice)"
+key = [
+  { x = 61.85, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 84.93, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 103.98, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 122.56, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 283.02, y = 89.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 303.53, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 322.2, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 57.72, y = 106.24, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 85.47, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 109.28, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 129.79, y = 107.82, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 143.07, y = 91.12, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 161.73, y = 95.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 180.34, y = 99.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 199.01, y = 103.0, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 227.14, y = 101.03, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 245.75, y = 97.09, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 264.35, y = 93.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 298.13, y = 107.31, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 316.8, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 335.85, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 359.66, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 53.59, y = 125.29, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 83.82, y = 127.44, w = 1.75 },  # MXOnly-1.75U-NoLED
+  { x = 109.98, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 130.49, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 148.4, y = 111.76, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.07, y = 115.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 185.67, y = 119.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 221.74, y = 121.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 240.41, y = 117.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 259.02, y = 113.73, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 277.62, y = 109.79, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 286.26, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 306.77, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 325.82, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 356.81, y = 127.44, w = 2.25 },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 84.39, y = 146.49, w = 2.25 },  # MXOnly-2.25U-NoLED
+  { x = 115.32, y = 146.43, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 149.1, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.77, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 186.37, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 230.38, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 248.98, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 267.65, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 301.43, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 320.48, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 346.71, y = 146.49, w = 1.75 },  # MXOnly-1.75U-NoLED
+  { x = 372.87, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 77.28, y = 165.48, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 135.83, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 154.43, y = 152.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 173.1, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 191.71, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 225.04, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 243.65, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 262.25, y = 151.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 280.92, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 364.43, y = 165.54, w = 1.5, name_says = 1.0, why = "QMK states 1.5u, and a 1.5u cap needs no stabiliser, so a 1U footprint fits it" },  # MXOnly-1U-NoLED
+  { x = 131.0, y = 168.02, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 164.27, y = 173.55, w = 2.0 },  # MXOnly-2U-ReversedStabilizers-NoLED
+  { x = 194.56, y = 179.96, w = 1.25 },  # MXOnly-1.25U-NoLED
+  { x = 245.3, y = 175.07, w = 2.75, name_says = 2.25, why = "the cap is 2.75u on a 2.25u stabiliser footprint: QMK LAYOUT_alice_split_bs states 2.75u, and at 2.75u its left edge lines up with the key above it (225.04, 159.89), as QMK has both at x 9.5" },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 285.75, y = 168.02, w = 1.5, name_says = 1.0, why = "QMK states 1.5u; its centre sits 41.1 mm from the 2.75u space bar's, which 2.75u + 1.5u gives (40.5 mm) and 2.75u + 1u does not (35.7 mm)" },  # MXOnly-1U-NoLED
+  { x = 350.84, y = 89.28, w = 2.0 },  # MXOnly-2U-NoLED
+]
+
+# SESAME's 64: a 2u backspace and a 2.75u right shift, QMK's LAYOUT_long_rshift.
+[[fill]]
+slug      = "sesame"
+alternate = true
+board     = "sesame.kicad_pcb"
+keys      = 64
+source    = "kb-elmo/sesame sesame.kicad_pcb (footprint names and placements); qmk keyboards/kb_elmo/sesame (LAYOUT_long_rshift)"
+key = [
+  { x = 61.85, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 84.93, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 103.98, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 122.56, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 283.02, y = 89.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 303.53, y = 87.19, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 322.2, y = 89.28, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 57.72, y = 106.24, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 85.47, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 109.28, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 129.79, y = 107.82, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 143.07, y = 91.12, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 161.73, y = 95.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 180.34, y = 99.06, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 199.01, y = 103.0, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 227.14, y = 101.03, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 245.75, y = 97.09, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 264.35, y = 93.15, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 298.13, y = 107.31, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 316.8, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 335.85, y = 108.39, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 359.66, y = 108.39, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 53.59, y = 125.29, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 83.82, y = 127.44, w = 1.75 },  # MXOnly-1.75U-NoLED
+  { x = 109.98, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 130.49, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 148.4, y = 111.76, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.07, y = 115.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 185.67, y = 119.7, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 221.74, y = 121.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 240.41, y = 117.67, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 259.02, y = 113.73, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 277.62, y = 109.79, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 286.26, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 306.77, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 325.82, y = 127.44, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 356.81, y = 127.44, w = 2.25 },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 84.39, y = 146.49, w = 2.25 },  # MXOnly-2.25U-NoLED
+  { x = 115.32, y = 146.43, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 149.1, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 167.77, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 186.37, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 230.38, y = 139.32, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 248.98, y = 135.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 267.65, y = 131.38, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 301.43, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 320.48, y = 146.49, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 77.28, y = 165.48, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 135.83, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 154.43, y = 152.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 173.1, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 191.71, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 225.04, y = 159.89, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 243.65, y = 155.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 262.25, y = 151.96, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 280.92, y = 148.02, w = 1.0 },  # MXOnly-1U-NoLED
+  { x = 364.43, y = 165.54, w = 1.5, name_says = 1.0, why = "QMK states 1.5u, and a 1.5u cap needs no stabiliser, so a 1U footprint fits it" },  # MXOnly-1U-NoLED
+  { x = 131.0, y = 168.02, w = 1.5 },  # MXOnly-1.5U-NoLED
+  { x = 164.27, y = 173.55, w = 2.0 },  # MXOnly-2U-ReversedStabilizers-NoLED
+  { x = 194.56, y = 179.96, w = 1.25 },  # MXOnly-1.25U-NoLED
+  { x = 245.3, y = 175.07, w = 2.75, name_says = 2.25, why = "the cap is 2.75u on a 2.25u stabiliser footprint: QMK LAYOUT_alice_split_bs states 2.75u, and at 2.75u its left edge lines up with the key above it (225.04, 159.89), as QMK has both at x 9.5" },  # MXOnly-2.25U-ReversedStabilizers-NoLED
+  { x = 285.75, y = 168.02, w = 1.5, name_says = 1.0, why = "QMK states 1.5u; its centre sits 41.1 mm from the 2.75u space bar's, which 2.75u + 1.5u gives (40.5 mm) and 2.75u + 1u does not (35.7 mm)" },  # MXOnly-1U-NoLED
+  { x = 350.84, y = 89.28, w = 2.0 },  # MXOnly-2U-NoLED
+  { x = 356.17, y = 146.49, w = 2.75 },  # MXOnly-2.75U-NoLED
+]

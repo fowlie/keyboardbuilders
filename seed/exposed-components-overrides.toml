@@ -37,3 +37,8 @@ note    = "Owner, 2026-10-04: yes, after seeing its board render (rendered that 
 slug    = "tenax"
 exposed = false
 note    = "Owner, 2026-12-02: no. Diodeless, so the diode measurement has nothing to read; the photos show nothing on show."
+
+[[entry]]
+slug    = "sesame"
+exposed = true
+note    = "Owner, 2026-12-22: yes. Measured 28% (19 of 68 diodes outside a keycap)."
