@@ -78,6 +78,14 @@ SIGNATURES = [
     # variant patterns would otherwise claim it.
     ("CERN-OHL-1.2",   (r"cern\s+open\s+hardware\s+licence\s+v?\.?\s*1\.2"
                         r"|cern\s+ohl.{0,30}version\s+1\.2",)),
+    # The FULL TEXT names all three in its preamble, so its own variant is read from
+    # clause 1.1 ("'Licence' means this CERN-OHL-P") or the title, before any bare id.
+    ("CERN-OHL-S-2.0", (r"means\s+this\s+cern[- ]ohl[- ]s\b"
+                        r"|hardware\s+licen[cs]e\s+version\s+2\s*-\s*strongly\s+reciprocal",)),
+    ("CERN-OHL-W-2.0", (r"means\s+this\s+cern[- ]ohl[- ]w\b"
+                        r"|hardware\s+licen[cs]e\s+version\s+2\s*-\s*weakly\s+reciprocal",)),
+    ("CERN-OHL-P-2.0", (r"means\s+this\s+cern[- ]ohl[- ]p\b"
+                        r"|hardware\s+licen[cs]e\s+version\s+2\s*-\s*permissive",)),
     ("CERN-OHL-S-2.0", (r"cern[- ]ohl[- ]s"
                         r"|cern\s+open\s+hardware\s+licen[cs]e.{0,300}strongly\s+reciprocal",)),
     ("CERN-OHL-W-2.0", (r"cern[- ]ohl[- ]w"

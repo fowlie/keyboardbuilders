@@ -425,7 +425,7 @@
   "files": [
    {
     "first_line": "Copyright (c) 2022 GEIST",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE.md",
     "root": true,
     "vendored": false
@@ -620,7 +620,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Weakly Reciprocal",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-W-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -696,7 +696,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE-HARDWARE",
     "root": true,
     "vendored": false
@@ -1119,7 +1119,7 @@
   "files": [
    {
     "first_line": "Copyright (c) 2021 Bertrand Le Roy",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -1259,6 +1259,20 @@
   "status": "ok",
   "truncated": false
  },
+ "carrefinho/transporter": {
+  "files": [
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
+    "licence": "CERN-OHL-P-2.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "carrefinho/transporter",
+  "status": "ok",
+  "truncated": false
+ },
  "catmunch/macrocat": {
   "files": [
    {
@@ -1326,7 +1340,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -1529,7 +1543,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -1699,7 +1713,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENCE",
     "root": true,
     "vendored": false
@@ -2243,7 +2257,7 @@
    },
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "PCB/Libraries/marbastlib/LICENSE",
     "root": false,
     "vendored": true
@@ -2319,7 +2333,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Weakly Reciprocal",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-W-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -2619,7 +2633,7 @@
   "files": [
    {
     "first_line": "copyright (c) 2022 C\u00e1ssio Ribeiro Alves de \u00c1vila",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -3724,7 +3738,7 @@
    },
    {
     "first_line": "Copyright (c) 2026 Konstantin Denerz",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE-HARDWARE",
     "root": true,
     "vendored": false
@@ -4747,7 +4761,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE.txt",
     "root": true,
     "vendored": false
@@ -5067,7 +5081,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -5223,7 +5237,7 @@
    },
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "Source/marbastlib/LICENSE",
     "root": false,
     "vendored": false
@@ -5508,7 +5522,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Weakly Reciprocal",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-W-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -6435,7 +6449,7 @@
   "files": [
    {
     "first_line": "Copyright (c) 2021 weteor",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -6594,7 +6608,7 @@
   "files": [
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Weakly Reciprocal",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-W-2.0",
     "path": "LICENSE",
     "root": true,
     "vendored": false
@@ -6615,7 +6629,7 @@
    },
    {
     "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
-    "licence": "CERN-OHL-S-2.0",
+    "licence": "CERN-OHL-P-2.0",
     "path": "marbastlib/LICENSE",
     "root": false,
     "vendored": false
