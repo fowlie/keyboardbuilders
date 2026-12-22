@@ -26,6 +26,10 @@ class FacetRailTest {
     private fun page(query: String = "") =
         mockMvc.get("/designs$query").andReturn().response.contentAsString
 
+    /** The page's total, not its rows: a page is capped, so counting links stops seeing a narrower filter. */
+    private fun found(html: String) =
+        Regex("""class="count">(\d+) design""").find(html)!!.groupValues[1].toInt()
+
     /** The markup of one group, so an assertion cannot accidentally match another. */
     private fun group(html: String, heading: String) =
         Regex("<summary>$heading</summary>.*?</details>", RegexOption.DOT_MATCHES_ALL)
@@ -326,8 +330,8 @@ class FacetRailTest {
 
     @Test
     fun `filtering by splayed actually narrows the result set`() {
-        val before = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page()).count()
-        val after = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page("?splay=yes")).count()
+        val before = found(page())
+        val after = found(page("?splay=yes"))
 
         assertTrue(after in 1..<before, "splay=yes did not narrow the corpus: $after of $before")
     }
@@ -342,8 +346,8 @@ class FacetRailTest {
         assertTrue(above.indexOf("power_switch=yes") in 0..<above.indexOf("power_switch=no"),
             "yes is missing, or buried under no")
         assertTrue("No power switch" in above, above)
-        val before = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page()).count()
-        val after = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page("?power_switch=yes")).count()
+        val before = found(page())
+        val after = found(page("?power_switch=yes"))
         assertTrue(after in 1..<before, "power_switch=yes did not narrow the corpus: $after of $before")
     }
 
@@ -441,8 +445,8 @@ class FacetRailTest {
 
     @Test
     fun `filtering by exposed components actually narrows the result set`() {
-        val before = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page()).count()
-        val after = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page("?exposed_components=yes")).count()
+        val before = found(page())
+        val after = found(page("?exposed_components=yes"))
 
         assertTrue(after in 1..<before, "exposed_components=yes did not narrow the corpus: $after of $before")
     }
@@ -479,8 +483,8 @@ class FacetRailTest {
     fun `filtering by row-staggered actually narrows the result set`() {
         // `row`, not `column`: column-stagger is 114 designs, over the results page's own
         // 50-row cap, so both counts would read 50 and prove nothing about narrowing.
-        val before = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page()).count()
-        val after = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page("?stagger=row")).count()
+        val before = found(page())
+        val after = found(page("?stagger=row"))
 
         assertTrue(after in 1..<before, "stagger=row did not narrow the corpus: $after of $before")
     }
@@ -529,7 +533,7 @@ class FacetRailTest {
 
     @Test
     fun `filtering by an Ethernet link narrows to the splits that place an RJ45 jack`() {
-        val after = Regex("""href="/designs/[a-z0-9-]+"""").findAll(page("?link=ethernet")).count()
+        val after = found(page("?link=ethernet"))
 
         assertTrue(after in 1..20, "link=ethernet did not narrow the corpus: $after")
     }
