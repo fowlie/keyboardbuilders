@@ -322,6 +322,336 @@
    "library:key_switch\t-": 28
   }
  },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 27
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 27
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 27
+  },
+  "positions": {
+   "choc": 27
+  },
+  "sockets": {
+   "choc": 27
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 54
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 54
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 54
+  },
+  "positions": {
+   "choc": 54
+  },
+  "sockets": {
+   "choc": 54
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 27
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 27
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 27
+  },
+  "positions": {
+   "choc": 27
+  },
+  "sockets": {
+   "choc": 27
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/left/yoga_left.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 27
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 27
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 27
+  },
+  "positions": {
+   "choc": 27
+  },
+  "sockets": {
+   "choc": 27
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/mono/yoga_mono.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 54
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 54
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 54
+  },
+  "positions": {
+   "choc": 54
+  },
+  "sockets": {
+   "choc": 54
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/right/yoga_right.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 27
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 27
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 27
+  },
+  "positions": {
+   "choc": 27
+  },
+  "sockets": {
+   "choc": 27
+  },
+  "unnamed": {}
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/left/yoga_3row_left.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 21,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 42
+  },
+  "kinds": {
+   "solder": 21
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 21
+  },
+  "positions": {
+   "solder": 21
+  },
+  "sockets": {
+   "-": 21
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/mono/yoga_3row_mono.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 42,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 84
+  },
+  "kinds": {
+   "solder": 42
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 42
+  },
+  "positions": {
+   "solder": 42
+  },
+  "sockets": {
+   "-": 42
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/right/yoga_3row_right.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 21,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 42
+  },
+  "kinds": {
+   "solder": 21
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 21
+  },
+  "positions": {
+   "solder": 21
+  },
+  "sockets": {
+   "-": 21
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 27,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 54,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 108
+  },
+  "kinds": {
+   "solder": 54
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 54
+  },
+  "positions": {
+   "solder": 54
+  },
+  "sockets": {
+   "-": 54
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 27,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/left/yoga_left.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 27,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/mono/yoga_mono.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 54,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 108
+  },
+  "kinds": {
+   "solder": 54
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 54
+  },
+  "positions": {
+   "solder": 54
+  },
+  "sockets": {
+   "-": 54
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/right/yoga_right.kicad_pcb": {
+  "accepts": {
+   "PG1350\tsolder": 27,
+   "SW_OS102011MA1Q_THT\tsolder": 1
+  },
+  "drills": {
+   "ChocV1 1.27": 54
+  },
+  "kinds": {
+   "solder": 27
+  },
+  "names": {
+   "PG1350\tsolder\tthru_hole\t-": 27
+  },
+  "positions": {
+   "solder": 27
+  },
+  "sockets": {
+   "-": 27
+  },
+  "unnamed": {
+   "SW_OS102011MA1Q_THT\t-": 1
+  }
+ },
  "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
   "accepts": {
    "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB\tmillmax+solder": 27
@@ -423,6 +753,25 @@
   },
   "sockets": {
    "-": 81
+  },
+  "unnamed": {}
+ },
+ "DylanRitchings/corvid\tpcb/reversible.kicad_pcb": {
+  "accepts": {
+   "MX_Hotswap_Reversible\tmx": 35
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 35
+  },
+  "names": {
+   "MX_Hotswap_Reversible\tsocket\tsmd\tmx": 35
+  },
+  "positions": {
+   "mx": 35
+  },
+  "sockets": {
+   "mx": 35
   },
   "unnamed": {}
  },
@@ -650,6 +999,48 @@
   },
   "sockets": {
    "choc": 38
+  },
+  "unnamed": {}
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_left/left.kicad_pcb": {
+  "accepts": {
+   "split_kbd:MX_Hotswap_1u\tmx": 30,
+   "split_kbd:MX_Hotswap_2u_Stab\tmx": 1
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 31
+  },
+  "names": {
+   "split_kbd:MX_Hotswap_1u\tsocket\tsmd\tmx": 30,
+   "split_kbd:MX_Hotswap_2u_Stab\tsocket\tsmd\tmx": 1
+  },
+  "positions": {
+   "mx": 31
+  },
+  "sockets": {
+   "mx": 31
+  },
+  "unnamed": {}
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_right/right.kicad_pcb": {
+  "accepts": {
+   "split_kbd:MX_Hotswap_1u\tmx": 38,
+   "split_kbd:MX_Hotswap_ISOEnter_Stab\tmx": 1
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 39
+  },
+  "names": {
+   "split_kbd:MX_Hotswap_1u\tsocket\tsmd\tmx": 38,
+   "split_kbd:MX_Hotswap_ISOEnter_Stab\tsocket\tsmd\tmx": 1
+  },
+  "positions": {
+   "mx": 39
+  },
+  "sockets": {
+   "mx": 39
   },
   "unnamed": {}
  },
@@ -7410,6 +7801,41 @@
    "keyswitches:Kailh_socket_plate_mount\tmx": 4
   }
  },
+ "milindmadhukar/keygen\tpcb/keygen.kicad_pcb": {
+  "accepts": {
+   "keygen:SW_MX_HS_CPG151101S11_1.25u\tmx": 14,
+   "keygen:SW_MX_HS_CPG151101S11_1u\tmx": 52,
+   "keygen:SW_SK12D07VG5\tsolder": 2
+  },
+  "drills": {
+   "MX 3.0": 132
+  },
+  "kinds": {
+   "either": 66
+  },
+  "names": {
+   "keygen:SW_MX_HS_CPG151101S11_1.25u\teither\tsmd+thru_hole\tmx": 14,
+   "keygen:SW_MX_HS_CPG151101S11_1u\teither\tsmd+thru_hole\tmx": 52
+  },
+  "positions": {
+   "mx": 66
+  },
+  "sockets": {
+   "mx": 66
+  },
+  "unnamed": {
+   "keygen:SW_SK12D07VG5\t-": 2
+  }
+ },
+ "milindmadhukar/keygen\tpcb/plate/keygen-plate.kicad_pcb": {
+  "accepts": {},
+  "drills": {},
+  "kinds": {},
+  "names": {},
+  "positions": {},
+  "sockets": {},
+  "unnamed": {}
+ },
  "minibois/elixivy\tmini-eLiXiVy.kicad_pcb": {
   "accepts": {
    "mini-MX-Tweaks:MXOnly-1.25U-NoLED_tweak\tmillmax+solder": 6,
@@ -8095,6 +8521,25 @@
   },
   "sockets": {
    "-": 66
+  },
+  "unnamed": {}
+ },
+ "nullaroni/flatwell\tfab/macbook/flatwell.kicad_pcb": {
+  "accepts": {
+   "PG1350\tchoc": 64
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 64
+  },
+  "names": {
+   "PG1350\tsocket\tsmd\tchoc": 64
+  },
+  "positions": {
+   "choc": 64
+  },
+  "sockets": {
+   "choc": 64
   },
   "unnamed": {}
  },

@@ -277,3 +277,93 @@ ref     = "main"
 local   = "~/code/samdasoo1076-dasoo_split"
 records = "firmware"
 note    = "2026-12-19, taken in by import_discoveries.py (backlog #105 step 2): the owner ruled the repo a design, and its QMK record lives in the repo."
+
+[[entry]]
+id      = "blaiserideout-yoga-split-keyboard"
+reader  = "zmk"
+url     = "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+ref     = "main"
+local   = "~/code/blaiserideout-yoga-split-keyboard"
+records = "config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "cypherico-hojicha44"
+reader  = "zmk"
+url     = "https://github.com/Cypherico/Hojicha44"
+ref     = "main"
+local   = "~/code/cypherico-hojicha44"
+records = "firmware/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "dylanritchings-corvid"
+reader  = "zmk"
+url     = "https://github.com/DylanRitchings/corvid"
+ref     = "main"
+local   = "~/code/dylanritchings-corvid"
+records = "config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "edtoaster-tapir"
+reader  = "zmk"
+url     = "https://github.com/EDToaster/tapir"
+ref     = "main"
+local   = "~/code/edtoaster-tapir"
+records = "tapir/product/firmware/config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "fbiopeningupp-corne-ulp"
+reader  = "zmk"
+url     = "https://github.com/FBIopeningUPP/corne-ulp"
+ref     = "main"
+local   = "~/code/fbiopeningupp-corne-ulp"
+records = "firmware/config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "koriyoshifumi-split-keyboard-jis"
+reader  = "qmk"
+url     = "https://github.com/KoriYoshifumi/split-keyboard-jis"
+ref     = "main"
+local   = "~/code/koriyoshifumi-split-keyboard-jis"
+records = "software/qmk"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its QMK record lives in the repo."
+
+[[entry]]
+id      = "wiljapa-wk42"
+reader  = "zmk"
+url     = "https://github.com/Wiljapa/wk42"
+ref     = "main"
+local   = "~/code/wiljapa-wk42"
+records = "firmware/zmk-config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "konstantindenerz-k0d3ball35"
+reader  = "zmk"
+url     = "https://github.com/konstantindenerz/k0d3ball35"
+ref     = "main"
+local   = "~/code/konstantindenerz-k0d3ball35"
+records = "firmware/zmk-config/config/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "milindmadhukar-keygen"
+reader  = "zmk"
+url     = "https://github.com/milindmadhukar/keygen"
+ref     = "main"
+local   = "~/code/milindmadhukar-keygen"
+records = "firmware/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "nullaroni-flatwell"
+reader  = "zmk"
+url     = "https://github.com/nullaroni/flatwell"
+ref     = "main"
+local   = "~/code/nullaroni-flatwell"
+records = "firmware/boards/shields"
+note    = "2026-12-22, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."

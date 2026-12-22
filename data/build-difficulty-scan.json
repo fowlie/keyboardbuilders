@@ -819,6 +819,16 @@
   ]
  },
  {
+  "slug": "corvid",
+  "hardest": "smd_passive",
+  "driven_by": [
+   "passive"
+  ],
+  "footprints": [
+   "r_0805_reversible"
+  ]
+ },
+ {
   "slug": "cradio",
   "hardest": "through_hole",
   "driven_by": [
@@ -1547,6 +1557,16 @@
   ]
  },
  {
+  "slug": "flatwell",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
   "slug": "fnrow",
   "hardest": "smd_fine",
   "driven_by": [
@@ -1994,6 +2014,46 @@
   ]
  },
  {
+  "slug": "hotswap-smd-yoga",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
+  "slug": "hotswap-smd-yoga-mono",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
+  "slug": "hotswap-smd-yoga-mx",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
+  "slug": "hotswap-smd-yoga-mx-mono",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode"
+  ],
+  "footprints": [
+   "d_sod-123"
+  ]
+ },
+ {
   "slug": "hub20",
   "hardest": "smd_fine",
   "driven_by": [
@@ -2284,6 +2344,21 @@
    "rj45_smd_mj88_hlsv6",
    "d_do-35_sod27_p10.16mm_horizontal",
    "d_sod123_axial"
+  ]
+ },
+ {
+  "slug": "keygen",
+  "hardest": "smd_hand",
+  "driven_by": [
+   "diode",
+   "ic",
+   "led"
+  ],
+  "footprints": [
+   "d_sod-123_handsolder",
+   "sot-23",
+   "sot-23-5_handsoldering",
+   "led_sk6812mini-e_3.2x2.8mm_p1.5mm_reversemount"
   ]
  },
  {
@@ -3916,6 +3991,16 @@
   ]
  },
  {
+  "slug": "split-jis",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "usb"
+  ],
+  "footprints": [
+   "usb_c_receptacle_hro_type-c-31-m-12"
+  ]
+ },
+ {
   "slug": "split65",
   "hardest": "through_hole",
   "driven_by": [
@@ -4542,6 +4627,90 @@
    "led_d3.0mm_clear",
    "dip-28_w7.62mm",
    "dip-18_w7.62mm"
+  ]
+ },
+ {
+  "slug": "yoga",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
+  ]
+ },
+ {
+  "slug": "yoga-3row",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
+  ]
+ },
+ {
+  "slug": "yoga-3row-mono",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
+  ]
+ },
+ {
+  "slug": "yoga-mono",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
+  ]
+ },
+ {
+  "slug": "yoga-mx",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
+  ]
+ },
+ {
+  "slug": "yoga-mx-mono",
+  "hardest": "through_hole",
+  "driven_by": [
+   "diode",
+   "led",
+   "other"
+  ],
+  "footprints": [
+   "d_do-35_tht",
+   "led_d3.0mm",
+   "sw_os102011ma1q_tht"
   ]
  },
  {

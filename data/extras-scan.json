@@ -123,6 +123,9 @@
  "cornia": [
   "display"
  ],
+ "corvid": [
+  "display"
+ ],
  "cradio": [],
  "cradio-ble": [],
  "cradio-f": [],
@@ -233,6 +236,7 @@
  "ferris-0-2-compact": [],
  "ferris-0-2-high": [],
  "ferris-0-2-mini": [],
+ "flatwell": [],
  "fnrow": [],
  "for-science": [],
  "fourier": [],
@@ -291,6 +295,10 @@
  "hotswap-rgb-dumbpad": [
   "encoder"
  ],
+ "hotswap-smd-yoga": [],
+ "hotswap-smd-yoga-mono": [],
+ "hotswap-smd-yoga-mx": [],
+ "hotswap-smd-yoga-mx-mono": [],
  "hub20": [
   "encoder"
  ],
@@ -331,6 +339,9 @@
  "keaboard-rev1": [],
  "keotl-11squares": [],
  "keyboar-layout": [],
+ "keygen": [
+  "encoder"
+ ],
  "kintsugi": [
   "encoder"
  ],
@@ -592,6 +603,7 @@
   "encoder",
   "trackpad"
  ],
+ "split-jis": [],
  "split65": [
   "display"
  ],
@@ -696,6 +708,12 @@
  ],
  "xr63-gl": [],
  "yiancardesigns-gingham": [],
+ "yoga": [],
+ "yoga-3row": [],
+ "yoga-3row-mono": [],
+ "yoga-mono": [],
+ "yoga-mx": [],
+ "yoga-mx-mono": [],
  "yosino58": [
   "display"
  ],

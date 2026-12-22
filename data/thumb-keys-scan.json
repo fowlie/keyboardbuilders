@@ -37,6 +37,10 @@
  "ferris-0-2-mini": 2,
  "for-science": 3,
  "gummy-key": 5,
+ "hotswap-smd-yoga": 3,
+ "hotswap-smd-yoga-mono": 3,
+ "hotswap-smd-yoga-mx": 3,
+ "hotswap-smd-yoga-mx-mono": 3,
  "janus": 2,
  "jiran-cherry": 3,
  "jiran-classic": 3,
@@ -89,5 +93,11 @@
  "tenax": 3,
  "torn": 4,
  "wave": 3,
- "wired-pierce": 3
+ "wired-pierce": 3,
+ "yoga": 3,
+ "yoga-3row": 3,
+ "yoga-3row-mono": 3,
+ "yoga-mono": 3,
+ "yoga-mx": 3,
+ "yoga-mx-mono": 3
 }

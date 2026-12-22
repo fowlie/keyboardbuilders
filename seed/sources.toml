@@ -7613,3 +7613,146 @@ stated   = "https://github.com/Samdasoo1076/dasoo_split"
 signal   = "discovery"
 verdict  = "confirmed"
 note     = "2026-12-19: the owner ruled Samdasoo1076/dasoo_split a design (seed/discoveries.toml); the record `firmware/choc_split_60` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "blaiserideout-yoga-split-keyboard"
+id       = "yoga3_mono"
+name     = "Yoga Mono 3-row"
+source   = "BlaiseRideout/Yoga-Split-Keyboard"
+path     = false
+stated   = "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled BlaiseRideout/Yoga-Split-Keyboard a design (seed/discoveries.toml); the record `config/boards/shields/yoga3_mono` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "blaiserideout-yoga-split-keyboard"
+id       = "yoga3_split"
+name     = "Yoga Split 3-row"
+source   = "BlaiseRideout/Yoga-Split-Keyboard"
+path     = false
+stated   = "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled BlaiseRideout/Yoga-Split-Keyboard a design (seed/discoveries.toml); the record `config/boards/shields/yoga3_split` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "blaiserideout-yoga-split-keyboard"
+id       = "yoga_mono"
+name     = "Yoga Mono"
+source   = "BlaiseRideout/Yoga-Split-Keyboard"
+path     = false
+stated   = "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled BlaiseRideout/Yoga-Split-Keyboard a design (seed/discoveries.toml); the record `config/boards/shields/yoga_mono` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "blaiserideout-yoga-split-keyboard"
+id       = "yoga_split"
+name     = "Yoga Split"
+source   = "BlaiseRideout/Yoga-Split-Keyboard"
+path     = false
+stated   = "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled BlaiseRideout/Yoga-Split-Keyboard a design (seed/discoveries.toml); the record `config/boards/shields/yoga_split` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "cypherico-hojicha44"
+id       = "hojicha44"
+name     = "Hojicha44"
+source   = "Cypherico/Hojicha44"
+path     = false
+stated   = "https://github.com/Cypherico/Hojicha44"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled Cypherico/Hojicha44 a design (seed/discoveries.toml); the record `firmware/boards/shields/hojicha44` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "dylanritchings-corvid"
+id       = "corvid"
+name     = "Corvid"
+source   = "DylanRitchings/corvid"
+path     = false
+stated   = "https://github.com/DylanRitchings/corvid"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled DylanRitchings/corvid a design (seed/discoveries.toml); the record `config/boards/shields/corvid` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "edtoaster-tapir"
+id       = "tapir"
+name     = "Tapir"
+source   = "EDToaster/tapir"
+path     = false
+stated   = "https://github.com/EDToaster/tapir"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled EDToaster/tapir a design (seed/discoveries.toml); the record `tapir/product/firmware/config/boards/shields/tapir` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "fbiopeningupp-corne-ulp"
+id       = "aerix_ulp"
+name     = "AERIX-ULP"
+source   = "FBIopeningUPP/corne-ulp"
+path     = false
+stated   = "https://github.com/FBIopeningUPP/corne-ulp"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled FBIopeningUPP/corne-ulp a design (seed/discoveries.toml); the record `firmware/config/boards/shields/aerix_ulp` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "koriyoshifumi-split-keyboard-jis"
+id       = "split_jis"
+name     = "Split JIS 70"
+source   = "KoriYoshifumi/split-keyboard-jis"
+path     = false
+stated   = "https://github.com/KoriYoshifumi/split-keyboard-jis"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled KoriYoshifumi/split-keyboard-jis a design (seed/discoveries.toml); the record `software/qmk/split_jis` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "wiljapa-wk42"
+id       = "wk42"
+name     = "wk42"
+source   = "Wiljapa/wk42"
+path     = false
+stated   = "https://github.com/Wiljapa/wk42"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled Wiljapa/wk42 a design (seed/discoveries.toml); the record `firmware/zmk-config/boards/shields/wk42` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "konstantindenerz-k0d3ball35"
+id       = "k0d3ball35"
+name     = "k0d3ball35"
+source   = "konstantindenerz/k0d3ball35"
+path     = false
+stated   = "https://github.com/konstantindenerz/k0d3ball35"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled konstantindenerz/k0d3ball35 a design (seed/discoveries.toml); the record `firmware/zmk-config/config/boards/shields/k0d3ball35` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "milindmadhukar-keygen"
+id       = "keygen"
+name     = "Keygen"
+source   = "milindmadhukar/keygen"
+path     = false
+stated   = "https://github.com/milindmadhukar/keygen"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled milindmadhukar/keygen a design (seed/discoveries.toml); the record `firmware/boards/shields/keygen` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "nullaroni-flatwell"
+id       = "flatwell"
+name     = "Flatwell"
+source   = "nullaroni/flatwell"
+path     = false
+stated   = "https://github.com/nullaroni/flatwell"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-22: a moderator ruled nullaroni/flatwell a design (seed/discoveries.toml); the record `firmware/boards/shields/flatwell` sits in that repo, so it is its own source."

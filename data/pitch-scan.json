@@ -77,6 +77,96 @@
   "mm": 19.0,
   "pitch": "mx_19.05"
  },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 54,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/left/yoga_left.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 27,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/mono/yoga_mono.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 54,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/right/yoga_right.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 27,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/left/yoga_3row_left.kicad_pcb": {
+  "confidence": 0.86,
+  "keys": 21,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/mono/yoga_3row_mono.kicad_pcb": {
+  "confidence": 0.86,
+  "keys": 42,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/right/yoga_3row_right.kicad_pcb": {
+  "confidence": 0.86,
+  "keys": 21,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 54,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "confidence": 0.85,
+  "keys": 27,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/left/yoga_left.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 27,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/mono/yoga_mono.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 54,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/right/yoga_right.kicad_pcb": {
+  "confidence": 0.89,
+  "keys": 27,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
+ },
  "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
   "confidence": 0.93,
   "keys": 27,
@@ -98,6 +188,12 @@
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
   "confidence": 0.94,
   "keys": 55,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "DylanRitchings/corvid\tpcb/reversible.kicad_pcb": {
+  "confidence": 0.86,
+  "keys": 35,
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
@@ -154,6 +250,18 @@
   "keys": 38,
   "mm": 17.0,
   "pitch": "choc_18x17"
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_left/left.kicad_pcb": {
+  "confidence": 0.87,
+  "keys": 30,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_right/right.kicad_pcb": {
+  "confidence": 0.97,
+  "keys": 38,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
  },
  "MangoIV/dracuLad\tkicad/split_3x.kicad_pcb": {
   "confidence": 0.83,
@@ -1685,6 +1793,12 @@
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
+ "milindmadhukar/keygen\tpcb/keygen.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 52,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
  "minibois/elixivy\tmini-eLiXiVy.kicad_pcb": {
   "confidence": 0.98,
   "keys": 56,
@@ -1834,6 +1948,12 @@
   "keys": 54,
   "mm": 19.05,
   "pitch": "mx_19.05"
+ },
+ "nullaroni/flatwell\tfab/macbook/flatwell.kicad_pcb": {
+  "confidence": 0.94,
+  "keys": 64,
+  "mm": 17.0,
+  "pitch": "choc_18x17"
  },
  "nut1414/np12\tnp12.kicad_pcb": {
   "confidence": 1.0,

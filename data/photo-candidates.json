@@ -1350,42 +1350,42 @@
     "repo": "https://github.com/bleroy/3d-junkyard",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL.jpg",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/DecenTKL.jpg",
         "alt": "",
         "path": "DecenTKL/Media/DecenTKL.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-back.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/DecenTKL-back.png",
         "alt": "",
         "path": "DecenTKL/Media/DecenTKL-back.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-front.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/DecenTKL-front.png",
         "alt": "",
         "path": "DecenTKL/Media/DecenTKL-front.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/DecenTKL-plate.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/DecenTKL-plate.png",
         "alt": "",
         "path": "DecenTKL/Media/DecenTKL-plate.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPad-back.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/NumPad-back.png",
         "alt": "",
         "path": "DecenTKL/Media/NumPad-back.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPad-front.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/NumPad-front.png",
         "alt": "",
         "path": "DecenTKL/Media/NumPad-front.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/NumPadPlate.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/NumPadPlate.png",
         "alt": "",
         "path": "DecenTKL/Media/NumPadPlate.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/main/DecenTKL/Media/atascii_font.png",
+        "url": "https://raw.githubusercontent.com/bleroy/3d-junkyard/HEAD/DecenTKL/Media/atascii_font.png",
         "alt": "",
         "path": "DecenTKL/Media/atascii_font.png"
       }
@@ -1395,84 +1395,39 @@
     "repo": "https://github.com/akyp/desire65-pcb",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/supported-layout.png",
-        "alt": "Supported Layout"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/proto1.jpg",
+        "alt": "",
+        "path": "image/proto1.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/render1.jpg",
-        "alt": "Render 1"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/proto2.jpg",
+        "alt": "",
+        "path": "image/proto2.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/render2.jpg",
-        "alt": "Render 2"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/proto3.jpg",
+        "alt": "",
+        "path": "image/proto3.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/proto1.jpg",
-        "alt": "Prototype Photo 1"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/proto4.jpg",
+        "alt": "",
+        "path": "image/proto4.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/proto2.jpg",
-        "alt": "Prototype Photo 2"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/render1.jpg",
+        "alt": "",
+        "path": "image/render1.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/proto3.jpg",
-        "alt": "Prototype Photo 3"
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/render2.jpg",
+        "alt": "",
+        "path": "image/render2.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/main/image/proto4.jpg",
-        "alt": "Prototype Photo 4"
-      }
-    ]
-  },
-  "dilemma-diy-v2": {
-    "repo": "https://github.com/Bastardkb/Dilemma",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/logo.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/1n.JPG",
-        "alt": ""
-      }
-    ]
-  },
-  "dilemma-max": {
-    "repo": "https://github.com/Bastardkb/Dilemma",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/logo.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/1n.JPG",
-        "alt": ""
-      }
-    ]
-  },
-  "dilemma-v2": {
-    "repo": "https://github.com/Bastardkb/Dilemma",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/logo.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/1n.JPG",
-        "alt": ""
-      }
-    ]
-  },
-  "dilemma-v3-hotswap": {
-    "repo": "https://github.com/Bastardkb/Dilemma",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/logo.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Bastardkb/Dilemma/main/pics/1n.JPG",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/akyp/desire65-pcb/HEAD/image/supported-layout.png",
+        "alt": "",
+        "path": "image/supported-layout.png"
       }
     ]
   },
@@ -1480,20 +1435,24 @@
     "repo": "https://github.com/coseyfannitutti/discipad",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/master/doc/images/discipad.jpeg",
-        "alt": "discipad"
+        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/HEAD/doc/images/discipad.jpeg",
+        "alt": "",
+        "path": "doc/images/discipad.jpeg"
       },
       {
-        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/master/doc/images/discipad-kicad.png",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/HEAD/doc/images/discipad-bottom.png",
+        "alt": "",
+        "path": "doc/images/discipad-bottom.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/master/doc/images/discipad-top.png",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/HEAD/doc/images/discipad-kicad.png",
+        "alt": "",
+        "path": "doc/images/discipad-kicad.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/master/doc/images/discipad-bottom.png",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/coseyfannitutti/discipad/HEAD/doc/images/discipad-top.png",
+        "alt": "",
+        "path": "doc/images/discipad-top.png"
       }
     ]
   },
@@ -1501,30 +1460,34 @@
     "repo": "https://github.com/piit79/discipad",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad.jpeg",
-        "alt": "discipad"
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/doc/images/discipad.jpeg",
+        "alt": "",
+        "path": "doc/images/discipad.jpeg"
       },
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-kicad.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-top.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/doc/images/discipad-bottom.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/plate/discipad-plate.png",
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/plate/discipad-plate.png",
         "alt": "",
         "path": "plate/discipad-plate.png"
       },
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipad/master/pro/discipad-pro.png",
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/pro/discipad-pro.png",
         "alt": "",
         "path": "pro/discipad-pro.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/doc/images/discipad-bottom.png",
+        "alt": "",
+        "path": "doc/images/discipad-bottom.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/doc/images/discipad-kicad.png",
+        "alt": "",
+        "path": "doc/images/discipad-kicad.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipad/HEAD/doc/images/discipad-top.png",
+        "alt": "",
+        "path": "doc/images/discipad-top.png"
       }
     ]
   },
@@ -1532,108 +1495,44 @@
     "repo": "https://github.com/piit79/discipline",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline.jpeg",
-        "alt": "discipline"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-kicad.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-top.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-bottom.png",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-cases.jpg",
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-cases.jpg",
         "alt": "",
         "path": "doc/images/discipline-cases.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage-crop.jpeg",
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-productpage-crop.jpeg",
         "alt": "",
         "path": "doc/images/discipline-productpage-crop.jpeg"
       },
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage.jpeg",
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-productpage.jpeg",
         "alt": "",
         "path": "doc/images/discipline-productpage.jpeg"
       },
       {
-        "url": "https://raw.githubusercontent.com/piit79/discipline/v1.5/doc/images/discipline-productpage-crop.png",
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline.jpeg",
+        "alt": "",
+        "path": "doc/images/discipline.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-bottom.png",
+        "alt": "",
+        "path": "doc/images/discipline-bottom.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-kicad.png",
+        "alt": "",
+        "path": "doc/images/discipline-kicad.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-productpage-crop.png",
         "alt": "",
         "path": "doc/images/discipline-productpage-crop.png"
-      }
-    ]
-  },
-  "dk60": {
-    "repo": "https://github.com/Dbroqua/DK60",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60-PCB.jpg",
-        "alt": "",
-        "path": "Previews/DK60-PCB.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Documentation/Teensy/ZZyF24A.jpg",
+        "url": "https://raw.githubusercontent.com/piit79/discipline/HEAD/doc/images/discipline-top.png",
         "alt": "",
-        "path": "Documentation/Teensy/ZZyF24A.jpg"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60-PCB.png",
-        "alt": "",
-        "path": "Previews/DK60-PCB.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60.png",
-        "alt": "",
-        "path": "Previews/DK60.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60TP-PCB-FRONT.png",
-        "alt": "",
-        "path": "Previews/DK60TP-PCB-FRONT.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60TP-PCB.png",
-        "alt": "",
-        "path": "Previews/DK60TP-PCB.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/DK60TP.png",
-        "alt": "",
-        "path": "Previews/DK60TP.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Previews/TP-Parts.png",
-        "alt": "",
-        "path": "Previews/TP-Parts.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Documentation/Teensy/pinout2a.png",
-        "alt": "",
-        "path": "Documentation/Teensy/pinout2a.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Dbroqua/DK60/master/Documentation/Teensy/pinout2b.png",
-        "alt": "",
-        "path": "Documentation/Teensy/pinout2b.png"
-      }
-    ]
-  },
-  "dm9records-ergoinu": {
-    "repo": "https://github.com/hsgw/ergoinu",
-    "images": [
-      {
-        "url": "https://github.com/hsgw/ergoinu/wiki/images/keyboard_top.JPG",
-        "alt": "Ergoinu"
-      },
-      {
-        "url": "https://github.com/hsgw/ergoinu/wiki/images/keyboard2.JPG",
-        "alt": "Ergoinu"
+        "path": "doc/images/discipline-top.png"
       }
     ]
   },
@@ -1641,208 +1540,64 @@
     "repo": "https://github.com/takashicompany/dogtag",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/qmk.jpg",
-        "alt": "dogtag"
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/01.jpg",
+        "alt": "",
+        "path": "images/01.jpg"
       },
       {
-        "url": "http://img.youtube.com/vi/5uZxdYJqcw4/0.jpg",
-        "alt": "alt\u8a2d\u5b9a"
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/02.jpg",
+        "alt": "",
+        "path": "images/02.jpg"
       },
       {
-        "url": "https://user-images.githubusercontent.com/4215759/200169924-44a087c9-9a74-48f8-8602-8b83d218de71.png",
-        "alt": "image"
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/03.jpg",
+        "alt": "",
+        "path": "images/03.jpg"
       },
       {
-        "url": "https://user-images.githubusercontent.com/4215759/143573907-80bfd6d5-ab7e-43f7-891c-7e50e6fe353c.png",
-        "alt": "image"
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/04.jpg",
+        "alt": "",
+        "path": "images/04.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/15.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/05.jpg",
+        "alt": "",
+        "path": "images/05.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/08.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/06.jpg",
+        "alt": "",
+        "path": "images/06.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/12.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/07.jpg",
+        "alt": "",
+        "path": "images/07.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/04.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/08.jpg",
+        "alt": "",
+        "path": "images/08.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8835.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/09.jpg",
+        "alt": "",
+        "path": "images/09.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8838.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/10.jpg",
+        "alt": "",
+        "path": "images/10.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8840.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/11.jpg",
+        "alt": "",
+        "path": "images/11.jpg"
       },
       {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8846.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8847.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8850.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8851.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8853.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8855.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8856.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8857.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8859.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8860.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8861.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8862.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8863.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8864.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8865.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8866.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8867.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8868.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_0932.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8871.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8873b.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8874.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8876.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8879.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8880.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8883.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8885.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8886.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8887.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8889.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8890.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8891.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8894.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8896.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8897.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8898.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8900.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8902.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/build/IMG_8903.jpg",
-        "alt": ""
-      },
-      {
-        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/master/images/05.jpg",
-        "alt": ""
+        "url": "https://raw.githubusercontent.com/takashicompany/dogtag/HEAD/images/12.jpg",
+        "alt": "",
+        "path": "images/12.jpg"
       }
     ]
   },
@@ -7004,6 +6759,50 @@
       {
         "url": "https://raw.githubusercontent.com/chrishoage/spleeb/main/images/cirque_bracket_6.jpg",
         "alt": "Fully assembled touchpad bracket"
+      }
+    ]
+  },
+  "split-jis": {
+    "repo": "https://github.com/KoriYoshifumi/split-keyboard-jis",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/mechanical/case/tented.png",
+        "alt": "\u30c6\u30f3\u30c6\u30a3\u30f3\u30b0\u53f0\u306b\u8f09\u305b\u305f\u5b8c\u6210\u30a4\u30e1\u30fc\u30b8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/electrical/images/left-bottom.png",
+        "alt": "",
+        "path": "electrical/images/left-bottom.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/electrical/images/left-top.png",
+        "alt": "",
+        "path": "electrical/images/left-top.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/electrical/images/right-bottom.png",
+        "alt": "",
+        "path": "electrical/images/right-bottom.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/electrical/images/right-top.png",
+        "alt": "",
+        "path": "electrical/images/right-top.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/mechanical/case/assembled.png",
+        "alt": "",
+        "path": "mechanical/case/assembled.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/mechanical/case/exploded_left.png",
+        "alt": "",
+        "path": "mechanical/case/exploded_left.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KoriYoshifumi/split-keyboard-jis/main/mechanical/case/section.png",
+        "alt": "",
+        "path": "mechanical/case/section.png"
       }
     ]
   },

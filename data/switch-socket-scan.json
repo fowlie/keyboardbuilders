@@ -116,6 +116,9 @@
  "cornia": [
   "hotswap"
  ],
+ "corvid": [
+  "hotswap"
+ ],
  "cradio": [],
  "cradio-ble": [],
  "cradio-f": [],
@@ -216,6 +219,7 @@
  "ferris-0-2-compact": [],
  "ferris-0-2-high": [],
  "ferris-0-2-mini": [],
+ "flatwell": [],
  "fnrow": [],
  "for-science": [],
  "fourier": [],
@@ -277,6 +281,10 @@
  "hotswap-rgb-dumbpad": [
   "hotswap"
  ],
+ "hotswap-smd-yoga": [],
+ "hotswap-smd-yoga-mono": [],
+ "hotswap-smd-yoga-mx": [],
+ "hotswap-smd-yoga-mx-mono": [],
  "hub20": [],
  "index-tab": [
   "hotswap"
@@ -325,6 +333,9 @@
   "hotswap"
  ],
  "keyboar-layout": [],
+ "keygen": [
+  "hotswap"
+ ],
  "kintsugi": [
   "hotswap"
  ],
@@ -598,6 +609,9 @@
  ],
  "speedo": [],
  "spleeb": [],
+ "split-jis": [
+  "hotswap"
+ ],
  "split65": [
   "hotswap"
  ],
@@ -707,6 +721,12 @@
   "hotswap"
  ],
  "yiancardesigns-gingham": [],
+ "yoga": [],
+ "yoga-3row": [],
+ "yoga-3row-mono": [],
+ "yoga-mono": [],
+ "yoga-mx": [],
+ "yoga-mx-mono": [],
  "yosino58": [],
  "yosino58-cherry": [
   "hotswap"

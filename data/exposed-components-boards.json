@@ -559,6 +559,13 @@
    "keys": 21
   }
  },
+ "corvid": {
+  "pcb/reversible.kicad_pcb": {
+   "diodes": 35,
+   "exposed": 0,
+   "keys": 35
+  }
+ },
  "cradio": {
   "34Keys/Cradio S/cradio.kicad_pcb": {
    "diodes": 0,
@@ -1081,6 +1088,13 @@
    "keys": 34
   }
  },
+ "flatwell": {
+  "fab/macbook/flatwell.kicad_pcb": {
+   "diodes": 64,
+   "exposed": 0,
+   "keys": 64
+  }
+ },
  "fnrow": {
   "fnrow/fnrow.kicad_pcb": {
    "diodes": 13,
@@ -1360,6 +1374,44 @@
    "keys": 16
   }
  },
+ "hotswap-smd-yoga": {
+  "hotswap-smd/pcb/left/yoga_left.kicad_pcb": {
+   "diodes": 29,
+   "exposed": 0,
+   "keys": 27
+  },
+  "hotswap-smd/pcb/right/yoga_right.kicad_pcb": {
+   "diodes": 29,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "hotswap-smd-yoga-mono": {
+  "hotswap-smd/pcb/mono/yoga_mono.kicad_pcb": {
+   "diodes": 54,
+   "exposed": 0,
+   "keys": 54
+  }
+ },
+ "hotswap-smd-yoga-mx": {
+  "hotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb": {
+   "diodes": 29,
+   "exposed": 0,
+   "keys": 27
+  },
+  "hotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb": {
+   "diodes": 29,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "hotswap-smd-yoga-mx-mono": {
+  "hotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+   "diodes": 54,
+   "exposed": 0,
+   "keys": 54
+  }
+ },
  "hub20": {
   "hardware/0.1/Hub20.kicad_pcb": {
    "diodes": 23,
@@ -1580,6 +1632,18 @@
    "diodes": 0,
    "exposed": 0,
    "keys": 44
+  }
+ },
+ "keygen": {
+  "pcb/keygen.kicad_pcb": {
+   "diodes": 68,
+   "exposed": 0,
+   "keys": 66
+  },
+  "pcb/plate/keygen-plate.kicad_pcb": {
+   "diodes": 0,
+   "exposed": 0,
+   "keys": 0
   }
  },
  "kintsugi": {
@@ -2849,6 +2913,18 @@
    "keys": 31
   }
  },
+ "split-jis": {
+  "electrical/kicad_left/left.kicad_pcb": {
+   "diodes": 32,
+   "exposed": 0,
+   "keys": 31
+  },
+  "electrical/kicad_right/right.kicad_pcb": {
+   "diodes": 39,
+   "exposed": 0,
+   "keys": 39
+  }
+ },
  "split65": {
   "Split65Left.kicad_pcb": {
    "diodes": 30,
@@ -3298,6 +3374,63 @@
    "diodes": 0,
    "exposed": 0,
    "keys": 0
+  }
+ },
+ "yoga": {
+  "pcb/left/yoga_left.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  },
+  "pcb/right/yoga_right.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "yoga-3row": {
+  "pcb-3row/left/yoga_3row_left.kicad_pcb": {
+   "diodes": 21,
+   "exposed": 0,
+   "keys": 21
+  },
+  "pcb-3row/right/yoga_3row_right.kicad_pcb": {
+   "diodes": 21,
+   "exposed": 0,
+   "keys": 21
+  }
+ },
+ "yoga-3row-mono": {
+  "pcb-3row/mono/yoga_3row_mono.kicad_pcb": {
+   "diodes": 42,
+   "exposed": 0,
+   "keys": 42
+  }
+ },
+ "yoga-mono": {
+  "pcb/mono/yoga_mono.kicad_pcb": {
+   "diodes": 54,
+   "exposed": 0,
+   "keys": 54
+  }
+ },
+ "yoga-mx": {
+  "pcb-mx/left/yoga_mx_left.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  },
+  "pcb-mx/right/yoga_mx_right.kicad_pcb": {
+   "diodes": 27,
+   "exposed": 0,
+   "keys": 27
+  }
+ },
+ "yoga-mx-mono": {
+  "pcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+   "diodes": 54,
+   "exposed": 0,
+   "keys": 54
   }
  },
  "yosino58": {

@@ -175,6 +175,16 @@
   "root": null,
   "stargazers_count": 22
  },
+ "BlaiseRideout/Yoga-Split-Keyboard": {
+  "archived": false,
+  "description": "A zmk powered low profile wireless columnar keyboard designed for the yoga book 9i",
+  "fork": false,
+  "full_name": "BlaiseRideout/Yoga-Split-Keyboard",
+  "parent": null,
+  "pushed_at": "2026-12-03T18:23:23Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "Cbeniaris/MagSplit": {
   "archived": false,
   "description": "Split keyboard with magnetic connectors for module attachment!",
@@ -182,6 +192,16 @@
   "full_name": "Cbeniaris/MagSplit",
   "parent": null,
   "pushed_at": "2026-12-02T04:25:28Z",
+  "root": null,
+  "stargazers_count": 0
+ },
+ "Cypherico/Hojicha44": {
+  "archived": false,
+  "description": "Open Source Split wireless columnar 44-key keyboard with a focus on sound!",
+  "fork": false,
+  "full_name": "Cypherico/Hojicha44",
+  "parent": null,
+  "pushed_at": "2026-12-21T15:10:36Z",
   "root": null,
   "stargazers_count": 0
  },
@@ -194,6 +214,26 @@
   "pushed_at": "2019-01-19T20:27:37Z",
   "root": null,
   "stargazers_count": 3
+ },
+ "DylanRitchings/corvid": {
+  "archived": false,
+  "description": "Corvid: wireless split keyboard with curved thumb fan and trackpads (ergogen, KiCad, ZMK, 3D-printed case)",
+  "fork": false,
+  "full_name": "DylanRitchings/corvid",
+  "parent": null,
+  "pushed_at": "2026-12-02T21:24:25Z",
+  "root": null,
+  "stargazers_count": 0
+ },
+ "EDToaster/tapir": {
+  "archived": false,
+  "description": null,
+  "fork": false,
+  "full_name": "EDToaster/tapir",
+  "parent": null,
+  "pushed_at": "2026-12-06T06:15:11Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "Envious-Data/Env-KB": {
   "archived": false,
@@ -245,6 +285,16 @@
   "root": null,
   "stargazers_count": 47
  },
+ "FBIopeningUPP/corne-ulp": {
+  "archived": false,
+  "description": "corne-ulp",
+  "fork": false,
+  "full_name": "FBIopeningUPP/corne-ulp",
+  "parent": null,
+  "pushed_at": "2026-12-21T15:08:31Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "FishyNavi/keyboard": {
   "archived": false,
   "description": "Cool HE keyboard i designed myself!",
@@ -284,6 +334,16 @@
   "pushed_at": "2020-02-09T16:17:30Z",
   "root": null,
   "stargazers_count": 42
+ },
+ "KoriYoshifumi/split-keyboard-jis": {
+  "archived": false,
+  "description": "HHKB\u65e5\u672c\u8a9e\u914d\u5217\u3092\u53c2\u8003\u306b\u3057\u305f\u5de6\u53f3\u5206\u5272\u30ad\u30fc\u30dc\u30fc\u30c9\u306e\u81ea\u4f5c\u8a18\u9332\uff08\u56de\u8def\u30fb\u57fa\u677f\u30fb\u30b1\u30fc\u30b9\uff09",
+  "fork": false,
+  "full_name": "KoriYoshifumi/split-keyboard-jis",
+  "parent": null,
+  "pushed_at": "2026-12-20T02:43:28Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "Ladniy/jiran": {
   "archived": false,
@@ -434,6 +494,16 @@
   "pushed_at": "2025-06-03T12:19:22Z",
   "root": null,
   "stargazers_count": 55
+ },
+ "Wiljapa/wk42": {
+  "archived": false,
+  "description": "42-key wireless Choc split keyboard with a 25 mm trackball, hi-res scroll dial and a ZMK dongle with a 1.14\" screen (v1)",
+  "fork": false,
+  "full_name": "Wiljapa/wk42",
+  "parent": null,
+  "pushed_at": "2026-12-14T22:19:44Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "abraini-nascent/battleship_gamepad": {
   "archived": false,
@@ -2564,6 +2634,16 @@
   "root": null,
   "stargazers_count": 872
  },
+ "konstantindenerz/k0d3ball35": {
+  "archived": false,
+  "description": "k0d3ball35 (kodeball35): wireless 35-key low-profile split keyboard with a 19 mm trackball in the case pocket. ZMK firmware, Choc V1 hot-swap, nice!nano v2 per half.",
+  "fork": false,
+  "full_name": "konstantindenerz/k0d3ball35",
+  "parent": null,
+  "pushed_at": "2026-11-23T10:29:08Z",
+  "root": null,
+  "stargazers_count": 4
+ },
  "kraken-jokes/pteron-pcb": {
   "archived": false,
   "description": "A continuation of FSund's pteron-keyboard project. Feel free to contribute, or use these files to make your own! Kits and PCBs are also available through my facebook page.",
@@ -2832,6 +2912,16 @@
   "pushed_at": "2019-05-02T17:20:23Z",
   "root": null,
   "stargazers_count": 21
+ },
+ "milindmadhukar/keygen": {
+  "archived": false,
+  "description": "Wireless split ergonomic keyboard: 66 keys, two knobs, two OLEDs, per-key RGB, nRF52840 SuperMini with ZMK, KiCad PCB and a 3D-printed gasket-mount case",
+  "fork": false,
+  "full_name": "milindmadhukar/keygen",
+  "parent": null,
+  "pushed_at": "2026-12-12T15:23:22Z",
+  "root": null,
+  "stargazers_count": 2
  },
  "minibois/elixivy": {
   "archived": false,
@@ -3125,6 +3215,16 @@
   "pushed_at": "2022-06-18T22:50:41Z",
   "root": null,
   "stargazers_count": 129
+ },
+ "nullaroni/flatwell": {
+  "archived": false,
+  "description": "Flat, wireless Kinesis Advantage-style keyboard with a built-in Magic Trackpad (untested v1 prototype)",
+  "fork": false,
+  "full_name": "nullaroni/flatwell",
+  "parent": null,
+  "pushed_at": "2026-11-14T00:57:27Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "nut1414/np12": {
   "archived": false,

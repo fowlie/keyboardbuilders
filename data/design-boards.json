@@ -444,6 +444,12 @@
   ],
   "repo": "vaarai/cornia"
  },
+ "corvid": {
+  "paths": [
+   "pcb/reversible.kicad_pcb"
+  ],
+  "repo": "DylanRitchings/corvid"
+ },
  "cradio": {
   "paths": [
    "34Keys/Cradio S/cradio.kicad_pcb",
@@ -841,6 +847,12 @@
   ],
   "repo": "pierrechevalier83/ferris"
  },
+ "flatwell": {
+  "paths": [
+   "fab/macbook/flatwell.kicad_pcb"
+  ],
+  "repo": "nullaroni/flatwell"
+ },
  "fnrow": {
   "paths": [
    "fnrow/fnrow.kicad_pcb"
@@ -1067,6 +1079,32 @@
   ],
   "repo": "imchipwood/dumbpad"
  },
+ "hotswap-smd-yoga": {
+  "paths": [
+   "hotswap-smd/pcb/left/yoga_left.kicad_pcb",
+   "hotswap-smd/pcb/right/yoga_right.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "hotswap-smd-yoga-mono": {
+  "paths": [
+   "hotswap-smd/pcb/mono/yoga_mono.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "hotswap-smd-yoga-mx": {
+  "paths": [
+   "hotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb",
+   "hotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "hotswap-smd-yoga-mx-mono": {
+  "paths": [
+   "hotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
  "hub20": {
   "paths": [
    "hardware/0.1/Hub20.kicad_pcb",
@@ -1230,6 +1268,13 @@
    "Splite-Keyboard-v2/Keyboar-layout.kicad_pcb"
   ],
   "repo": "ncwhale/keyboard_design"
+ },
+ "keygen": {
+  "paths": [
+   "pcb/keygen.kicad_pcb",
+   "pcb/plate/keygen-plate.kicad_pcb"
+  ],
+  "repo": "milindmadhukar/keygen"
  },
  "kintsugi": {
   "paths": [
@@ -2130,6 +2175,13 @@
   ],
   "repo": "chrishoage/spleeb"
  },
+ "split-jis": {
+  "paths": [
+   "electrical/kicad_left/left.kicad_pcb",
+   "electrical/kicad_right/right.kicad_pcb"
+  ],
+  "repo": "KoriYoshifumi/split-keyboard-jis"
+ },
  "split65": {
   "paths": [
    "Split65Left.kicad_pcb",
@@ -2486,6 +2538,45 @@
    "pcb/gingham_bottom.kicad_pcb"
   ],
   "repo": "yiancar/gingham_pcb"
+ },
+ "yoga": {
+  "paths": [
+   "pcb/left/yoga_left.kicad_pcb",
+   "pcb/right/yoga_right.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "yoga-3row": {
+  "paths": [
+   "pcb-3row/left/yoga_3row_left.kicad_pcb",
+   "pcb-3row/right/yoga_3row_right.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "yoga-3row-mono": {
+  "paths": [
+   "pcb-3row/mono/yoga_3row_mono.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "yoga-mono": {
+  "paths": [
+   "pcb/mono/yoga_mono.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "yoga-mx": {
+  "paths": [
+   "pcb-mx/left/yoga_mx_left.kicad_pcb",
+   "pcb-mx/right/yoga_mx_right.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
+ },
+ "yoga-mx-mono": {
+  "paths": [
+   "pcb-mx/mono/yoga_mx_mono.kicad_pcb"
+  ],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard"
  },
  "yosino58": {
   "paths": [

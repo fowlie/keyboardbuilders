@@ -615,6 +615,532 @@
   "switches": 4,
   "tracks": 64
  },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "bytes": 1292856,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 72,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 29,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_male": 1,
+   "ProMicro": 1,
+   "SMD_1206": 1,
+   "SW_MSK12C02": 1,
+   "THT2_P10.16": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb-mx/left/yoga_mx_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 471
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "bytes": 2411154,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 127,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 54,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 12,
+   "PG1350": 54,
+   "ProMicro": 1,
+   "SW_MSK12C02": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb-mx/mono/yoga_mx_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 54,
+  "tracks": 921
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "bytes": 1278808,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 72,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 29,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_female": 1,
+   "ProMicro": 1,
+   "SMD_1206": 1,
+   "SW_MSK12C02": 1,
+   "THT2_P10.16": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb-mx/right/yoga_mx_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 516
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/left/yoga_left.kicad_pcb": {
+  "bytes": 1306244,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 72,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 29,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_male": 1,
+   "ProMicro": 1,
+   "SMD_1206": 1,
+   "SW_MSK12C02": 1,
+   "THT2_P10.16": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb/left/yoga_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 501
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/mono/yoga_mono.kicad_pcb": {
+  "bytes": 2324182,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 127,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 54,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 12,
+   "PG1350": 54,
+   "ProMicro": 1,
+   "SW_MSK12C02": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb/mono/yoga_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 54,
+  "tracks": 1022
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\thotswap-smd/pcb/right/yoga_right.kicad_pcb": {
+  "bytes": 1345319,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 72,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_SOD-123": 29,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_female": 1,
+   "ProMicro": 1,
+   "SMD_1206": 1,
+   "SW_MSK12C02": 1,
+   "THT2_P10.16": 1,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "hotswap-smd/pcb/right/yoga_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 27,
+  "tracks": 517
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/left/yoga_3row_left.kicad_pcb": {
+  "bytes": 1119931,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 66,
+  "kind": "board",
+  "names": {
+   "D_DO-35_THT": 21,
+   "LED_D3.0mm": 3,
+   "Molex_PicoBlade_53048-0210": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 21,
+   "Pogo_2P_RA_male": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-3row/left/yoga_3row_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 412
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/mono/yoga_3row_mono.kicad_pcb": {
+  "bytes": 2010850,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 109,
+  "kind": "board",
+  "names": {
+   "D_DO-35_THT": 42,
+   "LED_D3.0mm": 3,
+   "Molex_PicoBlade_53048-0210": 1,
+   "MountingHole_M2": 12,
+   "PG1350": 42,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P2.54": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-3row/mono/yoga_3row_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 43,
+  "tracks": 685
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-3row/right/yoga_3row_right.kicad_pcb": {
+  "bytes": 1138599,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 66,
+  "kind": "board",
+  "names": {
+   "D_DO-35_THT": 21,
+   "LED_D3.0mm": 3,
+   "Molex_PicoBlade_53048-0210": 1,
+   "MountingHole_M2": 6,
+   "PG1350": 21,
+   "Pogo_2P_RA_female": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-3row/right/yoga_3row_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 456
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/left/yoga_mx_left.kicad_pcb": {
+  "bytes": 1295738,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 78,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 27,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_male": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-mx/left/yoga_mx_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 28,
+  "tracks": 469
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/mono/yoga_mx_mono.kicad_pcb": {
+  "bytes": 2371474,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 133,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 54,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 12,
+   "PG1350": 54,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P2.54": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-mx/mono/yoga_mx_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 55,
+  "tracks": 764
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-mx/right/yoga_mx_right.kicad_pcb": {
+  "bytes": 1282649,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 78,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 27,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_female": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb-mx/right/yoga_mx_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 28,
+  "tracks": 453
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-thin/left/yoga_thin_left.kicad_pcb": {
+  "bytes": 1123153,
+  "chips": [],
+  "families": [],
+  "footprints": 79,
+  "kind": "board",
+  "names": {
+   "Crystal_3215": 1,
+   "D_SOD-123": 24,
+   "JST_ACH_BM02B-ACHSS-GAN-ETF": 1,
+   "MountingHole_M2": 6,
+   "PG1316S": 21,
+   "Pogo_2P_RA_male": 1,
+   "Raytac_MDBT50Q": 1,
+   "SMD_0805": 14,
+   "SMD_0805_LED": 3,
+   "SMD_1206": 1,
+   "SOT-23": 2,
+   "SOT-23-3": 1,
+   "SWD_Header_1x04_P2.54": 1,
+   "SW_MSK12C02": 1,
+   "USB_C_C168688": 1
+  },
+  "outline": true,
+  "path": "pcb-thin/left/yoga_thin_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 812
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-thin/mono/yoga_thin_mono.kicad_pcb": {
+  "bytes": 1942015,
+  "chips": [],
+  "families": [],
+  "footprints": 123,
+  "kind": "board",
+  "names": {
+   "Crystal_3215": 1,
+   "D_SOD-123": 43,
+   "JST_ACH_BM02B-ACHSS-GAN-ETF": 1,
+   "MountingHole_M2": 12,
+   "PG1316S": 42,
+   "Raytac_MDBT50Q": 1,
+   "SMD_0805": 14,
+   "SMD_0805_LED": 3,
+   "SOT-23": 2,
+   "SOT-23-3": 1,
+   "SWD_Header_1x04_P2.54": 1,
+   "SW_MSK12C02": 1,
+   "USB_C_C168688": 1
+  },
+  "outline": true,
+  "path": "pcb-thin/mono/yoga_thin_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 42,
+  "tracks": 1212
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb-thin/right/yoga_thin_right.kicad_pcb": {
+  "bytes": 1154268,
+  "chips": [],
+  "families": [],
+  "footprints": 79,
+  "kind": "board",
+  "names": {
+   "Crystal_3215": 1,
+   "D_SOD-123": 24,
+   "JST_ACH_BM02B-ACHSS-GAN-ETF": 1,
+   "MountingHole_M2": 6,
+   "PG1316S": 21,
+   "Pogo_2P_RA_female": 1,
+   "Raytac_MDBT50Q": 1,
+   "SMD_0805": 14,
+   "SMD_0805_LED": 3,
+   "SMD_1206": 1,
+   "SOT-23": 2,
+   "SOT-23-3": 1,
+   "SWD_Header_1x04_P2.54": 1,
+   "SW_MSK12C02": 1,
+   "USB_C_C168688": 1
+  },
+  "outline": true,
+  "path": "pcb-thin/right/yoga_thin_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 908
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/left/yoga_left.kicad_pcb": {
+  "bytes": 1278842,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 78,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 27,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_male": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb/left/yoga_left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 28,
+  "tracks": 457
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/mono/yoga_mono.kicad_pcb": {
+  "bytes": 2305406,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 133,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 54,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 12,
+   "PG1350": 54,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P2.54": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb/mono/yoga_mono.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 55,
+  "tracks": 726
+ },
+ "BlaiseRideout/Yoga-Split-Keyboard\tpcb/right/yoga_right.kicad_pcb": {
+  "bytes": 1314475,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 78,
+  "kind": "board",
+  "names": {
+   "Battery_Pads": 1,
+   "D_DO-35_THT": 27,
+   "LED_D3.0mm": 3,
+   "MountingHole_M2": 6,
+   "PG1350": 27,
+   "Pogo_2P_RA_female": 1,
+   "ProMicro": 1,
+   "SW_OS102011MA1Q_THT": 1,
+   "THT2_P10.16": 3,
+   "THT2_P2.54": 1,
+   "THT2_P5.08": 1,
+   "THT2_P7.62": 3,
+   "USB_Wire_Pads_1x04": 2,
+   "nice_view": 1
+  },
+  "outline": true,
+  "path": "pcb/right/yoga_right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 28,
+  "tracks": 462
+ },
  "Cbeniaris/MagSplit\tmain/magSplitMain/MagSplitMain.kicad_pcb": {
   "bytes": 1003640,
   "chips": [],
@@ -735,6 +1261,148 @@
   "switches": 12,
   "tracks": 259
  },
+ "Cypherico/Hojicha44\thardware/pcb/integrated/kicad/Hojicha44-Integrated-Left.kicad_pcb": {
+  "bytes": 1285550,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 91,
+  "kind": "board",
+  "names": {
+   "Integrated:C_0603_1608Metric": 10,
+   "Integrated:D_SOD-123": 21,
+   "Integrated:D_SOD-323": 1,
+   "Integrated:Fiducial_1mm_Mask3mm": 3,
+   "Integrated:Fuse_1206_3216Metric": 1,
+   "Integrated:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal": 1,
+   "Integrated:L_Murata_DFE201610P": 1,
+   "Integrated:MountingHole_3.2mm_M3": 2,
+   "Integrated:Nexperia_CFP3_SOD-123W": 1,
+   "Integrated:R_0603_1608Metric": 10,
+   "Integrated:R_2010_5025Metric": 1,
+   "Integrated:Raytac_MDBT50Q": 1,
+   "Integrated:RotaryEncoder_Elma_E33-VT6C2-M45T": 1,
+   "Integrated:SOT-23": 2,
+   "Integrated:SOT-323_SC-70": 1,
+   "Integrated:SOT-666": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u": 18,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb18_L": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb19_L": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb20_L": 1,
+   "Integrated:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm": 1,
+   "Integrated:TSOT-23-8": 1,
+   "Integrated:TestPoint_Pad_D1.0mm": 8,
+   "Integrated:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal": 1,
+   "Integrated:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm": 1
+  },
+  "outline": true,
+  "path": "hardware/pcb/integrated/kicad/Hojicha44-Integrated-Left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 937
+ },
+ "Cypherico/Hojicha44\thardware/pcb/integrated/kicad/Hojicha44-Integrated-Right.kicad_pcb": {
+  "bytes": 1245547,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 91,
+  "kind": "board",
+  "names": {
+   "Integrated:C_0603_1608Metric": 10,
+   "Integrated:D_SOD-123": 21,
+   "Integrated:D_SOD-323": 1,
+   "Integrated:Fiducial_1mm_Mask3mm": 3,
+   "Integrated:Fuse_1206_3216Metric": 1,
+   "Integrated:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal": 1,
+   "Integrated:L_Murata_DFE201610P": 1,
+   "Integrated:MountingHole_3.2mm_M3": 2,
+   "Integrated:Nexperia_CFP3_SOD-123W": 1,
+   "Integrated:R_0603_1608Metric": 10,
+   "Integrated:R_2010_5025Metric": 1,
+   "Integrated:Raytac_MDBT50Q": 1,
+   "Integrated:RotaryEncoder_Elma_E33-VT6C2-M45T": 1,
+   "Integrated:SOT-23": 2,
+   "Integrated:SOT-323_SC-70": 1,
+   "Integrated:SOT-666": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u": 18,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb18_R": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb19_R": 1,
+   "Integrated:SW_Hotswap_Kailh_Choc_V1_1.00u_Thumb20_R": 1,
+   "Integrated:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm": 1,
+   "Integrated:TSOT-23-8": 1,
+   "Integrated:TestPoint_Pad_D1.0mm": 8,
+   "Integrated:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal": 1,
+   "Integrated:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm": 1
+  },
+  "outline": true,
+  "path": "hardware/pcb/integrated/kicad/Hojicha44-Integrated-Right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 696
+ },
+ "Cypherico/Hojicha44\thardware/pcb/kicad/Hojicha44-Left.kicad_pcb": {
+  "bytes": 647203,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 60,
+  "kind": "board",
+  "names": {
+   "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm": 1,
+   "Capacitor_SMD:C_0603_1608Metric": 1,
+   "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal": 1,
+   "Diode_SMD:D_SOD-123": 21,
+   "Fiducial:Fiducial_1mm_Mask3mm": 3,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "Hojicha44:RotaryEncoder_Elma_E33-VT6C2-M45T": 1,
+   "Hojicha44:SW_Hotswap_Kailh_Choc_V1_1.00u": 21,
+   "Hojicha44:Socket_Strips_2x12_P2.54mm_NiceNano": 1,
+   "MountingHole:MountingHole_3.2mm_M3": 2,
+   "Package_TO_SOT_SMD:SOT-23": 4,
+   "Resistor_SMD:R_0603_1608Metric": 3
+  },
+  "outline": true,
+  "path": "hardware/pcb/kicad/Hojicha44-Left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 380
+ },
+ "Cypherico/Hojicha44\thardware/pcb/kicad/Hojicha44-Right.kicad_pcb": {
+  "bytes": 636454,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 60,
+  "kind": "board",
+  "names": {
+   "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm": 1,
+   "Capacitor_SMD:C_0603_1608Metric": 1,
+   "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal": 1,
+   "Diode_SMD:D_SOD-123": 21,
+   "Fiducial:Fiducial_1mm_Mask3mm": 3,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "Hojicha44:RotaryEncoder_Elma_E33-VT6C2-M45T": 1,
+   "Hojicha44:SW_Hotswap_Kailh_Choc_V1_1.00u": 21,
+   "Hojicha44:Socket_Strips_2x12_P2.54mm_NiceNano": 1,
+   "MountingHole:MountingHole_3.2mm_M3": 2,
+   "Package_TO_SOT_SMD:SOT-23": 4,
+   "Resistor_SMD:R_0603_1608Metric": 3
+  },
+  "outline": true,
+  "path": "hardware/pcb/kicad/Hojicha44-Right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 22,
+  "tracks": 308
+ },
  "Dbroqua/DK60\tDK60/Kicad/DK60.kicad_pcb": {
   "bytes": 886958,
   "chips": [
@@ -776,6 +1444,122 @@
   "plate_footprints": 0,
   "switches": 81,
   "tracks": 1085
+ },
+ "DylanRitchings/corvid\tpcb/reversible.kicad_pcb": {
+  "bytes": 537654,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 88,
+  "kind": "board",
+  "names": {
+   "ComboDiode": 35,
+   "E73:SPDT_C128955": 2,
+   "E73:SW_TACT_ALPS_SKQGABE010": 2,
+   "JST_PH_S2B-PH-K_Reversible": 1,
+   "MX_Hotswap_Reversible": 35,
+   "MountingHole_M2_Pad": 6,
+   "NiceNano_Reversible": 1,
+   "OLED_Header_Reversible": 1,
+   "R_0805_Reversible": 2,
+   "TPS43_Header_Reversible": 1,
+   "lib:Jumper": 2
+  },
+  "outline": true,
+  "path": "pcb/reversible.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 35,
+  "tracks": 1331
+ },
+ "EDToaster/tapir\ttapir/product/electronics/left/tapir-left.kicad_pcb": {
+  "bytes": 909026,
+  "chips": [
+   "nrf52840"
+  ],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 55,
+  "kind": "board",
+  "names": {
+   "Tapir:Choc_PG1350": 21,
+   "Tapir:D_SOD-323": 24,
+   "Tapir:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal": 1,
+   "Tapir:M2_Carrier_Mount": 4,
+   "Tapir:SW_SPDT_PCM12": 1,
+   "Tapir:SW_SPST_PTS810": 3,
+   "Tapir:XIAO-nRF52840-Plus-SMD": 1
+  },
+  "outline": true,
+  "path": "tapir/product/electronics/left/tapir-left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 445
+ },
+ "EDToaster/tapir\ttapir/product/electronics/right/tapir-right.kicad_pcb": {
+  "bytes": 955822,
+  "chips": [
+   "nrf52840"
+  ],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 56,
+  "kind": "board",
+  "names": {
+   "Tapir:C_0603_1608Metric": 2,
+   "Tapir:Choc_PG1350": 21,
+   "Tapir:D_SOD-323": 21,
+   "Tapir:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal": 1,
+   "Tapir:M2_Carrier_Mount": 4,
+   "Tapir:R_0603_1608Metric": 3,
+   "Tapir:SOT-23-6": 1,
+   "Tapir:SW_SPDT_PCM12": 1,
+   "Tapir:Sprintek_Host_Wires": 1,
+   "Tapir:XIAO-nRF52840-Plus-SMD": 1
+  },
+  "outline": true,
+  "path": "tapir/product/electronics/right/tapir-right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 392
+ },
+ "EDToaster/tapir\ttmr-half/coupon/tmr-coupon.kicad_pcb": {
+  "bytes": 1223487,
+  "chips": [],
+  "families": [],
+  "footprints": 92,
+  "kind": "board",
+  "names": {
+   "TmrHalf:C_0603_1608Metric": 26,
+   "TmrHalf:C_0805_2012Metric": 1,
+   "TmrHalf:C_1206_3216Metric": 2,
+   "TmrHalf:Fiducial_1mm_Mask2mm": 3,
+   "TmrHalf:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal": 1,
+   "TmrHalf:LED_KENTO_KT-0603R": 1,
+   "TmrHalf:MountingHole_M2_NPTH": 4,
+   "TmrHalf:PinHeader_1x02_P2.54mm": 1,
+   "TmrHalf:PinHeader_1x10_P2.54mm": 1,
+   "TmrHalf:ProMicro_nRF52840_THT": 1,
+   "TmrHalf:RGB_SK6812MINI_E_Reverse": 6,
+   "TmrHalf:R_0603_1608Metric": 25,
+   "TmrHalf:R_0805_2012Metric": 1,
+   "TmrHalf:SOT-23": 4,
+   "TmrHalf:SOT-23-3_DBZ_Coupon": 6,
+   "TmrHalf:SSOP-24_5.3x8.2mm_P0.65mm": 2,
+   "TmrHalf:SW_Gateron_LP_Magnetic_KS-33D": 6,
+   "TmrHalf:SW_SPDT_CK_PCM12SMTR": 1
+  },
+  "outline": true,
+  "path": "tmr-half/coupon/tmr-coupon.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 6,
+  "tracks": 737
  },
  "Envious-Data/Env-KB\tKiCad Files/BackplatePCB/ENV_KB_BACKPLATE.kicad_pcb": {
   "bytes": 152068,
@@ -1124,6 +1908,41 @@
   "plate_footprints": 0,
   "switches": 24,
   "tracks": 310
+ },
+ "FBIopeningUPP/corne-ulp\thardware/split/split.kicad_pcb": {
+  "bytes": 6120184,
+  "chips": [],
+  "families": [
+   "MX"
+  ],
+  "footprints": 154,
+  "kind": "board",
+  "names": {
+   "Capacitor_SMD:C_0402_1005Metric": 6,
+   "Capacitor_SMD:C_0603_1608Metric": 10,
+   "Corne_ULP:CAP-SMD_L1.6-W0.8-RD": 2,
+   "Corne_ULP:Cherry_ULP_SMD": 42,
+   "Corne_ULP:FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH": 2,
+   "Corne_ULP:OSC-SMD_4P-L3.2-W1.5": 2,
+   "Corne_ULP:Panel_MouseBite_5x0.6_P0.95": 8,
+   "Corne_ULP:SOD-323_L1.7-W1.3-LS2.7-RD": 2,
+   "Corne_ULP:SOD-523_L1.2-W0.8-LS1.6-RD": 42,
+   "Corne_ULP:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR": 2,
+   "Corne_ULP:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL": 2,
+   "Corne_ULP:USB-C-SMD_SHOU_TYPE-C-16P-CB1.6": 2,
+   "Corne_ULP:WIRELM-SMD_E73-2G4M08S1C": 2,
+   "PCM_Resistor_SMD_AKL:R_0402_1005Metric": 6,
+   "Package_TO_SOT_SMD:SOT-23-5": 2,
+   "Resistor_SMD:R_0402_1005Metric": 8,
+   "TestPoint:TestPoint_Pad_D1.5mm": 10,
+   "TestPoint:TestPoint_Pad_D2.0mm": 4
+  },
+  "outline": true,
+  "path": "hardware/split/split.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 42,
+  "tracks": 1922
  },
  "FishyNavi/keyboard\tpcb/keyboard.kicad_pcb": {
   "bytes": 2360500,
@@ -1482,6 +2301,58 @@
   "path": "TopPlate/Manta60_Top.kicad_pcb",
   "plate_footprints": 0,
   "switches": 0
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_left/left.kicad_pcb": {
+  "bytes": 1415132,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 75,
+  "kind": "board",
+  "names": {
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1,
+   "Diode_SMD:D_SOD-123": 32,
+   "MountingHole:MountingHole_2.2mm_M2": 8,
+   "Resistor_SMD:R_0805_2012Metric": 2,
+   "split_kbd:MX_Hotswap_1u": 30,
+   "split_kbd:MX_Hotswap_2u_Stab": 1,
+   "split_kbd:RP2040-Zero": 1
+  },
+  "outline": true,
+  "path": "electrical/kicad_left/left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 31,
+  "tracks": 893
+ },
+ "KoriYoshifumi/split-keyboard-jis\telectrical/kicad_right/right.kicad_pcb": {
+  "bytes": 1681228,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 91,
+  "kind": "board",
+  "names": {
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1,
+   "Diode_SMD:D_SOD-123": 39,
+   "MountingHole:MountingHole_2.2mm_M2": 9,
+   "Resistor_SMD:R_0805_2012Metric": 2,
+   "split_kbd:MX_Hotswap_1u": 38,
+   "split_kbd:MX_Hotswap_ISOEnter_Stab": 1,
+   "split_kbd:RP2040-Zero": 1
+  },
+  "outline": true,
+  "path": "electrical/kicad_right/right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 39,
+  "tracks": 1053
  },
  "Maka8295/lazydragon64\tlazydragon64.kicad_pcb": {
   "bytes": 6640033,
@@ -3484,6 +4355,54 @@
   "path": "Little Big Scroll 6/v1.1.1/Rear Plate/Little Big Scroll 6 - Rear Plate.kicad_pcb",
   "plate_footprints": 0,
   "switches": 0
+ },
+ "Wiljapa/wk42\tpcb/wk42_L.kicad_pcb": {
+  "bytes": 656791,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 49,
+  "kind": "board",
+  "names": {
+   "Choc_V1V2_Hotswap": 21,
+   "D_SOD-123": 22,
+   "JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal": 1,
+   "MountingHole_2.2mm_M2": 2,
+   "Roller_EVQWGD001": 1,
+   "SW_SPDT_PCM12": 1,
+   "XIAO_nRF52840_SMD_BatHoles": 1
+  },
+  "outline": true,
+  "path": "pcb/wk42_L.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 503
+ },
+ "Wiljapa/wk42\tpcb/wk42_R.kicad_pcb": {
+  "bytes": 984227,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 51,
+  "kind": "board",
+  "names": {
+   "Choc_V1V2_Hotswap": 21,
+   "D_SOD-123": 21,
+   "JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal": 1,
+   "MountingHole_2.2mm_M2": 5,
+   "PinHeader_1x06_P2.54mm_Vertical": 1,
+   "SW_SPDT_PCM12": 1,
+   "XIAO_nRF52840_SMD_BatHoles": 1
+  },
+  "outline": true,
+  "path": "pcb/wk42_R.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 21,
+  "tracks": 533
  },
  "adpenrose/kintsugi_keeb\tkintsugi.kicad_pcb": {
   "bytes": 1718233,
@@ -20592,6 +21511,59 @@
   "switches": 193,
   "tracks": 3305
  },
+ "konstantindenerz/k0d3ball35\thardware/left-pcb/k0d3ball35-left.kicad_pcb": {
+  "bytes": 1172425,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 55,
+  "kind": "board",
+  "names": {
+   "k0d3ball35:BatteryPads_2x1.8mm_P2.54mm": 1,
+   "k0d3ball35:D_SOD-123_reversible": 18,
+   "k0d3ball35:JST_PH_S2B-PH-SM4-TB_reversible": 1,
+   "k0d3ball35:MountingHole_2.2mm": 5,
+   "k0d3ball35:SW_Choc_V1_HS_reversible": 18,
+   "k0d3ball35:SW_SPDT_MSK12C02_reversible": 1,
+   "k0d3ball35:SW_SPST_EVQP7A_reversible": 1,
+   "k0d3ball35:TestPad_1.5mm": 9,
+   "k0d3ball35:nice_nano_v2_THT": 1
+  },
+  "outline": true,
+  "path": "hardware/left-pcb/k0d3ball35-left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 18,
+  "tracks": 805
+ },
+ "konstantindenerz/k0d3ball35\thardware/right-pcb/k0d3ball35-right.kicad_pcb": {
+  "bytes": 1055838,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 50,
+  "kind": "board",
+  "names": {
+   "k0d3ball35:BatteryPads_2x1.8mm_P2.54mm": 1,
+   "k0d3ball35:D_SOD-123_reversible": 17,
+   "k0d3ball35:FPC_0.5mm_6P_FH12-6S_top": 1,
+   "k0d3ball35:JST_PH_S2B-PH-SM4-TB_reversible": 1,
+   "k0d3ball35:MountingHole_2.2mm": 5,
+   "k0d3ball35:SW_Choc_V1_HS_reversible": 17,
+   "k0d3ball35:SW_SPDT_MSK12C02_reversible": 1,
+   "k0d3ball35:SW_SPST_EVQP7A_reversible": 1,
+   "k0d3ball35:TestPad_1.5mm": 5,
+   "k0d3ball35:nice_nano_v2_THT": 1
+  },
+  "outline": true,
+  "path": "hardware/right-pcb/k0d3ball35-right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 17,
+  "tracks": 746
+ },
  "kraken-jokes/pteron-pcb\tKiCAD and GERBER/EXPERIMENTAL/Pteron56v04-NN-palm-E.kicad_pcb": {
   "bytes": 1009494,
   "chips": [],
@@ -22182,6 +23154,61 @@
   "switches": 4,
   "tracks": 378
  },
+ "milindmadhukar/keygen\tpcb/keygen.kicad_pcb": {
+  "bytes": 8878277,
+  "chips": [
+   "nrf52840"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 318,
+  "kind": "board",
+  "names": {
+   "Button_Switch_THT:SW_PUSH_6mm_H5mm": 2,
+   "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder": 68,
+   "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder": 8,
+   "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal": 2,
+   "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical": 2,
+   "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Horizontal": 2,
+   "Inductor_SMD:L_1210_3225Metric_Pad1.42x2.65mm_HandSolder": 2,
+   "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount": 66,
+   "MountingHole:MountingHole_2.2mm_M2": 10,
+   "Package_TO_SOT_SMD:SOT-23": 2,
+   "Package_TO_SOT_SMD:SOT-23-5_HandSoldering": 2,
+   "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder": 2,
+   "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder": 8,
+   "keygen:D_SOD-123_HandSolder": 68,
+   "keygen:EC11_Case_Mount": 2,
+   "keygen:SOT-563_HandSolder": 2,
+   "keygen:SW_MX_HS_CPG151101S11_1.25u": 14,
+   "keygen:SW_MX_HS_CPG151101S11_1u": 52,
+   "keygen:SW_SK12D07VG5": 2,
+   "keygen:nice_nano_H_USBup": 2
+  },
+  "outline": true,
+  "path": "pcb/keygen.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 68,
+  "tracks": 3243
+ },
+ "milindmadhukar/keygen\tpcb/plate/keygen-plate.kicad_pcb": {
+  "bytes": 153433,
+  "chips": [],
+  "families": [],
+  "footprints": 10,
+  "kind": "no-switch",
+  "names": {
+   "MountingHole:MountingHole_2.2mm_M2": 10
+  },
+  "outline": true,
+  "path": "pcb/plate/keygen-plate.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 0,
+  "tracks": 0
+ },
  "minibois/elixivy\tmini-eLiXiVy.kicad_pcb": {
   "bytes": 1936275,
   "chips": [
@@ -23721,6 +24748,30 @@
   "path": "basketweave_plate/basketweave_plate.kicad_pcb",
   "plate_footprints": 0,
   "switches": 0
+ },
+ "nullaroni/flatwell\tfab/macbook/flatwell.kicad_pcb": {
+  "bytes": 683658,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 139,
+  "kind": "board",
+  "names": {
+   "D_SOD-123": 64,
+   "E73:SPDT_C128955": 1,
+   "E73:SW_TACT_ALPS_SKQGABE010": 1,
+   "JST_PH_S2B-PH-K_02x2.00mm_Angled": 1,
+   "MountingHole_M3": 7,
+   "PG1350": 64,
+   "nice_nano": 1
+  },
+  "outline": true,
+  "path": "fab/macbook/flatwell.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 64,
+  "tracks": 1325
  },
  "nut1414/np12\tnp12.kicad_pcb": {
   "bytes": 167302,

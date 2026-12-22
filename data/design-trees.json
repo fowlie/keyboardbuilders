@@ -233,6 +233,9 @@
   "qmk",
   "qmk"
  ],
+ "corvid": [
+  "dylanritchings-corvid"
+ ],
  "cradio": [
   "qmk"
  ],
@@ -426,6 +429,9 @@
  "ferris-0-2-mini": [
   "qmk"
  ],
+ "flatwell": [
+  "nullaroni-flatwell"
+ ],
  "fnrow": [
   "qmk"
  ],
@@ -532,6 +538,20 @@
  "hotswap-rgb-dumbpad": [
   "qmk"
  ],
+ "hotswap-smd-yoga": [
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "hotswap-smd-yoga-mono": [
+  "blaiserideout-yoga-split-keyboard",
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "hotswap-smd-yoga-mx": [
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "hotswap-smd-yoga-mx-mono": [
+  "blaiserideout-yoga-split-keyboard",
+  "blaiserideout-yoga-split-keyboard"
+ ],
  "hub20": [
   "qmk"
  ],
@@ -610,6 +630,9 @@
  ],
  "keyboar-layout": [
   "qmk"
+ ],
+ "keygen": [
+  "milindmadhukar-keygen"
  ],
  "kintsugi": [
   "qmk"
@@ -1044,6 +1067,9 @@
  "spleeb": [
   "qmk"
  ],
+ "split-jis": [
+  "koriyoshifumi-split-keyboard-jis"
+ ],
  "split65": [
   "qmk",
   "qmk"
@@ -1220,6 +1246,27 @@
  ],
  "yiancardesigns-gingham": [
   "qmk"
+ ],
+ "yoga": [
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "yoga-3row": [
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "yoga-3row-mono": [
+  "blaiserideout-yoga-split-keyboard",
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "yoga-mono": [
+  "blaiserideout-yoga-split-keyboard",
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "yoga-mx": [
+  "blaiserideout-yoga-split-keyboard"
+ ],
+ "yoga-mx-mono": [
+  "blaiserideout-yoga-split-keyboard",
+  "blaiserideout-yoga-split-keyboard"
  ],
  "yosino58": [
   "qmk"

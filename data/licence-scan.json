@@ -220,6 +220,12 @@
   "status": "ok",
   "truncated": false
  },
+ "BlaiseRideout/Yoga-Split-Keyboard": {
+  "files": [],
+  "repo": "BlaiseRideout/Yoga-Split-Keyboard",
+  "status": "ok",
+  "truncated": false
+ },
  "Cbeniaris/MagSplit": {
   "files": [
    {
@@ -234,6 +240,20 @@
   "status": "ok",
   "truncated": false
  },
+ "Cypherico/Hojicha44": {
+  "files": [
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "Cypherico/Hojicha44",
+  "status": "ok",
+  "truncated": false
+ },
  "Dbroqua/DK60": {
   "files": [
    {
@@ -245,6 +265,40 @@
    }
   ],
   "repo": "Dbroqua/DK60",
+  "status": "ok",
+  "truncated": false
+ },
+ "DylanRitchings/corvid": {
+  "files": [],
+  "repo": "DylanRitchings/corvid",
+  "status": "ok",
+  "truncated": false
+ },
+ "EDToaster/tapir": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-2.0",
+    "path": "tapir/product/firmware/licenses/COPYING.GPL2",
+    "root": false,
+    "vendored": false
+   },
+   {
+    "first_line": "The newlib subdirectory is a collection of software from several sources.",
+    "licence": "BSD-3-Clause",
+    "path": "tapir/product/firmware/licenses/COPYING.NEWLIB",
+    "root": false,
+    "vendored": false
+   },
+   {
+    "first_line": "Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/",
+    "licence": "unclassified",
+    "path": "tapir/product/firmware/licenses/COPYING.picolibc",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "EDToaster/tapir",
   "status": "ok",
   "truncated": false
  },
@@ -325,6 +379,20 @@
   "status": "ok",
   "truncated": false
  },
+ "FBIopeningUPP/corne-ulp": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "lib/LICENSE-Cherry_MX_ULP.txt",
+    "root": false,
+    "vendored": true
+   }
+  ],
+  "repo": "FBIopeningUPP/corne-ulp",
+  "status": "ok",
+  "truncated": false
+ },
  "FishyNavi/keyboard": {
   "files": [
    {
@@ -378,6 +446,27 @@
    }
   ],
   "repo": "KamoNanban/Manta60",
+  "status": "ok",
+  "truncated": false
+ },
+ "KoriYoshifumi/split-keyboard-jis": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-2.0",
+    "path": "software/qmk/LICENSE",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "KoriYoshifumi/split-keyboard-jis",
   "status": "ok",
   "truncated": false
  },
@@ -600,6 +689,34 @@
    }
   ],
   "repo": "TweetyDaBird/Little-Big-Scroll",
+  "status": "ok",
+  "truncated": false
+ },
+ "Wiljapa/wk42": {
+  "files": [
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE-HARDWARE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE-SOFTWARE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "Copyright 2024 Google LLC",
+    "licence": "Apache-2.0",
+    "path": "firmware/modules/paw3222-wk42/LICENSE",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "Wiljapa/wk42",
   "status": "ok",
   "truncated": false
  },
@@ -3596,6 +3713,27 @@
   "status": "ok",
   "truncated": false
  },
+ "konstantindenerz/k0d3ball35": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "Copyright (c) 2026 Konstantin Denerz",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE-HARDWARE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "konstantindenerz/k0d3ball35",
+  "status": "ok",
+  "truncated": false
+ },
  "kraken-jokes/pteron-pcb": {
   "files": [
    {
@@ -3936,6 +4074,12 @@
  "maxr1998/pulse_4k": {
   "files": [],
   "repo": "maxr1998/pulse_4k",
+  "status": "ok",
+  "truncated": false
+ },
+ "milindmadhukar/keygen": {
+  "files": [],
+  "repo": "milindmadhukar/keygen",
   "status": "ok",
   "truncated": false
  },
@@ -4402,6 +4546,12 @@
    }
   ],
   "repo": "null-ll/basketweave",
+  "status": "ok",
+  "truncated": false
+ },
+ "nullaroni/flatwell": {
+  "files": [],
+  "repo": "nullaroni/flatwell",
   "status": "ok",
   "truncated": false
  },

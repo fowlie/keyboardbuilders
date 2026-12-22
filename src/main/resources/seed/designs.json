@@ -6685,6 +6685,76 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Corvid",
+  "slug": "corvid",
+  "sources": [
+   "https://github.com/DylanRitchings/corvid"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "corvid"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "passive"
+   ],
+   "tier": "smd_passive"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 6,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "display"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "arrowKeys": false,
+  "pcbFiles": "source"
+ },
+ {
   "name": "cradio",
   "slug": "cradio",
   "sources": [
@@ -11994,6 +12064,69 @@
   "family": "Ferris"
  },
  {
+  "name": "Flatwell",
+  "slug": "flatwell",
+  "sources": [
+   "https://github.com/nullaroni/flatwell"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "flatwell"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 64
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 10,
+   "cols": 7,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "pcbFiles": "source"
+ },
+ {
   "name": "fnrow",
   "slug": "fnrow",
   "sources": [
@@ -15309,6 +15442,308 @@
   "pcbFiles": "source"
  },
  {
+  "name": "hotswap smd yoga",
+  "slug": "hotswap-smd-yoga",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "hotswap smd yoga mono",
+  "slug": "hotswap-smd-yoga-mono",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_mono"
+   },
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "hotswap smd yoga mx",
+  "slug": "hotswap-smd-yoga-mx",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "hotswap smd yoga mx mono",
+  "slug": "hotswap-smd-yoga-mx-mono",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_mono"
+   },
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
   "name": "Hub20",
   "slug": "hub20",
   "sources": [
@@ -17626,6 +18061,75 @@
    "heightMm": 152.54,
    "copperLayers": 2
   },
+  "pcbFiles": "source"
+ },
+ {
+  "name": "Keygen",
+  "slug": "keygen",
+  "sources": [
+   "https://github.com/milindmadhukar/keygen"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "keygen"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 68
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "ic",
+    "led"
+   ],
+   "tier": "smd_hand"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 7,
+   "diodes": "col_to_row"
+  },
+  "extensions": [
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false,
   "pcbFiles": "source"
  },
  {
@@ -30281,6 +30785,79 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Split JIS 70",
+  "slug": "split-jis",
+  "sources": [
+   "https://github.com/KoriYoshifumi/split-keyboard-jis"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "split_jis",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 70
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rp2040_zero"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": [
+    "usb_c"
+   ]
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 8,
+   "diodes": "row_to_col"
+  },
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "pcbFiles": "source"
+ },
+ {
   "name": "Split65",
   "slug": "split65",
   "sources": [
@@ -35300,6 +35877,471 @@
   "functionRow": false,
   "arrowKeys": false,
   "layoutSize": "60",
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga",
+  "slug": "yoga",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga 3row",
+  "slug": "yoga-3row",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga3_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 42
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 4,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": false,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga 3row mono",
+  "slug": "yoga-3row-mono",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga3_mono"
+   },
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga3_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 42
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 4,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": false,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga mono",
+  "slug": "yoga-mono",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_mono"
+   },
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "choc_18x17",
+   "mm": 17.0
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga mx",
+  "slug": "yoga-mx",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "yoga mx mono",
+  "slug": "yoga-mx-mono",
+  "sources": [
+   "https://github.com/BlaiseRideout/Yoga-Split-Keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_mono"
+   },
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "yoga_split"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 54
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "diode",
+    "led",
+    "other"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [],
+   "firmware": [],
+   "documentation": []
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 5,
+   "cols": 6,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "solder"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": true,
+  "functionRow": false,
+  "arrowKeys": false,
+  "thumbKeys": 3,
   "pcbFiles": "source"
  },
  {
