@@ -413,3 +413,25 @@ repo = "arfanbabaucoder/Herox"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-21"
+
+[[entry]]
+repo = "avikrathiii777/Me-board"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "avishgoyal/guillotine"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "baalsmn/kbd-workshop"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "bhadkamkar9snehil/Sofpad"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
