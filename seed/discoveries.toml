@@ -435,3 +435,42 @@ repo = "bhadkamkar9snehil/Sofpad"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-21"
+
+[[entry]]
+repo = "BillyLjm/splay-kb"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "BraedenMarchant/hexpad"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "BrunoGG69/Custom-Keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "beta0011/kohaku30-lp"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "bkozan21/calico-keyboard"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "carrefinho/transporter"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "cheuksing/flexcut-split-keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
