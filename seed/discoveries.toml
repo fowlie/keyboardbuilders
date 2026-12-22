@@ -379,3 +379,37 @@ moderator = "fowlie"
 repo = "KoriYoshifumi/split-keyboard-jis"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "Adnanosman9/Bouncy-bean"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "alexanderkin/mechanical_keyboard"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "andy778/corne-reversible"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "ankitanandchoudhary2006-eng/Keyboard"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "anventia/Mechanical-Keyboards"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "arfanbabaucoder/Herox"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
