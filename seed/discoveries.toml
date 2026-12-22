@@ -474,3 +474,35 @@ repo = "cheuksing/flexcut-split-keyboard"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-21"
+
+[[entry]]
+repo = "Ocelot08/gojboard52-hardware"
+verdict = "design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Oreek/meowboard-v2"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "Petrosz007/pandi-dasbob"
+verdict = "not_design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "Zhurik/volucris"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-21"
+
+[[entry]]
+repo = "pekkaiscool/sprintboard"
+verdict = "not_design"
+moderator = "fowlie"
+
+[[entry]]
+repo = "r3z4dotnet/absolute-keyboard-v1"
+verdict = "design"
+moderator = "fowlie"
