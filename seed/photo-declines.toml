@@ -454,3 +454,9 @@ slug = "split-jis"
 verdict = "none"
 images = "b9f6a7b9f981"
 moderator = "fowlie"
+
+[[entry]]
+slug = "worxboard-ergo-choc"
+verdict = "none"
+images = "fc19f0b72404"
+moderator = "fowlie"
