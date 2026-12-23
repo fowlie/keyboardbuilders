@@ -549,6 +549,16 @@
   ]
  },
  {
+  "slug": "calico",
+  "hardest": "through_hole",
+  "driven_by": [
+   "connector"
+  ],
+  "footprints": [
+   "pinheader_1x03_p2.54mm_vertical"
+  ]
+ },
+ {
   "slug": "cantor",
   "hardest": "through_hole",
   "driven_by": [
@@ -4577,6 +4587,42 @@
   "footprints": [
    "c_smd_v2",
    "r_smd_v2"
+  ]
+ },
+ {
+  "slug": "worxboard-ergo-choc",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic",
+   "mcu",
+   "passive",
+   "usb"
+  ],
+  "footprints": [
+   "sot-23-6",
+   "qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
+   "texas_rmg0012a_wqfn-12_1.8x1.8mm_p0.4mm",
+   "c_0402_1005metric",
+   "r_0402_1005metric",
+   "usb_c_receptacle_hro_type-c-31-m-12"
+  ]
+ },
+ {
+  "slug": "worxboard-ergo-mx",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic",
+   "mcu",
+   "passive",
+   "usb"
+  ],
+  "footprints": [
+   "sot-23-6",
+   "qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
+   "texas_rmg0012a_wqfn-12_1.8x1.8mm_p0.4mm",
+   "c_0402_1005metric",
+   "r_0402_1005metric",
+   "usb_c_receptacle_hro_type-c-31-m-12"
   ]
  },
  {

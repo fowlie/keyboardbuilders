@@ -369,6 +369,13 @@
    "keys": 36
   }
  },
+ "calico": {
+  "pcb/ergogen_output.kicad_pcb": {
+   "diodes": 54,
+   "exposed": 0,
+   "keys": 54
+  }
+ },
  "cantor": {
   "Cantor_Classic/keyboard_pcb-rounded.kicad_pcb": {
    "diodes": 0,
@@ -3323,6 +3330,20 @@
    "diodes": 0,
    "exposed": 0,
    "keys": 18
+  }
+ },
+ "worxboard-ergo-choc": {
+  "pcb/choc/worxboard-ergo-choc.kicad_pcb": {
+   "diodes": 51,
+   "exposed": 3,
+   "keys": 48
+  }
+ },
+ "worxboard-ergo-mx": {
+  "pcb/mx/worxboard-ergo-mx.kicad_pcb": {
+   "diodes": 51,
+   "exposed": 0,
+   "keys": 48
   }
  },
  "wren": {

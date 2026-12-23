@@ -915,16 +915,181 @@
       }
     ]
   },
+  "calico": {
+    "repo": "https://github.com/bkozan21/calico-keyboard",
+    "images": [
+      {
+        "url": "http://ergogen.xyz",
+        "alt": "A screenshot of [ergogen.xyz"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_212311.png",
+        "alt": "Live preview of the pcb file on ergogen.xyz."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_215232.png",
+        "alt": "The microconroller board footprint up close in the KiCad 3d viewer."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_220724.png",
+        "alt": "Editing the net assignment of a pad in KiCad."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_221415.png",
+        "alt": "Screenshot_20261106_221415.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_222641.png",
+        "alt": "I ignored the errors on the JST1 footprint."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8378.jpeg",
+        "alt": "Left side bottom"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/4FD74FD7-B189-43E3-9BA2-1D0F7D2AF989.jpeg",
+        "alt": "Both sides bottom"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8463.jpeg",
+        "alt": "A hotswap socket and a diode up close"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8458.jpeg",
+        "alt": "A soldered socket"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8476.jpeg",
+        "alt": "A soldered socket from the front"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8479.jpeg",
+        "alt": "IMG_8479.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8475.jpeg",
+        "alt": "IMG_8475.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8486.jpeg",
+        "alt": "IMG_8486.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8459.jpeg",
+        "alt": "IMG_8459.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8462.jpeg",
+        "alt": "IMG_8462.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8482.jpeg",
+        "alt": "IMG_8482.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8493.jpeg",
+        "alt": "IMG_8493.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8466.jpeg",
+        "alt": "IMG_8466.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8467.jpeg",
+        "alt": "IMG_8467.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/c1b9ab7c-c92d-442f-b93a-297ae2ea4967.png",
+        "alt": "IMG_8493.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_232448.png",
+        "alt": "Recommended print orientation for the top layer."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261106_232548.png",
+        "alt": "Recommended print orientation for the bottom layer."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8234.jpeg",
+        "alt": "IMG_8234.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8379.jpeg",
+        "alt": "IMG_8379.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8380.jpeg",
+        "alt": "The black piece under the brass M3 spacer is a 3d printer spacer."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8496.jpeg",
+        "alt": "IMG_8496.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8383.jpeg",
+        "alt": "IMG_8383.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8381.jpeg",
+        "alt": "IMG_8381.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8277.jpeg",
+        "alt": "IMG_8277.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8278.jpeg",
+        "alt": "IMG_8278.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8373.jpeg",
+        "alt": "IMG_8373.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/IMG_8375.jpeg",
+        "alt": "IMG_8375.jpeg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_144008.png",
+        "alt": "Screenshot_20261002_144008.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_144158.png",
+        "alt": "Screenshot_20261002_144158.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_144539.png",
+        "alt": "Screenshot_20261002_144539.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_152849.png",
+        "alt": "Screenshot_20261002_152849.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_153157.png",
+        "alt": "Screenshot_20261002_153157.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261002_153429.png",
+        "alt": "Screenshot_20261002_153429.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261107_002258.png",
+        "alt": "Screenshot_20261107_002258.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/bkozan21/calico-keyboard/main/Split%20Keyboard/Screenshot_20261107_003531.png",
+        "alt": "Screenshot_20261107_003531.png"
+      }
+    ]
+  },
   "cantor": {
     "repo": "https://github.com/diepala/cantor",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/diepala/cantor/main/assets/cantor_keyboard.jpg",
         "alt": "Cantor Keyboard"
-      },
-      {
-        "url": "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif",
-        "alt": "paypal"
       },
       {
         "url": "https://user-images.githubusercontent.com/25749629/194108923-33d79eb9-c6da-495b-a60e-fd3f4cd073f4.png",
@@ -7573,6 +7738,15 @@
       }
     ]
   },
+  "transporter": {
+    "repo": "https://github.com/carrefinho/transporter",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/carrefinho/transporter/main/docs/images/transporter-hero.jpg",
+        "alt": "Transporter keyboard with LED lit up"
+      }
+    ]
+  },
   "treadstone32": {
     "repo": "https://github.com/marksard/keyboards",
     "images": [
@@ -7994,6 +8168,32 @@
         "url": "https://raw.githubusercontent.com/etiennecollin/wave/main/resources/icons/wave_big.png",
         "alt": "",
         "path": "resources/icons/wave_big.png"
+      }
+    ]
+  },
+  "worxboard-ergo-choc": {
+    "repo": "https://github.com/w0rxbend/worxboard-ergo",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/w0rxbend/worxboard-ergo/main/assets/product.png",
+        "alt": "Top view of the keyboard: two splayed blocks of keys around an open slot, a small display, and a deep palm rest."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/w0rxbend/worxboard-ergo/main/site/img/parts.png",
+        "alt": "Exploded view of the case parts."
+      }
+    ]
+  },
+  "worxboard-ergo-mx": {
+    "repo": "https://github.com/w0rxbend/worxboard-ergo",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/w0rxbend/worxboard-ergo/main/assets/product.png",
+        "alt": "Top view of the keyboard: two splayed blocks of keys around an open slot, a small display, and a deep palm rest."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/w0rxbend/worxboard-ergo/main/site/img/parts.png",
+        "alt": "Exploded view of the case parts."
       }
     ]
   },

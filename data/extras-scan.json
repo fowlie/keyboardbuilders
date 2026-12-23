@@ -83,6 +83,7 @@
  "bw2-v2": [
   "trackpad"
  ],
+ "calico": [],
  "cantor": [],
  "cantor-remix": [],
  "ccd60": [],
@@ -701,6 +702,8 @@
  "voyager60": [],
  "wave": [],
  "wired-pierce": [],
+ "worxboard-ergo-choc": [],
+ "worxboard-ergo-mx": [],
  "wren": [
   "encoder"
  ],

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T03:21:07Z",
+ "fetchedAt": "2026-12-23T03:12:16Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -254,6 +254,11 @@
    "lastPush": "2021-12-01T07:24:00Z",
    "archived": false
   },
+  "bkozan21/calico-keyboard": {
+   "stars": 0,
+   "lastPush": "2026-12-05T21:12:55Z",
+   "archived": false
+  },
   "bleroy/3d-junkyard": {
    "stars": 72,
    "lastPush": "2026-12-20T14:44:06Z",
@@ -262,6 +267,11 @@
   "brickbots/chocv": {
    "stars": 189,
    "lastPush": "2023-01-24T19:30:34Z",
+   "archived": false
+  },
+  "carrefinho/transporter": {
+   "stars": 2,
+   "lastPush": "2026-10-19T04:42:22Z",
    "archived": false
   },
   "catmunch/macrocat": {
@@ -300,17 +310,17 @@
    "archived": false
   },
   "coseyfannitutti/discipad": {
-   "stars": 221,
+   "stars": 222,
    "lastPush": "2020-07-06T00:10:23Z",
    "archived": false
   },
   "coseyfannitutti/discipline": {
-   "stars": 1008,
+   "stars": 1009,
    "lastPush": "2024-02-03T03:47:29Z",
    "archived": false
   },
   "coseyfannitutti/mysterium": {
-   "stars": 542,
+   "stars": 543,
    "lastPush": "2023-02-22T15:41:03Z",
    "archived": false
   },
@@ -380,7 +390,7 @@
    "archived": false
   },
   "dlip/chouchou": {
-   "stars": 30,
+   "stars": 31,
    "lastPush": "2025-10-07T02:50:46Z",
    "archived": false
   },
@@ -545,7 +555,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7779,
+   "stars": 7778,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -752,7 +762,7 @@
    "archived": false
   },
   "kata0510/lily58": {
-   "stars": 2331,
+   "stars": 2330,
    "lastPush": "2025-12-26T13:21:12Z",
    "archived": false
   },
@@ -1030,7 +1040,7 @@
    "archived": false
   },
   "mohoyt/lagom": {
-   "stars": 146,
+   "stars": 147,
    "lastPush": "2026-11-13T13:40:10Z",
    "archived": false
   },
@@ -1255,7 +1265,7 @@
    "archived": false
   },
   "sanfeps/mithril_kb": {
-   "stars": 1,
+   "stars": 2,
    "lastPush": "2026-05-15T14:17:57Z",
    "archived": false
   },
@@ -1485,7 +1495,7 @@
    "archived": false
   },
   "tzarc/keyboards": {
-   "stars": 995,
+   "stars": 994,
    "lastPush": "2025-04-16T06:54:09Z",
    "archived": false
   },
@@ -1517,6 +1527,11 @@
   "vuhopkep/pcb": {
    "stars": 0,
    "lastPush": "2020-12-31T17:04:05Z",
+   "archived": false
+  },
+  "w0rxbend/worxboard-ergo": {
+   "stars": 0,
+   "lastPush": "2026-11-14T10:20:25Z",
    "archived": false
   },
   "westfoxtrot/ccd60": {
@@ -1575,7 +1590,7 @@
    "archived": false
   },
   "zykrah/slime88": {
-   "stars": 29,
+   "stars": 30,
    "lastPush": "2023-05-02T08:30:24Z",
    "archived": false
   },

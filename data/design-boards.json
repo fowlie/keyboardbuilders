@@ -297,6 +297,12 @@
   ],
   "repo": "hazels-garage/bad-wings"
  },
+ "calico": {
+  "paths": [
+   "pcb/ergogen_output.kicad_pcb"
+  ],
+  "repo": "bkozan21/calico-keyboard"
+ },
  "cantor": {
   "paths": [
    "Cantor_Classic/keyboard_pcb-rounded.kicad_pcb",
@@ -2514,6 +2520,18 @@
    "pcb/wired/pierce.kicad_pcb"
   ],
   "repo": "durken1/pierce"
+ },
+ "worxboard-ergo-choc": {
+  "paths": [
+   "pcb/choc/worxboard-ergo-choc.kicad_pcb"
+  ],
+  "repo": "w0rxbend/worxboard-ergo"
+ },
+ "worxboard-ergo-mx": {
+  "paths": [
+   "pcb/mx/worxboard-ergo-mx.kicad_pcb"
+  ],
+  "repo": "w0rxbend/worxboard-ergo"
  },
  "wren": {
   "paths": [

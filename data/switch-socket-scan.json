@@ -72,6 +72,7 @@
   "hotswap"
  ],
  "bw2-v2": [],
+ "calico": [],
  "cantor": [],
  "cantor-remix": [],
  "ccd60": [],
@@ -714,6 +715,12 @@
   "millmax"
  ],
  "wired-pierce": [],
+ "worxboard-ergo-choc": [
+  "hotswap"
+ ],
+ "worxboard-ergo-mx": [
+  "hotswap"
+ ],
  "wren": [],
  "xenon-e": [
   "hotswap"

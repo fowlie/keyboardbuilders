@@ -376,3 +376,39 @@ ref     = "main"
 local   = "~/code/carrefinho-transporter-zmk-module"
 records = "boards/carrefinho"
 note    = "2026-12-22, owner's request. Transporter's firmware is a ZMK BOARD, not a shield: its CH32X035 sits on the keyboard's own PCB. It lives in the designer's own module repo, linked from carrefinho/transporter's README, at boards/carrefinho/transporter. Head a7298b0 (2026-10-19)."
+
+[[entry]]
+id      = "baalsmn-kbd-workshop"
+reader  = "qmk"
+url     = "https://github.com/baalsmn/kbd-workshop"
+ref     = "main"
+local   = "~/code/baalsmn-kbd-workshop"
+records = "hachigo74/firmware"
+note    = "2026-12-23, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its QMK record lives in the repo."
+
+[[entry]]
+id      = "bkozan21-calico-keyboard"
+reader  = "zmk"
+url     = "https://github.com/bkozan21/calico-keyboard"
+ref     = "main"
+local   = "~/code/bkozan21-calico-keyboard"
+records = "boards/shields"
+note    = "2026-12-23, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "w0rxbend-worxboard"
+reader  = "zmk"
+url     = "https://github.com/w0rxbend/worxboard"
+ref     = "main"
+local   = "~/code/w0rxbend-worxboard"
+records = "firmware/zmk/boards/worxbend"
+note    = "2026-12-23, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "w0rxbend-worxboard-ergo"
+reader  = "zmk"
+url     = "https://github.com/w0rxbend/worxboard-ergo"
+ref     = "main"
+local   = "~/code/w0rxbend-worxboard-ergo"
+records = "firmware/boards/worxbend"
+note    = "2026-12-23, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."

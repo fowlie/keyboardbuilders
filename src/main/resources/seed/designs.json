@@ -4588,6 +4588,79 @@
   "family": "Bad Wings"
  },
  {
+  "name": "calico",
+  "slug": "calico",
+  "sources": [
+   "https://github.com/bkozan21/calico-keyboard"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "calico"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 108
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "connector"
+   ],
+   "tier": "through_hole"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "pro_micro"
+   ]
+  },
+  "body": {
+   "kind": "split",
+   "halves": 2,
+   "reversible": null,
+   "link": []
+  },
+  "licensing": {
+   "hardware": [
+    "MIT"
+   ],
+   "firmware": [
+    "MIT"
+   ],
+   "documentation": [
+    "MIT"
+   ]
+  },
+  "hostPort": null,
+  "wiring": {
+   "kind": "matrix",
+   "rows": 7,
+   "cols": 9,
+   "diodes": "col_to_row"
+  },
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": true,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "arrowKeys": true,
+  "pcbFiles": "source"
+ },
+ {
   "name": "Cantor",
   "slug": "cantor",
   "sources": [
@@ -35572,6 +35645,146 @@
    "heightMm": 91.32,
    "copperLayers": 2
   },
+  "pcbFiles": "source"
+ },
+ {
+  "name": "worxboard ergo choc",
+  "slug": "worxboard-ergo-choc",
+  "sources": [
+   "https://github.com/w0rxbend/worxboard-ergo"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "worxboard_ergo"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 48
+   }
+  ],
+  "switches": [
+   {
+    "kind": "choc_v1"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "mcu",
+    "passive",
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "rp2040"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": "usb_c",
+  "switchMounts": [
+   "choc_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "numberRow": false,
+  "functionRow": false,
+  "arrowKeys": true,
+  "pcbFiles": "source"
+ },
+ {
+  "name": "worxboard ergo mx",
+  "slug": "worxboard-ergo-mx",
+  "sources": [
+   "https://github.com/w0rxbend/worxboard-ergo"
+  ],
+  "firmware": [
+   {
+    "family": "zmk",
+    "path": null,
+    "shield": "worxboard_ergo"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 48
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic",
+    "mcu",
+    "passive",
+    "usb"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "soldered",
+   "mcu": "rp2040"
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "GPL-3.0"
+   ],
+   "firmware": [
+    "GPL-3.0"
+   ],
+   "documentation": [
+    "GPL-3.0"
+   ]
+  },
+  "pitch": {
+   "kind": "mx_19.05",
+   "mm": 19.05
+  },
+  "hostPort": "usb_c",
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "splay": false,
+  "stagger": "column",
+  "exposedComponents": false,
+  "powerSwitch": true,
+  "numberRow": false,
+  "functionRow": false,
+  "arrowKeys": true,
   "pcbFiles": "source"
  },
  {

@@ -987,6 +987,20 @@
   "status": "ok",
   "truncated": false
  },
+ "baalsmn/kbd-workshop": {
+  "files": [
+   {
+    "first_line": "keyboard-workshop - licensing",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "baalsmn/kbd-workshop",
+  "status": "ok",
+  "truncated": false
+ },
  "bastardkb/charybdis": {
   "files": [],
   "repo": "bastardkb/charybdis",
@@ -1112,6 +1126,20 @@
    }
   ],
   "repo": "bit-trade-one/ADKB96-hardware",
+  "status": "ok",
+  "truncated": false
+ },
+ "bkozan21/calico-keyboard": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "bkozan21/calico-keyboard",
   "status": "ok",
   "truncated": false
  },
@@ -6400,6 +6428,48 @@
  "vuhopkep/pcb": {
   "files": [],
   "repo": "vuhopkep/pcb",
+  "status": "ok",
+  "truncated": false
+ },
+ "w0rxbend/worxboard": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-3.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE-HARDWARE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "w0rxbend/worxboard",
+  "status": "ok",
+  "truncated": false
+ },
+ "w0rxbend/worxboard-ergo": {
+  "files": [
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-3.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "pcb/lib/LICENSE-foostan.txt",
+    "root": false,
+    "vendored": true
+   }
+  ],
+  "repo": "w0rxbend/worxboard-ergo",
   "status": "ok",
   "truncated": false
  },

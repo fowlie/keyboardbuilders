@@ -2112,6 +2112,25 @@
   },
   "unnamed": {}
  },
+ "bkozan21/calico-keyboard\tpcb/ergogen_output.kicad_pcb": {
+  "accepts": {
+   "ceoloide:switch_choc_v1_v2\tchoc": 54
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 54
+  },
+  "names": {
+   "ceoloide:switch_choc_v1_v2\tsocket\tsmd\tchoc": 54
+  },
+  "positions": {
+   "choc": 54
+  },
+  "sockets": {
+   "choc": 54
+  },
+  "unnamed": {}
+ },
  "bleroy/3d-junkyard\tDecenTKL/Keyboard/DecentUSB.kicad_pcb": {
   "accepts": {
    "Library:Kailh_socket_Choc_1-50U-XE\tchoc": 11,
@@ -11901,6 +11920,44 @@
   },
   "sockets": {
    "-": 48
+  },
+  "unnamed": {}
+ },
+ "w0rxbend/worxboard-ergo\tpcb/choc/worxboard-ergo-choc.kicad_pcb": {
+  "accepts": {
+   "SW_Choc_V1_Hotswap\tchoc": 48
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 48
+  },
+  "names": {
+   "SW_Choc_V1_Hotswap\tsocket\tsmd\tchoc": 48
+  },
+  "positions": {
+   "choc": 48
+  },
+  "sockets": {
+   "choc": 48
+  },
+  "unnamed": {}
+ },
+ "w0rxbend/worxboard-ergo\tpcb/mx/worxboard-ergo-mx.kicad_pcb": {
+  "accepts": {
+   "worxboard:SW_MX_Hotswap_Kailh\tmx": 48
+  },
+  "drills": {},
+  "kinds": {
+   "socket": 48
+  },
+  "names": {
+   "worxboard:SW_MX_Hotswap_Kailh\tsocket\tsmd\tmx": 48
+  },
+  "positions": {
+   "mx": 48
+  },
+  "sockets": {
+   "mx": 48
   },
   "unnamed": {}
  },

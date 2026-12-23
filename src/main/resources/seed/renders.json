@@ -335,6 +335,13 @@
   "path": "v2/source/bw2.kicad_pcb",
   "png": "7b7a6716fcaa39b4f97d4c63bccaeff7"
  },
+ "calico": {
+  "alternates": 0,
+  "glb": "7e2afd798a9c76eff8a5d85403467fb5",
+  "glbBytes": 11963252,
+  "path": "pcb/ergogen_output.kicad_pcb",
+  "png": "a8c9454b6d1444ac1aebaa55807b1298"
+ },
  "cantor": {
   "alternates": 1,
   "glb": "edf7febc42e0a3a33c20496efe14a834",
@@ -2680,6 +2687,13 @@
   "path": "kicad/project.kicad_pcb",
   "png": "7e7aef018e6d3f6088791e42281cf235"
  },
+ "transporter": {
+  "alternates": 0,
+  "glb": "f2f0017c8081617cb661748fbfffea1c",
+  "glbBytes": 8365512,
+  "path": "transporter-pcb/transporter.kicad_pcb",
+  "png": "e90e2b4968cf92b4f6843d215212f41d"
+ },
  "treadstone32": {
   "alternates": 0,
   "glb": "8b338513e439333136fa3e6fb3a61d3c",
@@ -2784,6 +2798,20 @@
   "glbBytes": 2886996,
   "path": "pcb/wired/pierce.kicad_pcb",
   "png": "058b14853db696a647a7625fd782d4df"
+ },
+ "worxboard-ergo-choc": {
+  "alternates": 0,
+  "glb": "be3792a56090e9095a887a789d28880b",
+  "glbBytes": 3390504,
+  "path": "pcb/choc/worxboard-ergo-choc.kicad_pcb",
+  "png": "35edf42a008f84589f345669c35e8c1c"
+ },
+ "worxboard-ergo-mx": {
+  "alternates": 0,
+  "glb": "7512a386dcf8b1ff315e70e925c219e3",
+  "glbBytes": 13190812,
+  "path": "pcb/mx/worxboard-ergo-mx.kicad_pcb",
+  "png": "03b412c8840fd8a8fbbf8e87b74baf89"
  },
  "wren": {
   "alternates": 5,

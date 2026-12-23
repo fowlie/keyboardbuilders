@@ -717,6 +717,16 @@
   "root": null,
   "stargazers_count": 67
  },
+ "baalsmn/kbd-workshop": {
+  "archived": false,
+  "description": "Ergonomic custom split monobody keyboard workshop",
+  "fork": false,
+  "full_name": "baalsmn/kbd-workshop",
+  "parent": null,
+  "pushed_at": "2026-11-15T17:53:42Z",
+  "root": null,
+  "stargazers_count": 3
+ },
  "bastardkb/charybdis": {
   "archived": false,
   "description": null,
@@ -826,6 +836,16 @@
   "pushed_at": "2021-12-01T07:24:00Z",
   "root": null,
   "stargazers_count": 2
+ },
+ "bkozan21/calico-keyboard": {
+  "archived": false,
+  "description": null,
+  "fork": false,
+  "full_name": "bkozan21/calico-keyboard",
+  "parent": null,
+  "pushed_at": "2026-12-05T21:12:55Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "bleroy/3d-junkyard": {
   "archived": false,
@@ -4478,6 +4498,26 @@
   "full_name": "vuhopkep/PCB",
   "parent": null,
   "pushed_at": "2020-12-31T17:04:05Z",
+  "root": null,
+  "stargazers_count": 0
+ },
+ "w0rxbend/worxboard": {
+  "archived": false,
+  "description": "ErgoDox EZ-style split keyboard: custom RP2040 PCB, ZMK firmware, displays on both halves, USB-C + TRRS, CNC/3D-printable case",
+  "fork": false,
+  "full_name": "w0rxbend/worxboard",
+  "parent": null,
+  "pushed_at": "2026-12-07T08:14:48Z",
+  "root": null,
+  "stargazers_count": 0
+ },
+ "w0rxbend/worxboard-ergo": {
+  "archived": false,
+  "description": "48-key split Planck in a Sculpt-style shell: wired RP2040, Cherry MX or Choc v1, memory LCD, three USB-C inputs. Parametric CAD, KiCad and ZMK. Revision A0 engineering preview.",
+  "fork": false,
+  "full_name": "w0rxbend/worxboard-ergo",
+  "parent": null,
+  "pushed_at": "2026-11-14T10:20:25Z",
   "root": null,
   "stargazers_count": 0
  },

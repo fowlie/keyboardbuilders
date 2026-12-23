@@ -491,6 +491,12 @@
   "mm": 19.0,
   "pitch": "mx_19.05"
  },
+ "bkozan21/calico-keyboard\tpcb/ergogen_output.kicad_pcb": {
+  "confidence": 0.98,
+  "keys": 54,
+  "mm": 19.0,
+  "pitch": "mx_19.05"
+ },
  "bleroy/3d-junkyard\tDecenTKL/Keyboard/DecentUSB.kicad_pcb": {
   "confidence": 1.0,
   "keys": 56,
@@ -2774,6 +2780,18 @@
  "vuhopkep/pcb\tHnah40-Atmega328p/PCB_V1/PCB/PCB.kicad_pcb": {
   "confidence": 0.73,
   "keys": 41,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "w0rxbend/worxboard-ergo\tpcb/choc/worxboard-ergo-choc.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 48,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
+ "w0rxbend/worxboard-ergo\tpcb/mx/worxboard-ergo-mx.kicad_pcb": {
+  "confidence": 1.0,
+  "keys": 48,
   "mm": 19.05,
   "pitch": "mx_19.05"
  },

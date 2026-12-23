@@ -5278,6 +5278,62 @@
   "plate_footprints": 0,
   "switches": 0
  },
+ "baalsmn/kbd-workshop\thachigo74/kicad/hachigo74.kicad_pcb": {
+  "bytes": 5242425,
+  "chips": [],
+  "families": [],
+  "footprints": 307,
+  "kind": "board",
+  "names": {
+   "Keyboard:0xCB_Helios": 1,
+   "Keyboard:C_0603": 76,
+   "Keyboard:C_0805": 1,
+   "Keyboard:Cirque_TM040040_3D": 1,
+   "Keyboard:D_SOD-123": 74,
+   "Keyboard:Gateron_KS-33_Hotswap_1.25U": 4,
+   "Keyboard:Gateron_KS-33_Hotswap_1U": 68,
+   "Keyboard:Gateron_KS-33_Hotswap_2U_Stab_KS-57": 2,
+   "Keyboard:LED_SK6812MINI-E_Reverse": 76,
+   "Keyboard:Logo_hachigo74": 1,
+   "Keyboard:Molex_505278-1270_12p": 1,
+   "Keyboard:OLED_0.96in_SSD1306_I2C": 1,
+   "Keyboard:R_0603": 1
+  },
+  "outline": true,
+  "path": "hachigo74/kicad/hachigo74.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 74,
+  "tracks": 2432
+ },
+ "baalsmn/kbd-workshop\tkugo82/kicad/kugo82.kicad_pcb": {
+  "bytes": 5825802,
+  "chips": [],
+  "families": [],
+  "footprints": 339,
+  "kind": "board",
+  "names": {
+   "Keyboard:0xCB_Helios": 1,
+   "Keyboard:C_0603": 84,
+   "Keyboard:C_0805": 1,
+   "Keyboard:Cirque_TM040040_3D": 1,
+   "Keyboard:D_SOD-123": 82,
+   "Keyboard:Gateron_KS-33_Hotswap_1.25U": 14,
+   "Keyboard:Gateron_KS-33_Hotswap_1U": 66,
+   "Keyboard:Gateron_KS-33_Hotswap_2U_Stab_KS-57": 2,
+   "Keyboard:LED_SK6812MINI-E_Reverse": 84,
+   "Keyboard:Logo_kugo82": 1,
+   "Keyboard:Molex_505278-1270_12p": 1,
+   "Keyboard:OLED_0.96in_SSD1306_I2C": 1,
+   "Keyboard:R_0603": 1
+  },
+  "outline": true,
+  "path": "kugo82/kicad/kugo82.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 82,
+  "tracks": 2565
+ },
  "bbrfkr/dynamis-keyboard\tcase/sandwitch/sandwitch.kicad_pcb": {
   "bytes": 5520031,
   "chips": [],
@@ -5643,6 +5699,31 @@
   "plate_footprints": 0,
   "switches": 96,
   "tracks": 1711
+ },
+ "bkozan21/calico-keyboard\tpcb/ergogen_output.kicad_pcb": {
+  "bytes": 1317457,
+  "chips": [],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 124,
+  "kind": "board",
+  "names": {
+   "BoraFootprints:custom_HW-504_joystick": 1,
+   "Button_Switch_THT:SW_PUSH_6mm": 1,
+   "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical": 1,
+   "ceoloide:battery_connector_jst_ph_2": 1,
+   "ceoloide:diode_tht_sod123": 54,
+   "ceoloide:mcu_nice_nano": 1,
+   "ceoloide:mounting_hole_plated": 11,
+   "ceoloide:switch_choc_v1_v2": 54
+  },
+  "outline": true,
+  "path": "pcb/ergogen_output.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 54,
+  "tracks": 2136
  },
  "bleroy/3d-junkyard\tAtari130MX/Atari130MX-adapter/Atari130MX-adapter-flexible-FFC.kicad_pcb": {
   "families": [],
@@ -32703,6 +32784,157 @@
   "plate_footprints": 0,
   "switches": 46,
   "tracks": 893
+ },
+ "w0rxbend/worxboard\tpcb/left/worxboard-left.kicad_pcb": {
+  "bytes": 6121713,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 219,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_TS-1088-xR020": 2,
+   "Capacitor_SMD:C_0402_1005Metric": 53,
+   "Capacitor_SMD:C_0603_1608Metric": 5,
+   "Connector_Audio:Jack_3.5mm_PJ320D_Horizontal": 1,
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 38,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm": 1,
+   "MountingHole:MountingHole_2.7mm_M2.5": 8,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 3,
+   "Package_TO_SOT_SMD:SOT-23-6": 2,
+   "Resistor_SMD:R_0402_1005Metric": 18,
+   "TestPoint:TestPoint_Pad_D1.0mm": 7,
+   "worxboard:LED_SK6812MINI-E_ReverseMount": 36,
+   "worxboard:PinSocket_1x05_P2.54mm_Vertical_H5.0mm": 1,
+   "worxboard:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "worxboard:SW_MX_Hotswap_Kailh": 36,
+   "worxboard:Stab_MX_2u": 2
+  },
+  "outline": true,
+  "path": "pcb/left/worxboard-left.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 38,
+  "tracks": 3798
+ },
+ "w0rxbend/worxboard\tpcb/right/worxboard-right.kicad_pcb": {
+  "bytes": 5942084,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 219,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPST_TS-1088-xR020": 2,
+   "Capacitor_SMD:C_0402_1005Metric": 53,
+   "Capacitor_SMD:C_0603_1608Metric": 5,
+   "Connector_Audio:Jack_3.5mm_PJ320D_Horizontal": 1,
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 1,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 38,
+   "Fuse:Fuse_1206_3216Metric": 1,
+   "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm": 1,
+   "MountingHole:MountingHole_2.7mm_M2.5": 8,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 3,
+   "Package_TO_SOT_SMD:SOT-23-6": 2,
+   "Resistor_SMD:R_0402_1005Metric": 18,
+   "TestPoint:TestPoint_Pad_D1.0mm": 7,
+   "worxboard:LED_SK6812MINI-E_ReverseMount": 36,
+   "worxboard:PinSocket_1x05_P2.54mm_Vertical_H5.0mm": 1,
+   "worxboard:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm": 1,
+   "worxboard:SW_MX_Hotswap_Kailh": 36,
+   "worxboard:Stab_MX_2u": 2
+  },
+  "outline": true,
+  "path": "pcb/right/worxboard-right.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 38,
+  "tracks": 3614
+ },
+ "w0rxbend/worxboard-ergo\tpcb/choc/worxboard-ergo-choc.kicad_pcb": {
+  "bytes": 819854,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "ChocV1"
+  ],
+  "footprints": 169,
+  "kind": "board",
+  "names": {
+   "C_0402_1005Metric": 20,
+   "Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "D_SOD-123": 51,
+   "MountingHole_2.7mm_M2.5": 8,
+   "PinHeader_1x03_P2.54mm_Vertical": 3,
+   "PinSocket_1x05_P2.54mm_Vertical_H5.0mm": 1,
+   "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "R_0402_1005Metric": 22,
+   "SOIC-8_5.3x5.3mm_P1.27mm": 1,
+   "SOT-23-5": 1,
+   "SOT-23-6": 3,
+   "SW_Choc_V1_Hotswap": 48,
+   "SW_SPST_TS-1088-xR020": 2,
+   "TestPoint_Pad_D1.0mm": 3,
+   "Texas_RMG0012A_WQFN-12_1.8x1.8mm_P0.4mm": 1,
+   "USB_C_Receptacle_HRO_TYPE-C-31-M-12": 3
+  },
+  "outline": true,
+  "path": "pcb/choc/worxboard-ergo-choc.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 48,
+  "tracks": 0
+ },
+ "w0rxbend/worxboard-ergo\tpcb/mx/worxboard-ergo-mx.kicad_pcb": {
+  "bytes": 3600472,
+  "chips": [
+   "rp2040"
+  ],
+  "families": [
+   "MX"
+  ],
+  "footprints": 169,
+  "kind": "board",
+  "names": {
+   "Button_Switch_SMD:SW_SPDT_PCM12": 2,
+   "Button_Switch_SMD:SW_SPST_TS-1088-xR020": 2,
+   "Capacitor_SMD:C_0402_1005Metric": 20,
+   "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal": 1,
+   "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12": 3,
+   "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm": 1,
+   "Diode_SMD:D_SOD-123": 51,
+   "MountingHole:MountingHole_2.7mm_M2.5": 8,
+   "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm": 1,
+   "Package_DFN_QFN:Texas_RMG0012A_WQFN-12_1.8x1.8mm_P0.4mm": 1,
+   "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm": 1,
+   "Package_TO_SOT_SMD:SOT-23-5": 1,
+   "Package_TO_SOT_SMD:SOT-23-6": 3,
+   "Resistor_SMD:R_0402_1005Metric": 22,
+   "TestPoint:TestPoint_Pad_D1.0mm": 3,
+   "worxboard:PinSocket_1x05_P2.54mm_Vertical_H5.0mm": 1,
+   "worxboard:SW_MX_Hotswap_Kailh": 48
+  },
+  "outline": true,
+  "path": "pcb/mx/worxboard-ergo-mx.kicad_pcb",
+  "pin_families": {},
+  "plate_footprints": 0,
+  "switches": 48,
+  "tracks": 2326
  },
  "westfoxtrot/ccd60\tccd60.kicad_pcb": {
   "bytes": 1270091,
