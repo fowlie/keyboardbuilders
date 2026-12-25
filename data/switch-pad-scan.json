@@ -4662,6 +4662,31 @@
   },
   "unnamed": {}
  },
+ "gqat/lunet\thardware/lunet.kicad_pcb": {
+  "accepts": {
+   "lunet:SW_MX_Hotswap_1.00u\tmx": 2,
+   "lunet:SW_MX_Hotswap_Reversible_1.00u\tmillmax+mx+solder": 21
+  },
+  "drills": {
+   "MX 1.5": 84
+  },
+  "kinds": {
+   "either": 21,
+   "socket": 2
+  },
+  "names": {
+   "lunet:SW_MX_Hotswap_1.00u\tsocket\tsmd\tmx": 2,
+   "lunet:SW_MX_Hotswap_Reversible_1.00u\teither\tsmd+thru_hole\tmx": 21
+  },
+  "positions": {
+   "millmax+mx+solder": 21,
+   "mx": 2
+  },
+  "sockets": {
+   "mx": 23
+  },
+  "unnamed": {}
+ },
  "gregandcin/teaqueen\tkeyboard.kicad_pcb": {
   "accepts": {
    "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u\tmx": 51,

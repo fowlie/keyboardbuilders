@@ -1906,6 +1906,13 @@
    "keys": 44
   }
  },
+ "lunet": {
+  "hardware/lunet.kicad_pcb": {
+   "diodes": 24,
+   "exposed": 3,
+   "keys": 23
+  }
+ },
  "m0110a-qmk": {
   "m0110a_qmk.kicad_pcb": {
    "diodes": 80,

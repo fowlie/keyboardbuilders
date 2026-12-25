@@ -7811,3 +7811,14 @@ stated   = "https://github.com/w0rxbend/worxboard-ergo"
 signal   = "discovery"
 verdict  = "confirmed"
 note     = "2026-12-23: a moderator ruled w0rxbend/worxboard-ergo a design (seed/discoveries.toml); the record `firmware/boards/worxbend/worxboard_ergo` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "gqat-lunet"
+id       = "lunet"
+name     = "Lunet"
+source   = "gqat/lunet"
+path     = false
+stated   = "https://github.com/gqat/lunet"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-25: a moderator ruled gqat/lunet a design (seed/discoveries.toml); the record `firmware/qmk/lunet` sits in that repo, so it is its own source."

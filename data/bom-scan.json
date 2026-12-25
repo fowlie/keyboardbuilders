@@ -3970,6 +3970,47 @@
    }
   ]
  },
+ "gqat/lunet\thardware/lunet.kicad_pcb": {
+  "bom": "hardware/fabrication/lunet-bom-right.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "C1",
+    "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "part": "100nF"
+   },
+   {
+    "designator": "C2",
+    "footprint": "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+    "part": "10uF"
+   },
+   {
+    "designator": "D22,D23,D24",
+    "footprint": "D_SOD-123",
+    "part": "1N4148W"
+   },
+   {
+    "designator": "D25,D26",
+    "footprint": "SOT-23-6_Handsoldering",
+    "part": "SRV05-4"
+   },
+   {
+    "designator": "F1",
+    "footprint": "Fuse_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+    "part": "200mA"
+   },
+   {
+    "designator": "R1,R2,R3",
+    "footprint": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+    "part": "10k"
+   },
+   {
+    "designator": "U2",
+    "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+    "part": "74HC138D"
+   }
+  ]
+ },
  "harrycutts/twentypad\tTeensy macro pad.kicad_pcb": {
   "bom": "production/bom.csv",
   "column": "value",

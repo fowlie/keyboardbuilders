@@ -1775,6 +1775,16 @@
   "root": null,
   "stargazers_count": 0
  },
+ "gqat/lunet": {
+  "archived": false,
+  "description": "\ud83c\udf19 44-key split mechanical keyboard with encoder and OLED: one RP2040-Zero, RJ45 cable, a single reversible PCB. KiCad, QMK/VIA, 3D-printed case. | Teclado split | \u5206\u4f53\u673a\u68b0\u952e\u76d8",
+  "fork": false,
+  "full_name": "gqat/lunet",
+  "parent": null,
+  "pushed_at": "2026-12-23T17:17:00Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "gregandcin/teaqueen": {
   "archived": false,
   "description": "An Alice Inspired Split Keyboard",

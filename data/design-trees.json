@@ -705,6 +705,9 @@
  "lunakey-mini": [
   "qmk"
  ],
+ "lunet": [
+  "gqat-lunet"
+ ],
  "m0110a-qmk": [
   "qmk"
  ],

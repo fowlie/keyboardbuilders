@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T03:04:22Z",
+ "fetchedAt": "2026-12-25T03:15:44Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -42,7 +42,7 @@
    "archived": false
   },
   "Bastardkb/Dilemma": {
-   "stars": 592,
+   "stars": 593,
    "lastPush": "2026-10-27T13:36:06Z",
    "archived": false
   },
@@ -92,7 +92,7 @@
    "archived": false
   },
   "GEIGEIGEIST/TOTEM": {
-   "stars": 2107,
+   "stars": 2108,
    "lastPush": "2025-05-02T16:37:21Z",
    "archived": false
   },
@@ -380,7 +380,7 @@
    "archived": false
   },
   "diepala/cantor": {
-   "stars": 757,
+   "stars": 758,
    "lastPush": "2024-11-24T18:53:28Z",
    "archived": false
   },
@@ -555,7 +555,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7778,
+   "stars": 7779,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -578,6 +578,11 @@
   "glozares/millipad": {
    "stars": 0,
    "lastPush": "2021-04-10T02:04:19Z",
+   "archived": false
+  },
+  "gqat/lunet": {
+   "stars": 0,
+   "lastPush": "2026-12-23T17:17:00Z",
    "archived": false
   },
   "gregandcin/teaqueen": {
@@ -722,7 +727,7 @@
    "archived": false
   },
   "joric/jorne": {
-   "stars": 545,
+   "stars": 546,
    "lastPush": "2024-03-20T05:08:28Z",
    "archived": false
   },
@@ -762,7 +767,7 @@
    "archived": false
   },
   "kata0510/lily58": {
-   "stars": 2330,
+   "stars": 2331,
    "lastPush": "2025-12-26T13:21:12Z",
    "archived": false
   },
@@ -948,7 +953,7 @@
    "archived": false
   },
   "makotokurauchi/helix": {
-   "stars": 1010,
+   "stars": 1012,
    "lastPush": "2022-11-20T22:01:11Z",
    "archived": false
   },
@@ -1100,7 +1105,7 @@
    "archived": false
   },
   "notquiterightx/AONAMI": {
-   "stars": 20,
+   "stars": 21,
    "lastPush": "2026-11-24T11:03:11Z",
    "archived": false
   },

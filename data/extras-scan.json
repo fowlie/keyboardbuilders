@@ -400,6 +400,10 @@
  "lunakey-mini": [
   "display"
  ],
+ "lunet": [
+  "encoder",
+  "display"
+ ],
  "m0110a-qmk": [],
  "m0116-usb": [],
  "m3n3van-rev2": [

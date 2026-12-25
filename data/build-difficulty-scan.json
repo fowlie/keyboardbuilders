@@ -2646,6 +2646,16 @@
   ]
  },
  {
+  "slug": "lunet",
+  "hardest": "smd_fine",
+  "driven_by": [
+   "ic"
+  ],
+  "footprints": [
+   "sot-23-6_handsoldering"
+  ]
+ },
+ {
   "slug": "m0110a-qmk",
   "hardest": "through_hole",
   "driven_by": [

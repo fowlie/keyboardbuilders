@@ -4105,6 +4105,48 @@
       }
     ]
   },
+  "lunet": {
+    "repo": "https://github.com/gqat/lunet",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-left.png",
+        "alt": "PCB, F side"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-right.png",
+        "alt": "PCB, B side"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/capa.png",
+        "alt": "Lunet, a 44-key split mechanical keyboard with an encoder"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-hero.jpg",
+        "alt": "Lunet, a 44-key split mechanical keyboard with an encoder"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-use.gif",
+        "alt": "Keys being pressed and encoder turning"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-explode.gif",
+        "alt": "Exploded view: keycaps, switches, switch plate, PCB, and bottom case"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/display.gif",
+        "alt": "Display animations: sleeping cat, Caps Lock, NAV layer, and F5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/selftest.png",
+        "alt": "Self-test on the display: map of the contacts while testing, and the part to check"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/src/capa-base.png",
+        "alt": "",
+        "path": "docs/img/src/capa-base.png"
+      }
+    ]
+  },
   "macrocat": {
     "repo": "https://github.com/catmunch/macrocat",
     "images": [

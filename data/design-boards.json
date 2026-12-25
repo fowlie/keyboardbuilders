@@ -1437,6 +1437,12 @@
   ],
   "repo": "yoichiro/lunakey"
  },
+ "lunet": {
+  "paths": [
+   "hardware/lunet.kicad_pcb"
+  ],
+  "repo": "gqat/lunet"
+ },
  "m0110a-qmk": {
   "paths": [
    "m0110a_qmk.kicad_pcb"

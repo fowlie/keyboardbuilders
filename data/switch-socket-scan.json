@@ -384,6 +384,9 @@
  "lunakey-mini": [
   "hotswap"
  ],
+ "lunet": [
+  "hotswap"
+ ],
  "m0110a-qmk": [],
  "m0116-usb": [],
  "m3n3van-rev2": [],

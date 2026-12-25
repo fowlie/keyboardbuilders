@@ -1097,6 +1097,12 @@
   "mm": 19.05,
   "pitch": "mx_19.05"
  },
+ "gqat/lunet\thardware/lunet.kicad_pcb": {
+  "confidence": 0.86,
+  "keys": 21,
+  "mm": 19.05,
+  "pitch": "mx_19.05"
+ },
  "gregandcin/teaqueen\tkeyboard.kicad_pcb": {
   "confidence": 0.78,
   "keys": 51,

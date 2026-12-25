@@ -163,6 +163,7 @@
  "lumberjack": true,
  "lumberjack-pro": true,
  "lunakey-mini": false,
+ "lunet": false,
  "m0110a-qmk": false,
  "m0116-usb": false,
  "macro-pad": false,

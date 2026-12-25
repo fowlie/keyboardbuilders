@@ -412,3 +412,12 @@ ref     = "main"
 local   = "~/code/w0rxbend-worxboard-ergo"
 records = "firmware/boards/worxbend"
 note    = "2026-12-23, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
+
+[[entry]]
+id      = "gqat-lunet"
+reader  = "qmk"
+url     = "https://github.com/gqat/lunet"
+ref     = "main"
+local   = "~/code/gqat-lunet"
+records = "firmware/qmk"
+note    = "2026-12-25, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its QMK record lives in the repo."

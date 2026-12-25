@@ -20512,6 +20512,72 @@
   "pcbFiles": "source"
  },
  {
+  "name": "Lunet",
+  "slug": "lunet",
+  "sources": [
+   "https://github.com/gqat/lunet"
+  ],
+  "firmware": [
+   {
+    "family": "qmk",
+    "path": "lunet",
+    "shield": null,
+    "targetMcu": "rp2040"
+   }
+  ],
+  "layouts": [
+   {
+    "keys": 45
+   }
+  ],
+  "switches": [
+   {
+    "kind": "mx"
+   }
+  ],
+  "pitch": null,
+  "buildMethod": {
+   "kind": "pcb"
+  },
+  "hardestComponent": {
+   "parts": [
+    "ic"
+   ],
+   "tier": "smd_fine"
+  },
+  "controller": {
+   "kind": "socket",
+   "footprints": [
+    "rp2040_zero"
+   ]
+  },
+  "body": {
+   "kind": "unibody"
+  },
+  "licensing": {
+   "hardware": [
+    "CERN-OHL-P-2.0"
+   ],
+   "firmware": [
+    "CERN-OHL-P-2.0"
+   ],
+   "documentation": [
+    "CERN-OHL-P-2.0"
+   ]
+  },
+  "hostPort": null,
+  "extensions": [
+   "display",
+   "encoder"
+  ],
+  "switchMounts": [
+   "mx_socket"
+  ],
+  "exposedComponents": false,
+  "powerSwitch": false,
+  "pcbFiles": "source"
+ },
+ {
   "name": "m0110a qmk",
   "slug": "m0110a-qmk",
   "sources": [

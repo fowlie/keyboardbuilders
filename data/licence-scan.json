@@ -2494,6 +2494,27 @@
   "status": "ok",
   "truncated": false
  },
+ "gqat/lunet": {
+  "files": [
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Permissive",
+    "licence": "CERN-OHL-P-2.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   },
+   {
+    "first_line": "GNU GENERAL PUBLIC LICENSE",
+    "licence": "GPL-2.0",
+    "path": "firmware/LICENSE",
+    "root": false,
+    "vendored": false
+   }
+  ],
+  "repo": "gqat/lunet",
+  "status": "ok",
+  "truncated": false
+ },
  "gregandcin/teaqueen": {
   "files": [
    {

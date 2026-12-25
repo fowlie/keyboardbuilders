@@ -1574,6 +1574,13 @@
   "path": "mini/rev6/pcb/lunakey_mini.kicad_pcb",
   "png": "61afb7cb1b04dae46cd13ede898c95e5"
  },
+ "lunet": {
+  "alternates": 0,
+  "glb": "6db7af7d19bb7ca5c4b4d0e520ee4f6a",
+  "glbBytes": 11189372,
+  "path": "hardware/lunet.kicad_pcb",
+  "png": "85d6049b3fa4274914dc6a274ce107cd"
+ },
  "m0110a-qmk": {
   "alternates": 0,
   "glb": "ed82e1fe6ef44713529a1659880e8e09",
