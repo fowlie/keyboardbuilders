@@ -516,3 +516,15 @@ moderator = "fowlie"
 repo = "gqat/lunet"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "dunst-in-trouble/keeb65-by-dunstan"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-24"
+
+[[entry]]
+repo = "ebal/ergo_tkl"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-24"

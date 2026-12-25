@@ -674,5 +674,9 @@
   "worxboard-ergo-mx": {
     "url": "https://raw.githubusercontent.com/w0rxbend/worxboard-ergo/main/assets/product.png",
     "repo": "https://github.com/w0rxbend/worxboard-ergo"
+  },
+  "lunet": {
+    "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-hero.jpg",
+    "repo": "https://github.com/gqat/lunet"
   }
 }

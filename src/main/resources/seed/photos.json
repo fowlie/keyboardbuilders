@@ -1214,5 +1214,11 @@
     "width": 1500,
     "height": 1000,
     "sourceUrl": "https://github.com/w0rxbend/worxboard-ergo"
+  },
+  "lunet": {
+    "jpg": "a6103fc306efe1052fa84ec8214b1b98",
+    "width": 1600,
+    "height": 729,
+    "sourceUrl": "https://github.com/gqat/lunet"
   }
 }
