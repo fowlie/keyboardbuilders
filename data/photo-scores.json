@@ -583,15 +583,8 @@
   "https://raw.githubusercontent.com/glozares/millipad/main/miscellaneous-pictures/pcb-layout.png": 0.02,
   "https://raw.githubusercontent.com/glozares/millipad/main/miscellaneous-pictures/physical-pcb-back.jpg": 0.1652,
   "https://raw.githubusercontent.com/glozares/millipad/main/miscellaneous-pictures/physical-pcb-front.jpg": 0.292,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/capa.png": 0.1945,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/display.gif": 0.0669,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-left.png": 0.0387,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-right.png": 0.0422,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-explode.gif": 0.847,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-hero.jpg": 0.8759,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-use.gif": 0.8954,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/selftest.png": 0.0865,
-  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/src/capa-base.png": 0.2391,
+  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/boards.jpg": 0.0993,
+  "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/hero.jpg": 0.5752,
   "https://raw.githubusercontent.com/gtips/reviung/master/reviung33/image/reviung33-01.jpg": 0.8288,
   "https://raw.githubusercontent.com/gtips/reviung/master/reviung34/image/reviung34-01.jpg": 0.895,
   "https://raw.githubusercontent.com/gtips/reviung/master/reviung34/image/reviung34-02.jpg": 0.9022,
@@ -1456,7 +1449,6 @@
   "https://user-images.githubusercontent.com/800930/158265839-f2421fac-abe0-415c-9541-d5451b20d82e.jpg": 0.5904,
   "https://user-images.githubusercontent.com/800930/158265849-ca704bb8-14d1-48b8-b6d9-3dff6fe22589.jpg": 0.729,
   "https://user-images.githubusercontent.com/90203406/158052929-f8404de9-d401-4f91-9769-a327bcada874.jpg": 0.9111,
-  "https://user-images.githubusercontent.com/90203406/158052952-5e96b04a-dcb5-47d4-bd7e-045c9bcd906e.jpg": 0.9087,
-  "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif": 0.0342
+  "https://user-images.githubusercontent.com/90203406/158052952-5e96b04a-dcb5-47d4-bd7e-045c9bcd906e.jpg": 0.9087
  }
 }

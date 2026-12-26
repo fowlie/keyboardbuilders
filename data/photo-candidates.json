@@ -1092,10 +1092,6 @@
         "alt": "Cantor Keyboard"
       },
       {
-        "url": "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif",
-        "alt": "paypal"
-      },
-      {
         "url": "https://user-images.githubusercontent.com/25749629/194108923-33d79eb9-c6da-495b-a60e-fd3f4cd073f4.png",
         "alt": ""
       },
@@ -4109,41 +4105,12 @@
     "repo": "https://github.com/gqat/lunet",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-left.png",
-        "alt": "PCB, F side"
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/hero.jpg",
+        "alt": "Both halves of the Lunet joined by a yellow network cable"
       },
       {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/pcb-right.png",
-        "alt": "PCB, B side"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/capa.png",
-        "alt": "Lunet, a 44-key split mechanical keyboard with an encoder"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-hero.jpg",
-        "alt": "Lunet, a 44-key split mechanical keyboard with an encoder"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-use.gif",
-        "alt": "Keys being pressed and encoder turning"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/render-explode.gif",
-        "alt": "Exploded view: keycaps, switches, switch plate, PCB, and bottom case"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/display.gif",
-        "alt": "Display animations: sleeping cat, Caps Lock, NAV layer, and F5"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/selftest.png",
-        "alt": "Self-test on the display: map of the contacts while testing, and the part to check"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/src/capa-base.png",
-        "alt": "",
-        "path": "docs/img/src/capa-base.png"
+        "url": "https://raw.githubusercontent.com/gqat/lunet/main/docs/img/boards.jpg",
+        "alt": "The two faces of the same board: left half and right half"
       }
     ]
   },

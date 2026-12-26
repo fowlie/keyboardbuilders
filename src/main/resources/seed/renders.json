@@ -1576,10 +1576,10 @@
  },
  "lunet": {
   "alternates": 0,
-  "glb": "6db7af7d19bb7ca5c4b4d0e520ee4f6a",
-  "glbBytes": 11189372,
+  "glb": "f386b9f51096fe784468e9dd50e5cf44",
+  "glbBytes": 11689864,
   "path": "hardware/lunet.kicad_pcb",
-  "png": "85d6049b3fa4274914dc6a274ce107cd"
+  "png": "c187465c8745192cc106853eff52f3fe"
  },
  "m0110a-qmk": {
   "alternates": 0,

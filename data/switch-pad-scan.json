@@ -4664,7 +4664,9 @@
  },
  "gqat/lunet\thardware/lunet.kicad_pcb": {
   "accepts": {
-   "lunet:SW_MX_Hotswap_1.00u\tmx": 2,
+   "lunet:SW_MX_Hotswap_1.00u\tmx": 1,
+   "lunet:SW_MX_Hotswap_1.00u_Short\tmx": 1,
+   "lunet:SW_MX_Hotswap_Back_1.00u\tmx": 1,
    "lunet:SW_MX_Hotswap_Reversible_1.00u\tmillmax+mx+solder": 21
   },
   "drills": {
@@ -4672,10 +4674,12 @@
   },
   "kinds": {
    "either": 21,
-   "socket": 2
+   "socket": 3
   },
   "names": {
-   "lunet:SW_MX_Hotswap_1.00u\tsocket\tsmd\tmx": 2,
+   "lunet:SW_MX_Hotswap_1.00u\tsocket\tsmd\tmx": 1,
+   "lunet:SW_MX_Hotswap_1.00u_Short\tsocket\tsmd\tmx": 1,
+   "lunet:SW_MX_Hotswap_Back_1.00u\tsocket\tsmd\tmx": 1,
    "lunet:SW_MX_Hotswap_Reversible_1.00u\teither\tsmd+thru_hole\tmx": 21
   },
   "positions": {
@@ -4683,7 +4687,7 @@
    "mx": 2
   },
   "sockets": {
-   "mx": 23
+   "mx": 24
   },
   "unnamed": {}
  },

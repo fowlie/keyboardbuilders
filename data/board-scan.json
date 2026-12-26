@@ -14461,7 +14461,7 @@
   "tracks": 440
  },
  "gqat/lunet\thardware/lunet.kicad_pcb": {
-  "bytes": 1787353,
+  "bytes": 1852739,
   "chips": [
    "rp2040"
   ],
@@ -14479,20 +14479,21 @@
    "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm": 1,
    "Package_TO_SOT_SMD:SOT-23-6_Handsoldering": 2,
    "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder": 3,
-   "lunet:D_DO-35_P7.62mm_Reversible": 21,
+   "lunet:D_DO-35_or_SOD-123_Reversible": 21,
    "lunet:Encoder_EC11_Switch": 1,
-   "lunet:OLED_0.49in_64x32_I2C": 1,
    "lunet:RJ45_8P8C_Reversible": 1,
    "lunet:RP2040_Zero_THT": 1,
-   "lunet:SW_MX_Hotswap_1.00u": 2,
+   "lunet:SW_MX_Hotswap_1.00u": 1,
+   "lunet:SW_MX_Hotswap_1.00u_Short": 1,
+   "lunet:SW_MX_Hotswap_Back_1.00u": 1,
    "lunet:SW_MX_Hotswap_Reversible_1.00u": 21
   },
   "outline": true,
   "path": "hardware/lunet.kicad_pcb",
   "pin_families": {},
   "plate_footprints": 0,
-  "switches": 23,
-  "tracks": 1102
+  "switches": 24,
+  "tracks": 1190
  },
  "gregandcin/teaqueen\tkeyboard.kicad_pcb": {
   "bytes": 3836065,

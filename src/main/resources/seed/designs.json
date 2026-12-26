@@ -20527,7 +20527,7 @@
   ],
   "layouts": [
    {
-    "keys": 45
+    "keys": 46
    }
   ],
   "switches": [
@@ -20567,12 +20567,13 @@
   },
   "hostPort": null,
   "extensions": [
-   "display",
    "encoder"
   ],
   "switchMounts": [
    "mx_socket"
   ],
+  "splay": true,
+  "stagger": "column",
   "exposedComponents": false,
   "powerSwitch": false,
   "pcbFiles": "source"

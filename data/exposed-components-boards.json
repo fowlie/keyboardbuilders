@@ -1909,7 +1909,7 @@
  "lunet": {
   "hardware/lunet.kicad_pcb": {
    "diodes": 24,
-   "exposed": 3,
+   "exposed": 0,
    "keys": 23
   }
  },
