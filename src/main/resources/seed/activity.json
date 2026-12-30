@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T03:03:51Z",
+ "fetchedAt": "2026-12-30T03:01:14Z",
  "repos": {
   "0x544D/kuro65": {
    "stars": 2,
@@ -42,7 +42,7 @@
    "archived": false
   },
   "Bastardkb/Dilemma": {
-   "stars": 593,
+   "stars": 594,
    "lastPush": "2026-10-27T13:36:06Z",
    "archived": false
   },
@@ -98,7 +98,7 @@
   },
   "KoriYoshifumi/split-keyboard-jis": {
    "stars": 0,
-   "lastPush": "2026-12-20T02:43:28Z",
+   "lastPush": "2026-12-29T03:35:46Z",
    "archived": false
   },
   "Maka8295/lazydragon64": {
@@ -555,7 +555,7 @@
    "archived": false
   },
   "foostan/crkbd": {
-   "stars": 7780,
+   "stars": 7782,
    "lastPush": "2026-11-14T14:36:39Z",
    "archived": false
   },
@@ -571,7 +571,7 @@
    "renamedTo": "ixmachine/glyphkbd"
   },
   "geigeigeist/klor": {
-   "stars": 1219,
+   "stars": 1221,
    "lastPush": "2023-06-28T13:22:02Z",
    "archived": false
   },
@@ -1035,12 +1035,12 @@
    "archived": false
   },
   "mkdl/unix60": {
-   "stars": 62,
+   "stars": 63,
    "lastPush": "2021-09-17T12:48:08Z",
    "archived": false
   },
   "mmccoyd/hillside": {
-   "stars": 454,
+   "stars": 455,
    "lastPush": "2025-07-13T01:58:04Z",
    "archived": false
   },
@@ -1105,7 +1105,7 @@
    "archived": false
   },
   "notquiterightx/AONAMI": {
-   "stars": 21,
+   "stars": 22,
    "lastPush": "2026-11-24T11:03:11Z",
    "archived": false
   },
@@ -1155,12 +1155,12 @@
    "archived": false
   },
   "peej/lumberjack-keyboard": {
-   "stars": 404,
+   "stars": 405,
    "lastPush": "2026-12-20T20:20:08Z",
    "archived": false
   },
   "peej/rosaline-keyboard": {
-   "stars": 53,
+   "stars": 54,
    "lastPush": "2021-10-10T07:48:52Z",
    "archived": false
   },
@@ -1205,7 +1205,7 @@
    "archived": false
   },
   "piit79/plaid-c": {
-   "stars": 31,
+   "stars": 32,
    "lastPush": "2023-05-29T00:11:14Z",
    "archived": false
   },
@@ -1453,7 +1453,7 @@
    "archived": false
   },
   "thatfellarobin/axon": {
-   "stars": 62,
+   "stars": 63,
    "lastPush": "2022-04-02T13:47:20Z",
    "archived": false
   },
@@ -1500,7 +1500,7 @@
    "archived": false
   },
   "tzarc/keyboards": {
-   "stars": 996,
+   "stars": 997,
    "lastPush": "2025-04-16T06:54:09Z",
    "archived": false
   },

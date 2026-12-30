@@ -1092,6 +1092,10 @@
         "alt": "Cantor Keyboard"
       },
       {
+        "url": "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif",
+        "alt": "paypal"
+      },
+      {
         "url": "https://user-images.githubusercontent.com/25749629/194108923-33d79eb9-c6da-495b-a60e-fd3f4cd073f4.png",
         "alt": ""
       },
@@ -2641,6 +2645,11 @@
         "url": "https://raw.githubusercontent.com/evyd13/gud70-pcb/master/led-seperator/drawings/20200528_161958.jpg",
         "alt": "",
         "path": "led-seperator/drawings/20200528_161958.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/evyd13/gud70-pcb/master/led-seperator/drawings/20200528_162533.jpg",
+        "alt": "",
+        "path": "led-seperator/drawings/20200528_162533.jpg"
       },
       {
         "url": "https://raw.githubusercontent.com/evyd13/gud70-pcb/master/led-seperator/drawings/20200528_163433.jpg",

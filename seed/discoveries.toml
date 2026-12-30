@@ -528,3 +528,13 @@ repo = "ebal/ergo_tkl"
 verdict = "unfinished"
 moderator = "fowlie"
 ask_again = "2027-01-24"
+
+[[entry]]
+repo = "ImStuBTW/ash-twin-keyboard"
+verdict = "design"
+moderator = "auto"
+
+[[entry]]
+repo = "QuentinCar0n/fondation-keyboards"
+verdict = "design"
+moderator = "auto"
