@@ -435,6 +435,20 @@
   "status": "ok",
   "truncated": false
  },
+ "ImStuBTW/ash-twin-keyboard": {
+  "files": [
+   {
+    "first_line": "MIT License",
+    "licence": "MIT",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "ImStuBTW/ash-twin-keyboard",
+  "status": "ok",
+  "truncated": false
+ },
  "KamoNanban/Manta60": {
   "files": [
    {
@@ -557,6 +571,20 @@
    }
   ],
   "repo": "PyrooL/Meson",
+  "status": "ok",
+  "truncated": false
+ },
+ "QuentinCar0n/fondation-keyboards": {
+  "files": [
+   {
+    "first_line": "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+    "licence": "CERN-OHL-S-2.0",
+    "path": "LICENSE",
+    "root": true,
+    "vendored": false
+   }
+  ],
+  "repo": "QuentinCar0n/fondation-keyboards",
   "status": "ok",
   "truncated": false
  },

@@ -676,6 +676,233 @@
    }
   ]
  },
+ "QuentinCar0n/fondation-keyboards\tcommand-keyboard/factory/panneau.kicad_pcb": {
+  "bom": "command-keyboard/factory/bom-assembly.csv",
+  "column": "comment",
+  "parts": [
+   {
+    "designator": "U1",
+    "footprint": "ESP32-S3-WROOM-1",
+    "part": "ESP32-S3-WROOM-1-N8R2"
+   },
+   {
+    "designator": "C1,C10,C11,C12,C13,C14",
+    "footprint": "C_0402_1005Metric",
+    "part": "100n"
+   },
+   {
+    "designator": "C2,C3,C9",
+    "footprint": "C_0603_1608Metric",
+    "part": "10u"
+   },
+   {
+    "designator": "R1,R2,R26",
+    "footprint": "R_0402_1005Metric",
+    "part": "10k"
+   },
+   {
+    "designator": "C4,C7",
+    "footprint": "C_0402_1005Metric",
+    "part": "1u"
+   },
+   {
+    "designator": "R3,R4",
+    "footprint": "R_0402_1005Metric",
+    "part": "22"
+   },
+   {
+    "designator": "JK1,JK2,JK3,JK4,JK5,JK6,JA1,JA2,JA3,JA4",
+    "footprint": "MX_Support_CPG151101S11",
+    "part": "CPG151101S11-16"
+   },
+   {
+    "designator": "R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R18,R19,R20",
+    "footprint": "R_0402_1005Metric",
+    "part": "1k"
+   },
+   {
+    "designator": "ENC1",
+    "footprint": "EC11E_Switch",
+    "part": "EC11E15244G1"
+   },
+   {
+    "designator": "R15,R16",
+    "footprint": "R_0402_1005Metric",
+    "part": "2.2k"
+   },
+   {
+    "designator": "R17",
+    "footprint": "R_0402_1005Metric",
+    "part": "4.7k"
+   },
+   {
+    "designator": "C5,C6",
+    "footprint": "C_0402_1005Metric",
+    "part": "10n"
+   },
+   {
+    "designator": "J1",
+    "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "part": "TYPE-C-31-M-12"
+   },
+   {
+    "designator": "U2",
+    "footprint": "SOT-23-6",
+    "part": "USBLC6-2SC6"
+   },
+   {
+    "designator": "R21,R22",
+    "footprint": "R_0402_1005Metric",
+    "part": "5.1k"
+   },
+   {
+    "designator": "U3",
+    "footprint": "WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+    "part": "TLV75901PDRVR"
+   },
+   {
+    "designator": "C8",
+    "footprint": "C_0603_1608Metric",
+    "part": "4.7u"
+   },
+   {
+    "designator": "R23",
+    "footprint": "R_0402_1005Metric",
+    "part": "39k"
+   },
+   {
+    "designator": "R24",
+    "footprint": "R_0402_1005Metric",
+    "part": "8.2k"
+   },
+   {
+    "designator": "U4",
+    "footprint": "SOT-23-5",
+    "part": "SN74AHCT1G125DBVR"
+   },
+   {
+    "designator": "R25",
+    "footprint": "R_0402_1005Metric",
+    "part": "330"
+   },
+   {
+    "designator": "D4,D3,D2,D1",
+    "footprint": "LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount",
+    "part": "SK6812MINI-E"
+   }
+  ]
+ },
+ "QuentinCar0n/fondation-keyboards\tkeyboard-78/pcb/fondation78.kicad_pcb": {
+  "bom": "keyboard-78/factory/bom-assembly.csv",
+  "column": "mpn",
+  "parts": [
+   {
+    "designator": "SK1,SK2,SK3,SK4,SK5,SK6,SK7,SK8,SK9,SK10,SK11,SK12,SK13,SK14,SK15,SK16,SK17,SK18,SK19,SK20,SK21,SK22,SK23,SK24,SK25,SK26,SK27,SK28,SK29,SK30,SK31,SK32,SK33,SK34,SK35,SK36,SK37,SK38,SK39,SK40,SK41,SK42,SK43,SK44,SK45,SK46,SK47,SK48,SK49,SK50,SK51,SK52,SK53,SK54,SK55,SK56,SK57,SK58,SK59,SK60,SK61,SK62,SK63,SK64,SK65,SK66,SK67,SK68,SK69,SK70,SK71,SK72,SK73,SK74,SK75,SK76,SK77,SK78",
+    "footprint": "SW_Kailh_PG1316S",
+    "part": "CPG1316S01D02"
+   },
+   {
+    "designator": "D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60,D61,D62,D63,D64,D65,D66,D67,D68,D69,D70,D71,D72,D73,D74,D75,D76,D77,D78",
+    "footprint": "D_SOD-523",
+    "part": "1N4148WT-7"
+   },
+   {
+    "designator": "U1",
+    "footprint": "Raytac_MDBT50Q",
+    "part": "MDBT50Q-1MV2"
+   },
+   {
+    "designator": "C1,C2,C3,C6,C7",
+    "footprint": "C_0603_1608Metric",
+    "part": "CL10A475KO8NNNC"
+   },
+   {
+    "designator": "C4,C5,C9",
+    "footprint": "C_0402_1005Metric",
+    "part": "CL05B104KO5NNNC"
+   },
+   {
+    "designator": "SW2",
+    "footprint": "SW_SPST_B3U-1000P",
+    "part": "B3U-1000P"
+   },
+   {
+    "designator": "J1",
+    "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "part": "TYPE-C-31-M-12"
+   },
+   {
+    "designator": "U2",
+    "footprint": "SOT-23-6",
+    "part": "USBLC6-2SC6"
+   },
+   {
+    "designator": "R1,R2",
+    "footprint": "R_0402_1005Metric",
+    "part": "0402WGF5101TCE"
+   },
+   {
+    "designator": "F1",
+    "footprint": "Fuse_0805_2012Metric",
+    "part": "0805L050YR"
+   },
+   {
+    "designator": "U3",
+    "footprint": "SOT-23-5",
+    "part": "MCP73831T-2ACI/OT"
+   },
+   {
+    "designator": "R3",
+    "footprint": "R_0402_1005Metric",
+    "part": "0402WGF1002TCE"
+   },
+   {
+    "designator": "R4",
+    "footprint": "R_0402_1005Metric",
+    "part": "0402WGF1001TCE"
+   },
+   {
+    "designator": "D79",
+    "footprint": "LED_0603_1608Metric",
+    "part": "19-217/S2C-AL2M2VY/3T"
+   },
+   {
+    "designator": "J2",
+    "footprint": "JST_SUR_SM02B-SURS-TF_1x02-1MP_P0.80mm_Horizontal",
+    "part": "SM02B-SURS-TF(LF)(SN)"
+   },
+   {
+    "designator": "SW1",
+    "footprint": "SW_SPDT_PCM12",
+    "part": "PCM12SMTR"
+   },
+   {
+    "designator": "U4",
+    "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+    "part": "AS5600-ASOM"
+   },
+   {
+    "designator": "Q1",
+    "footprint": "SOT-23",
+    "part": "AO3401A"
+   },
+   {
+    "designator": "R5",
+    "footprint": "R_0402_1005Metric",
+    "part": "0402WGF1003TCE"
+   },
+   {
+    "designator": "C8",
+    "footprint": "C_0402_1005Metric",
+    "part": "CL05A105KA5NQNC"
+   },
+   {
+    "designator": "R6,R7",
+    "footprint": "R_0402_1005Metric",
+    "part": "0402WGF4701TCE"
+   }
+  ]
+ },
  "ai03-2725/duet-switch-tester\tDuet-MainPCB/Duet-Switch-Tester.kicad_pcb": {
   "bom": "Duet-MainPCB/Duet-Switch-Tester_bom_.csv",
   "column": "part",

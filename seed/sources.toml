@@ -7822,3 +7822,25 @@ stated   = "https://github.com/gqat/lunet"
 signal   = "discovery"
 verdict  = "confirmed"
 note     = "2026-12-25: a moderator ruled gqat/lunet a design (seed/discoveries.toml); the record `firmware/qmk/lunet` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "imstubtw-ash-twin-keyboard"
+id       = "ash-twin"
+name     = "Ash Twin"
+source   = "ImStuBTW/ash-twin-keyboard"
+path     = false
+stated   = "https://github.com/ImStuBTW/ash-twin-keyboard"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-31: a moderator ruled ImStuBTW/ash-twin-keyboard a design (seed/discoveries.toml); the record `firmware/ash-twin` sits in that repo, so it is its own source."
+
+[[entry]]
+tree     = "quentincar0n-fondation-keyboards"
+id       = "fondation78"
+name     = "Fondation 78"
+source   = "QuentinCar0n/fondation-keyboards"
+path     = false
+stated   = "https://github.com/QuentinCar0n/fondation-keyboards"
+signal   = "discovery"
+verdict  = "confirmed"
+note     = "2026-12-31: a moderator ruled QuentinCar0n/fondation-keyboards a design (seed/discoveries.toml); the record `keyboard-78/firmware/boards/arm/fondation78` sits in that repo, so it is its own source."

@@ -538,3 +538,8 @@ moderator = "auto"
 repo = "QuentinCar0n/fondation-keyboards"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "RivasMario/rp-delta"
+verdict = "design"
+moderator = "auto"

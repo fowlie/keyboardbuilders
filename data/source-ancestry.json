@@ -325,6 +325,16 @@
   "root": null,
   "stargazers_count": 2085
  },
+ "ImStuBTW/ash-twin-keyboard": {
+  "archived": false,
+  "description": "A wired split ergonomic keyboard powered by an RP2040-Zero and QMK.",
+  "fork": false,
+  "full_name": "ImStuBTW/ash-twin-keyboard",
+  "parent": null,
+  "pushed_at": "2026-12-29T20:43:21Z",
+  "root": null,
+  "stargazers_count": 0
+ },
  "KamoNanban/Manta60": {
   "archived": false,
   "description": "60% split keyboard",
@@ -404,6 +414,16 @@
   "pushed_at": "2019-07-28T02:28:27Z",
   "root": null,
   "stargazers_count": 2
+ },
+ "QuentinCar0n/fondation-keyboards": {
+  "archived": false,
+  "description": "Two open hardware keyboards: a command keyboard for AI agents and a thin 78-key board. Design files only, no unit built yet.",
+  "fork": false,
+  "full_name": "QuentinCar0n/fondation-keyboards",
+  "parent": null,
+  "pushed_at": "2026-12-29T15:30:11Z",
+  "root": null,
+  "stargazers_count": 0
  },
  "Salicylic-acid3/PCB_Data": {
   "archived": false,

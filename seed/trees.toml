@@ -421,3 +421,21 @@ ref     = "main"
 local   = "~/code/gqat-lunet"
 records = "firmware/qmk"
 note    = "2026-12-25, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its QMK record lives in the repo."
+
+[[entry]]
+id      = "imstubtw-ash-twin-keyboard"
+reader  = "qmk"
+url     = "https://github.com/ImStuBTW/ash-twin-keyboard"
+ref     = "main"
+local   = "~/code/imstubtw-ash-twin-keyboard"
+records = "firmware"
+note    = "2026-12-31, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its QMK record lives in the repo."
+
+[[entry]]
+id      = "quentincar0n-fondation-keyboards"
+reader  = "zmk"
+url     = "https://github.com/QuentinCar0n/fondation-keyboards"
+ref     = "main"
+local   = "~/code/quentincar0n-fondation-keyboards"
+records = "keyboard-78/firmware/boards/arm"
+note    = "2026-12-31, taken in by import_discoveries.py (backlog #105 step 2): a moderator ruled the repo a design, and its ZMK shield lives in the repo."
