@@ -543,3 +543,14 @@ moderator = "auto"
 repo = "RivasMario/rp-delta"
 verdict = "design"
 moderator = "auto"
+
+[[entry]]
+repo = "agent-5638/letssplit"
+verdict = "unfinished"
+moderator = "fowlie"
+ask_again = "2027-01-31"
+
+[[entry]]
+repo = "bally65/cedar-keyboards"
+verdict = "design"
+moderator = "fowlie"
